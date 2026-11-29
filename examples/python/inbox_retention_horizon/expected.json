@@ -1,0 +1,59 @@
+{
+  "week": {
+    "verdict": "duplicates applied",
+    "applied": 4,
+    "duplicatesApplied": 2,
+    "duplicatesCaught": 1,
+    "longestRedeliveryGapHours": 200.0,
+    "retentionCoversGaps": "no"
+  },
+  "horizon": {
+    "verdict": "safe",
+    "applied": 2,
+    "duplicatesApplied": 0,
+    "duplicatesCaught": 3,
+    "longestRedeliveryGapHours": 200.0,
+    "retentionCoversGaps": "yes"
+  },
+  "replan": {
+    "verdict": "duplicates applied",
+    "applied": 3,
+    "duplicatesApplied": 1,
+    "duplicatesCaught": 1,
+    "longestRedeliveryGapHours": 0.1,
+    "retentionCoversGaps": "yes"
+  },
+  "replan_intent": {
+    "verdict": "safe",
+    "applied": 2,
+    "duplicatesApplied": 0,
+    "duplicatesCaught": 2,
+    "longestRedeliveryGapHours": 0.5,
+    "retentionCoversGaps": "yes"
+  },
+  "offset_reset": {
+    "verdict": "duplicates applied",
+    "applied": 4,
+    "duplicatesApplied": 1,
+    "duplicatesCaught": 2,
+    "longestRedeliveryGapHours": 72.0,
+    "retentionCoversGaps": "no"
+  },
+  "retry_storm_extend": {
+    "verdict": "safe",
+    "applied": 1,
+    "duplicatesApplied": 0,
+    "duplicatesCaught": 3,
+    "longestRedeliveryGapHours": 60.0,
+    "retentionCoversGaps": "no"
+  },
+  "retry_storm_no_extend": {
+    "verdict": "duplicates applied",
+    "applied": 2,
+    "duplicatesApplied": 1,
+    "duplicatesCaught": 2,
+    "longestRedeliveryGapHours": 60.0,
+    "retentionCoversGaps": "no"
+  },
+  "required_retention_hours": 433.0
+}

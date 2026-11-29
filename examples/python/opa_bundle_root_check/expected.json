@@ -1,0 +1,111 @@
+{
+  "release_notes_tarball": {
+    "root": "bundle",
+    "errors": [
+      "tarball has .manifest under bundle/ instead of the archive root; v1.23.0 rejects it when loaded from disk"
+    ],
+    "findings": [],
+    "left_out": [],
+    "data": {
+      "bundle/data.json": {
+        "before": "data.bundle",
+        "v1_23": "rejected"
+      }
+    },
+    "signature_problems": [],
+    "ok": false
+  },
+  "rebuilt_with_opa_build": {
+    "root": "",
+    "errors": [],
+    "findings": [],
+    "left_out": [],
+    "data": {
+      "data.json": {
+        "before": "data",
+        "v1_23": "data"
+      }
+    },
+    "signature_problems": [],
+    "ok": true
+  },
+  "nested_manifest_directory": {
+    "root": "policies",
+    "errors": [],
+    "findings": [
+      "shared/helpers.rego is above the bundle root policies/ and is left out",
+      "data.json is above the bundle root policies/ and is left out"
+    ],
+    "left_out": [
+      "shared/helpers.rego",
+      "data.json"
+    ],
+    "data": {
+      "policies/orders/data.json": {
+        "before": "data.policies.orders",
+        "v1_23": "data.orders"
+      },
+      "data.json": {
+        "before": "data",
+        "v1_23": null
+      }
+    },
+    "signature_problems": [],
+    "ok": false
+  },
+  "fixture_manifest_in_tests": {
+    "root": null,
+    "errors": [
+      "manifests in more than one directory: ['', 'tests/fixtures'] (rejected by v1.22.4 too; only the message changed)"
+    ],
+    "findings": [],
+    "left_out": [],
+    "data": {
+      "tests/fixtures/data.json": {
+        "before": "data.tests.fixtures",
+        "v1_23": null
+      }
+    },
+    "signature_problems": [],
+    "ok": false
+  },
+  "old_signature_names": {
+    "root": "bundle",
+    "errors": [],
+    "findings": [],
+    "left_out": [],
+    "data": {
+      "bundle/returns/data.json": {
+        "before": "data.bundle.returns",
+        "v1_23": "data.returns"
+      }
+    },
+    "signature_problems": [
+      "bundle/authz.rego: not a bundle-root-relative file name; re-sign with opa sign on v1.23.0",
+      "bundle\\returns\\data.json: signature names use / on every platform; re-sign"
+    ],
+    "ok": false
+  },
+  "remote_bundle_nested": {
+    "root": "bundle",
+    "errors": [],
+    "findings": [
+      "remote bundle has .manifest under bundle/: still loaded with a warning in v1.23.0, will fail in a future release"
+    ],
+    "left_out": [],
+    "data": {},
+    "signature_problems": [],
+    "ok": true
+  },
+  "lookalike_manifest": {
+    "root": "",
+    "errors": [],
+    "findings": [
+      "orders.manifest is no longer treated as a manifest (only files named exactly .manifest are)"
+    ],
+    "left_out": [],
+    "data": {},
+    "signature_problems": [],
+    "ok": true
+  }
+}

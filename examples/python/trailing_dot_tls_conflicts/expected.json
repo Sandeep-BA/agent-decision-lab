@@ -1,0 +1,44 @@
+{
+  "before_fix": {
+    "conflictsDetected": 0,
+    "hostsWithMixedOptions": 1,
+    "protectedDowngraded": 0,
+    "routersDisabled": 0
+  },
+  "patched_not_strict": {
+    "conflictsDetected": 2,
+    "hostsWithMixedOptions": 0,
+    "protectedDowngraded": 1,
+    "routersDisabled": 0
+  },
+  "patched_strict": {
+    "conflictsDetected": 2,
+    "hostsWithMixedOptions": 0,
+    "protectedDowngraded": 0,
+    "routersDisabled": 2
+  },
+  "before_fix_strict": {
+    "conflictsDetected": 0,
+    "hostsWithMixedOptions": 1,
+    "protectedDowngraded": 0,
+    "routersDisabled": 0
+  },
+  "case_only": {
+    "conflictsDetected": 2,
+    "hostsWithMixedOptions": 0,
+    "protectedDowngraded": 0,
+    "routersDisabled": 2
+  },
+  "same_options": {
+    "conflictsDetected": 0,
+    "hostsWithMixedOptions": 0,
+    "protectedDowngraded": 0,
+    "routersDisabled": 0
+  },
+  "other_entrypoint": {
+    "conflictsDetected": 0,
+    "hostsWithMixedOptions": 0,
+    "protectedDowngraded": 0,
+    "routersDisabled": 0
+  }
+}

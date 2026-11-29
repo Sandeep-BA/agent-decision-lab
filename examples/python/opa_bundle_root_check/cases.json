@@ -1,0 +1,13 @@
+{
+  "release_notes_tarball": {"mode": "tarball", "files": ["bundle/.manifest", "bundle/data.json", "bundle/authz.rego"]},
+  "rebuilt_with_opa_build": {"mode": "tarball", "files": [".manifest", "data.json", "authz.rego"]},
+  "nested_manifest_directory": {"mode": "directory",
+    "files": ["policies/.manifest", "policies/orders/authz.rego", "policies/orders/data.json", "shared/helpers.rego", "data.json"]},
+  "fixture_manifest_in_tests": {"mode": "directory",
+    "files": [".manifest", "authz.rego", "tests/fixtures/.manifest", "tests/fixtures/data.json"]},
+  "old_signature_names": {"mode": "directory",
+    "files": ["bundle/.manifest", "bundle/.signatures.json", "bundle/authz.rego", "bundle/returns/data.json"],
+    "signed": ["bundle/authz.rego", "bundle\\returns\\data.json"]},
+  "remote_bundle_nested": {"mode": "remote", "files": ["bundle/.manifest", "bundle/authz.rego"]},
+  "lookalike_manifest": {"mode": "directory", "files": ["orders.manifest", "authz.rego"]}
+}

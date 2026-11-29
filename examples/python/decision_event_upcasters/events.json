@@ -1,0 +1,6 @@
+[
+  {"id": "evt-1", "case": "CASE-4201", "type": "RefundDecided", "version": 1, "data": {"amount": "12.50", "reason": "Damaged on arrival"}},
+  {"id": "evt-2", "case": "CASE-4202", "type": "RefundDecided", "version": 1, "data": {"amount": "4.35", "reason": "Late delivery"}},
+  {"id": "evt-3", "case": "CASE-4201", "type": "RefundDecided", "version": 2, "data": {"amount_cents": 300, "reason": "Wrong edition shipped", "model": "helpdesk-model-a"}},
+  {"id": "evt-4", "case": "CASE-4203", "type": "RefundDecided", "version": 3, "data": {"amount_cents": 1999, "reason_code": "DAMAGED", "reason_text": "Cover torn", "model": {"id": "helpdesk-model-b", "prompt_version": "refund-2026-11-20"}, "evidence": ["photo-88"]}}
+]
