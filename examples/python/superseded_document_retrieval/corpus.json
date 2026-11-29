@@ -1,0 +1,29 @@
+{
+  "today": "2026-11-29",
+  "chunks": [
+    {"id": "returns@v1", "doc": "returns", "version": 1, "valid_from": "2024-01-01", "valid_to": "2026-06-01",
+     "text": "Return a book within 30 days of delivery for a full refund to your original payment method. Return shipping is free for every order."},
+    {"id": "returns@v2", "doc": "returns", "version": 2, "valid_from": "2026-06-01", "valid_to": null,
+     "text": "Books can be sent back for 14 days after delivery. We refund the original payment. Return shipping is no longer free: customers pay it unless the item arrived damaged."},
+    {"id": "shipping@v1", "doc": "shipping", "version": 1, "valid_from": "2024-01-01", "valid_to": "2025-09-01",
+     "text": "Standard shipping takes 5 to 7 business days. Orders over 40 dollars ship free."},
+    {"id": "shipping@v2", "doc": "shipping", "version": 2, "valid_from": "2025-09-01", "valid_to": "2026-10-15",
+     "text": "Standard shipping takes 3 to 5 business days. Orders over 50 dollars ship free."},
+    {"id": "shipping@v3", "doc": "shipping", "version": 3, "valid_from": "2026-10-15", "valid_to": null,
+     "text": "Standard delivery arrives in 2 to 4 business days. Free delivery starts at 60 dollars."},
+    {"id": "giftcards@v1", "doc": "giftcards", "version": 1, "valid_from": "2024-01-01", "valid_to": null,
+     "text": "Gift cards never expire and cannot be exchanged for cash."},
+    {"id": "preorders@v1", "doc": "preorders", "version": 1, "valid_from": "2025-03-01", "valid_to": null,
+     "text": "Preorders are charged when the book ships, not when the order is placed."}
+  ],
+  "questions": [
+    {"id": "Q1", "question": "Can I return a book within 30 days for a full refund?", "expected": "returns@v2"},
+    {"id": "Q2", "question": "Is return shipping free?", "expected": "returns@v2"},
+    {"id": "Q3", "question": "How many business days does standard shipping take?", "expected": "shipping@v3"},
+    {"id": "Q4", "question": "Do orders over 50 dollars ship free?", "expected": "shipping@v3"},
+    {"id": "Q5", "question": "Do gift cards expire?", "expected": "giftcards@v1"},
+    {"id": "Q6", "question": "When is a preorder charged?", "expected": "preorders@v1"},
+    {"id": "Q7", "question": "On an order delivered in March 2026, how long did I have to return a book?", "as_of": "2026-03-10", "expected": "returns@v1"},
+    {"id": "Q8", "question": "What was the free shipping threshold in January 2026?", "as_of": "2026-01-15", "expected": "shipping@v2"}
+  ]
+}

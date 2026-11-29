@@ -1,0 +1,8 @@
+{
+  "decisions_without_prompt_version": 3,
+  "refund_cents_by_case": {
+    "CASE-4201": 1550,
+    "CASE-4202": 435,
+    "CASE-4203": 1999
+  }
+}

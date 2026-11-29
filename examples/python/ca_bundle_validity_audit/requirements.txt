@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Pinned dependency.
+cryptography==46.0.7

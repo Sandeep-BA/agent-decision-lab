@@ -1,0 +1,187 @@
+{
+ "plain_unique_two_nulls": [
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "ok": [
+    [
+     2
+    ]
+   ]
+  }
+ ],
+ "plain_unique_two_equal_values": [
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "sqlstate": "23505"
+  },
+  {
+   "ok": [
+    [
+     1
+    ]
+   ]
+  }
+ ],
+ "plain_on_conflict_do_nothing_null": [
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "ok": [
+    [
+     2
+    ]
+   ]
+  }
+ ],
+ "nulls_not_distinct_two_nulls": [
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "sqlstate": "23505"
+  },
+  {
+   "ok": [
+    [
+     1
+    ]
+   ]
+  }
+ ],
+ "nulls_not_distinct_on_conflict_update": [
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "ok": [
+    [
+     5001,
+     2,
+     null
+    ]
+   ]
+  },
+  {
+   "ok": [
+    [
+     1
+    ]
+   ]
+  }
+ ],
+ "add_constraint_over_existing_duplicates": [
+  {
+   "ok": [
+    [
+     5001,
+     null,
+     2
+    ]
+   ]
+  },
+  {
+   "sqlstate": "23505"
+  },
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "ok": "rowcount=-1"
+  },
+  {
+   "ok": [
+    [
+     2
+    ]
+   ]
+  }
+ ],
+ "partial_index_for_null_case": [
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "sqlstate": "23505"
+  },
+  {
+   "ok": "rowcount=0"
+  },
+  {
+   "ok": [
+    [
+     1
+    ]
+   ]
+  }
+ ],
+ "coalesce_index_false_conflict": [
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "sqlstate": "23505"
+  },
+  {
+   "ok": [
+    [
+     1
+    ]
+   ]
+  }
+ ],
+ "constraint_using_prebuilt_index": [
+  {
+   "ok": "rowcount=-1"
+  },
+  {
+   "ok": [
+    [
+     "gift_wrap_order_voucher",
+     "UNIQUE NULLS NOT DISTINCT (order_id, voucher)"
+    ]
+   ]
+  },
+  {
+   "ok": "rowcount=1"
+  },
+  {
+   "sqlstate": "23505"
+  }
+ ],
+ "catalog_finds_nullable_unique_columns": [
+  {
+   "ok": [
+    [
+     "gift_wrap",
+     "gift_wrap_order_id_voucher_key",
+     false,
+     [
+      "voucher"
+     ]
+    ],
+    [
+     "gift_wrap_strict",
+     "gift_wrap_strict_order_id_voucher_key",
+     true,
+     [
+      "voucher"
+     ]
+    ]
+   ]
+  },
+  {
+   "ok": "rowcount=-1"
+  }
+ ]
+}

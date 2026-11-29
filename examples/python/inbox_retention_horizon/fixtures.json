@@ -1,0 +1,30 @@
+{
+  "week": {
+    "retentionHours": 168, "keyMode": "command", "extendOnDuplicate": false,
+    "deliveries": "0 CMD-101 refund:CASE-4102 first\n0.2 CMD-101 refund:CASE-4102 producer-retry\n6 CMD-102 label:CASE-4107 first\n200 CMD-101 refund:CASE-4102 dlq-redrive\n200 CMD-102 label:CASE-4107 dlq-redrive"
+  },
+  "horizon": {
+    "retentionHours": 361, "keyMode": "command", "extendOnDuplicate": false,
+    "deliveries": "0 CMD-101 refund:CASE-4102 first\n0.2 CMD-101 refund:CASE-4102 producer-retry\n6 CMD-102 label:CASE-4107 first\n200 CMD-101 refund:CASE-4102 dlq-redrive\n200 CMD-102 label:CASE-4107 dlq-redrive"
+  },
+  "replan": {
+    "retentionHours": 361, "keyMode": "command", "extendOnDuplicate": false,
+    "deliveries": "0 CMD-201 refund:CASE-4120 first\n0.1 CMD-201 refund:CASE-4120 producer-retry\n0.5 CMD-205 refund:CASE-4120 replan\n2 CMD-206 email:CASE-4120 first"
+  },
+  "replan_intent": {
+    "retentionHours": 361, "keyMode": "intent", "extendOnDuplicate": false,
+    "deliveries": "0 CMD-201 refund:CASE-4120 first\n0.1 CMD-201 refund:CASE-4120 producer-retry\n0.5 CMD-205 refund:CASE-4120 replan\n2 CMD-206 email:CASE-4120 first"
+  },
+  "offset_reset": {
+    "retentionHours": 48, "keyMode": "command", "extendOnDuplicate": false,
+    "deliveries": "0 CMD-301 refund:CASE-4131 first\n30 CMD-302 refund:CASE-4132 first\n60 CMD-303 label:CASE-4133 first\n72 CMD-301 refund:CASE-4131 offset-reset\n72 CMD-302 refund:CASE-4132 offset-reset\n72 CMD-303 label:CASE-4133 offset-reset"
+  },
+  "retry_storm_extend": {
+    "retentionHours": 24, "keyMode": "command", "extendOnDuplicate": true,
+    "deliveries": "0 CMD-401 refund:CASE-4140 first\n20 CMD-401 refund:CASE-4140 producer-retry\n40 CMD-401 refund:CASE-4140 producer-retry\n60 CMD-401 refund:CASE-4140 producer-retry"
+  },
+  "retry_storm_no_extend": {
+    "retentionHours": 24, "keyMode": "command", "extendOnDuplicate": false,
+    "deliveries": "0 CMD-401 refund:CASE-4140 first\n20 CMD-401 refund:CASE-4140 producer-retry\n40 CMD-401 refund:CASE-4140 producer-retry\n60 CMD-401 refund:CASE-4140 producer-retry"
+  }
+}

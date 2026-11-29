@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Pinned numerical dependency.
+numpy==2.4.4

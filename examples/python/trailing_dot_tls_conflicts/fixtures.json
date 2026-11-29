@@ -1,0 +1,16 @@
+{
+  "before_fix": {"version": "3.7.19", "strict": false,
+    "routers": "staff-admin websecure admin.bookstore.test mtls-staff\ntenant-promo websecure admin.bookstore.test. default\nshop websecure shop.bookstore.test default"},
+  "patched_not_strict": {"version": "3.7.20", "strict": false,
+    "routers": "staff-admin websecure admin.bookstore.test mtls-staff\ntenant-promo websecure admin.bookstore.test. default\nshop websecure shop.bookstore.test default"},
+  "patched_strict": {"version": "3.7.20", "strict": true,
+    "routers": "staff-admin websecure admin.bookstore.test mtls-staff\ntenant-promo websecure admin.bookstore.test. default\nshop websecure shop.bookstore.test default"},
+  "before_fix_strict": {"version": "3.7.19", "strict": true,
+    "routers": "staff-admin websecure admin.bookstore.test mtls-staff\ntenant-promo websecure admin.bookstore.test. default\nshop websecure shop.bookstore.test default"},
+  "case_only": {"version": "3.7.19", "strict": true,
+    "routers": "staff-admin websecure admin.bookstore.test mtls-staff\ntenant-promo websecure ADMIN.Bookstore.TEST default"},
+  "same_options": {"version": "3.7.20", "strict": true,
+    "routers": "staff-admin websecure admin.bookstore.test mtls-staff\nstaff-reports websecure admin.bookstore.test. mtls-staff"},
+  "other_entrypoint": {"version": "3.7.20", "strict": true,
+    "routers": "staff-admin websecure admin.bookstore.test mtls-staff\ntenant-promo internal admin.bookstore.test. default"}
+}

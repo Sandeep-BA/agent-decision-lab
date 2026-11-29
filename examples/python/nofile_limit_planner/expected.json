@@ -1,0 +1,68 @@
+{
+  "python_api_default_unit": {
+    "inherited": {
+      "soft": 1024,
+      "hard": 524288
+    },
+    "raised_by": null,
+    "effective_soft": 1024,
+    "descriptors_needed": 900,
+    "headroom": 124,
+    "verdict": "too tight"
+  },
+  "python_api_raised_unit": {
+    "inherited": {
+      "soft": 8192,
+      "hard": 8192
+    },
+    "raised_by": null,
+    "effective_soft": 8192,
+    "descriptors_needed": 900,
+    "headroom": 7292,
+    "verdict": "ok"
+  },
+  "java_default_unit": {
+    "inherited": {
+      "soft": 1024,
+      "hard": 524288
+    },
+    "raised_by": "HotSpot MaxFDLimit (default on)",
+    "effective_soft": 524288,
+    "descriptors_needed": 900,
+    "headroom": 523388,
+    "verdict": "ok"
+  },
+  "java_maxfdlimit_off": {
+    "inherited": {
+      "soft": 1024,
+      "hard": 524288
+    },
+    "raised_by": null,
+    "effective_soft": 1024,
+    "descriptors_needed": 900,
+    "headroom": 124,
+    "verdict": "too tight"
+  },
+  "go_soft_hard_split": {
+    "inherited": {
+      "soft": 1024,
+      "hard": 4096
+    },
+    "raised_by": "Go 1.19+ when package os is imported",
+    "effective_soft": 4096,
+    "descriptors_needed": 3600,
+    "headroom": 496,
+    "verdict": "too tight"
+  },
+  "node_tight": {
+    "inherited": {
+      "soft": 4096,
+      "hard": 4096
+    },
+    "raised_by": "Node.js PlatformInit",
+    "effective_soft": 4096,
+    "descriptors_needed": 3600,
+    "headroom": 496,
+    "verdict": "too tight"
+  }
+}

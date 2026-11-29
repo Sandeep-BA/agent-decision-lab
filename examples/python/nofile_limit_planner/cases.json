@@ -1,0 +1,8 @@
+{
+  "python_api_default_unit": {"runtime": "python", "budget": {"client_sockets": 600, "upstream_pool": 200, "files_and_pipes": 80, "listening_and_misc": 20}},
+  "python_api_raised_unit": {"runtime": "python", "unit": "LimitNOFILE=8192", "budget": {"client_sockets": 600, "upstream_pool": 200, "files_and_pipes": 80, "listening_and_misc": 20}},
+  "java_default_unit": {"runtime": "java", "budget": {"client_sockets": 600, "upstream_pool": 200, "files_and_pipes": 80, "listening_and_misc": 20}},
+  "java_maxfdlimit_off": {"runtime": "java", "max_fd_limit": false, "budget": {"client_sockets": 600, "upstream_pool": 200, "files_and_pipes": 80, "listening_and_misc": 20}},
+  "go_soft_hard_split": {"runtime": "go", "unit": "LimitNOFILE=1024:4096", "budget": {"client_sockets": 3500, "files_and_pipes": 100}},
+  "node_tight": {"runtime": "node", "unit": "LimitNOFILE=4096", "budget": {"client_sockets": 3500, "files_and_pipes": 100}}
+}

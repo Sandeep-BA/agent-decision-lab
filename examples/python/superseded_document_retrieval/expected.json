@@ -1,0 +1,22 @@
+{
+  "similarity": {
+    "correct": 3,
+    "wrong_version": 5,
+    "questions": 8
+  },
+  "demote_superseded": {
+    "correct": 4,
+    "wrong_version": 2,
+    "questions": 8
+  },
+  "current_only": {
+    "correct": 6,
+    "wrong_version": 0,
+    "questions": 8
+  },
+  "as_of": {
+    "correct": 8,
+    "wrong_version": 0,
+    "questions": 8
+  }
+}
