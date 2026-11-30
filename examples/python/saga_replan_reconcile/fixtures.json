@@ -1,0 +1,53 @@
+{
+  "catalogue": {
+    "reserve_stock": {"compensation": "release_stock"},
+    "issue_store_credit": {"compensation": "revoke_store_credit"},
+    "schedule_pickup": {"compensation": "cancel_pickup"},
+    "email_customer": {"compensation": null},
+    "refund_card": {"compensation": null}
+  },
+  "scenarios": {
+    "replacement-to-refund": {
+      "note": "CASE-6204: the old plan sent a replacement; the customer now wants a refund instead.",
+      "completed": [
+        {"intent": "stock:CASE-6204:978-0-14-044913-6", "step": "reserve_stock", "args": {"qty": 1}},
+        {"intent": "courier:CASE-6204", "step": "schedule_pickup", "args": {"slot": "2026-11-05"}},
+        {"intent": "email:CASE-6204:replacement", "step": "email_customer", "args": {"template": "replacement"}}
+      ],
+      "new_plan": [
+        {"intent": "courier:CASE-6204", "step": "schedule_pickup", "args": {"slot": "2026-11-05"}},
+        {"intent": "refund:CASE-6204", "step": "refund_card", "args": {"amount": "18.50"}},
+        {"intent": "email:CASE-6204:refund", "step": "email_customer", "args": {"template": "refund"}}
+      ]
+    },
+    "credit-amount-changed": {
+      "note": "CASE-6211: the agent re-plans after a policy lookup and lowers the store credit.",
+      "completed": [
+        {"intent": "credit:CASE-6211", "step": "issue_store_credit", "args": {"amount": "25.00"}}
+      ],
+      "new_plan": [
+        {"intent": "credit:CASE-6211", "step": "issue_store_credit", "args": {"amount": "15.00"}},
+        {"intent": "email:CASE-6211:credit", "step": "email_customer", "args": {"template": "credit"}}
+      ]
+    },
+    "same-plan-again": {
+      "note": "CASE-6230: a retry produces the same plan; nothing should run twice.",
+      "completed": [
+        {"intent": "stock:CASE-6230:978-0-19-953556-9", "step": "reserve_stock", "args": {"qty": 2}}
+      ],
+      "new_plan": [
+        {"intent": "stock:CASE-6230:978-0-19-953556-9", "step": "reserve_stock", "args": {"qty": 2}},
+        {"intent": "courier:CASE-6230", "step": "schedule_pickup", "args": {"slot": "2026-11-06"}}
+      ]
+    },
+    "irreversible-changed": {
+      "note": "CASE-6242: the card refund already ran for 30.00; the new plan says 22.00.",
+      "completed": [
+        {"intent": "refund:CASE-6242", "step": "refund_card", "args": {"amount": "30.00"}}
+      ],
+      "new_plan": [
+        {"intent": "refund:CASE-6242", "step": "refund_card", "args": {"amount": "22.00"}}
+      ]
+    }
+  }
+}

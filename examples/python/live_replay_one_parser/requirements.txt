@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Standard library only; nothing to install.
+# The measured ADK run in measured-adk-2.10-resume.md used uv with google-adk==2.10.0, google-adk==2.13.0 and two commits of google/adk-python.

@@ -1,0 +1,44 @@
+{
+ "deferred-rollback": {
+  "busy_errors": 1,
+  "busy_without_wait": 1,
+  "total_wait_ms": 0,
+  "final_qty": 4
+ },
+ "immediate-rollback": {
+  "busy_errors": 0,
+  "busy_without_wait": 0,
+  "total_wait_ms": 500,
+  "final_qty": 3
+ },
+ "deferred-wal": {
+  "busy_errors": 1,
+  "busy_without_wait": 1,
+  "total_wait_ms": 0,
+  "final_qty": 4
+ },
+ "stale-snapshot": {
+  "busy_errors": 1,
+  "busy_without_wait": 1,
+  "total_wait_ms": 0,
+  "final_qty": 4
+ },
+ "timeout-short": {
+  "busy_errors": 1,
+  "busy_without_wait": 0,
+  "total_wait_ms": 1000,
+  "final_qty": 4
+ },
+ "timeout-ok": {
+  "busy_errors": 0,
+  "busy_without_wait": 0,
+  "total_wait_ms": 800,
+  "final_qty": 3
+ },
+ "commit-waits-reader": {
+  "busy_errors": 0,
+  "busy_without_wait": 0,
+  "total_wait_ms": 1000,
+  "final_qty": 4
+ }
+}

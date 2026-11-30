@@ -1,0 +1,72 @@
+{
+ "direct-clients": {
+  "connections": 400,
+  "distinct_keys": 40,
+  "per_endpoint": {
+   "orders-0": 100,
+   "orders-1": 150,
+   "orders-2": 60,
+   "orders-3": 90
+  },
+  "idle_endpoints": 0,
+  "busiest_share": 0.375,
+  "sources_on_several_pods": 0,
+  "repicks_after_expiry": 0
+ },
+ "behind-ingress": {
+  "connections": 400,
+  "distinct_keys": 2,
+  "per_endpoint": {
+   "orders-0": 0,
+   "orders-1": 200,
+   "orders-2": 0,
+   "orders-3": 200
+  },
+  "idle_endpoints": 2,
+  "busiest_share": 0.5,
+  "sources_on_several_pods": 0,
+  "repicks_after_expiry": 0
+ },
+ "lb-spreads-nodes": {
+  "connections": 30,
+  "distinct_keys": 1,
+  "per_endpoint": {
+   "orders-0": 10,
+   "orders-1": 0,
+   "orders-2": 0,
+   "orders-3": 20
+  },
+  "idle_endpoints": 2,
+  "busiest_share": 0.667,
+  "sources_on_several_pods": 1,
+  "repicks_after_expiry": 0
+ },
+ "slow-client-default": {
+  "connections": 12,
+  "distinct_keys": 1,
+  "per_endpoint": {
+   "orders-0": 0,
+   "orders-1": 12,
+   "orders-2": 0,
+   "orders-3": 0
+  },
+  "idle_endpoints": 3,
+  "busiest_share": 1.0,
+  "sources_on_several_pods": 0,
+  "repicks_after_expiry": 0
+ },
+ "slow-client-1h": {
+  "connections": 12,
+  "distinct_keys": 1,
+  "per_endpoint": {
+   "orders-0": 3,
+   "orders-1": 4,
+   "orders-2": 2,
+   "orders-3": 3
+  },
+  "idle_endpoints": 0,
+  "busiest_share": 0.333,
+  "sources_on_several_pods": 1,
+  "repicks_after_expiry": 11
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "deferred-rollback": {"label": "Rollback journal: both read, then both write", "journal": "rollback", "busy_ms": 2000,
+    "timeline": "0 A BEGIN\n0 A SELECT\n100 B BEGIN\n100 B SELECT\n150 B UPDATE\n300 A UPDATE\n600 A COMMIT\n700 B COMMIT"},
+  "immediate-rollback": {"label": "Rollback journal: BEGIN IMMEDIATE on both", "journal": "rollback", "busy_ms": 2000,
+    "timeline": "0 A BEGIN IMMEDIATE\n0 A SELECT\n100 B BEGIN IMMEDIATE\n101 B SELECT\n102 B UPDATE\n103 B COMMIT\n300 A UPDATE\n600 A COMMIT"},
+  "deferred-wal": {"label": "WAL: both read, then both write", "journal": "wal", "busy_ms": 2000,
+    "timeline": "0 A BEGIN\n0 A SELECT\n100 B BEGIN\n100 B SELECT\n150 B UPDATE\n300 A UPDATE\n600 A COMMIT\n700 B COMMIT"},
+  "stale-snapshot": {"label": "WAL: another commit lands after this read", "journal": "wal", "busy_ms": 2000,
+    "timeline": "0 B BEGIN\n0 B SELECT\n100 A UPDATE\n200 B UPDATE\n300 B ROLLBACK"},
+  "timeout-short": {"label": "Writer holds the lock longer than busy_timeout", "journal": "rollback", "busy_ms": 1000,
+    "timeline": "0 A BEGIN IMMEDIATE\n0 A UPDATE\n100 B UPDATE\n2500 A COMMIT"},
+  "timeout-ok": {"label": "Writer finishes inside busy_timeout", "journal": "rollback", "busy_ms": 2000,
+    "timeline": "0 A BEGIN IMMEDIATE\n0 A UPDATE\n100 B UPDATE\n900 A COMMIT"},
+  "commit-waits-reader": {"label": "Rollback journal: COMMIT waits for an open reader", "journal": "rollback", "busy_ms": 2000,
+    "timeline": "0 A BEGIN\n0 A SELECT\n100 B BEGIN IMMEDIATE\n100 B UPDATE\n200 B COMMIT\n1200 A COMMIT"}
+}
