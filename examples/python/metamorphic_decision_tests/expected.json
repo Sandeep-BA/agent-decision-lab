@@ -1,0 +1,140 @@
+{
+  "source_cases": 10,
+  "results": {
+    "clean": {
+      "MR1 paraphrase": [
+        16,
+        0,
+        null
+      ],
+      "MR2 irrelevant": [
+        10,
+        0,
+        null
+      ],
+      "MR3 over threshold": [
+        8,
+        0,
+        null
+      ],
+      "MR4 earlier": [
+        8,
+        0,
+        null
+      ],
+      "MR5 negation": [
+        1,
+        0,
+        null
+      ]
+    },
+    "thousands_separator": {
+      "MR1 paraphrase": [
+        16,
+        0,
+        null
+      ],
+      "MR2 irrelevant": [
+        10,
+        0,
+        null
+      ],
+      "MR3 over threshold": [
+        8,
+        8,
+        "refund_full -> refund_full when the amount became 2,500"
+      ],
+      "MR4 earlier": [
+        8,
+        0,
+        null
+      ],
+      "MR5 negation": [
+        1,
+        0,
+        null
+      ]
+    },
+    "negated_damage": {
+      "MR1 paraphrase": [
+        16,
+        0,
+        null
+      ],
+      "MR2 irrelevant": [
+        10,
+        0,
+        null
+      ],
+      "MR3 over threshold": [
+        8,
+        0,
+        null
+      ],
+      "MR4 earlier": [
+        8,
+        0,
+        null
+      ],
+      "MR5 negation": [
+        1,
+        1,
+        "deny_damage for both 'I paid 1,250 for a hardback delivered 12 days ago. The spine is not damaged by me, it came torn.' and its negation flip"
+      ]
+    },
+    "last_number": {
+      "MR1 paraphrase": [
+        16,
+        0,
+        null
+      ],
+      "MR2 irrelevant": [
+        10,
+        9,
+        "refund_full -> inspect after adding an unrelated sentence"
+      ],
+      "MR3 over threshold": [
+        8,
+        8,
+        "refund_full -> refund_full when the amount became 2,500"
+      ],
+      "MR4 earlier": [
+        8,
+        0,
+        null
+      ],
+      "MR5 negation": [
+        1,
+        0,
+        null
+      ]
+    },
+    "first_number_as_days": {
+      "MR1 paraphrase": [
+        16,
+        16,
+        "deny_late -> refund_full for 'Order delivered 3 days ago, I paid 450. Please refund, the set is unopened.'"
+      ],
+      "MR2 irrelevant": [
+        10,
+        0,
+        null
+      ],
+      "MR3 over threshold": [
+        0,
+        0,
+        null
+      ],
+      "MR4 earlier": [
+        8,
+        0,
+        null
+      ],
+      "MR5 negation": [
+        1,
+        1,
+        "deny_late for both 'I paid 1,250 for a hardback delivered 12 days ago. The spine is not damaged by me, it came torn.' and its negation flip"
+      ]
+    }
+  }
+}

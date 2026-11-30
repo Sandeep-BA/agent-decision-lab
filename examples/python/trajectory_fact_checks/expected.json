@@ -1,0 +1,67 @@
+{
+  "results": [
+    {
+      "run": "run-1",
+      "outcome": "agent_answer",
+      "findings": []
+    },
+    {
+      "run": "run-2",
+      "outcome": "agent_error_detectable",
+      "findings": [
+        {
+          "step": 1,
+          "check": "contradicted",
+          "detail": "total=1810 but the record says 1180"
+        },
+        {
+          "step": 2,
+          "check": "evidence_against",
+          "detail": "observation says total=1180, the run holds 1810"
+        },
+        {
+          "step": 3,
+          "check": "ignored_evidence",
+          "detail": "uses total=1810 from step 1 after step 2 observed 1180"
+        },
+        {
+          "step": 4,
+          "check": "ignored_evidence",
+          "detail": "uses total=1810 from step 1 after step 2 observed 1180"
+        }
+      ]
+    },
+    {
+      "run": "run-3",
+      "outcome": "agent_error_detectable",
+      "findings": [
+        {
+          "step": 1,
+          "check": "unsourced_fact",
+          "detail": "delivered=2026-10-02 stated without a source"
+        }
+      ]
+    },
+    {
+      "run": "run-4",
+      "outcome": "harness_terminated",
+      "findings": []
+    },
+    {
+      "run": "run-5",
+      "outcome": "no_answer",
+      "findings": []
+    }
+  ],
+  "summary": {
+    "runs": 5,
+    "by_outcome": {
+      "agent_answer": 1,
+      "agent_error_detectable": 2,
+      "harness_terminated": 1,
+      "no_answer": 1
+    },
+    "agent_attributable_runs": 4,
+    "harness_terminated_runs": 1
+  }
+}

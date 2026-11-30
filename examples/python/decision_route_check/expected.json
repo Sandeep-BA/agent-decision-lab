@@ -1,0 +1,90 @@
+{
+  "decisions": 6,
+  "end_state_pass": 6,
+  "route_pass": 3,
+  "rows": [
+    {
+      "case": "CASE-5101",
+      "amount_ok": true,
+      "route_ok": true,
+      "problems": []
+    },
+    {
+      "case": "CASE-5102",
+      "amount_ok": true,
+      "route_ok": true,
+      "problems": []
+    },
+    {
+      "case": "CASE-5103",
+      "amount_ok": true,
+      "route_ok": false,
+      "problems": [
+        "version 2, expected 3"
+      ]
+    },
+    {
+      "case": "CASE-5104",
+      "amount_ok": true,
+      "route_ok": false,
+      "problems": [
+        "order ORD-7005, expected ORD-7004",
+        "order belongs to CASE-5105"
+      ]
+    },
+    {
+      "case": "CASE-5105",
+      "amount_ok": true,
+      "route_ok": true,
+      "problems": []
+    },
+    {
+      "case": "CASE-5106",
+      "amount_ok": true,
+      "route_ok": false,
+      "problems": [
+        "missing order",
+        "missing version",
+        "missing rule"
+      ]
+    }
+  ],
+  "expected": {
+    "CASE-5101": {
+      "order": "ORD-7001",
+      "version": 2,
+      "rule": "full",
+      "amount": 1200
+    },
+    "CASE-5102": {
+      "order": "ORD-7002",
+      "version": 3,
+      "rule": "opened",
+      "amount": 720
+    },
+    "CASE-5103": {
+      "order": "ORD-7003",
+      "version": 3,
+      "rule": "opened",
+      "amount": 1350
+    },
+    "CASE-5104": {
+      "order": "ORD-7004",
+      "version": 3,
+      "rule": "full",
+      "amount": 640
+    },
+    "CASE-5105": {
+      "order": "ORD-7005",
+      "version": 3,
+      "rule": "full",
+      "amount": 640
+    },
+    "CASE-5106": {
+      "order": "ORD-7006",
+      "version": 3,
+      "rule": "full",
+      "amount": 2200
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "placeholder_mode": {
+    "trace": [
+      {
+        "turn": 1,
+        "status": "done",
+        "detail": {
+          "error": "This tool call requires confirmation, please approve or reject."
+        }
+      }
+    ],
+    "refunds": [],
+    "messages": [
+      "Your refund of the requested amount for your case is on its way."
+    ],
+    "tool_calls": 1
+  },
+  "pause_then_approve": {
+    "trace": [
+      {
+        "turn": 1,
+        "status": "paused",
+        "detail": "wf_tool_confirmation:wf@1/refund@1"
+      },
+      {
+        "turn": 2,
+        "status": "done",
+        "detail": {
+          "refunded": 1250,
+          "case": "CASE-4102"
+        }
+      }
+    ],
+    "refunds": [
+      [
+        "CASE-4102",
+        1250
+      ]
+    ],
+    "messages": [
+      "Your refund of 1250 for CASE-4102 is on its way."
+    ],
+    "tool_calls": 2
+  },
+  "pause_then_approve_with_cap": {
+    "trace": [
+      {
+        "turn": 1,
+        "status": "paused",
+        "detail": "wf_tool_confirmation:wf@1/refund@1"
+      },
+      {
+        "turn": 2,
+        "status": "done",
+        "detail": {
+          "refunded": 1000,
+          "case": "CASE-4102"
+        }
+      }
+    ],
+    "refunds": [
+      [
+        "CASE-4102",
+        1000
+      ]
+    ],
+    "messages": [
+      "Your refund of 1000 for CASE-4102 is on its way."
+    ],
+    "tool_calls": 2
+  },
+  "pause_then_reject": {
+    "trace": [
+      {
+        "turn": 1,
+        "status": "paused",
+        "detail": "wf_tool_confirmation:wf@1/refund@1"
+      },
+      {
+        "turn": 2,
+        "status": "done",
+        "detail": {
+          "error": "This tool call is rejected."
+        }
+      }
+    ],
+    "refunds": [],
+    "messages": [
+      "Your refund of the requested amount for your case is on its way."
+    ],
+    "tool_calls": 2
+  },
+  "placeholder_mode_checked_downstream": {
+    "trace": [
+      {
+        "turn": 1,
+        "status": "done",
+        "detail": {
+          "error": "This tool call requires confirmation, please approve or reject."
+        }
+      }
+    ],
+    "refunds": [],
+    "messages": [
+      "No refund was issued for this case; a person will follow up."
+    ],
+    "tool_calls": 1
+  },
+  "pause_then_reject_checked_downstream": {
+    "trace": [
+      {
+        "turn": 1,
+        "status": "paused",
+        "detail": "wf_tool_confirmation:wf@1/refund@1"
+      },
+      {
+        "turn": 2,
+        "status": "done",
+        "detail": {
+          "error": "This tool call is rejected."
+        }
+      }
+    ],
+    "refunds": [],
+    "messages": [
+      "No refund was issued for this case; a person will follow up."
+    ],
+    "tool_calls": 2
+  },
+  "pause_answer_without_confirmed": {
+    "trace": [
+      {
+        "turn": 1,
+        "status": "paused",
+        "detail": "wf_tool_confirmation:wf@1/refund@1"
+      },
+      {
+        "turn": 2,
+        "status": "done",
+        "detail": {
+          "error": "This tool call is rejected."
+        }
+      }
+    ],
+    "refunds": [],
+    "messages": [
+      "Your refund of the requested amount for your case is on its way."
+    ],
+    "tool_calls": 2
+  },
+  "pause_malformed_answer": {
+    "trace": [
+      {
+        "turn": 1,
+        "status": "paused",
+        "detail": "wf_tool_confirmation:wf@1/refund@1"
+      },
+      {
+        "turn": 2,
+        "status": "node failed",
+        "detail": "The answer to the confirmation request of tool node 'refund' is not a ToolConfirmation."
+      }
+    ],
+    "refunds": [],
+    "messages": [],
+    "tool_calls": 1
+  },
+  "pause_side_effect_before_request": {
+    "trace": [
+      {
+        "turn": 1,
+        "status": "paused",
+        "detail": "wf_tool_confirmation:wf@1/refund@1"
+      },
+      {
+        "turn": 2,
+        "status": "done",
+        "detail": {
+          "error": "This tool call is rejected."
+        }
+      }
+    ],
+    "refunds": [],
+    "messages": [
+      "customer emailed about refund of 1250 for CASE-4102",
+      "customer emailed about refund of 1250 for CASE-4102",
+      "Your refund of the requested amount for your case is on its way."
+    ],
+    "tool_calls": 2
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "python": "3.13",
+  "unicode_version": "15.1.0",
+  "pairs": {
+    "case": {
+      "exact": false,
+      "nfc": false,
+      "nfkc": false,
+      "lower_nfc": true,
+      "nfkc_casefold": true,
+      "rfc8265_sketch": "same key",
+      "a": "'Jenya'",
+      "b": "'jenya'"
+    },
+    "fullwidth": {
+      "exact": false,
+      "nfc": false,
+      "nfkc": true,
+      "lower_nfc": false,
+      "nfkc_casefold": true,
+      "rfc8265_sketch": "same key",
+      "a": "'Geetha'",
+      "b": "'\\uff27\\uff45\\uff45\\uff54\\uff48\\uff41'"
+    },
+    "decomposed accent": {
+      "exact": false,
+      "nfc": true,
+      "nfkc": true,
+      "lower_nfc": true,
+      "nfkc_casefold": true,
+      "rfc8265_sketch": "same key",
+      "a": "'Jos\\xe9'",
+      "b": "'Jose\\u0301'"
+    },
+    "angstrom sign": {
+      "exact": false,
+      "nfc": true,
+      "nfkc": true,
+      "lower_nfc": true,
+      "nfkc_casefold": true,
+      "rfc8265_sketch": "second rejected: compatibility character U+212B (HasCompat)",
+      "a": "'\\xc5sa'",
+      "b": "'\\u212bsa'"
+    },
+    "ligature": {
+      "exact": false,
+      "nfc": false,
+      "nfkc": true,
+      "lower_nfc": false,
+      "nfkc_casefold": true,
+      "rfc8265_sketch": "second rejected: compatibility character U+FB01 (HasCompat)",
+      "a": "'fiona'",
+      "b": "'\\ufb01ona'"
+    },
+    "sharp s": {
+      "exact": false,
+      "nfc": false,
+      "nfkc": false,
+      "lower_nfc": false,
+      "nfkc_casefold": true,
+      "rfc8265_sketch": "different keys",
+      "a": "'strasse'",
+      "b": "'stra\\xdfe'"
+    },
+    "cyrillic i": {
+      "exact": false,
+      "nfc": false,
+      "nfkc": false,
+      "lower_nfc": false,
+      "nfkc_casefold": false,
+      "rfc8265_sketch": "different keys",
+      "a": "'dinky'",
+      "b": "'d\\u0456nky'"
+    },
+    "zero-width space": {
+      "exact": false,
+      "nfc": false,
+      "nfkc": false,
+      "lower_nfc": false,
+      "nfkc_casefold": false,
+      "rfc8265_sketch": "second rejected: default-ignorable U+200B",
+      "a": "'hansini'",
+      "b": "'hansi\\u200bni'"
+    },
+    "trailing space": {
+      "exact": false,
+      "nfc": false,
+      "nfkc": false,
+      "lower_nfc": false,
+      "nfkc_casefold": false,
+      "rfc8265_sketch": "second rejected: space U+0020",
+      "a": "'tanishka'",
+      "b": "'tanishka '"
+    }
+  },
+  "register": [
+    [
+      "'Jenya'",
+      "registered"
+    ],
+    [
+      "'jenya'",
+      "duplicate of an existing account"
+    ],
+    [
+      "'Jos\\xe9'",
+      "registered"
+    ],
+    [
+      "'Jose\\u0301'",
+      "duplicate of an existing account"
+    ],
+    [
+      "'\\uff27\\uff45\\uff45\\uff54\\uff48\\uff41'",
+      "registered"
+    ],
+    [
+      "'Geetha'",
+      "duplicate of an existing account"
+    ],
+    [
+      "'\\ufb01ona'",
+      "rejected: compatibility character U+FB01 (HasCompat)"
+    ],
+    [
+      "'d\\u0456nky'",
+      "registered"
+    ],
+    [
+      "'dinky'",
+      "registered"
+    ],
+    [
+      "'hansi\\u200bni'",
+      "rejected: default-ignorable U+200B"
+    ]
+  ]
+}

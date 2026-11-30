@@ -1,0 +1,1 @@
+# Author: Sandeep Belgavi. Standard library only; nothing to install. Uses ntpath, so it behaves the same on any OS.

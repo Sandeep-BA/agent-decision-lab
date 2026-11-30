@@ -1,0 +1,15 @@
+java.version | 23.0.2
+os | Windows
+threshold | wait-first exits at 4096 bytes and blocks at 4608 bytes (512-byte chunks)
+wait-first | stdout 1000 | exited
+stdout-then-stderr | stdout 1000 stderr 1000 | read 1000 + 1000 | exit 0
+drain-both | stdout 1000 stderr 1000 | read 1000 + 1000 | exit 0
+merged | stdout 1000 stderr 1000 | read 2000 | exit 0
+discard | stdout 1000 stderr 1000 | exit 0
+to-file | stdout 1000 stderr 1000 | file 2000 bytes | exit 0
+wait-first | stdout 1000000 | still running after 4000 ms, destroyed
+stdout-then-stderr | stdout 1000000 stderr 1000000 | stdout never reached end of stream within 4000 ms, destroyed
+drain-both | stdout 1000000 stderr 1000000 | read 1000000 + 1000000 | exit 0
+merged | stdout 1000000 stderr 1000000 | read 2000000 | exit 0
+discard | stdout 1000000 stderr 1000000 | exit 0
+to-file | stdout 1000000 stderr 1000000 | file 2000000 bytes | exit 0

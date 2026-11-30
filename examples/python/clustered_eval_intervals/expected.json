@@ -1,0 +1,93 @@
+{
+  "one_eval": {
+    "rows": 400,
+    "pass_rate": 0.688,
+    "icc_estimate": 0.174,
+    "icc_true": 0.2,
+    "design_effect": 2.566,
+    "effective_rows": 156,
+    "naive_interval": [
+      0.642,
+      0.733
+    ],
+    "wilson_interval": [
+      0.64,
+      0.731
+    ],
+    "cluster_robust_interval": [
+      0.615,
+      0.76
+    ],
+    "cluster_bootstrap_interval": [
+      0.613,
+      0.755
+    ],
+    "se_ratio_robust_over_naive": 1.607
+  },
+  "coverage_40x10_icc_0.2": {
+    "naive": {
+      "coverage": 0.776,
+      "mean_width": 0.089
+    },
+    "wilson": {
+      "coverage": 0.766,
+      "mean_width": 0.089
+    },
+    "cluster_robust": {
+      "coverage": 0.938,
+      "mean_width": 0.15
+    },
+    "cluster_robust_t": {
+      "coverage": 0.94,
+      "mean_width": 0.154
+    },
+    "cluster_bootstrap": {
+      "coverage": 0.936,
+      "mean_width": 0.144
+    }
+  },
+  "coverage_400x1_independent": {
+    "naive": {
+      "coverage": 0.948,
+      "mean_width": 0.09
+    },
+    "wilson": {
+      "coverage": 0.942,
+      "mean_width": 0.089
+    },
+    "cluster_robust": {
+      "coverage": 0.948,
+      "mean_width": 0.09
+    },
+    "cluster_robust_t": {
+      "coverage": 0.948,
+      "mean_width": 0.09
+    },
+    "cluster_bootstrap": {
+      "coverage": 0.95,
+      "mean_width": 0.087
+    }
+  },
+  "coverage_10x40_icc_0.2": {
+    "naive": {
+      "coverage": 0.478,
+      "mean_width": 0.089
+    },
+    "wilson": {
+      "coverage": 0.472,
+      "mean_width": 0.088
+    },
+    "cluster_robust": {
+      "coverage": 0.902,
+      "mean_width": 0.264
+    },
+    "cluster_robust_t": {
+      "coverage": 0.94,
+      "mean_width": 0.305
+    },
+    "cluster_bootstrap": {
+      "coverage": 0.896,
+      "mean_width": 0.243
+    }
+  }
+}
