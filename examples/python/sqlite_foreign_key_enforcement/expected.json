@@ -1,0 +1,58 @@
+{
+  "default_is_off": {
+    "pragma_foreign_keys": 0,
+    "orphan_insert": "ok",
+    "lines_left_after_parent_delete": 1
+  },
+  "enabled": {
+    "pragma_foreign_keys": 1,
+    "orphan_insert": "IntegrityError: FOREIGN KEY constraint failed",
+    "lines_left_after_parent_delete": 0
+  },
+  "pragma_inside_transaction": {
+    "state_after_pragma_in_transaction": 0,
+    "orphan_insert": "ok",
+    "state_after_commit": 0
+  },
+  "python_autocommit_false": {
+    "autocommit_false_state": 0,
+    "in_transaction": true,
+    "autocommit_true_state": 1
+  },
+  "per_connection": {
+    "connection_a": 1,
+    "connection_b": 0,
+    "orphan_insert_via_b": "ok"
+  },
+  "check_existing_orphans": {
+    "rows_after_enabling": 4,
+    "foreign_key_check": [
+      [
+        "order_line",
+        2,
+        "book_order",
+        0
+      ],
+      [
+        "order_line",
+        3,
+        "book_order",
+        0
+      ],
+      [
+        "order_line",
+        4,
+        "book_order",
+        0
+      ]
+    ],
+    "update_non_key_column_of_orphan": "ok",
+    "update_key_to_missing_parent": "IntegrityError: FOREIGN KEY constraint failed"
+  },
+  "deferred": {
+    "child_before_parent_in_transaction": "ok",
+    "commit_with_parent_added": "ok",
+    "commit_with_missing_parent": "IntegrityError: FOREIGN KEY constraint failed",
+    "transaction_still_open_after_failed_commit": true
+  }
+}

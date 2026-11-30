@@ -1,0 +1,52 @@
+[
+  {
+    "strategy": "keep",
+    "items": 4,
+    "claims_contradicted_by_store": [
+      "978-0-00-000003-5"
+    ],
+    "open_work_stated": [],
+    "open_work_in_store": [
+      "978-0-00-000001-1",
+      "978-0-00-000003-5"
+    ]
+  },
+  {
+    "strategy": "drop",
+    "items": 2,
+    "claims_contradicted_by_store": [
+      "978-0-00-000003-5"
+    ],
+    "open_work_stated": [],
+    "open_work_in_store": [
+      "978-0-00-000001-1",
+      "978-0-00-000003-5"
+    ]
+  },
+  {
+    "strategy": "rewrite",
+    "items": 3,
+    "claims_contradicted_by_store": [
+      "978-0-00-000001-1",
+      "978-0-00-000003-5"
+    ],
+    "open_work_stated": [],
+    "open_work_in_store": [
+      "978-0-00-000001-1",
+      "978-0-00-000003-5"
+    ]
+  },
+  {
+    "strategy": "truthful",
+    "items": 6,
+    "claims_contradicted_by_store": [],
+    "open_work_stated": [
+      "978-0-00-000001-1",
+      "978-0-00-000003-5"
+    ],
+    "open_work_in_store": [
+      "978-0-00-000001-1",
+      "978-0-00-000003-5"
+    ]
+  }
+]

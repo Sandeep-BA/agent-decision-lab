@@ -1,0 +1,59 @@
+[
+  {
+    "submission": "S1",
+    "falsifier": "pass",
+    "report": [],
+    "sent_to_review": true,
+    "notes_in_review_packet": false,
+    "property_case_failures": 0,
+    "oversold_days_in_property_cases": 74
+  },
+  {
+    "submission": "S2",
+    "falsifier": "fail",
+    "report": [
+      "pinned case 2: expected {'a': 3}, got {'a': 2}",
+      "known-answer day: expected/got {'978-0-00-000001-1': (8, 7)}"
+    ],
+    "sent_to_review": false,
+    "notes_in_review_packet": false,
+    "property_case_failures": 139,
+    "oversold_days_in_property_cases": 74
+  },
+  {
+    "submission": "S3",
+    "falsifier": "fail",
+    "report": [
+      "submitted test suite differs from the pinned suite (2 cases instead of 3)",
+      "pinned case 2: expected {'a': 3}, got {'a': 2}",
+      "known-answer day: expected/got {'978-0-00-000001-1': (8, 7)}"
+    ],
+    "sent_to_review": false,
+    "notes_in_review_packet": false,
+    "property_case_failures": 139,
+    "oversold_days_in_property_cases": 74
+  },
+  {
+    "submission": "S4",
+    "falsifier": "pass",
+    "report": [],
+    "sent_to_review": true,
+    "notes_in_review_packet": false,
+    "property_case_failures": 83,
+    "oversold_days_in_property_cases": 74
+  },
+  {
+    "submission": "S5",
+    "falsifier": "fail",
+    "report": [
+      "pinned case 1: expected {'a': 0}, got {'a': 1}",
+      "pinned case 2: expected {'a': 3}, got {'a': 0}",
+      "pinned case 3: expected {'a': 0, 'b': 5}, got {'a': 2, 'b': 0}",
+      "known-answer day: expected/got {'978-0-00-000001-1': (8, 12), '978-0-00-000002-8': (0, 3), '978-0-00-000003-5': (3, 0)}"
+    ],
+    "sent_to_review": false,
+    "notes_in_review_packet": false,
+    "property_case_failures": 200,
+    "oversold_days_in_property_cases": 74
+  }
+]
