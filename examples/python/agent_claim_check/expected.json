@@ -1,0 +1,34 @@
+{
+  "message_bytes": 280,
+  "attachment_bytes": 180045,
+  "claim_fields": [
+    "bytes",
+    "media_type",
+    "ref",
+    "sha256"
+  ],
+  "owner_fetch": true,
+  "cross_case_fetch": {
+    "ok": false,
+    "reason": "not_authorized_for_case"
+  },
+  "guessed_ref": {
+    "ok": false,
+    "reason": "unknown_reference"
+  },
+  "tampered": {
+    "ok": false,
+    "reason": "hash_mismatch"
+  },
+  "replay_after_retention": {
+    "ok": false,
+    "reason": "retention_ended"
+  },
+  "replay_with_sized_retention": true,
+  "audit_results": [
+    "ok",
+    "not_authorized_for_case",
+    "unknown_reference",
+    "hash_mismatch"
+  ]
+}

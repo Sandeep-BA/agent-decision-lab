@@ -1,0 +1,24 @@
+{
+  "adk_commit": "656696c",
+  "debug_errors_env": "",
+  "requests": [
+    {
+      "case": "agent_raises",
+      "status": 500,
+      "detail": "Agent processing failed: [Errno 2] No such file or directory: 'C:/srv/bookstore/returns-agent/config/refund-gateway.json'",
+      "path_in_response": true
+    },
+    {
+      "case": "bad_base64",
+      "status": 400,
+      "detail": "Invalid base64 message data: Invalid base64-encoded string: number of data characters (9) cannot be 1 more than a multiple of 4",
+      "path_in_response": false
+    }
+  ],
+  "log_has_path": true,
+  "log_error_ids": [],
+  "log_first_lines": [
+    "ERROR Error processing Pub/Sub message: [Errno 2] No such file or directory: 'C:/srv/bookstore/returns-agent/config/refund-gateway.json'",
+    "ERROR Failed to decode Pub/Sub message data"
+  ]
+}

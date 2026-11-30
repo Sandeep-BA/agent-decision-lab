@@ -1,0 +1,46 @@
+{
+  "timing": {
+    "no_heartbeat_30min": {
+      "detected_after_crash_s": 1590,
+      "attempt2_starts_at_chunk": 1,
+      "chunks_repeated": 7,
+      "total_s": 2160,
+      "records_written_twice": 0,
+      "heartbeats_received": 0
+    },
+    "heartbeat_no_details": {
+      "detected_after_crash_s": 90,
+      "attempt2_starts_at_chunk": 1,
+      "chunks_repeated": 7,
+      "total_s": 660,
+      "records_written_twice": 0,
+      "heartbeats_received": 4
+    },
+    "heartbeat_with_details": {
+      "detected_after_crash_s": 90,
+      "attempt2_starts_at_chunk": 8,
+      "chunks_repeated": 0,
+      "total_s": 450,
+      "records_written_twice": 0,
+      "heartbeats_received": 4
+    },
+    "heartbeat_timeout_above_limit": {
+      "detected_after_crash_s": 390,
+      "attempt2_starts_at_chunk": 8,
+      "chunks_repeated": 0,
+      "total_s": 750,
+      "records_written_twice": 0,
+      "heartbeats_received": 4
+    }
+  },
+  "upsert_with_lag": {
+    "resume_chunk": 7,
+    "distinct_records": 1200,
+    "rows_stored": 1200
+  },
+  "insert_with_lag": {
+    "resume_chunk": 7,
+    "distinct_records": 1200,
+    "rows_stored": 1300
+  }
+}

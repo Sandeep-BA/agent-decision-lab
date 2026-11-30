@@ -1,0 +1,39 @@
+{
+  "missing_config": {
+    "keys": [
+      "error",
+      "error_id"
+    ],
+    "error": "Tool execution failed.",
+    "id_len": 12,
+    "leaks_in_response": [],
+    "id_in_log": true
+  },
+  "bad_env": {
+    "keys": [
+      "error",
+      "error_id"
+    ],
+    "error": "Tool execution failed.",
+    "id_len": 12,
+    "leaks_in_response": [],
+    "id_in_log": true
+  },
+  "echo_payload": {
+    "keys": [
+      "error",
+      "error_id"
+    ],
+    "error": "Tool execution failed.",
+    "id_len": 12,
+    "leaks_in_response": [],
+    "id_in_log": true
+  },
+  "log_has_path": true,
+  "relayed_event_leaks": [
+    [
+      "$.events[0].error_message",
+      "windows_path"
+    ]
+  ]
+}

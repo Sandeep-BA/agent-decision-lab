@@ -1,0 +1,142 @@
+{
+  "server": [
+    {
+      "origin": "https://help.bookstore.example",
+      "method": "GET",
+      "preflight": false,
+      "headers": {
+        "Vary": "Origin",
+        "Access-Control-Allow-Origin": "https://help.bookstore.example",
+        "Access-Control-Allow-Credentials": "true"
+      }
+    },
+    {
+      "origin": "https://evil.example",
+      "method": "GET",
+      "preflight": false,
+      "headers": {
+        "Vary": "Origin"
+      }
+    },
+    {
+      "origin": "null",
+      "method": "GET",
+      "preflight": false,
+      "headers": {
+        "Vary": "Origin"
+      }
+    },
+    {
+      "origin": "https://evilbookstore.example",
+      "method": "GET",
+      "preflight": false,
+      "headers": {
+        "Vary": "Origin"
+      }
+    },
+    {
+      "origin": "https://help.bookstore.example",
+      "method": "PATCH",
+      "preflight": true,
+      "headers": {
+        "Vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+        "Access-Control-Allow-Origin": "https://help.bookstore.example",
+        "Access-Control-Allow-Credentials": "true",
+        "Access-Control-Allow-Methods": "GET, POST, PATCH",
+        "Access-Control-Allow-Headers": "content-type, x-case-id",
+        "Access-Control-Max-Age": "600"
+      }
+    },
+    {
+      "origin": "https://help.bookstore.example",
+      "method": "DELETE",
+      "preflight": true,
+      "headers": {
+        "Vary": "Origin"
+      }
+    }
+  ],
+  "lab_presets": {
+    "reflect_none": {
+      "requests": 2,
+      "readable": 2,
+      "untrustedReadsWithCookie": 1,
+      "trustedBlocked": 0,
+      "preflights": 0,
+      "cookiesSent": 2,
+      "verdict": "data exposed to untrusted origins"
+    },
+    "reflect_lax": {
+      "requests": 2,
+      "readable": 2,
+      "untrustedReadsWithCookie": 1,
+      "trustedBlocked": 0,
+      "preflights": 0,
+      "cookiesSent": 1,
+      "verdict": "data exposed to untrusted origins"
+    },
+    "suffix": {
+      "requests": 3,
+      "readable": 2,
+      "untrustedReadsWithCookie": 1,
+      "trustedBlocked": 0,
+      "preflights": 0,
+      "cookiesSent": 3,
+      "verdict": "data exposed to untrusted origins"
+    },
+    "regex": {
+      "requests": 2,
+      "readable": 2,
+      "untrustedReadsWithCookie": 1,
+      "trustedBlocked": 0,
+      "preflights": 0,
+      "cookiesSent": 2,
+      "verdict": "data exposed to untrusted origins"
+    },
+    "null_allowed": {
+      "requests": 2,
+      "readable": 2,
+      "untrustedReadsWithCookie": 1,
+      "trustedBlocked": 0,
+      "preflights": 0,
+      "cookiesSent": 2,
+      "verdict": "data exposed to untrusted origins"
+    },
+    "wildcard_creds": {
+      "requests": 3,
+      "readable": 2,
+      "untrustedReadsWithCookie": 0,
+      "trustedBlocked": 1,
+      "preflights": 0,
+      "cookiesSent": 1,
+      "verdict": "safe but breaks trusted pages"
+    },
+    "exact": {
+      "requests": 5,
+      "readable": 2,
+      "untrustedReadsWithCookie": 0,
+      "trustedBlocked": 0,
+      "preflights": 0,
+      "cookiesSent": 5,
+      "verdict": "safe for these requests"
+    },
+    "preflight": {
+      "requests": 3,
+      "readable": 0,
+      "untrustedReadsWithCookie": 0,
+      "trustedBlocked": 2,
+      "preflights": 3,
+      "cookiesSent": 0,
+      "verdict": "safe but breaks trusted pages"
+    },
+    "cache_novary": {
+      "requests": 3,
+      "readable": 1,
+      "untrustedReadsWithCookie": 0,
+      "trustedBlocked": 2,
+      "preflights": 0,
+      "cookiesSent": 3,
+      "verdict": "safe but breaks trusted pages"
+    }
+  }
+}

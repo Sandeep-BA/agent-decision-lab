@@ -1,0 +1,213 @@
+{
+  "recommended": {
+    "fields": {
+      "k": 5,
+      "minSupport": 5,
+      "minPrecision": 0.5,
+      "threshold": 0.15,
+      "tokensPerStep": 900
+    },
+    "metrics": {
+      "libraryPatterns": 15,
+      "terminated": 5,
+      "truePositives": 5,
+      "falsePositives": 0,
+      "precision": 1.0,
+      "recall": 0.417,
+      "successKillRate": 0.0,
+      "tokenSavingsPct": 39.5,
+      "verdict": "usable operating point"
+    },
+    "library_top3": [
+      "CLICK > SUBMIT > CLICK_VERIFY",
+      "NAVIGATE > SUBMIT > CLICK_VERIFY",
+      "TYPE > SUBMIT > CLICK_VERIFY"
+    ]
+  },
+  "loose": {
+    "fields": {
+      "k": 5,
+      "minSupport": 5,
+      "minPrecision": 0.5,
+      "threshold": 0.1,
+      "tokensPerStep": 900
+    },
+    "metrics": {
+      "libraryPatterns": 15,
+      "terminated": 15,
+      "truePositives": 10,
+      "falsePositives": 5,
+      "precision": 0.667,
+      "recall": 0.833,
+      "successKillRate": 0.278,
+      "tokenSavingsPct": 62.6,
+      "verdict": "kills too many successful runs"
+    },
+    "library_top3": [
+      "CLICK > SUBMIT > CLICK_VERIFY",
+      "NAVIGATE > SUBMIT > CLICK_VERIFY",
+      "TYPE > SUBMIT > CLICK_VERIFY"
+    ]
+  },
+  "short_prefix": {
+    "fields": {
+      "k": 3,
+      "minSupport": 5,
+      "minPrecision": 0.5,
+      "threshold": 0.15,
+      "tokensPerStep": 900
+    },
+    "metrics": {
+      "libraryPatterns": 2,
+      "terminated": 11,
+      "truePositives": 6,
+      "falsePositives": 5,
+      "precision": 0.545,
+      "recall": 0.5,
+      "successKillRate": 0.278,
+      "tokenSavingsPct": 38.9,
+      "verdict": "kills too many successful runs"
+    },
+    "library_top3": [
+      "NAVIGATE > CLICK > CLICK",
+      "NAVIGATE > TYPE > PARSE_FAIL"
+    ]
+  },
+  "long_prefix": {
+    "fields": {
+      "k": 8,
+      "minSupport": 5,
+      "minPrecision": 0.5,
+      "threshold": 0.15,
+      "tokensPerStep": 900
+    },
+    "metrics": {
+      "libraryPatterns": 50,
+      "terminated": 5,
+      "truePositives": 5,
+      "falsePositives": 0,
+      "precision": 1.0,
+      "recall": 0.417,
+      "successKillRate": 0.0,
+      "tokenSavingsPct": 33.0,
+      "verdict": "usable operating point"
+    },
+    "library_top3": [
+      "NAVIGATE > CLICK > CLICK",
+      "CLICK > CLICK > TYPE",
+      "CLICK > CLICK_VERIFY > SCROLL"
+    ]
+  },
+  "strict": {
+    "fields": {
+      "k": 5,
+      "minSupport": 5,
+      "minPrecision": 0.5,
+      "threshold": 0.3,
+      "tokensPerStep": 900
+    },
+    "metrics": {
+      "libraryPatterns": 15,
+      "terminated": 1,
+      "truePositives": 1,
+      "falsePositives": 0,
+      "precision": 1.0,
+      "recall": 0.083,
+      "successKillRate": 0.0,
+      "tokenSavingsPct": 9.7,
+      "verdict": "usable operating point"
+    },
+    "library_top3": [
+      "CLICK > SUBMIT > CLICK_VERIFY",
+      "NAVIGATE > SUBMIT > CLICK_VERIFY",
+      "TYPE > SUBMIT > CLICK_VERIFY"
+    ]
+  },
+  "high_precision": {
+    "fields": {
+      "k": 5,
+      "minSupport": 5,
+      "minPrecision": 0.8,
+      "threshold": 0.15,
+      "tokensPerStep": 900
+    },
+    "metrics": {
+      "libraryPatterns": 10,
+      "terminated": 10,
+      "truePositives": 7,
+      "falsePositives": 3,
+      "precision": 0.7,
+      "recall": 0.583,
+      "successKillRate": 0.167,
+      "tokenSavingsPct": 47.9,
+      "verdict": "kills too many successful runs"
+    },
+    "library_top3": [
+      "CLICK > SUBMIT > CLICK_VERIFY",
+      "NAVIGATE > SUBMIT > CLICK_VERIFY",
+      "TYPE > SUBMIT > CLICK_VERIFY"
+    ]
+  },
+  "shifted_agent": {
+    "fields": {
+      "k": 5,
+      "minSupport": 5,
+      "minPrecision": 0.5,
+      "threshold": 0.15,
+      "tokensPerStep": 900
+    },
+    "metrics": {
+      "libraryPatterns": 15,
+      "terminated": 0,
+      "truePositives": 0,
+      "falsePositives": 0,
+      "precision": "-",
+      "recall": 0.0,
+      "successKillRate": 0.0,
+      "tokenSavingsPct": 0.0,
+      "verdict": "safe but saves nothing"
+    },
+    "library_top3": [
+      "CLICK > SUBMIT > CLICK_VERIFY",
+      "NAVIGATE > SUBMIT > CLICK_VERIFY",
+      "TYPE > SUBMIT > CLICK_VERIFY"
+    ]
+  },
+  "threshold_curve_K5": [
+    {
+      "threshold": 0.05,
+      "terminated": 15,
+      "falsePositives": 5,
+      "precision": 0.667,
+      "tokenSavingsPct": 62.6
+    },
+    {
+      "threshold": 0.1,
+      "terminated": 15,
+      "falsePositives": 5,
+      "precision": 0.667,
+      "tokenSavingsPct": 62.6
+    },
+    {
+      "threshold": 0.15,
+      "terminated": 5,
+      "falsePositives": 0,
+      "precision": 1.0,
+      "tokenSavingsPct": 39.5
+    },
+    {
+      "threshold": 0.2,
+      "terminated": 5,
+      "falsePositives": 0,
+      "precision": 1.0,
+      "tokenSavingsPct": 39.5
+    },
+    {
+      "threshold": 0.3,
+      "terminated": 1,
+      "falsePositives": 0,
+      "precision": 1.0,
+      "tokenSavingsPct": 9.7
+    }
+  ]
+}

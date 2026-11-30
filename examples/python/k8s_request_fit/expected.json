@@ -1,0 +1,75 @@
+{
+  "free": {
+    "node-a": {
+      "allocatable_cpu_m": 3700,
+      "allocatable_mem_mi": 14748,
+      "free_cpu_m": 1100,
+      "free_mem_mi": 9428
+    },
+    "node-b": {
+      "allocatable_cpu_m": 3700,
+      "allocatable_mem_mi": 14748,
+      "free_cpu_m": 1000,
+      "free_mem_mi": 11476
+    },
+    "node-c": {
+      "allocatable_cpu_m": 3700,
+      "allocatable_mem_mi": 14748,
+      "free_cpu_m": 1100,
+      "free_mem_mi": 8404
+    },
+    "node-d": {
+      "allocatable_cpu_m": 3700,
+      "allocatable_mem_mi": 14748,
+      "free_cpu_m": 1400,
+      "free_mem_mi": 11476
+    }
+  },
+  "explain": {
+    "fits_on": [],
+    "per_node": {
+      "node-a": [
+        "Insufficient cpu"
+      ],
+      "node-b": [
+        "Insufficient cpu"
+      ],
+      "node-c": [
+        "Insufficient cpu"
+      ],
+      "node-d": [
+        "Insufficient cpu"
+      ]
+    },
+    "message": "0/4 nodes are available: 4 Insufficient cpu.",
+    "cluster_free_cpu_m": 4600,
+    "cluster_free_mem_mi": 40784,
+    "largest_free_cpu_m": 1400
+  },
+  "one_move": {
+    "move": "recommender",
+    "from": "node-b",
+    "to": "node-a",
+    "then_fits_on": "node-b"
+  },
+  "right_sized_request_m": 1050,
+  "explain_right_sized": {
+    "fits_on": [
+      "node-a",
+      "node-c",
+      "node-d"
+    ],
+    "per_node": {
+      "node-a": [],
+      "node-b": [
+        "Insufficient cpu"
+      ],
+      "node-c": [],
+      "node-d": []
+    },
+    "message": "fits on node-a",
+    "cluster_free_cpu_m": 4600,
+    "cluster_free_mem_mi": 40784,
+    "largest_free_cpu_m": 1400
+  }
+}

@@ -1,0 +1,22 @@
+java.version=23.0.2
+Arrays.asList(array)               add=UnsupportedOperationException remove=UnsupportedOperationException set=ok sort=ok set(null)=ok contains(null)=ok
+List.of(...)                       add=UnsupportedOperationException remove=UnsupportedOperationException set=UnsupportedOperationException sort=UnsupportedOperationException set(null)=UnsupportedOperationException contains(null)=NullPointerException
+List.copyOf(arrayList)             add=UnsupportedOperationException remove=UnsupportedOperationException set=UnsupportedOperationException sort=UnsupportedOperationException set(null)=UnsupportedOperationException contains(null)=NullPointerException
+Collections.unmodifiableList       add=UnsupportedOperationException remove=UnsupportedOperationException set=UnsupportedOperationException sort=UnsupportedOperationException set(null)=UnsupportedOperationException contains(null)=ok
+Stream.toList()                    add=UnsupportedOperationException remove=UnsupportedOperationException set=UnsupportedOperationException sort=UnsupportedOperationException set(null)=UnsupportedOperationException contains(null)=ok
+Collectors.toList()                add=ok remove=ok set=ok sort=ok set(null)=ok contains(null)=ok
+new ArrayList<>(Arrays.asList)     add=ok remove=ok set=ok sort=ok set(null)=ok contains(null)=ok
+asList.set writes the array: shelf[0]=ISBN-7
+array write shows in the list: view.get(1)=ISBN-8
+sorting the view sorts the array: [ISBN-2, ISBN-7, ISBN-8]
+after backing.add: unmodifiableList.size=3 copyOf.size=2
+List.copyOf(List.of) returns the same instance: true
+List.of(null) -> NullPointerException
+List.copyOf(with null) -> NullPointerException
+Stream.toList with null -> ok
+List.of(..).contains(null) -> NullPointerException
+List.of(..).indexOf(null) -> NullPointerException
+Arrays.asList(int[]).size=1
+Arrays.stream(int[]).boxed().toList()=[4, 1, 2]
+removeIf on asList -> UnsupportedOperationException
+removeIf matching nothing -> ok
