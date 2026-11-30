@@ -1,0 +1,64 @@
+{
+ "example_projection": {
+  "projection_version": 3,
+  "result": {
+   "order_id": "BB-9002",
+   "status": "delivered",
+   "delivered_days_ago": 12,
+   "amount": 1250.0,
+   "items": [
+    {
+     "isbn": "9780306406157",
+     "qty": 1
+    }
+   ]
+  }
+ },
+ "example_report": {
+  "dropped": [
+   "internal",
+   "internal.warehouse_note",
+   "loyalty_tier",
+   "risk_score"
+  ],
+  "missing": []
+ },
+ "upstream_additions": [
+  "internal",
+  "internal.warehouse_note",
+  "loyalty_tier",
+  "risk_score"
+ ],
+ "replay_add_risk_score": {
+  "cases": 12,
+  "changed": 3,
+  "changes": [
+   {
+    "order_id": "BB-9002",
+    "before": "approve",
+    "after": "escalate"
+   },
+   {
+    "order_id": "BB-9006",
+    "before": "approve",
+    "after": "escalate"
+   },
+   {
+    "order_id": "BB-9011",
+    "before": "approve",
+    "after": "escalate"
+   }
+  ]
+ },
+ "replay_add_loyalty_tier": {
+  "cases": 12,
+  "changed": 1,
+  "changes": [
+   {
+    "order_id": "BB-9005",
+    "before": "escalate",
+    "after": "approve"
+   }
+  ]
+ }
+}

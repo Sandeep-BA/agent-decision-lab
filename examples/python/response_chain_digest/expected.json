@@ -1,0 +1,152 @@
+{
+ "always_chain": {
+  "policy": "always_chain",
+  "steps": [
+   {
+    "mode": "full history",
+    "messages_uploaded": 1,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; the card ends 4417."
+    ]
+   },
+   {
+    "mode": "chained",
+    "messages_uploaded": 1,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; the card ends 4417.",
+     "reply 1",
+     "Geetha also wants the return label emailed."
+    ]
+   },
+   {
+    "mode": "chained",
+    "messages_uploaded": 1,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; the card ends 4417.",
+     "reply 1",
+     "Geetha also wants the return label emailed.",
+     "reply 2",
+     "Draft the reply."
+    ]
+   },
+   {
+    "mode": "chained",
+    "messages_uploaded": 1,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; the card ends 4417.",
+     "reply 1",
+     "Geetha also wants the return label emailed.",
+     "reply 2",
+     "Draft the reply.",
+     "reply 3",
+     "Shorten it."
+    ]
+   }
+  ],
+  "requests_after_redaction_that_still_saw_the_card": 2,
+  "messages_uploaded": [
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "digest": {
+  "policy": "digest",
+  "steps": [
+   {
+    "mode": "full history",
+    "messages_uploaded": 1,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; the card ends 4417."
+    ]
+   },
+   {
+    "mode": "chained",
+    "messages_uploaded": 1,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; the card ends 4417.",
+     "reply 1",
+     "Geetha also wants the return label emailed."
+    ]
+   },
+   {
+    "mode": "full history",
+    "messages_uploaded": 5,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; [removed].",
+     "reply 1",
+     "Geetha also wants the return label emailed.",
+     "reply 2",
+     "Draft the reply."
+    ]
+   },
+   {
+    "mode": "full history",
+    "messages_uploaded": 4,
+    "model_saw": [
+     "Summary of 4 earlier messages.",
+     "Draft the reply.",
+     "reply 3",
+     "Shorten it."
+    ]
+   }
+  ],
+  "requests_after_redaction_that_still_saw_the_card": 0,
+  "messages_uploaded": [
+   1,
+   1,
+   5,
+   4
+  ]
+ },
+ "never_chain": {
+  "policy": "never_chain",
+  "steps": [
+   {
+    "mode": "full history",
+    "messages_uploaded": 1,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; the card ends 4417."
+    ]
+   },
+   {
+    "mode": "full history",
+    "messages_uploaded": 3,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; the card ends 4417.",
+     "reply 1",
+     "Geetha also wants the return label emailed."
+    ]
+   },
+   {
+    "mode": "full history",
+    "messages_uploaded": 5,
+    "model_saw": [
+     "Geetha asks about the refund on CASE-5101; [removed].",
+     "reply 1",
+     "Geetha also wants the return label emailed.",
+     "reply 2",
+     "Draft the reply."
+    ]
+   },
+   {
+    "mode": "full history",
+    "messages_uploaded": 4,
+    "model_saw": [
+     "Summary of 4 earlier messages.",
+     "Draft the reply.",
+     "reply 3",
+     "Shorten it."
+    ]
+   }
+  ],
+  "requests_after_redaction_that_still_saw_the_card": 0,
+  "messages_uploaded": [
+   1,
+   3,
+   5,
+   4
+  ]
+ }
+}

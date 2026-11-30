@@ -1,0 +1,204 @@
+{
+ "curl": "curl 8.22.0 (Windows) libcurl/8.22.0 Schannel zlib/1.3.2 WinIDN WinLDAP",
+ "python": "3.13.5",
+ "cases": [
+  {
+   "time_pretransfer_s": 0.001204,
+   "time_starttransfer_s": 0.00187,
+   "time_total_s": 0.002073,
+   "http_code": "201",
+   "server": "never_answers",
+   "body": "1000 B",
+   "curl_option": "default",
+   "server_saw_expect": null,
+   "server_read_body_bytes": 1000
+  },
+  {
+   "time_pretransfer_s": 0.014702,
+   "time_starttransfer_s": 0.016073,
+   "time_total_s": 0.016256,
+   "http_code": "201",
+   "server": "never_answers",
+   "body": "1 MiB - 1",
+   "curl_option": "default",
+   "server_saw_expect": null,
+   "server_read_body_bytes": 1048575
+  },
+  {
+   "time_pretransfer_s": 0.014953,
+   "time_starttransfer_s": 1.031341,
+   "time_total_s": 1.031601,
+   "http_code": "201",
+   "server": "never_answers",
+   "body": "1 MiB + 1",
+   "curl_option": "default",
+   "server_saw_expect": "100-continue",
+   "server_read_body_bytes": 1048577
+  },
+  {
+   "time_pretransfer_s": 0.019814,
+   "time_starttransfer_s": 1.035347,
+   "time_total_s": 1.035567,
+   "http_code": "201",
+   "server": "never_answers",
+   "body": "2 MiB",
+   "curl_option": "default",
+   "server_saw_expect": "100-continue",
+   "server_read_body_bytes": 2097152
+  },
+  {
+   "time_pretransfer_s": 0.025584,
+   "time_starttransfer_s": 0.027389,
+   "time_total_s": 0.027589,
+   "http_code": "201",
+   "server": "never_answers",
+   "body": "2 MiB",
+   "curl_option": "header removed (-H \"Expect:\")",
+   "server_saw_expect": null,
+   "server_read_body_bytes": 2097152
+  },
+  {
+   "time_pretransfer_s": 0.025486,
+   "time_starttransfer_s": 0.230607,
+   "time_total_s": 0.23083,
+   "http_code": "201",
+   "server": "never_answers",
+   "body": "2 MiB",
+   "curl_option": "--expect100-timeout 0.2",
+   "server_saw_expect": "100-continue",
+   "server_read_body_bytes": 2097152
+  },
+  {
+   "time_pretransfer_s": 0.021286,
+   "time_starttransfer_s": 0.021661,
+   "time_total_s": 0.02173,
+   "http_code": "201",
+   "server": "sends_100",
+   "body": "1000 B",
+   "curl_option": "default",
+   "server_saw_expect": null,
+   "server_read_body_bytes": 1000
+  },
+  {
+   "time_pretransfer_s": 0.001168,
+   "time_starttransfer_s": 0.00253,
+   "time_total_s": 0.002595,
+   "http_code": "201",
+   "server": "sends_100",
+   "body": "1 MiB - 1",
+   "curl_option": "default",
+   "server_saw_expect": null,
+   "server_read_body_bytes": 1048575
+  },
+  {
+   "time_pretransfer_s": 0.001144,
+   "time_starttransfer_s": 0.001802,
+   "time_total_s": 0.003222,
+   "http_code": "201",
+   "server": "sends_100",
+   "body": "1 MiB + 1",
+   "curl_option": "default",
+   "server_saw_expect": "100-continue",
+   "server_read_body_bytes": 1048577
+  },
+  {
+   "time_pretransfer_s": 0.021867,
+   "time_starttransfer_s": 0.022162,
+   "time_total_s": 0.024399,
+   "http_code": "201",
+   "server": "sends_100",
+   "body": "2 MiB",
+   "curl_option": "default",
+   "server_saw_expect": "100-continue",
+   "server_read_body_bytes": 2097152
+  },
+  {
+   "time_pretransfer_s": 0.012096,
+   "time_starttransfer_s": 0.013836,
+   "time_total_s": 0.013931,
+   "http_code": "201",
+   "server": "sends_100",
+   "body": "2 MiB",
+   "curl_option": "header removed (-H \"Expect:\")",
+   "server_saw_expect": null,
+   "server_read_body_bytes": 2097152
+  },
+  {
+   "time_pretransfer_s": 0.012777,
+   "time_starttransfer_s": 0.013181,
+   "time_total_s": 0.015506,
+   "http_code": "201",
+   "server": "sends_100",
+   "body": "2 MiB",
+   "curl_option": "--expect100-timeout 0.2",
+   "server_saw_expect": "100-continue",
+   "server_read_body_bytes": 2097152
+  },
+  {
+   "time_pretransfer_s": 0.014944,
+   "time_starttransfer_s": 0.015347,
+   "time_total_s": 0.015418,
+   "http_code": "201",
+   "server": "rejects_early",
+   "body": "1000 B",
+   "curl_option": "default",
+   "server_saw_expect": null,
+   "server_read_body_bytes": 1000
+  },
+  {
+   "time_pretransfer_s": 0.02582,
+   "time_starttransfer_s": 0.027026,
+   "time_total_s": 0.027098,
+   "http_code": "201",
+   "server": "rejects_early",
+   "body": "1 MiB - 1",
+   "curl_option": "default",
+   "server_saw_expect": null,
+   "server_read_body_bytes": 1048575
+  },
+  {
+   "time_pretransfer_s": 0.001122,
+   "time_starttransfer_s": 0.00181,
+   "time_total_s": 0.003314,
+   "http_code": "201",
+   "server": "rejects_early",
+   "body": "1 MiB + 1",
+   "curl_option": "default",
+   "server_saw_expect": "100-continue",
+   "server_read_body_bytes": 1048577
+  },
+  {
+   "time_pretransfer_s": 0.024669,
+   "time_starttransfer_s": 0.025118,
+   "time_total_s": 0.025299,
+   "http_code": "413",
+   "server": "rejects_early",
+   "body": "2 MiB",
+   "curl_option": "default",
+   "server_saw_expect": "100-continue",
+   "server_read_body_bytes": 0
+  },
+  {
+   "time_pretransfer_s": 0.001222,
+   "time_starttransfer_s": 0.00368,
+   "time_total_s": 0.003702,
+   "http_code": "413",
+   "server": "rejects_early",
+   "body": "2 MiB",
+   "curl_option": "header removed (-H \"Expect:\")",
+   "server_saw_expect": null,
+   "server_read_body_bytes": 2097152
+  },
+  {
+   "time_pretransfer_s": 0.001115,
+   "time_starttransfer_s": 0.001748,
+   "time_total_s": 0.001902,
+   "http_code": "413",
+   "server": "rejects_early",
+   "body": "2 MiB",
+   "curl_option": "--expect100-timeout 0.2",
+   "server_saw_expect": "100-continue",
+   "server_read_body_bytes": 0
+  }
+ ]
+}

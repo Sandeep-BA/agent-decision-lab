@@ -1,0 +1,60 @@
+{
+ "transaction_local": [
+  {
+   "refund": 1,
+   "status": "approved",
+   "actor_type": "agent",
+   "actor_id": "refund-agent",
+   "on_behalf_of": "geetha",
+   "run_id": "run-7f3a"
+  },
+  {
+   "refund": 2,
+   "error": "changed without an actor"
+  },
+  {
+   "refund": 3,
+   "error": "changed without an actor"
+  }
+ ],
+ "session_level": [
+  {
+   "refund": 1,
+   "status": "approved",
+   "actor_type": "agent",
+   "actor_id": "refund-agent",
+   "on_behalf_of": "geetha",
+   "run_id": "run-7f3a"
+  },
+  {
+   "refund": 2,
+   "status": "rejected",
+   "actor_type": "agent",
+   "actor_id": "refund-agent",
+   "on_behalf_of": "geetha",
+   "run_id": "run-7f3a"
+  },
+  {
+   "refund": 3,
+   "status": "approved",
+   "actor_type": "agent",
+   "actor_id": "refund-agent",
+   "on_behalf_of": "geetha",
+   "run_id": "run-7f3a"
+  }
+ ],
+ "session_level_with_pool_reset": [
+  {
+   "refund": 1,
+   "status": "approved",
+   "actor_type": "agent",
+   "actor_id": "refund-agent",
+   "on_behalf_of": "geetha",
+   "run_id": "run-7f3a"
+  },
+  {
+   "refund": 2,
+   "error": "changed without an actor"
+  }
+ ]
+}
