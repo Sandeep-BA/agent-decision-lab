@@ -1,0 +1,43 @@
+{
+  "openai_chat_length": {
+    "action": "retry",
+    "budget": 800,
+    "why": "stopped on the output limit; never parse a cut-off object"
+  },
+  "openai_responses_incomplete": {
+    "action": "retry",
+    "budget": 800,
+    "why": "stopped on the output limit; never parse a cut-off object"
+  },
+  "anthropic_max_tokens_near_cap": {
+    "action": "split",
+    "why": "stopped on the output limit and a doubled budget exceeds the cap of 4000"
+  },
+  "anthropic_context_window": {
+    "action": "split",
+    "why": "the context window is full; a larger output budget cannot help"
+  },
+  "gemini_max_tokens": {
+    "action": "retry",
+    "budget": 800,
+    "why": "stopped on the output limit; never parse a cut-off object"
+  },
+  "ollama_recorded_40_tokens": {
+    "action": "retry",
+    "budget": 80,
+    "why": "stopped on the output limit; never parse a cut-off object"
+  },
+  "anthropic_complete": {
+    "action": "parse",
+    "items": 6
+  },
+  "openai_chat_stop_but_short": {
+    "action": "fail",
+    "why": "complete JSON with 4 of 6 lines"
+  },
+  "naive_repair": {
+    "valid_json": true,
+    "lines_kept": 3,
+    "lines_requested": 6
+  }
+}

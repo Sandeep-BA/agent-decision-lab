@@ -1,0 +1,32 @@
+{
+  "weights": {
+    "token_embd": 544997376,
+    "attention": 822083584,
+    "ffn": 5703204864,
+    "output": 544997376,
+    "total": 7615283200
+  },
+  "type_bpw": {
+    "Q2_K": 2.625,
+    "Q3_K": 3.4375,
+    "IQ4_XS": 4.25,
+    "Q4_K": 4.5,
+    "Q5_K": 5.5,
+    "Q6_K": 6.5625,
+    "Q8_0": 8.5,
+    "F16": 16.0
+  },
+  "uniform_size_gib": {
+    "Q3_K": 3.05,
+    "Q4_K": 3.99,
+    "Q5_K": 4.88,
+    "Q6_K": 5.82,
+    "Q8_0": 7.54,
+    "F16": 14.18
+  },
+  "kv_cache_gib": 1.75,
+  "weight_budget_gib": 5.25,
+  "target_bpw_for_budget": 5.9219,
+  "share_at_Q6_K_over_Q5_K": 0.3971,
+  "kv_cache_gib_at_32768": 1.75
+}

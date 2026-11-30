@@ -1,0 +1,34 @@
+{
+  "version": "PostgreSQL 18.4 on x86_64-windows, compiled by msvc-19.44.35226, 64-bit",
+  "pglz": {
+    "heap_bytes": 122880,
+    "toast_bytes": 60080128,
+    "avg_stored_value_bytes": 28285,
+    "avg_text_length_bytes": 25427,
+    "compression": null,
+    "rows": 2000,
+    "ms_jsonb_key": 62.9,
+    "ms_plain_column": 2.2,
+    "ms_whole_value": 1855.8,
+    "buffers_jsonb_key": 13347,
+    "buffers_plain_column": 15,
+    "toast_bytes_after_one_key_update": 120152064,
+    "toast_bytes_after_plain_column_update": 120152064
+  },
+  "lz4": {
+    "heap_bytes": 122880,
+    "toast_bytes": 43696128,
+    "avg_stored_value_bytes": 20469,
+    "avg_text_length_bytes": 25427,
+    "compression": "lz4",
+    "rows": 2000,
+    "ms_jsonb_key": 82.0,
+    "ms_plain_column": 2.2,
+    "ms_whole_value": 1832.7,
+    "buffers_jsonb_key": 11348,
+    "buffers_plain_column": 15,
+    "toast_bytes_after_one_key_update": 87384064,
+    "toast_bytes_after_plain_column_update": 87384064
+  },
+  "default_toast_compression": "pglz"
+}

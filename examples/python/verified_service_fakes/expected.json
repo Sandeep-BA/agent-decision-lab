@@ -1,0 +1,84 @@
+{
+  "contracts_passed_of": 10,
+  "passed": {
+    "hand_mock": 4,
+    "verified_fake": 10,
+    "sandbox_v1": 10,
+    "sandbox_v2": 9
+  },
+  "matrix": {
+    "hand_mock": {
+      "creates a return": "pass",
+      "requires an idempotency key": "fail (got [201])",
+      "replays the same key and body": "pass",
+      "rejects a reused key with a different body": "fail (got [201, 201])",
+      "rejects an invalid ISBN": "fail (got [201])",
+      "enforces the 30-day window": "fail (got [201])",
+      "allows late returns of damaged books": "pass",
+      "returns 404 for an unknown return": "fail (got [201])",
+      "rate limits the sixth call": "fail (got [201, 201, 201, 201, 201, 201])",
+      "accepts a request without a reason code": "pass"
+    },
+    "verified_fake": {
+      "creates a return": "pass",
+      "requires an idempotency key": "pass",
+      "replays the same key and body": "pass",
+      "rejects a reused key with a different body": "pass",
+      "rejects an invalid ISBN": "pass",
+      "enforces the 30-day window": "pass",
+      "allows late returns of damaged books": "pass",
+      "returns 404 for an unknown return": "pass",
+      "rate limits the sixth call": "pass",
+      "accepts a request without a reason code": "pass"
+    },
+    "sandbox_v1": {
+      "creates a return": "pass",
+      "requires an idempotency key": "pass",
+      "replays the same key and body": "pass",
+      "rejects a reused key with a different body": "pass",
+      "rejects an invalid ISBN": "pass",
+      "enforces the 30-day window": "pass",
+      "allows late returns of damaged books": "pass",
+      "returns 404 for an unknown return": "pass",
+      "rate limits the sixth call": "pass",
+      "accepts a request without a reason code": "pass"
+    },
+    "sandbox_v2": {
+      "creates a return": "pass",
+      "requires an idempotency key": "pass",
+      "replays the same key and body": "pass",
+      "rejects a reused key with a different body": "pass",
+      "rejects an invalid ISBN": "pass",
+      "enforces the 30-day window": "pass",
+      "allows late returns of damaged books": "pass",
+      "returns 404 for an unknown return": "pass",
+      "rate limits the sixth call": "pass",
+      "accepts a request without a reason code": "fail (got [422])"
+    }
+  },
+  "workflow_with_reused_key": {
+    "hand_mock": [
+      [
+        201,
+        "RET-0001"
+      ],
+      [
+        201,
+        "RET-0001"
+      ]
+    ],
+    "verified_fake": [
+      [
+        201,
+        "RET-0001"
+      ],
+      [
+        409,
+        "idempotency_key_reused_with_different_body"
+      ]
+    ]
+  },
+  "fake_drift_against_sandbox_v2": [
+    "accepts a request without a reason code"
+  ]
+}

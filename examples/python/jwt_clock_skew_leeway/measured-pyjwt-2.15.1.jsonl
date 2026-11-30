@@ -1,0 +1,17 @@
+{"issuer_skew_s": -400, "leeway_s": 0, "with_nbf": "ExpiredSignatureError: Signature has expired", "iat_only": "ExpiredSignatureError: Signature has expired"}
+{"issuer_skew_s": -400, "leeway_s": 60, "with_nbf": "ExpiredSignatureError: Signature has expired", "iat_only": "ExpiredSignatureError: Signature has expired"}
+{"issuer_skew_s": -301, "leeway_s": 0, "with_nbf": "ExpiredSignatureError: Signature has expired", "iat_only": "ExpiredSignatureError: Signature has expired"}
+{"issuer_skew_s": -301, "leeway_s": 60, "with_nbf": "accepted", "iat_only": "accepted"}
+{"issuer_skew_s": -295, "leeway_s": 0, "with_nbf": "accepted", "iat_only": "accepted"}
+{"issuer_skew_s": -295, "leeway_s": 60, "with_nbf": "accepted", "iat_only": "accepted"}
+{"issuer_skew_s": -30, "leeway_s": 0, "with_nbf": "accepted", "iat_only": "accepted"}
+{"issuer_skew_s": -30, "leeway_s": 60, "with_nbf": "accepted", "iat_only": "accepted"}
+{"issuer_skew_s": 0, "leeway_s": 0, "with_nbf": "accepted", "iat_only": "accepted"}
+{"issuer_skew_s": 0, "leeway_s": 60, "with_nbf": "accepted", "iat_only": "accepted"}
+{"issuer_skew_s": 2, "leeway_s": 0, "with_nbf": "ImmatureSignatureError: The token is not yet valid (iat)", "iat_only": "ImmatureSignatureError: The token is not yet valid (iat)"}
+{"issuer_skew_s": 2, "leeway_s": 60, "with_nbf": "accepted", "iat_only": "accepted"}
+{"issuer_skew_s": 30, "leeway_s": 0, "with_nbf": "ImmatureSignatureError: The token is not yet valid (iat)", "iat_only": "ImmatureSignatureError: The token is not yet valid (iat)"}
+{"issuer_skew_s": 30, "leeway_s": 60, "with_nbf": "accepted", "iat_only": "accepted"}
+{"issuer_skew_s": 90, "leeway_s": 0, "with_nbf": "ImmatureSignatureError: The token is not yet valid (iat)", "iat_only": "ImmatureSignatureError: The token is not yet valid (iat)"}
+{"issuer_skew_s": 90, "leeway_s": 60, "with_nbf": "ImmatureSignatureError: The token is not yet valid (iat)", "iat_only": "ImmatureSignatureError: The token is not yet valid (iat)"}
+{"pyjwt": "2.15.1"}

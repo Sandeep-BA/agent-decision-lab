@@ -1,0 +1,118 @@
+{
+  "author": "Sandeep Belgavi",
+  "note": "Synthetic help-desk corpus for Belgavi's Book Store. Six FAQ pages paste the same returns paragraph.",
+  "query": "Can I return a damaged book after 30 days and get a refund, and who pays the return shipping?",
+  "k": 5,
+  "facts_needed": [
+    "window-30-days",
+    "damaged-90-days",
+    "refund-original-method",
+    "return-shipping-free-if-damaged"
+  ],
+  "chunks": [
+    {
+      "id": "faq-shipping#returns",
+      "doc": "faq-shipping",
+      "group": "returns-30-day",
+      "facts": [
+        "window-30-days"
+      ],
+      "text": "Returns policy: you can return a book within 30 days of delivery for a full refund, as long as it is unread and in its original condition. Start a return from your order page and print the label."
+    },
+    {
+      "id": "faq-gifts#returns",
+      "doc": "faq-gifts",
+      "group": "returns-30-day",
+      "facts": [
+        "window-30-days"
+      ],
+      "text": "Returns policy: you can return a book within 30 days of delivery for a full refund, as long as it is unread and in its original condition. You can start a return from your order page and print the label."
+    },
+    {
+      "id": "faq-ebooks#returns",
+      "doc": "faq-ebooks",
+      "group": "returns-30-day",
+      "facts": [
+        "window-30-days"
+      ],
+      "text": "Returns policy: you can return a book within 30 days of delivery for a full refund, as long as it is unread and in its original condition. Start a return from your order page and print the label. Questions? Contact the help desk."
+    },
+    {
+      "id": "faq-orders#returns",
+      "doc": "faq-orders",
+      "group": "returns-30-day",
+      "facts": [
+        "window-30-days"
+      ],
+      "text": "Returns policy: you can return a book within 30 days of delivery for a full refund, as long as it is unread and in its original condition. Start a return from your order page and print the label. This applies to all orders."
+    },
+    {
+      "id": "faq-account#returns",
+      "doc": "faq-account",
+      "group": "returns-30-day",
+      "facts": [
+        "window-30-days"
+      ],
+      "text": "Returns policy: you can return a book within 30 days of delivery for a full refund, as long as it is unread and in its original condition. Start a return from your order page and print the label. See also our shipping page."
+    },
+    {
+      "id": "faq-students#returns",
+      "doc": "faq-students",
+      "group": "returns-30-day",
+      "facts": [
+        "window-30-days"
+      ],
+      "text": "Returns policy: you can return a book within 30 days of delivery for a full refund, as long as it is unread and in its original condition. Start a return from your order page and print the label."
+    },
+    {
+      "id": "returns-damaged#1",
+      "doc": "returns-damaged",
+      "group": "damaged",
+      "facts": [
+        "damaged-90-days"
+      ],
+      "text": "Damaged or misprinted books: if a book arrives damaged, you can return it within 90 days for a refund or a replacement, even after you have started reading it. Attach a photo of the damage to the return case."
+    },
+    {
+      "id": "refunds#1",
+      "doc": "refunds",
+      "group": "refund-method",
+      "facts": [
+        "refund-original-method"
+      ],
+      "text": "Refunds go back to the original payment method within 5 business days after the returned book reaches our warehouse. Store credit is offered as an alternative if you prefer it."
+    },
+    {
+      "id": "refunds#2",
+      "doc": "refunds",
+      "group": "refund-shipping",
+      "facts": [
+        "return-shipping-free-if-damaged"
+      ],
+      "text": "Return shipping is free when the book arrived damaged or we sent the wrong title. For other returns the label cost is deducted from the refund."
+    },
+    {
+      "id": "gift-returns#1",
+      "doc": "gift-returns",
+      "group": "gift",
+      "facts": [
+        "gift-store-credit"
+      ],
+      "text": "Gift returns: a gift recipient can return a book within 30 days for store credit without the buyer being told. A gift receipt or order number is needed."
+    },
+    {
+      "id": "ebooks#1",
+      "doc": "ebooks",
+      "group": "ebook",
+      "facts": [],
+      "text": "Ebooks cannot be returned once downloaded, but a damaged or unreadable file is replaced for free."
+    },
+    {
+      "id": "loyalty#1",
+      "doc": "loyalty",
+      "group": "loyalty",
+      "facts": [],
+      "text": "Loyalty points earned on a returned book are removed from your account when the refund is issued."
+    }
+  ]
+}

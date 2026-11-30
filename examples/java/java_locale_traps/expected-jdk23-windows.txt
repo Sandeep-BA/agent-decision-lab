@@ -1,0 +1,12 @@
+en-US sensitive key=title|upper=ISBN|price=1234.50|grouped=1,234,567|concat=12.5|parse=12.5|month=05 Oct 2026|date=2026-10-05
+en-US fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50|date=2026-10-05
+tr-TR sensitive key=tıtle|upper=İSBN|price=1234,50|grouped=1.234.567|concat=12.5|parse=1250|month=05 Eki 2026|date=DateTimeParseException
+tr-TR fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50|date=2026-10-05
+de-DE sensitive key=title|upper=ISBN|price=1234,50|grouped=1.234.567|concat=12.5|parse=1250|month=05 Okt. 2026|date=DateTimeParseException
+de-DE fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50|date=2026-10-05
+fr-FR sensitive key=title|upper=ISBN|price=1234,50|grouped=1 234 567|concat=12.5|parse=12|month=05 oct. 2026|date=DateTimeParseException
+fr-FR fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50|date=2026-10-05
+hi-IN sensitive key=title|upper=ISBN|price=1234.50|grouped=1,234,567|concat=12.5|parse=12.5|month=05 अक्तू॰ 2026|date=DateTimeParseException
+hi-IN fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50|date=2026-10-05
+ar-EG sensitive key=title|upper=ISBN|price=١٢٣٤٫٥٠|grouped=١٬٢٣٤٬٥٦٧|concat=12.5|parse=12|month=05 أكتوبر 2026|date=DateTimeParseException
+ar-EG fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50|date=2026-10-05

@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Needed for pyjwt_decode, probe.py and the live test:
+pyjwt==2.15.1

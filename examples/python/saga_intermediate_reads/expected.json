@@ -1,0 +1,100 @@
+{
+  "raw_compensate": {
+    "decision": "reorder",
+    "availability_read": 1,
+    "availability_at_commit": 1,
+    "availability_final": 3,
+    "decided_on_undone_value": "yes",
+    "commits_rejected": 0,
+    "deferred": "no",
+    "decision_minute": 25
+  },
+  "raw_complete": {
+    "decision": "reorder",
+    "availability_read": 1,
+    "availability_at_commit": 1,
+    "availability_final": 1,
+    "decided_on_undone_value": "no",
+    "commits_rejected": 0,
+    "deferred": "no",
+    "decision_minute": 25
+  },
+  "pending_compensate": {
+    "decision": "no reorder",
+    "availability_read": 3,
+    "availability_at_commit": 3,
+    "availability_final": 3,
+    "decided_on_undone_value": "no",
+    "commits_rejected": 0,
+    "deferred": "yes",
+    "decision_minute": 45
+  },
+  "pending_complete": {
+    "decision": "reorder",
+    "availability_read": 1,
+    "availability_at_commit": 1,
+    "availability_final": 1,
+    "decided_on_undone_value": "no",
+    "commits_rejected": 0,
+    "deferred": "yes",
+    "decision_minute": 45
+  },
+  "version_compensate": {
+    "decision": "reorder",
+    "availability_read": 1,
+    "availability_at_commit": 1,
+    "availability_final": 3,
+    "decided_on_undone_value": "yes",
+    "commits_rejected": 0,
+    "deferred": "no",
+    "decision_minute": 25
+  },
+  "version_slow_think": {
+    "decision": "no reorder",
+    "availability_read": 3,
+    "availability_at_commit": 3,
+    "availability_final": 3,
+    "decided_on_undone_value": "no",
+    "commits_rejected": 1,
+    "deferred": "no",
+    "decision_minute": 70
+  },
+  "raw_slow_think": {
+    "decision": "reorder",
+    "availability_read": 1,
+    "availability_at_commit": 3,
+    "availability_final": 3,
+    "decided_on_undone_value": "yes",
+    "commits_rejected": 0,
+    "deferred": "no",
+    "decision_minute": 45
+  },
+  "sweep_by_saga_window": {
+    "1": {
+      "undone": 1,
+      "changed_before_commit": 0
+    },
+    "10": {
+      "undone": 10,
+      "changed_before_commit": 0
+    },
+    "30": {
+      "undone": 30,
+      "changed_before_commit": 0
+    }
+  },
+  "sweep_by_think_time": {
+    "0": {
+      "undone": 30,
+      "changed_before_commit": 0
+    },
+    "5": {
+      "undone": 30,
+      "changed_before_commit": 10
+    },
+    "20": {
+      "undone": 30,
+      "changed_before_commit": 30
+    }
+  }
+}

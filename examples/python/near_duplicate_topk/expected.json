@@ -1,0 +1,80 @@
+{
+  "plain": {
+    "top_k": [
+      "faq-account#returns",
+      "faq-shipping#returns",
+      "faq-students#returns",
+      "faq-gifts#returns",
+      "faq-ebooks#returns"
+    ],
+    "facts_covered": 1,
+    "facts_needed": 4,
+    "slots_spent_on_copies": 4
+  },
+  "per_document_cap_1": {
+    "top_k": [
+      "faq-account#returns",
+      "faq-shipping#returns",
+      "faq-students#returns",
+      "faq-gifts#returns",
+      "faq-ebooks#returns"
+    ],
+    "facts_covered": 1,
+    "facts_needed": 4,
+    "slots_spent_on_copies": 4
+  },
+  "mmr_lambda_0.5": {
+    "top_k": [
+      "faq-account#returns",
+      "returns-damaged#1",
+      "refunds#2",
+      "gift-returns#1",
+      "refunds#1"
+    ],
+    "facts_covered": 4,
+    "facts_needed": 4,
+    "slots_spent_on_copies": 0
+  },
+  "mmr_lambda_0.9": {
+    "top_k": [
+      "faq-account#returns",
+      "faq-gifts#returns",
+      "faq-shipping#returns",
+      "faq-students#returns",
+      "returns-damaged#1"
+    ],
+    "facts_covered": 2,
+    "facts_needed": 4,
+    "slots_spent_on_copies": 3
+  },
+  "dedup_then_plain": {
+    "top_k": [
+      "faq-gifts#returns",
+      "faq-shipping#returns",
+      "returns-damaged#1",
+      "refunds#2",
+      "gift-returns#1"
+    ],
+    "facts_covered": 3,
+    "facts_needed": 4,
+    "slots_spent_on_copies": 1
+  },
+  "dedup_0.6_then_plain": {
+    "top_k": [
+      "faq-shipping#returns",
+      "returns-damaged#1",
+      "gift-returns#1",
+      "refunds#2",
+      "loyalty#1"
+    ],
+    "facts_covered": 3,
+    "facts_needed": 4,
+    "slots_spent_on_copies": 0
+  },
+  "chunks_kept_by_threshold": {
+    "0.9": 11,
+    "0.8": 8,
+    "0.6": 7
+  },
+  "jaccard_edited_copy": 0.75
+}

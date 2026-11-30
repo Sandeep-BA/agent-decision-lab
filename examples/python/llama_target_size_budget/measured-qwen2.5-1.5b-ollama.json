@@ -1,0 +1,19 @@
+{
+  "types": {
+    "Q6_K": {
+      "elements": 431554560,
+      "bytes": 354009600
+    },
+    "F32": {
+      "elements": 144896,
+      "bytes": 579584
+    },
+    "Q4_K": {
+      "elements": 1112014848,
+      "bytes": 625508352
+    }
+  },
+  "elements": 1543714304,
+  "tensor_bytes": 980097536,
+  "average_bpw": 5.0792
+}

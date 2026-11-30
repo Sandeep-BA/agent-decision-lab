@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. example.py and the tests use only the standard library.
+# probe_ollama.py needs a local Ollama (recorded with 0.40.18) and: ollama pull qwen2.5:0.5b-instruct
