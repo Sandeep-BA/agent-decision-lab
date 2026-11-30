@@ -1,0 +1,43 @@
+{
+  "review": [
+    {
+      "id": "N1",
+      "verdict": "supported"
+    },
+    {
+      "id": "N2",
+      "verdict": "supported"
+    },
+    {
+      "id": "N3",
+      "verdict": "flag: claim says Lantern, Press but the quote does not"
+    },
+    {
+      "id": "N4",
+      "verdict": "supported"
+    },
+    {
+      "id": "N5",
+      "verdict": "flag: no source cited"
+    }
+  ],
+  "index": {
+    "lines": [
+      "publishers/harbour-books.md: Harbour Books returns window is 30 days",
+      "publishers/lantern-press.md: Lantern Press returns window is 14 days",
+      "stores/pune.md: Pune store is closed on Sundays"
+    ],
+    "chars": 185,
+    "within_budget": true
+  },
+  "shared_table": {
+    "pages": 1,
+    "facts_kept": 6,
+    "facts_expected": 18
+  },
+  "page_per_publisher": {
+    "pages": 6,
+    "facts_kept": 18,
+    "facts_expected": 18
+  }
+}

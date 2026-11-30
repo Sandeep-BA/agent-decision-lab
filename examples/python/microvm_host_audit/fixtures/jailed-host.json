@@ -1,0 +1,10 @@
+{
+  "name": "sandbox-prod-2 (synthetic, jailed)",
+  "kernel": {"release": "7.0.0-1019-aws", "changelog_commits": ["6785011f8b16"], "vendor_advisory_fixed": null},
+  "firecracker_processes": [
+    {"vm_id": "vm-case-6102", "parent": "jailer", "uid": 64102, "args": ["--id", "vm-case-6102"], "chroot": "/srv/jailer/firecracker/vm-case-6102/root", "netns": "/var/run/netns/vm-case-6102", "cgroup": {"memory.max": "2147483648", "cpu.max": "200000 100000", "pids.max": "64"}},
+    {"vm_id": "vm-case-6103", "parent": "jailer", "uid": 64103, "args": ["--id", "vm-case-6103"], "chroot": "/srv/jailer/firecracker/vm-case-6103/root", "netns": "/var/run/netns/vm-case-6103", "cgroup": {"memory.max": "2147483648", "cpu.max": "200000 100000", "pids.max": "64"}}
+  ],
+  "host_processes": [{"name": "vm-launcher", "env": ["LOG_LEVEL"]}],
+  "readable_files": []
+}

@@ -1,0 +1,123 @@
+{
+  "queries": {
+    "like_prefix": "SELECT id FROM book WHERE title LIKE 'The Garden of River%'",
+    "like_prefix_collate_c": "SELECT id FROM book WHERE title COLLATE \"C\" LIKE 'The Garden of River%'",
+    "starts_with_operator": "SELECT id FROM book WHERE title ^@ 'The Garden of River'",
+    "order_by_limit": "SELECT id FROM book ORDER BY title LIMIT 20",
+    "range_ge_lt": "SELECT id FROM book WHERE title >= 'The Garden of River' AND title < 'The Garden of Riverz'",
+    "ilike_prefix": "SELECT id FROM book WHERE title ILIKE 'the garden of river%'"
+  },
+  "results": {
+    "default_btree": {
+      "like_prefix": {
+        "seqscan_on": "Seq Scan",
+        "seqscan_off": "Seq Scan"
+      },
+      "like_prefix_collate_c": {
+        "seqscan_on": "Seq Scan",
+        "seqscan_off": "Seq Scan"
+      },
+      "starts_with_operator": {
+        "seqscan_on": "Seq Scan",
+        "seqscan_off": "Seq Scan"
+      },
+      "order_by_limit": {
+        "seqscan_on": "Index Scan using book_title",
+        "seqscan_off": "Index Scan using book_title"
+      },
+      "range_ge_lt": {
+        "seqscan_on": "Index Scan using book_title",
+        "seqscan_off": "Index Scan using book_title"
+      },
+      "ilike_prefix": {
+        "seqscan_on": "Seq Scan",
+        "seqscan_off": "Seq Scan"
+      }
+    },
+    "text_pattern_ops": {
+      "like_prefix": {
+        "seqscan_on": "Bitmap Heap Scan (Bitmap Index Scan)",
+        "seqscan_off": "Bitmap Heap Scan (Bitmap Index Scan)"
+      },
+      "like_prefix_collate_c": {
+        "seqscan_on": "Bitmap Heap Scan (Bitmap Index Scan)",
+        "seqscan_off": "Bitmap Heap Scan (Bitmap Index Scan)"
+      },
+      "starts_with_operator": {
+        "seqscan_on": "Bitmap Heap Scan (Bitmap Index Scan)",
+        "seqscan_off": "Bitmap Heap Scan (Bitmap Index Scan)"
+      },
+      "order_by_limit": {
+        "seqscan_on": "Sort over Seq Scan",
+        "seqscan_off": "Sort over Seq Scan"
+      },
+      "range_ge_lt": {
+        "seqscan_on": "Seq Scan",
+        "seqscan_off": "Seq Scan"
+      },
+      "ilike_prefix": {
+        "seqscan_on": "Seq Scan",
+        "seqscan_off": "Seq Scan"
+      }
+    },
+    "collate_c_btree": {
+      "like_prefix": {
+        "seqscan_on": "Bitmap Heap Scan (Bitmap Index Scan)",
+        "seqscan_off": "Bitmap Heap Scan (Bitmap Index Scan)"
+      },
+      "like_prefix_collate_c": {
+        "seqscan_on": "Bitmap Heap Scan (Bitmap Index Scan)",
+        "seqscan_off": "Bitmap Heap Scan (Bitmap Index Scan)"
+      },
+      "starts_with_operator": {
+        "seqscan_on": "Bitmap Heap Scan (Bitmap Index Scan)",
+        "seqscan_off": "Bitmap Heap Scan (Bitmap Index Scan)"
+      },
+      "order_by_limit": {
+        "seqscan_on": "Sort over Seq Scan",
+        "seqscan_off": "Sort over Seq Scan"
+      },
+      "range_ge_lt": {
+        "seqscan_on": "Seq Scan",
+        "seqscan_off": "Seq Scan"
+      },
+      "ilike_prefix": {
+        "seqscan_on": "Seq Scan",
+        "seqscan_off": "Seq Scan"
+      }
+    },
+    "default_plus_pattern_ops": {
+      "like_prefix": {
+        "seqscan_on": "Bitmap Heap Scan (Bitmap Index Scan)",
+        "seqscan_off": "Bitmap Heap Scan (Bitmap Index Scan)"
+      },
+      "like_prefix_collate_c": {
+        "seqscan_on": "Bitmap Heap Scan (Bitmap Index Scan)",
+        "seqscan_off": "Bitmap Heap Scan (Bitmap Index Scan)"
+      },
+      "starts_with_operator": {
+        "seqscan_on": "Bitmap Heap Scan (Bitmap Index Scan)",
+        "seqscan_off": "Bitmap Heap Scan (Bitmap Index Scan)"
+      },
+      "order_by_limit": {
+        "seqscan_on": "Index Scan using book_title",
+        "seqscan_off": "Index Scan using book_title"
+      },
+      "range_ge_lt": {
+        "seqscan_on": "Index Scan using book_title",
+        "seqscan_off": "Index Scan using book_title"
+      },
+      "ilike_prefix": {
+        "seqscan_on": "Seq Scan",
+        "seqscan_off": "Seq Scan"
+      }
+    }
+  },
+  "server_version": "18.4",
+  "database_collation": {
+    "provider": "i",
+    "locale": "en-US",
+    "datcollate": "en-US"
+  },
+  "matching_rows": 2000
+}

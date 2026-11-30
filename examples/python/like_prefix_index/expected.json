@@ -1,0 +1,41 @@
+{
+  "server_version": "18.4",
+  "collation": "en-US",
+  "index_usable": {
+    "default_btree": {
+      "like_prefix": false,
+      "like_prefix_collate_c": false,
+      "starts_with_operator": false,
+      "order_by_limit": true,
+      "range_ge_lt": true,
+      "ilike_prefix": false
+    },
+    "text_pattern_ops": {
+      "like_prefix": true,
+      "like_prefix_collate_c": true,
+      "starts_with_operator": true,
+      "order_by_limit": false,
+      "range_ge_lt": false,
+      "ilike_prefix": false
+    },
+    "collate_c_btree": {
+      "like_prefix": true,
+      "like_prefix_collate_c": true,
+      "starts_with_operator": true,
+      "order_by_limit": false,
+      "range_ge_lt": false,
+      "ilike_prefix": false
+    },
+    "default_plus_pattern_ops": {
+      "like_prefix": true,
+      "like_prefix_collate_c": true,
+      "starts_with_operator": true,
+      "order_by_limit": true,
+      "range_ge_lt": true,
+      "ilike_prefix": false
+    }
+  },
+  "setups_covering_like_order_and_range": [
+    "default_plus_pattern_ops"
+  ]
+}

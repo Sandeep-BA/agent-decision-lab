@@ -1,0 +1,11 @@
+{
+  "name": "sandbox-lab-1 (synthetic, mirrors the write-up's test setup)",
+  "kernel": {"release": "7.0.0-1011-aws", "changelog_commits": [], "vendor_advisory_fixed": null},
+  "firecracker_processes": [
+    {"vm_id": "vm-case-6101", "parent": "systemd-run", "uid": 0, "args": ["--api-sock", "/tmp/fc.sock"], "chroot": null, "netns": null, "cgroup": {}}
+  ],
+  "host_processes": [
+    {"name": "agent-orchestrator", "env": ["ORDER_DB_PASSWORD", "LOG_LEVEL", "PAYMENTS_API_KEY"]}
+  ],
+  "readable_files": ["/etc/bookstore/orders-db.pem", "/var/log/syslog"]
+}

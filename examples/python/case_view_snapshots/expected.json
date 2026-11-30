@@ -1,0 +1,39 @@
+{
+  "events_in_stream_at_read": 930,
+  "full_replay": {
+    "events_read": 930,
+    "pending_refunds": [
+      "RF-77"
+    ]
+  },
+  "naive_v1_snapshot_plus_tail": {
+    "events_read": 30,
+    "pending_refunds": [],
+    "agent_would_offer_refund_again": true
+  },
+  "checked_with_v1_snapshot": {
+    "events_read": 930,
+    "how": "rebuilt: snapshot from projection version 1",
+    "pending_refunds": [
+      "RF-77"
+    ]
+  },
+  "checked_with_v2_snapshot": {
+    "events_read": 30,
+    "how": "snapshot used",
+    "pending_refunds": [
+      "RF-77"
+    ]
+  },
+  "equivalence_failures_v2_every_100": [],
+  "v1_snapshot_cuts_that_mislead_at_read": [
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900
+  ]
+}

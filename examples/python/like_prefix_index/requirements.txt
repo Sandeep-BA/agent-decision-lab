@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Standard library only; nothing to install.
+# See requirements-live.txt for the optional PostgreSQL probe.

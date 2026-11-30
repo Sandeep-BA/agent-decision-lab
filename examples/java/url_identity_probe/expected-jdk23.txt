@@ -1,0 +1,15 @@
+java.version=23.0.2
+construct_lookups=0
+equals_shop_help_lookups=2
+equals_shop_help=true
+equals_shop_cdn=false
+uri_equals_shop_help=false
+equals_unresolvable_case_variants=true
+uri_equals_unresolvable_case_variants=true
+hashcode_shop_equals_help=true
+hashset_add_50_urls_on_50_hosts_lookups=50
+hashset_size_after_50_adds=50
+hashset_of_shop_and_help_size=1
+hashset_contains_again_lookups=0
+uri_hashset_add_50_urls_on_50_new_hosts_lookups=0
+total_lookups=55

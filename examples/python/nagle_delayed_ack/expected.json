@@ -1,0 +1,74 @@
+{
+  "write_write_read": {
+    "verdict": "stall: the second write waited for a delayed ACK",
+    "latencyMs": "41",
+    "noHoldLatencyMs": "0.5",
+    "stallMs": "40.5",
+    "requestCompleteAtMs": "40.75",
+    "clientSegments": 2,
+    "pureAcks": 1
+  },
+  "nodelay": {
+    "verdict": "no delayed-ACK stall",
+    "latencyMs": "0.5",
+    "noHoldLatencyMs": "0.5",
+    "stallMs": "0",
+    "requestCompleteAtMs": "0.25",
+    "clientSegments": 2,
+    "pureAcks": 0
+  },
+  "coalesced": {
+    "verdict": "no delayed-ACK stall",
+    "latencyMs": "0.5",
+    "noHoldLatencyMs": "0.5",
+    "stallMs": "0",
+    "requestCompleteAtMs": "0.25",
+    "clientSegments": 1,
+    "pureAcks": 0
+  },
+  "cork": {
+    "verdict": "no delayed-ACK stall",
+    "latencyMs": "0.5",
+    "noHoldLatencyMs": "0.5",
+    "stallMs": "0",
+    "requestCompleteAtMs": "0.25",
+    "clientSegments": 1,
+    "pureAcks": 0
+  },
+  "quickack_server": {
+    "verdict": "no delayed-ACK stall",
+    "latencyMs": "1",
+    "noHoldLatencyMs": "0.5",
+    "stallMs": "0.5",
+    "requestCompleteAtMs": "0.75",
+    "clientSegments": 2,
+    "pureAcks": 1
+  },
+  "delack_200": {
+    "verdict": "stall: the second write waited for a delayed ACK",
+    "latencyMs": "201",
+    "noHoldLatencyMs": "0.5",
+    "stallMs": "200.5",
+    "requestCompleteAtMs": "200.75",
+    "clientSegments": 2,
+    "pureAcks": 1
+  },
+  "large_body": {
+    "verdict": "no delayed-ACK stall",
+    "latencyMs": "1",
+    "noHoldLatencyMs": "0.5",
+    "stallMs": "0.5",
+    "requestCompleteAtMs": "0.75",
+    "clientSegments": 4,
+    "pureAcks": 1
+  },
+  "wan": {
+    "verdict": "stall: the second write waited for a delayed ACK",
+    "latencyMs": "200",
+    "noHoldLatencyMs": "80",
+    "stallMs": "120",
+    "requestCompleteAtMs": "160",
+    "clientSegments": 2,
+    "pureAcks": 1
+  }
+}

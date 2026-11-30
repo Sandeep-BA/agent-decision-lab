@@ -1,0 +1,19 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.5",
+  "two_writes": {
+    "median_ms": 0.088,
+    "max_ms": 0.266,
+    "rounds": 40
+  },
+  "two_writes_nodelay": {
+    "median_ms": 0.077,
+    "max_ms": 0.195,
+    "rounds": 40
+  },
+  "one_write": {
+    "median_ms": 0.053,
+    "max_ms": 0.23,
+    "rounds": 40
+  }
+}
