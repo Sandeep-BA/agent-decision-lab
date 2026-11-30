@@ -1,0 +1,27 @@
+{
+  "adk_commit": "d61f428",
+  "debug_errors_env": "",
+  "requests": [
+    {
+      "case": "agent_raises",
+      "status": 500,
+      "detail": "Agent processing failed. (error_id: 399ce689e1c9)",
+      "path_in_response": false
+    },
+    {
+      "case": "bad_base64",
+      "status": 400,
+      "detail": "Invalid base64 message data. (error_id: f8ca26e6fc7b)",
+      "path_in_response": false
+    }
+  ],
+  "log_has_path": true,
+  "log_error_ids": [
+    "399ce689e1c9",
+    "f8ca26e6fc7b"
+  ],
+  "log_first_lines": [
+    "ERROR Error processing Pub/Sub message [error_id=399ce689e1c9]",
+    "ERROR Failed to decode Pub/Sub message data [error_id=f8ca26e6fc7b]"
+  ]
+}

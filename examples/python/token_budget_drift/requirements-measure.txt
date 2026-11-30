@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Only --measure needs this.
+tiktoken==0.13.0

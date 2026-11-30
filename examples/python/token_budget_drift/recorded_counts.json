@@ -1,0 +1,93 @@
+{
+  "tiktoken": "0.13.0",
+  "rows": [
+    {
+      "id": "english_reply",
+      "kind": "English prose",
+      "chars": 424,
+      "utf8_bytes": 424,
+      "tokens": {
+        "r50k_base": 99,
+        "cl100k_base": 98,
+        "o200k_base": 97
+      }
+    },
+    {
+      "id": "json_order",
+      "kind": "JSON tool result",
+      "chars": 315,
+      "utf8_bytes": 315,
+      "tokens": {
+        "r50k_base": 121,
+        "cl100k_base": 105,
+        "o200k_base": 107
+      }
+    },
+    {
+      "id": "identifiers",
+      "kind": "Identifiers and hashes",
+      "chars": 231,
+      "utf8_bytes": 231,
+      "tokens": {
+        "r50k_base": 172,
+        "cl100k_base": 173,
+        "o200k_base": 173
+      }
+    },
+    {
+      "id": "python_code",
+      "kind": "Source code",
+      "chars": 269,
+      "utf8_bytes": 269,
+      "tokens": {
+        "r50k_base": 118,
+        "cl100k_base": 68,
+        "o200k_base": 69
+      }
+    },
+    {
+      "id": "hindi_reply",
+      "kind": "Hindi prose (Devanagari)",
+      "chars": 267,
+      "utf8_bytes": 661,
+      "tokens": {
+        "r50k_base": 390,
+        "cl100k_base": 260,
+        "o200k_base": 91
+      }
+    },
+    {
+      "id": "kannada_reply",
+      "kind": "Kannada prose",
+      "chars": 280,
+      "utf8_bytes": 728,
+      "tokens": {
+        "r50k_base": 713,
+        "cl100k_base": 461,
+        "o200k_base": 106
+      }
+    },
+    {
+      "id": "markdown_table",
+      "kind": "Markdown table",
+      "chars": 197,
+      "utf8_bytes": 197,
+      "tokens": {
+        "r50k_base": 82,
+        "cl100k_base": 79,
+        "o200k_base": 78
+      }
+    },
+    {
+      "id": "base64_attachment",
+      "kind": "Base64 data",
+      "chars": 336,
+      "utf8_bytes": 336,
+      "tokens": {
+        "r50k_base": 252,
+        "cl100k_base": 235,
+        "o200k_base": 217
+      }
+    }
+  ]
+}

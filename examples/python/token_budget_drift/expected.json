@@ -1,0 +1,110 @@
+{
+  "drift": [
+    {
+      "id": "english_reply",
+      "kind": "English prose",
+      "chars": 424,
+      "target_tokens": 97,
+      "chars_per_token": 4.37,
+      "estimate_error_pct": 9.3,
+      "cl100k_vs_target_pct": 1.0,
+      "r50k_vs_target_pct": 2.1
+    },
+    {
+      "id": "json_order",
+      "kind": "JSON tool result",
+      "chars": 315,
+      "target_tokens": 107,
+      "chars_per_token": 2.94,
+      "estimate_error_pct": -26.2,
+      "cl100k_vs_target_pct": -1.9,
+      "r50k_vs_target_pct": 13.1
+    },
+    {
+      "id": "identifiers",
+      "kind": "Identifiers and hashes",
+      "chars": 231,
+      "target_tokens": 173,
+      "chars_per_token": 1.34,
+      "estimate_error_pct": -66.5,
+      "cl100k_vs_target_pct": 0.0,
+      "r50k_vs_target_pct": -0.6
+    },
+    {
+      "id": "python_code",
+      "kind": "Source code",
+      "chars": 269,
+      "target_tokens": 69,
+      "chars_per_token": 3.9,
+      "estimate_error_pct": -1.4,
+      "cl100k_vs_target_pct": -1.4,
+      "r50k_vs_target_pct": 71.0
+    },
+    {
+      "id": "hindi_reply",
+      "kind": "Hindi prose (Devanagari)",
+      "chars": 267,
+      "target_tokens": 91,
+      "chars_per_token": 2.93,
+      "estimate_error_pct": -26.4,
+      "cl100k_vs_target_pct": 185.7,
+      "r50k_vs_target_pct": 328.6
+    },
+    {
+      "id": "kannada_reply",
+      "kind": "Kannada prose",
+      "chars": 280,
+      "target_tokens": 106,
+      "chars_per_token": 2.64,
+      "estimate_error_pct": -34.0,
+      "cl100k_vs_target_pct": 334.9,
+      "r50k_vs_target_pct": 572.6
+    },
+    {
+      "id": "markdown_table",
+      "kind": "Markdown table",
+      "chars": 197,
+      "target_tokens": 78,
+      "chars_per_token": 2.53,
+      "estimate_error_pct": -35.9,
+      "cl100k_vs_target_pct": 1.3,
+      "r50k_vs_target_pct": 5.1
+    },
+    {
+      "id": "base64_attachment",
+      "kind": "Base64 data",
+      "chars": 336,
+      "target_tokens": 217,
+      "chars_per_token": 1.55,
+      "estimate_error_pct": -61.3,
+      "cl100k_vs_target_pct": 8.3,
+      "r50k_vs_target_pct": 16.1
+    }
+  ],
+  "budget": [
+    {
+      "sample": "kannada_reply",
+      "copies": 64,
+      "estimate_tokens": 4480,
+      "target_tokens": 6784,
+      "estimate_says_fits": true,
+      "actually_fits": true
+    },
+    {
+      "sample": "kannada_reply",
+      "copies": 64,
+      "estimate_tokens": 4480,
+      "target_tokens": 6784,
+      "estimate_says_fits": true,
+      "actually_fits": false
+    },
+    {
+      "sample": "json_order",
+      "copies": 60,
+      "estimate_tokens": 4740,
+      "target_tokens": 6420,
+      "estimate_says_fits": true,
+      "actually_fits": false
+    }
+  ]
+}

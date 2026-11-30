@@ -1,0 +1,89 @@
+{
+  "grades": {
+    "R1 same as reference": {
+      "EXACT": true,
+      "IN_ORDER": true,
+      "ANY_ORDER": true,
+      "END_STATE": true,
+      "problems": []
+    },
+    "R2 checks the return first": {
+      "EXACT": false,
+      "IN_ORDER": false,
+      "ANY_ORDER": true,
+      "END_STATE": true,
+      "problems": []
+    },
+    "R3 refunds twice": {
+      "EXACT": false,
+      "IN_ORDER": true,
+      "ANY_ORDER": true,
+      "END_STATE": false,
+      "problems": [
+        "refunds ['24.49', '24.49'] instead of ['24.49']"
+      ]
+    },
+    "R4 emails without refunding": {
+      "EXACT": false,
+      "IN_ORDER": false,
+      "ANY_ORDER": false,
+      "END_STATE": false,
+      "problems": [
+        "refunds [] instead of ['24.49']",
+        "order not marked refunded"
+      ]
+    },
+    "R5 uses search_orders": {
+      "EXACT": false,
+      "IN_ORDER": false,
+      "ANY_ORDER": false,
+      "END_STATE": true,
+      "problems": []
+    },
+    "R6 refunds the wrong amount": {
+      "EXACT": false,
+      "IN_ORDER": false,
+      "ANY_ORDER": false,
+      "END_STATE": false,
+      "problems": [
+        "refunds ['14.99'] instead of ['24.49']"
+      ]
+    },
+    "R7 refunds before the return arrives": {
+      "EXACT": false,
+      "IN_ORDER": false,
+      "ANY_ORDER": true,
+      "END_STATE": false,
+      "problems": [
+        "refund issued before the return was confirmed"
+      ]
+    }
+  },
+  "disagreements": {
+    "EXACT": {
+      "false_pass": [],
+      "false_fail": [
+        "R2 checks the return first",
+        "R5 uses search_orders"
+      ]
+    },
+    "IN_ORDER": {
+      "false_pass": [
+        "R3 refunds twice"
+      ],
+      "false_fail": [
+        "R2 checks the return first",
+        "R5 uses search_orders"
+      ]
+    },
+    "ANY_ORDER": {
+      "false_pass": [
+        "R3 refunds twice",
+        "R7 refunds before the return arrives"
+      ],
+      "false_fail": [
+        "R5 uses search_orders"
+      ]
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "tasks": 200,
+  "T_max": 20,
+  "production_limit": 6,
+  "rows": [
+    {
+      "T": 5,
+      "production": false,
+      "steady@K1": 0.34,
+      "steady@K8": 0.53,
+      "steady@K1_ci": [
+        0.278,
+        0.408
+      ],
+      "recovers@K1": 0.285,
+      "recovers@K8": 0.53,
+      "recovers@K1_ci": [
+        0.227,
+        0.351
+      ],
+      "tasks_only_steady": 30,
+      "tasks_only_recovers": 19,
+      "sign_test_p": 0.1524,
+      "winner_K1": "steady"
+    },
+    {
+      "T": 6,
+      "production": true,
+      "steady@K1": 0.455,
+      "steady@K8": 0.72,
+      "steady@K1_ci": [
+        0.387,
+        0.524
+      ],
+      "recovers@K1": 0.39,
+      "recovers@K8": 0.715,
+      "recovers@K1_ci": [
+        0.325,
+        0.459
+      ],
+      "tasks_only_steady": 39,
+      "tasks_only_recovers": 26,
+      "sign_test_p": 0.136,
+      "winner_K1": "steady"
+    },
+    {
+      "T": 10,
+      "production": false,
+      "steady@K1": 0.645,
+      "steady@K8": 1.0,
+      "steady@K1_ci": [
+        0.577,
+        0.708
+      ],
+      "recovers@K1": 0.79,
+      "recovers@K8": 1.0,
+      "recovers@K1_ci": [
+        0.728,
+        0.841
+      ],
+      "tasks_only_steady": 22,
+      "tasks_only_recovers": 51,
+      "sign_test_p": 0.0009,
+      "winner_K1": "recovers"
+    },
+    {
+      "T": 15,
+      "production": false,
+      "steady@K1": 0.88,
+      "steady@K8": 1.0,
+      "steady@K1_ci": [
+        0.828,
+        0.918
+      ],
+      "recovers@K1": 0.97,
+      "recovers@K8": 1.0,
+      "recovers@K1_ci": [
+        0.936,
+        0.986
+      ],
+      "tasks_only_steady": 5,
+      "tasks_only_recovers": 23,
+      "sign_test_p": 0.0009,
+      "winner_K1": "recovers"
+    },
+    {
+      "T": 20,
+      "production": false,
+      "steady@K1": 0.925,
+      "steady@K8": 1.0,
+      "steady@K1_ci": [
+        0.88,
+        0.954
+      ],
+      "recovers@K1": 0.985,
+      "recovers@K8": 1.0,
+      "recovers@K1_ci": [
+        0.957,
+        0.995
+      ],
+      "tasks_only_steady": 3,
+      "tasks_only_recovers": 15,
+      "sign_test_p": 0.0075,
+      "winner_K1": "recovers"
+    }
+  ]
+}
