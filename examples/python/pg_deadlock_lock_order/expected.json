@@ -1,0 +1,92 @@
+{
+ "opposite_order": {
+  "committed": 1,
+  "deadlock_aborts": 1,
+  "failed": 1,
+  "total_wait_ms": 1850,
+  "finished_ms": 1300,
+  "checks_without_cycle": 0,
+  "max_waiting": 2,
+  "stuck": 0
+ },
+ "opposite_order_200ms": {
+  "committed": 1,
+  "deadlock_aborts": 1,
+  "failed": 1,
+  "total_wait_ms": 250,
+  "finished_ms": 500,
+  "checks_without_cycle": 0,
+  "max_waiting": 2,
+  "stuck": 0
+ },
+ "sorted_keys": {
+  "committed": 2,
+  "deadlock_aborts": 0,
+  "failed": 0,
+  "total_wait_ms": 150,
+  "finished_ms": 600,
+  "checks_without_cycle": 0,
+  "max_waiting": 1,
+  "stuck": 0
+ },
+ "retry_after_abort": {
+  "committed": 2,
+  "deadlock_aborts": 1,
+  "failed": 0,
+  "total_wait_ms": 1850,
+  "finished_ms": 1650,
+  "checks_without_cycle": 0,
+  "max_waiting": 2,
+  "stuck": 0
+ },
+ "three_way_cycle": {
+  "committed": 2,
+  "deadlock_aborts": 1,
+  "failed": 1,
+  "total_wait_ms": 2990,
+  "finished_ms": 1300,
+  "checks_without_cycle": 1,
+  "max_waiting": 3,
+  "stuck": 0
+ },
+ "overlap_without_cycle": {
+  "committed": 2,
+  "deadlock_aborts": 0,
+  "failed": 0,
+  "total_wait_ms": 150,
+  "finished_ms": 850,
+  "checks_without_cycle": 0,
+  "max_waiting": 1,
+  "stuck": 0
+ },
+ "timer_before_cycle": {
+  "committed": 1,
+  "deadlock_aborts": 1,
+  "failed": 1,
+  "total_wait_ms": 750,
+  "finished_ms": 850,
+  "checks_without_cycle": 1,
+  "max_waiting": 2,
+  "stuck": 0
+ },
+ "four_batches_unsorted": {
+  "committed": 4,
+  "deadlock_aborts": 4,
+  "failed": 0,
+  "total_wait_ms": 12120,
+  "finished_ms": 4970,
+  "checks_without_cycle": 3,
+  "max_waiting": 4,
+  "stuck": 0
+ },
+ "four_batches_sorted": {
+  "committed": 4,
+  "deadlock_aborts": 0,
+  "failed": 0,
+  "total_wait_ms": 1340,
+  "finished_ms": 900,
+  "checks_without_cycle": 0,
+  "max_waiting": 3,
+  "stuck": 0
+ }
+}

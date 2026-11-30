@@ -1,0 +1,408 @@
+{
+ "max_age_for_browsers": {
+  "response_headers": {
+   "Cache-Control": "max-age=60"
+  },
+  "rows": [
+   {
+    "t_s": 0,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "stored for 60 s"
+   },
+   {
+    "t_s": 10,
+    "user": "jenya",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": true,
+    "set_cookie_for": null,
+    "note": ""
+   },
+   {
+    "t_s": 20,
+    "user": "tanishka",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": true,
+    "set_cookie_for": null,
+    "note": ""
+   },
+   {
+    "t_s": 30,
+    "user": "geetha",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": ""
+   }
+  ],
+  "leaks": 2,
+  "hits": 3
+ },
+ "private": {
+  "response_headers": {
+   "Cache-Control": "private, max-age=60"
+  },
+  "rows": [
+   {
+    "t_s": 0,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "private: a shared cache must not store it"
+   },
+   {
+    "t_s": 10,
+    "user": "jenya",
+    "cache": "miss",
+    "page_belongs_to": "jenya",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "private: a shared cache must not store it"
+   },
+   {
+    "t_s": 20,
+    "user": "tanishka",
+    "cache": "miss",
+    "page_belongs_to": "tanishka",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "private: a shared cache must not store it"
+   },
+   {
+    "t_s": 30,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "private: a shared cache must not store it"
+   }
+  ],
+  "leaks": 0,
+  "hits": 0
+ },
+ "no_store": {
+  "response_headers": {
+   "Cache-Control": "no-store"
+  },
+  "rows": [
+   {
+    "t_s": 0,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "no-store"
+   },
+   {
+    "t_s": 10,
+    "user": "jenya",
+    "cache": "miss",
+    "page_belongs_to": "jenya",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "no-store"
+   },
+   {
+    "t_s": 20,
+    "user": "tanishka",
+    "cache": "miss",
+    "page_belongs_to": "tanishka",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "no-store"
+   },
+   {
+    "t_s": 30,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "no-store"
+   }
+  ],
+  "leaks": 0,
+  "hits": 0
+ },
+ "vary_cookie": {
+  "response_headers": {
+   "Cache-Control": "max-age=60",
+   "Vary": "Cookie"
+  },
+  "rows": [
+   {
+    "t_s": 0,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "stored for 60 s"
+   },
+   {
+    "t_s": 10,
+    "user": "jenya",
+    "cache": "miss",
+    "page_belongs_to": "jenya",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "stored for 60 s"
+   },
+   {
+    "t_s": 20,
+    "user": "tanishka",
+    "cache": "miss",
+    "page_belongs_to": "tanishka",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "stored for 60 s"
+   },
+   {
+    "t_s": 30,
+    "user": "geetha",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": ""
+   }
+  ],
+  "leaks": 0,
+  "hits": 1
+ },
+ "private_but_cdn_min_ttl_300": {
+  "response_headers": {
+   "Cache-Control": "private, max-age=60"
+  },
+  "rows": [
+   {
+    "t_s": 0,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "stored for 300 s"
+   },
+   {
+    "t_s": 10,
+    "user": "jenya",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": true,
+    "set_cookie_for": null,
+    "note": ""
+   },
+   {
+    "t_s": 20,
+    "user": "tanishka",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": true,
+    "set_cookie_for": null,
+    "note": ""
+   },
+   {
+    "t_s": 30,
+    "user": "geetha",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": ""
+   }
+  ],
+  "leaks": 2,
+  "hits": 3
+ },
+ "authorization_header": {
+  "response_headers": {
+   "Cache-Control": "max-age=60"
+  },
+  "rows": [
+   {
+    "t_s": 0,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "request had Authorization and no public, s-maxage or must-revalidate"
+   },
+   {
+    "t_s": 10,
+    "user": "jenya",
+    "cache": "miss",
+    "page_belongs_to": "jenya",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "request had Authorization and no public, s-maxage or must-revalidate"
+   },
+   {
+    "t_s": 20,
+    "user": "tanishka",
+    "cache": "miss",
+    "page_belongs_to": "tanishka",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "request had Authorization and no public, s-maxage or must-revalidate"
+   },
+   {
+    "t_s": 30,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "request had Authorization and no public, s-maxage or must-revalidate"
+   }
+  ],
+  "leaks": 0,
+  "hits": 0
+ },
+ "authorization_with_public": {
+  "response_headers": {
+   "Cache-Control": "public, max-age=60"
+  },
+  "rows": [
+   {
+    "t_s": 0,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "stored for 60 s"
+   },
+   {
+    "t_s": 10,
+    "user": "jenya",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": true,
+    "set_cookie_for": null,
+    "note": ""
+   },
+   {
+    "t_s": 20,
+    "user": "tanishka",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": true,
+    "set_cookie_for": null,
+    "note": ""
+   },
+   {
+    "t_s": 30,
+    "user": "geetha",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": ""
+   }
+  ],
+  "leaks": 2,
+  "hits": 3
+ },
+ "set_cookie_on_cacheable_page": {
+  "response_headers": {
+   "Cache-Control": "max-age=60"
+  },
+  "rows": [
+   {
+    "t_s": 0,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": "cart=geetha",
+    "note": "stored for 60 s"
+   },
+   {
+    "t_s": 10,
+    "user": "jenya",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": true,
+    "set_cookie_for": "cart=geetha",
+    "note": ""
+   },
+   {
+    "t_s": 20,
+    "user": "tanishka",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": true,
+    "set_cookie_for": "cart=geetha",
+    "note": ""
+   },
+   {
+    "t_s": 30,
+    "user": "geetha",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": "cart=geetha",
+    "note": ""
+   }
+  ],
+  "leaks": 2,
+  "hits": 3
+ },
+ "cookie_in_cache_key": {
+  "response_headers": {
+   "Cache-Control": "max-age=60"
+  },
+  "rows": [
+   {
+    "t_s": 0,
+    "user": "geetha",
+    "cache": "miss",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "stored for 60 s"
+   },
+   {
+    "t_s": 10,
+    "user": "jenya",
+    "cache": "miss",
+    "page_belongs_to": "jenya",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "stored for 60 s"
+   },
+   {
+    "t_s": 20,
+    "user": "tanishka",
+    "cache": "miss",
+    "page_belongs_to": "tanishka",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": "stored for 60 s"
+   },
+   {
+    "t_s": 30,
+    "user": "geetha",
+    "cache": "hit",
+    "page_belongs_to": "geetha",
+    "leak": false,
+    "set_cookie_for": null,
+    "note": ""
+   }
+  ],
+  "leaks": 0,
+  "hits": 1
+ }
+}

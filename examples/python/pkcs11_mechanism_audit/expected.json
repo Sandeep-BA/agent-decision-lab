@@ -1,0 +1,123 @@
+{
+ "threshold_bytes_1024": 65,
+ "threshold_bytes_2048": 129,
+ "keys": [
+  {
+   "label": "invoice-signing-2019",
+   "modulus_bits": 1024,
+   "class": "raw_oracle",
+   "mechanisms": {
+    "CKM_RSA_X_509": {
+     "class": "raw_oracle",
+     "caller_chosen_bytes": 128
+    },
+    "CKM_RSA_PKCS": {
+     "class": "format_no_obstacle",
+     "caller_chosen_bytes": 117
+    },
+    "CKM_SHA256_RSA_PKCS": {
+     "class": "hash_inside",
+     "caller_chosen_bytes": 0
+    }
+   },
+   "actions": [
+    "set CKA_ALLOWED_MECHANISMS; with no list the key can be used with raw RSA",
+    "remove caller-formatted mechanisms; sign through a hash-inside mechanism such as CKM_SHA256_RSA_PKCS",
+    "retire: RSA under 2048 bits is not approved for generating signatures (NIST SP 800-131A Rev. 2)"
+   ]
+  },
+  {
+   "label": "legacy-token-signer",
+   "modulus_bits": 1024,
+   "class": "format_no_obstacle",
+   "mechanisms": {
+    "CKM_RSA_PKCS": {
+     "class": "format_no_obstacle",
+     "caller_chosen_bytes": 117
+    }
+   },
+   "actions": [
+    "remove caller-formatted mechanisms; sign through a hash-inside mechanism such as CKM_SHA256_RSA_PKCS",
+    "retire: RSA under 2048 bits is not approved for generating signatures (NIST SP 800-131A Rev. 2)"
+   ]
+  },
+  {
+   "label": "catalogue-feed-sha512",
+   "modulus_bits": 1024,
+   "class": "digest_at_threshold",
+   "mechanisms": {
+    "CKM_RSA_PKCS": {
+     "class": "digest_at_threshold",
+     "caller_chosen_bytes": 64
+    }
+   },
+   "actions": [
+    "remove caller-formatted mechanisms; sign through a hash-inside mechanism such as CKM_SHA256_RSA_PKCS",
+    "only the hashing application stands between callers and CKM_RSA_PKCS; keep direct access closed or move to a hash-inside mechanism",
+    "retire: RSA under 2048 bits is not approved for generating signatures (NIST SP 800-131A Rev. 2)"
+   ]
+  },
+  {
+   "label": "order-receipts-sha256",
+   "modulus_bits": 1024,
+   "class": "digest_affine",
+   "mechanisms": {
+    "CKM_RSA_PKCS": {
+     "class": "digest_affine",
+     "caller_chosen_bytes": 32
+    }
+   },
+   "actions": [
+    "only the hashing application stands between callers and CKM_RSA_PKCS; keep direct access closed or move to a hash-inside mechanism",
+    "retire: RSA under 2048 bits is not approved for generating signatures (NIST SP 800-131A Rev. 2)"
+   ]
+  },
+  {
+   "label": "release-signing-2024",
+   "modulus_bits": 3072,
+   "class": "hash_inside",
+   "mechanisms": {
+    "CKM_SHA256_RSA_PKCS": {
+     "class": "hash_inside",
+     "caller_chosen_bytes": 0
+    },
+    "CKM_SHA256_RSA_PKCS_PSS": {
+     "class": "hash_inside",
+     "caller_chosen_bytes": 0
+    }
+   },
+   "actions": []
+  },
+  {
+   "label": "partner-api-2023",
+   "modulus_bits": 2048,
+   "class": "raw_oracle",
+   "mechanisms": {
+    "CKM_RSA_X_509": {
+     "class": "raw_oracle",
+     "caller_chosen_bytes": 256
+    },
+    "CKM_SHA256_RSA_PKCS": {
+     "class": "hash_inside",
+     "caller_chosen_bytes": 0
+    }
+   },
+   "actions": [
+    "remove caller-formatted mechanisms; sign through a hash-inside mechanism such as CKM_SHA256_RSA_PKCS"
+   ]
+  },
+  {
+   "label": "backup-wrap-key",
+   "class": "not_signing",
+   "actions": []
+  }
+ ],
+ "toy_raw_oracle": {
+  "n": 3233,
+  "m1": 42,
+  "m2": 55,
+  "target": 2310,
+  "forged_signature": 85,
+  "verifies": true
+ }
+}

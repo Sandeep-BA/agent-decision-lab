@@ -1,0 +1,111 @@
+{
+ "request_id_only": {
+  "steps": [
+   {
+    "request_id": "run-1/step-3",
+    "note": "agent run 1 opens a return for a damaged copy",
+    "return_id": 1,
+    "outcome": "created"
+   },
+   {
+    "request_id": "run-1/step-3",
+    "note": "the same call retried after a timeout",
+    "return_id": 1,
+    "outcome": "replayed"
+   },
+   {
+    "request_id": "run-2/step-2",
+    "note": "the run restarts and re-plans; a new request id",
+    "return_id": 2,
+    "outcome": "created"
+   },
+   {
+    "request_id": "desk/geetha-1",
+    "note": "Geetha opens one from the help desk, ISBN typed with hyphens",
+    "return_id": 3,
+    "outcome": "created"
+   },
+   {
+    "request_id": "run-7/step-1",
+    "note": "after the first return is refunded, a new return for the same item",
+    "return_id": 4,
+    "outcome": "created"
+   }
+  ],
+  "open_returns_before_close": 3
+ },
+ "business_key": {
+  "steps": [
+   {
+    "request_id": "run-1/step-3",
+    "note": "agent run 1 opens a return for a damaged copy",
+    "return_id": 1,
+    "outcome": "created"
+   },
+   {
+    "request_id": "run-1/step-3",
+    "note": "the same call retried after a timeout",
+    "return_id": 1,
+    "outcome": "replayed"
+   },
+   {
+    "request_id": "run-2/step-2",
+    "note": "the run restarts and re-plans; a new request id",
+    "return_id": 1,
+    "outcome": "existing"
+   },
+   {
+    "request_id": "desk/geetha-1",
+    "note": "Geetha opens one from the help desk, ISBN typed with hyphens",
+    "return_id": 1,
+    "outcome": "existing"
+   },
+   {
+    "request_id": "run-7/step-1",
+    "note": "after the first return is refunded, a new return for the same item",
+    "return_id": 2,
+    "outcome": "created"
+   }
+  ],
+  "open_returns_before_close": 1
+ },
+ "business_key_without_isbn_normalisation": {
+  "steps": [
+   {
+    "request_id": "run-1/step-3",
+    "note": "agent run 1 opens a return for a damaged copy",
+    "return_id": 1,
+    "outcome": "created"
+   },
+   {
+    "request_id": "run-1/step-3",
+    "note": "the same call retried after a timeout",
+    "return_id": 1,
+    "outcome": "replayed"
+   },
+   {
+    "request_id": "run-2/step-2",
+    "note": "the run restarts and re-plans; a new request id",
+    "return_id": 1,
+    "outcome": "existing"
+   },
+   {
+    "request_id": "desk/geetha-1",
+    "note": "Geetha opens one from the help desk, ISBN typed with hyphens",
+    "return_id": 2,
+    "outcome": "created"
+   },
+   {
+    "request_id": "run-7/step-1",
+    "note": "after the first return is refunded, a new return for the same item",
+    "return_id": 3,
+    "outcome": "created"
+   }
+  ],
+  "open_returns_before_close": 2
+ },
+ "six_concurrent_agents": {
+  "created": 1,
+  "existing": 5
+ }
+}
