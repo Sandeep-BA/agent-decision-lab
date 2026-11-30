@@ -1,0 +1,7 @@
+ok a nanosecond Instant does not survive the driver's rounding
+ok .123456789 rounds up to .123457
+ok rounding can carry into the next second
+ok a value truncated first is stored unchanged
+ok truncating and rounding disagree on the last digit
+ok a fixed clock at microsecond precision needs no truncation
+all checks passed

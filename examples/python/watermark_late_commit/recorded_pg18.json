@@ -1,0 +1,73 @@
+{
+ "server_version": "18.4",
+ "steps": [
+  {
+   "step": "A: BEGIN; UPDATE id=1 with updated_at=now() (not committed)",
+   "a_updated_at": "2026-11-30T14:33:56.890332+05:30"
+  },
+  {
+   "step": "B: UPDATE id=2 and COMMIT",
+   "b_updated_at": "2026-11-30T14:33:58.102532+05:30"
+  },
+  {
+   "step": "extract run 1 (A still open)",
+   "rows": [
+    [
+     2,
+     "closed",
+     "2026-11-30T14:33:58.102532+05:30"
+    ]
+   ],
+   "naive_next_watermark": "2026-11-30T14:33:58.102532+05:30",
+   "oldest_open_write_xact_start": "2026-11-30T14:33:56.890332+05:30"
+  },
+  {
+   "step": "A: COMMIT (its row keeps the earlier updated_at)"
+  },
+  {
+   "step": "extract run 2",
+   "naive": [],
+   "lookback_5s": [
+    [
+     1,
+     "refund_pending",
+     "2026-11-30T14:33:56.890332+05:30"
+    ],
+    [
+     2,
+     "closed",
+     "2026-11-30T14:33:58.102532+05:30"
+    ]
+   ],
+   "capped_at_oldest_open": [
+    [
+     1,
+     "refund_pending",
+     "2026-11-30T14:33:56.890332+05:30"
+    ],
+    [
+     2,
+     "closed",
+     "2026-11-30T14:33:58.102532+05:30"
+    ]
+   ]
+  }
+ ],
+ "results": {
+  "naive_missed_id1": true,
+  "lookback_rows_run2": [
+   1,
+   2
+  ],
+  "capped_rows_run2": [
+   1,
+   2
+  ],
+  "capped_watermark_after_run1": "2026-11-30T14:33:56.890332+05:30",
+  "commit_order_changes": [
+   "table public.cases: UPDATE: id[integer]:2 status[text]:'closed' updated_at[timestamp with time zone]:'2026-11-30 14:33:58.102532+05:30'",
+   "table public.cases: UPDATE: id[integer]:1 status[text]:'refund_pending' updated_at[timestamp with time zone]:'2026-11-30 14:33:56.890332+05:30'"
+  ],
+  "a_timestamp_before_b": true
+ }
+}
