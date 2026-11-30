@@ -1,0 +1,68 @@
+{
+  "cases": 600,
+  "subset_size": 40,
+  "full_scores": {
+    "probe_a": 0.3883,
+    "probe_b": 0.4717,
+    "probe_c": 0.5917,
+    "current": 0.6483,
+    "candidate": 0.71
+  },
+  "full_gap_candidate_minus_current": 0.0617,
+  "methods": {
+    "random": {
+      "draws": 10000,
+      "abs_error": {
+        "p50": 0.04,
+        "p90": 0.115,
+        "p95": 0.135,
+        "p99": 0.165,
+        "p100": 0.285
+      },
+      "share_error_over_10_points": 0.1503,
+      "share_ranking_not_preserved": 0.2676
+    },
+    "stratified": {
+      "draws": 10000,
+      "abs_error": {
+        "p50": 0.04,
+        "p90": 0.09,
+        "p95": 0.115,
+        "p99": 0.14,
+        "p100": 0.215
+      },
+      "share_error_over_10_points": 0.0758,
+      "share_ranking_not_preserved": 0.2741
+    },
+    "probe_matched": {
+      "draws": 1000,
+      "abs_error": {
+        "p50": 0.04,
+        "p90": 0.11,
+        "p95": 0.115,
+        "p99": 0.16,
+        "p100": 0.185
+      },
+      "share_error_over_10_points": 0.102,
+      "share_ranking_not_preserved": 0.258
+    }
+  },
+  "random_by_size": {
+    "40": {
+      "p50": 0.04,
+      "p95": 0.135
+    },
+    "100": {
+      "p50": 0.03,
+      "p95": 0.08
+    },
+    "200": {
+      "p50": 0.02,
+      "p95": 0.05
+    }
+  },
+  "one_fixed_subset": {
+    "candidate": 0.675,
+    "current": 0.575
+  }
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "host": "sandbox-lab-1 (synthetic, mirrors the write-up's test setup)",
+    "worst": "critical",
+    "findings": [
+      {
+        "severity": "critical",
+        "scope": "kernel",
+        "detail": "no evidence that 7.0.0-1011-aws contains 6785011f8b16; a version number alone is not proof"
+      },
+      {
+        "severity": "critical",
+        "scope": "vm-case-6101",
+        "detail": "Firecracker not started by the jailer (no chroot, namespaces or privilege drop)"
+      },
+      {
+        "severity": "critical",
+        "scope": "vm-case-6101",
+        "detail": "Firecracker runs as root; a compromised VMM holds root on the host"
+      },
+      {
+        "severity": "high",
+        "scope": "secrets",
+        "detail": "/etc/bookstore/orders-db.pem is readable on a guest-running host"
+      },
+      {
+        "severity": "high",
+        "scope": "secrets",
+        "detail": "agent-orchestrator exposes ORDER_DB_PASSWORD in its environment on a guest-running host"
+      },
+      {
+        "severity": "high",
+        "scope": "secrets",
+        "detail": "agent-orchestrator exposes PAYMENTS_API_KEY in its environment on a guest-running host"
+      },
+      {
+        "severity": "high",
+        "scope": "vm-case-6101",
+        "detail": "no chroot directory recorded"
+      },
+      {
+        "severity": "warning",
+        "scope": "vm-case-6101",
+        "detail": "cgroup limits missing: memory.max, cpu.max, pids.max"
+      },
+      {
+        "severity": "warning",
+        "scope": "vm-case-6101",
+        "detail": "no dedicated network namespace"
+      }
+    ]
+  },
+  {
+    "host": "sandbox-prod-2 (synthetic, jailed)",
+    "worst": "ok",
+    "findings": [
+      {
+        "severity": "ok",
+        "scope": "kernel",
+        "detail": "fix evidence for CVE-2026-99999: commit 6785011f8b16"
+      }
+    ]
+  }
+]
