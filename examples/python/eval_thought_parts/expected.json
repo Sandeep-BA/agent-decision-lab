@@ -1,0 +1,44 @@
+{
+  "cases": 5,
+  "with_thoughts": 4,
+  "moved": 4,
+  "mean_old": 0.6,
+  "mean_new": 0.6,
+  "rows": [
+    {
+      "case": "CASE-4127 refund eligible",
+      "thought_parts": 1,
+      "old": 0.0,
+      "new": 1.0,
+      "moved": true
+    },
+    {
+      "case": "CASE-4130 return window",
+      "thought_parts": 1,
+      "old": 1.0,
+      "new": 0.0,
+      "moved": true
+    },
+    {
+      "case": "CASE-4133 thought only",
+      "thought_parts": 1,
+      "old": 1.0,
+      "new": 0.0,
+      "moved": true
+    },
+    {
+      "case": "CASE-4135 no thoughts",
+      "thought_parts": 0,
+      "old": 1.0,
+      "new": 1.0,
+      "moved": false
+    },
+    {
+      "case": "CASE-4138 password reset",
+      "thought_parts": 1,
+      "old": 0.0,
+      "new": 1.0,
+      "moved": true
+    }
+  ]
+}

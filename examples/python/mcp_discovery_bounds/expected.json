@@ -1,0 +1,38 @@
+{
+  "endless cursor, 10 per page": {
+    "result": "refused",
+    "limit": "pages",
+    "pages": 100,
+    "items": 1000,
+    "message": "continuation cursor after page 100; limit is 100"
+  },
+  "1 page of 1,000": {
+    "result": "loaded",
+    "items": 1000
+  },
+  "1 page of 1,001": {
+    "result": "refused",
+    "limit": "items",
+    "pages": 1,
+    "items": 1001,
+    "message": "1001 items after page 1; limit is 1000"
+  },
+  "exactly 100 pages of 1": {
+    "result": "loaded",
+    "items": 100
+  },
+  "cursor cycles 1,2,0,1": {
+    "result": "refused",
+    "limit": "cursor_repeat",
+    "pages": 4,
+    "items": 40,
+    "message": "cursor '1' was already returned; the server is looping"
+  },
+  "one 2 MB page": {
+    "result": "refused",
+    "limit": "page_bytes",
+    "pages": 1,
+    "items": 0,
+    "message": "page 1 is 2000089 bytes; limit is 1048576"
+  }
+}

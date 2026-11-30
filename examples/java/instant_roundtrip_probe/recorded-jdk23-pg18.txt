@@ -1,0 +1,20 @@
+java.version=23.0.2 os=Windows 11
+instant_now_samples=20000 with_sub_millisecond_digits=20000 with_sub_microsecond_digits=19487 smallest_nonzero_step_ns=997300
+clock_systemUTC_class=java.time.Clock$SystemClock
+driver=42.7.10 server=18.4
+write=2026-11-08T09:15:30.123456789Z via=OffsetDateTime read=2026-11-08T09:15:30.123457Z equals_written=false equals_after_truncation=false equals_expected=false
+write=2026-11-08T09:15:30.123456789Z via=Timestamp read=2026-11-08T09:15:30.123457Z equals_written=false equals_after_truncation=false equals_expected=false
+write=2026-11-08T09:15:30.123456789Z via=truncatedTo(MICROS) read=2026-11-08T09:15:30.123456Z equals_written=false equals_after_truncation=true equals_expected=true
+write=2026-11-08T09:15:30.123456499Z via=OffsetDateTime read=2026-11-08T09:15:30.123456Z equals_written=false equals_after_truncation=true equals_expected=false
+write=2026-11-08T09:15:30.123456499Z via=Timestamp read=2026-11-08T09:15:30.123456Z equals_written=false equals_after_truncation=true equals_expected=false
+write=2026-11-08T09:15:30.123456499Z via=truncatedTo(MICROS) read=2026-11-08T09:15:30.123456Z equals_written=false equals_after_truncation=true equals_expected=true
+write=2026-11-08T09:15:30.123456500Z via=OffsetDateTime read=2026-11-08T09:15:30.123457Z equals_written=false equals_after_truncation=false equals_expected=false
+write=2026-11-08T09:15:30.123456500Z via=Timestamp read=2026-11-08T09:15:30.123457Z equals_written=false equals_after_truncation=false equals_expected=false
+write=2026-11-08T09:15:30.123456500Z via=truncatedTo(MICROS) read=2026-11-08T09:15:30.123456Z equals_written=false equals_after_truncation=true equals_expected=true
+write=2026-11-08T09:15:30.999999700Z via=OffsetDateTime read=2026-11-08T09:15:31Z equals_written=false equals_after_truncation=false equals_expected=false
+write=2026-11-08T09:15:30.999999700Z via=Timestamp read=2026-11-08T09:15:31Z equals_written=false equals_after_truncation=false equals_expected=false
+write=2026-11-08T09:15:30.999999700Z via=truncatedTo(MICROS) read=2026-11-08T09:15:30.999999Z equals_written=false equals_after_truncation=true equals_expected=true
+write=2026-11-08T09:15:30.123456000Z via=OffsetDateTime read=2026-11-08T09:15:30.123456Z equals_written=true equals_after_truncation=true equals_expected=true
+write=2026-11-08T09:15:30.123456000Z via=Timestamp read=2026-11-08T09:15:30.123456Z equals_written=true equals_after_truncation=true equals_expected=true
+write=2026-11-08T09:15:30.123456000Z via=truncatedTo(MICROS) read=2026-11-08T09:15:30.123456Z equals_written=true equals_after_truncation=true equals_expected=true
+server_literal_rounding=2026-11-08 09:15:30.123456 | 2026-11-08 09:15:30.123456 | 2026-11-08 09:15:31

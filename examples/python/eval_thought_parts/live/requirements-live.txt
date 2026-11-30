@@ -1,0 +1,4 @@
+# Author: Sandeep Belgavi. Live probe only. For the fixed behaviour install the commit instead:
+# google-adk @ git+https://github.com/google/adk-python@dd7161f7a2b88cd7ae482cc2acd8423675ac027c
+google-adk==2.14.0
+google-genai==2.34.0
