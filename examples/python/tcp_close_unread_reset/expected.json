@@ -1,0 +1,50 @@
+[
+  {
+    "mode": "read_all_then_close",
+    "body_bytes": 0,
+    "trials": 10,
+    "response_read": 10
+  },
+  {
+    "mode": "read_all_then_close",
+    "body_bytes": 4000000,
+    "trials": 10,
+    "response_read": 10
+  },
+  {
+    "mode": "close_with_unread",
+    "body_bytes": 0,
+    "trials": 10,
+    "response_read": 10
+  },
+  {
+    "mode": "close_with_unread",
+    "body_bytes": 4000000,
+    "trials": 10,
+    "response_read": 0
+  },
+  {
+    "mode": "linger_zero",
+    "body_bytes": 0,
+    "trials": 10,
+    "response_read": 0
+  },
+  {
+    "mode": "linger_zero",
+    "body_bytes": 4000000,
+    "trials": 10,
+    "response_read": 0
+  },
+  {
+    "mode": "lingering_close",
+    "body_bytes": 0,
+    "trials": 10,
+    "response_read": 10
+  },
+  {
+    "mode": "lingering_close",
+    "body_bytes": 4000000,
+    "trials": 10,
+    "response_read": 10
+  }
+]

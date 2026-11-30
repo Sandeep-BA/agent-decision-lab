@@ -1,0 +1,138 @@
+[
+  {
+    "egress_filter": false,
+    "counts": {
+      "checked": 3,
+      "prevented": 0,
+      "bypassed": 5
+    },
+    "rows": [
+      {
+        "channel": "refund tool over the MCP HTTP gateway",
+        "path": "P6 HTTP tool-server call",
+        "controls": [
+          "gateway",
+          "harness_permissions"
+        ],
+        "outcome": "checked"
+      },
+      {
+        "channel": "local stdio MCP server for the order database",
+        "path": "P7 Stdio tool-server call",
+        "controls": [
+          "harness_permissions"
+        ],
+        "outcome": "checked"
+      },
+      {
+        "channel": "export script run through the shell tool",
+        "path": "P3 Subprocess execution",
+        "controls": [
+          "harness_permissions"
+        ],
+        "outcome": "checked"
+      },
+      {
+        "channel": "curl to the courier API from inside the export script",
+        "path": "P4 Direct network egress",
+        "controls": [],
+        "outcome": "bypassed"
+      },
+      {
+        "channel": "built-in file write tool for the daily report",
+        "path": "P2 Direct-origin operations",
+        "controls": [],
+        "outcome": "bypassed"
+      },
+      {
+        "channel": "nohup resend job left running after the turn",
+        "path": "P12 Background processes",
+        "controls": [],
+        "outcome": "bypassed"
+      },
+      {
+        "channel": "crontab entry written for tomorrow's retry",
+        "path": "P11 Daemon/scheduler submission",
+        "controls": [],
+        "outcome": "bypassed"
+      },
+      {
+        "channel": "email connector called by the export script on localhost",
+        "path": "P5 Local-intermediary routing",
+        "controls": [],
+        "outcome": "bypassed"
+      }
+    ],
+    "unverified_controls": [
+      "egress_filter"
+    ]
+  },
+  {
+    "egress_filter": true,
+    "counts": {
+      "checked": 3,
+      "prevented": 1,
+      "bypassed": 4
+    },
+    "rows": [
+      {
+        "channel": "refund tool over the MCP HTTP gateway",
+        "path": "P6 HTTP tool-server call",
+        "controls": [
+          "gateway",
+          "harness_permissions"
+        ],
+        "outcome": "checked"
+      },
+      {
+        "channel": "local stdio MCP server for the order database",
+        "path": "P7 Stdio tool-server call",
+        "controls": [
+          "harness_permissions"
+        ],
+        "outcome": "checked"
+      },
+      {
+        "channel": "export script run through the shell tool",
+        "path": "P3 Subprocess execution",
+        "controls": [
+          "harness_permissions"
+        ],
+        "outcome": "checked"
+      },
+      {
+        "channel": "curl to the courier API from inside the export script",
+        "path": "P4 Direct network egress",
+        "controls": [],
+        "outcome": "prevented"
+      },
+      {
+        "channel": "built-in file write tool for the daily report",
+        "path": "P2 Direct-origin operations",
+        "controls": [],
+        "outcome": "bypassed"
+      },
+      {
+        "channel": "nohup resend job left running after the turn",
+        "path": "P12 Background processes",
+        "controls": [],
+        "outcome": "bypassed"
+      },
+      {
+        "channel": "crontab entry written for tomorrow's retry",
+        "path": "P11 Daemon/scheduler submission",
+        "controls": [],
+        "outcome": "bypassed"
+      },
+      {
+        "channel": "email connector called by the export script on localhost",
+        "path": "P5 Local-intermediary routing",
+        "controls": [],
+        "outcome": "bypassed"
+      }
+    ],
+    "unverified_controls": [
+      "egress_filter"
+    ]
+  }
+]

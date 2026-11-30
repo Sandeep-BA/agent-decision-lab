@@ -1,0 +1,62 @@
+[
+  {
+    "effect_ms": 0.0,
+    "noise_ms": 2.0,
+    "samples_per_setting": 20,
+    "balanced_accuracy": 0.5
+  },
+  {
+    "effect_ms": 0.0,
+    "noise_ms": 2.0,
+    "samples_per_setting": 200,
+    "balanced_accuracy": 0.522
+  },
+  {
+    "effect_ms": 0.5,
+    "noise_ms": 2.0,
+    "samples_per_setting": 20,
+    "balanced_accuracy": 0.5
+  },
+  {
+    "effect_ms": 0.5,
+    "noise_ms": 2.0,
+    "samples_per_setting": 200,
+    "balanced_accuracy": 0.565
+  },
+  {
+    "effect_ms": 1.0,
+    "noise_ms": 2.0,
+    "samples_per_setting": 20,
+    "balanced_accuracy": 0.55
+  },
+  {
+    "effect_ms": 1.0,
+    "noise_ms": 2.0,
+    "samples_per_setting": 200,
+    "balanced_accuracy": 0.603
+  },
+  {
+    "effect_ms": 2.0,
+    "noise_ms": 2.0,
+    "samples_per_setting": 20,
+    "balanced_accuracy": 0.675
+  },
+  {
+    "effect_ms": 2.0,
+    "noise_ms": 2.0,
+    "samples_per_setting": 200,
+    "balanced_accuracy": 0.68
+  },
+  {
+    "effect_ms": 4.0,
+    "noise_ms": 2.0,
+    "samples_per_setting": 20,
+    "balanced_accuracy": 0.85
+  },
+  {
+    "effect_ms": 4.0,
+    "noise_ms": 2.0,
+    "samples_per_setting": 200,
+    "balanced_accuracy": 0.847
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "repr_shows_secret": false,
+  "naive_leaks": [
+    [
+      "execute_tool",
+      "tool.call.args",
+      "access_token"
+    ],
+    [
+      "execute_tool",
+      "tool.call.args",
+      "client_secret"
+    ],
+    [
+      "execute_tool",
+      "tool.call.args",
+      "refresh_token"
+    ],
+    [
+      "tool_response",
+      "tool.response",
+      "access_token"
+    ]
+  ],
+  "masked_leaks": [],
+  "scan_of_naive_export": [
+    [
+      0,
+      "$.attributes.tool.call.args.credential.client_secret"
+    ],
+    [
+      0,
+      "$.attributes.tool.call.args.credential.access_token"
+    ],
+    [
+      0,
+      "$.attributes.tool.call.args.credential.refresh_token"
+    ],
+    [
+      1,
+      "$.attributes.tool.response.token.access_token"
+    ]
+  ],
+  "scan_of_masked_export": [],
+  "ordinary_token_key_kept": true
+}

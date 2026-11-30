@@ -1,0 +1,30 @@
+os | Windows
+java.version | 23.0.2
+hashmap.get(same instance after mutation) | null
+hashmap.containsKey(same instance) | false
+hashmap.get(new key with old values) | null
+hashmap.get(new key with new values) | null
+hashmap.size | 1
+hashmap.iteration | {Jenya#1002=pending}
+hashmap.unreachable entries | 1
+hashmap.remove(same instance) | null
+hashmap.size after remove | 1
+hashmap.size after second put | 2
+hashmap.entries whose key is the same object | 2
+hashmap.get after reverting | pending
+hashmap.unreachable entries after reverting | 1
+hashset.add(equal key after mutation) | true
+hashset.size | 2
+hashset.elements equal to each other | true
+hashset.contains(mutated instance) | true
+treemap.iteration order | [Tanishka#10, Tanishka#35, Tanishka#30]
+treemap.get(order 35) | b
+treemap.get(order 30) | null
+treemap.unreachable entries | 1
+record.get after the list changed | null
+record.unreachable entries | 1
+frozen.get after the caller list changed | 1
+frozen.isbns().add | UnsupportedOperationException
+frozen.unreachable entries | 0
+remove-mutate-put.get | pending
+remove-mutate-put.unreachable entries | 0
