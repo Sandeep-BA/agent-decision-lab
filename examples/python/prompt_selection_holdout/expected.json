@@ -1,0 +1,46 @@
+{
+  "twenty_equal_variants": {
+    "variants": 20,
+    "tuning_cases": 100,
+    "held_out_cases": 300,
+    "trials": 2000,
+    "mean_reported_tuning_score": 0.7833,
+    "mean_held_out_score": 0.7002,
+    "mean_true_rate_of_pick": 0.7,
+    "picked_a_truly_best_variant": 1.0,
+    "tuning_score_minus_true_rate": 0.0833
+  },
+  "predicted_bias_from_order_statistics": 0.0856,
+  "expected_max_of_20_standard_normals": 1.8675,
+  "one_variant_truly_better": {
+    "variants": 20,
+    "tuning_cases": 100,
+    "held_out_cases": 300,
+    "trials": 2000,
+    "mean_reported_tuning_score": 0.7893,
+    "mean_held_out_score": 0.7117,
+    "mean_true_rate_of_pick": 0.7114,
+    "picked_a_truly_best_variant": 0.229,
+    "tuning_score_minus_true_rate": 0.0778
+  },
+  "one_better_with_400_tuning_cases": {
+    "variants": 20,
+    "tuning_cases": 400,
+    "held_out_cases": 300,
+    "trials": 1000,
+    "mean_reported_tuning_score": 0.7553,
+    "mean_held_out_score": 0.7312,
+    "mean_true_rate_of_pick": 0.731,
+    "picked_a_truly_best_variant": 0.62,
+    "tuning_score_minus_true_rate": 0.0243
+  },
+  "held_out_cases_for_half_width": {
+    "0.05": 323,
+    "0.03": 897
+  },
+  "wilson_interval_210_of_300": [
+    0.6459,
+    0.7491
+  ],
+  "held_out_reused_for_10_rounds_of_20_variants": 0.0703
+}

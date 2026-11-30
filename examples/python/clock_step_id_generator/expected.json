@@ -1,0 +1,110 @@
+{
+  "step_back_ignore": {
+    "issued": 8000,
+    "duplicates": 1200,
+    "refused": 0,
+    "requests_waited": 0,
+    "total_wait_ms": 0,
+    "max_wait_ms": 0,
+    "max_lead_ms": 0,
+    "out_of_order": 1,
+    "sequence_exhausted": 0,
+    "last_finish_ms": 1999
+  },
+  "step_back_refuse": {
+    "issued": 6804,
+    "duplicates": 0,
+    "refused": 1196,
+    "requests_waited": 0,
+    "total_wait_ms": 0,
+    "max_wait_ms": 0,
+    "max_lead_ms": 0,
+    "out_of_order": 0,
+    "sequence_exhausted": 0,
+    "last_finish_ms": 1999
+  },
+  "step_back_wait": {
+    "issued": 8000,
+    "duplicates": 0,
+    "refused": 0,
+    "requests_waited": 1196,
+    "total_wait_ms": 179400,
+    "max_wait_ms": 299,
+    "max_lead_ms": 0,
+    "out_of_order": 0,
+    "sequence_exhausted": 0,
+    "last_finish_ms": 1999
+  },
+  "step_back_logical": {
+    "issued": 8000,
+    "duplicates": 0,
+    "refused": 0,
+    "requests_waited": 0,
+    "total_wait_ms": 0,
+    "max_wait_ms": 0,
+    "max_lead_ms": 299,
+    "out_of_order": 0,
+    "sequence_exhausted": 0,
+    "last_finish_ms": 1999
+  },
+  "small_step_logical": {
+    "issued": 8000,
+    "duplicates": 0,
+    "refused": 0,
+    "requests_waited": 0,
+    "total_wait_ms": 0,
+    "max_wait_ms": 0,
+    "max_lead_ms": 4,
+    "out_of_order": 0,
+    "sequence_exhausted": 0,
+    "last_finish_ms": 1999
+  },
+  "sequence_exhaustion_wait": {
+    "issued": 12000,
+    "duplicates": 0,
+    "refused": 0,
+    "requests_waited": 11994,
+    "total_wait_ms": 6000000,
+    "max_wait_ms": 1000,
+    "max_lead_ms": 0,
+    "out_of_order": 0,
+    "sequence_exhausted": 2999,
+    "last_finish_ms": 2999
+  },
+  "sequence_exhaustion_logical": {
+    "issued": 12000,
+    "duplicates": 0,
+    "refused": 0,
+    "requests_waited": 0,
+    "total_wait_ms": 0,
+    "max_wait_ms": 0,
+    "max_lead_ms": 1000,
+    "out_of_order": 0,
+    "sequence_exhausted": 2999,
+    "last_finish_ms": 1999
+  },
+  "four_workers_ignore": {
+    "issued": 16000,
+    "duplicates": 600,
+    "refused": 0,
+    "requests_waited": 0,
+    "total_wait_ms": 0,
+    "max_wait_ms": 0,
+    "max_lead_ms": 0,
+    "out_of_order": 1,
+    "sequence_exhausted": 0,
+    "last_finish_ms": 1999
+  },
+  "no_step_ignore": {
+    "issued": 8000,
+    "duplicates": 0,
+    "refused": 0,
+    "requests_waited": 0,
+    "total_wait_ms": 0,
+    "max_wait_ms": 0,
+    "max_lead_ms": 0,
+    "out_of_order": 0,
+    "sequence_exhausted": 0,
+    "last_finish_ms": 1999
+  }
+}

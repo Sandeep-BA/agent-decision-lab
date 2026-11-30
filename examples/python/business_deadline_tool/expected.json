@@ -1,0 +1,73 @@
+{
+  "calendar_version": "belgavi-books-uk@a398e73b72",
+  "cases": [
+    {
+      "case": "CASE-2101 Jenya, ordinary weekday",
+      "delivered_utc": "2026-10-23T16:30:00Z",
+      "effective_delivery_date": "2026-10-23",
+      "adjustments": [],
+      "deadline_store_time": "2026-11-06T23:59:59+00:00",
+      "customer_text": "Friday 06 November 2026, 23:59 (Europe/London)",
+      "shortcut_calendar_days": "2026-11-06",
+      "shortcut_utc_business_days": "2026-11-06"
+    },
+    {
+      "case": "CASE-2102 Tanishka, after the cut-off",
+      "delivered_utc": "2026-10-23T17:30:00Z",
+      "effective_delivery_date": "2026-10-26",
+      "adjustments": [
+        "delivered at 18:30 store time, at or after the 18:00 cut-off"
+      ],
+      "deadline_store_time": "2026-11-09T23:59:59+00:00",
+      "customer_text": "Monday 09 November 2026, 23:59 (Europe/London)",
+      "shortcut_calendar_days": "2026-11-06",
+      "shortcut_utc_business_days": "2026-11-06"
+    },
+    {
+      "case": "CASE-2103 Geetha, cut-off in store time but not in UTC",
+      "delivered_utc": "2026-06-05T17:30:00Z",
+      "effective_delivery_date": "2026-06-08",
+      "adjustments": [
+        "delivered at 18:30 store time, at or after the 18:00 cut-off"
+      ],
+      "deadline_store_time": "2026-06-22T23:59:59+01:00",
+      "customer_text": "Monday 22 June 2026, 23:59 (Europe/London)",
+      "shortcut_calendar_days": "2026-06-19",
+      "shortcut_utc_business_days": "2026-06-19"
+    },
+    {
+      "case": "CASE-2104 Dinky, across the year-end holidays",
+      "delivered_utc": "2026-12-18T10:00:00Z",
+      "effective_delivery_date": "2026-12-18",
+      "adjustments": [],
+      "deadline_store_time": "2027-01-06T23:59:59+00:00",
+      "customer_text": "Wednesday 06 January 2027, 23:59 (Europe/London)",
+      "shortcut_calendar_days": "2027-01-01",
+      "shortcut_utc_business_days": "2027-01-01"
+    },
+    {
+      "case": "CASE-2105 Hansini, customer in Asia/Kolkata",
+      "delivered_utc": "2026-10-23T16:30:00Z",
+      "effective_delivery_date": "2026-10-23",
+      "adjustments": [],
+      "deadline_store_time": "2026-11-06T23:59:59+00:00",
+      "customer_text": "Saturday 07 November 2026, 05:29 (Asia/Kolkata)",
+      "shortcut_calendar_days": "2026-11-06",
+      "shortcut_utc_business_days": "2026-11-06"
+    }
+  ],
+  "guard": {
+    "quoted_reply": [
+      true,
+      "ok"
+    ],
+    "reply_with_an_extra_date": [
+      false,
+      "the reply mentions other dates: Friday, 6 November"
+    ],
+    "reply_without_the_tool_date": [
+      false,
+      "the reply does not quote the deadline returned by the tool"
+    ]
+  }
+}

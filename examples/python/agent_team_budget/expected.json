@@ -1,0 +1,76 @@
+{
+  "e_max": {
+    "1": 0.0,
+    "2": 0.564,
+    "5": 1.163,
+    "10": 1.539,
+    "20": 1.867,
+    "50": 2.249,
+    "100": 2.508
+  },
+  "published_check": {
+    "Graph Node Classification": {
+      "best_of_agents": 81.69,
+      "best_of_teams": 92.079,
+      "gain_pct": 12.719,
+      "paper_predicted_gain_pct": 12.7
+    },
+    "Borden Source Inversion": {
+      "best_of_agents": 96.494,
+      "best_of_teams": 106.506,
+      "gain_pct": 10.376,
+      "paper_predicted_gain_pct": 10.5
+    },
+    "Kimi-Linear Decode": {
+      "best_of_agents": 2.509,
+      "best_of_teams": 2.328,
+      "gain_pct": -7.228,
+      "paper_predicted_gain_pct": -7.2
+    }
+  },
+  "pilot_ranking_budget_100": [
+    {
+      "team_size": 10,
+      "teams": 10,
+      "mean": 62.0,
+      "sd": 9.0,
+      "expected_best": 75.849
+    },
+    {
+      "team_size": 5,
+      "teams": 20,
+      "mean": 55.0,
+      "sd": 11.0,
+      "expected_best": 75.542
+    },
+    {
+      "team_size": 20,
+      "teams": 5,
+      "mean": 64.0,
+      "sd": 6.0,
+      "expected_best": 70.978
+    },
+    {
+      "team_size": 1,
+      "teams": 100,
+      "mean": 35.0,
+      "sd": 12.0,
+      "expected_best": 65.091
+    },
+    {
+      "team_size": 50,
+      "teams": 2,
+      "mean": 63.0,
+      "sd": 3.0,
+      "expected_best": 64.693
+    },
+    {
+      "team_size": 100,
+      "teams": 1,
+      "mean": 60.0,
+      "sd": 0.0,
+      "expected_best": 60.0
+    }
+  ],
+  "break_even_mean_gap_sigma_10_budget_100_size_10": 9.688
+}
