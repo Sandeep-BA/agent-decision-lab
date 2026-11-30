@@ -29,11 +29,17 @@ public final class UrlProbe {
         final boolean[] eq = new boolean[4];
         out.put("equals_shop_help_lookups", lookupsDuring(() -> eq[0] = shop.equals(help)));
         out.put("equals_shop_help", eq[0]);
-        out.put("equals_shop_cdn", shop.equals(cdn));
-        out.put("uri_equals_shop_help", shop.toURI().equals(help.toURI()));
-        out.put("equals_unresolvable_case_variants", ghostA.equals(ghostB));
+        out.put("equals_shop_cdn_lookups", lookupsDuring(() -> eq[1] = shop.equals(cdn)));
+        out.put("equals_shop_cdn", eq[1]);
+        URI shopUri = shop.toURI(), helpUri = help.toURI();
+        out.put("uri_equals_shop_help_lookups", lookupsDuring(() -> eq[2] = shopUri.equals(helpUri)));
+        out.put("uri_equals_shop_help", eq[2]);
+        out.put("equals_unresolvable_case_variants_lookups", lookupsDuring(() -> eq[3] = ghostA.equals(ghostB)));
+        out.put("equals_unresolvable_case_variants", eq[3]);
         out.put("uri_equals_unresolvable_case_variants", ghostA.toURI().equals(ghostB.toURI()));
-        out.put("hashcode_shop_equals_help", shop.hashCode() == help.hashCode());
+        final int[] hc = new int[2];
+        out.put("hashcode_shop_and_help_lookups", lookupsDuring(() -> { hc[0] = shop.hashCode(); hc[1] = help.hashCode(); }));
+        out.put("hashcode_shop_equals_help", hc[0] == hc[1]);
         Set<URL> urls = new HashSet<>();
         out.put("hashset_add_50_urls_on_50_hosts_lookups", lookupsDuring(() -> {
             for (int i = 0; i < 50; i++) {

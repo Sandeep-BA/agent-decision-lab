@@ -20,7 +20,7 @@ sh run.sh
 
 ## Expected output
 
-`expected-jdk23.txt`; `run.sh` compiles, runs and compares (the java.version line excluded). Constructing a URL does no lookup; `shop.equals(help)` resolves both hosts and returns true; a HashSet of shop and help keeps one entry; 50 URLs on 50 hosts cost 50 lookups; URIs cost none.
+`expected-jdk23.txt`; `run.sh` compiles, runs and compares (the java.version line excluded). Constructing a URL does no lookup; `shop.equals(help)` resolves both hosts (2 lookups) and returns true; `shop.equals(cdn)` costs 1 more; two unresolvable case variants cost 2 failed lookups and compare equal; `hashCode` after that and every `URI` comparison cost 0; a HashSet of shop and help keeps one entry; 50 URLs on 50 hosts cost 50 lookups; URIs cost none.
 
 ## Limitations
 
