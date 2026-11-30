@@ -1,0 +1,37 @@
+{
+  "version": "0.40.18",
+  "runs": [
+    {
+      "api": "native /api/chat",
+      "budget": 40,
+      "stop": "length",
+      "output_tokens": 40,
+      "parses": false,
+      "tail": " \"title\": \"The Great Gatsby\",\n      \"qty"
+    },
+    {
+      "api": "OpenAI-compatible /v1/chat/completions",
+      "budget": 40,
+      "stop": "length",
+      "output_tokens": 40,
+      "parses": false,
+      "tail": " \"title\": \"The Great Gatsby\",\n      \"qty"
+    },
+    {
+      "api": "native /api/chat",
+      "budget": 600,
+      "stop": "stop",
+      "output_tokens": 255,
+      "parses": true,
+      "tail": "reat Gatsby\",\n      \"qty\": 6\n    }\n  ]\n}"
+    },
+    {
+      "api": "OpenAI-compatible /v1/chat/completions",
+      "budget": 600,
+      "stop": "stop",
+      "output_tokens": 255,
+      "parses": true,
+      "tail": "reat Gatsby\",\n      \"qty\": 6\n    }\n  ]\n}"
+    }
+  ]
+}

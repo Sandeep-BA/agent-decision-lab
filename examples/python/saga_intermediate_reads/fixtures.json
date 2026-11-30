@@ -1,0 +1,90 @@
+{
+  "author": "Sandeep Belgavi",
+  "note": "Synthetic Belgavi's Book Store order saga; minutes after the saga starts.",
+  "scenarios": {
+    "raw_compensate": {
+      "on_hand": 3,
+      "reserve_qty": 2,
+      "reserve_at": 10,
+      "resolve_at": 40,
+      "outcome": "compensate",
+      "read_at": 20,
+      "think": 5,
+      "threshold": 1,
+      "reorder_qty": 20,
+      "mode": "raw"
+    },
+    "raw_complete": {
+      "on_hand": 3,
+      "reserve_qty": 2,
+      "reserve_at": 10,
+      "resolve_at": 40,
+      "outcome": "complete",
+      "read_at": 20,
+      "think": 5,
+      "threshold": 1,
+      "reorder_qty": 20,
+      "mode": "raw"
+    },
+    "pending_compensate": {
+      "on_hand": 3,
+      "reserve_qty": 2,
+      "reserve_at": 10,
+      "resolve_at": 40,
+      "outcome": "compensate",
+      "read_at": 20,
+      "think": 5,
+      "threshold": 1,
+      "reorder_qty": 20,
+      "mode": "pending"
+    },
+    "pending_complete": {
+      "on_hand": 3,
+      "reserve_qty": 2,
+      "reserve_at": 10,
+      "resolve_at": 40,
+      "outcome": "complete",
+      "read_at": 20,
+      "think": 5,
+      "threshold": 1,
+      "reorder_qty": 20,
+      "mode": "pending"
+    },
+    "version_compensate": {
+      "on_hand": 3,
+      "reserve_qty": 2,
+      "reserve_at": 10,
+      "resolve_at": 40,
+      "outcome": "compensate",
+      "read_at": 20,
+      "think": 5,
+      "threshold": 1,
+      "reorder_qty": 20,
+      "mode": "version"
+    },
+    "version_slow_think": {
+      "on_hand": 3,
+      "reserve_qty": 2,
+      "reserve_at": 10,
+      "resolve_at": 40,
+      "outcome": "compensate",
+      "read_at": 20,
+      "think": 25,
+      "threshold": 1,
+      "reorder_qty": 20,
+      "mode": "version"
+    },
+    "raw_slow_think": {
+      "on_hand": 3,
+      "reserve_qty": 2,
+      "reserve_at": 10,
+      "resolve_at": 40,
+      "outcome": "compensate",
+      "read_at": 20,
+      "think": 25,
+      "threshold": 1,
+      "reorder_qty": 20,
+      "mode": "raw"
+    }
+  }
+}

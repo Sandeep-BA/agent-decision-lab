@@ -1,0 +1,18 @@
+{"sdk": "2.13.0", "scenario": "no proxy settings", "route": "direct"}
+{"sdk": "2.13.0", "scenario": "HTTP_PROXY only", "route": "proxy A (env)"}
+{"sdk": "2.13.0", "scenario": "proxy= and HTTP_PROXY", "route": "proxy A (env)"}
+{"sdk": "2.13.0", "scenario": "proxy= and ALL_PROXY", "route": "proxy A (env)"}
+{"sdk": "2.13.0", "scenario": "proxy= and NO_PROXY=localhost", "route": "direct"}
+{"sdk": "2.13.0", "scenario": "proxy=, HTTP_PROXY, NO_PROXY=localhost", "route": "direct"}
+{"sdk": "2.13.0", "scenario": "trust_env=False and HTTP_PROXY", "route": "proxy A (env)"}
+{"sdk": "2.13.0", "scenario": "proxy= plus mounts bypass for localhost", "route": "direct"}
+{"sdk": "2.13.0", "scenario": "HTTP_PROXY with NO_PROXY=localhost", "route": "direct"}
+{"sdk": "2.14.0", "scenario": "no proxy settings", "route": "direct"}
+{"sdk": "2.14.0", "scenario": "HTTP_PROXY only", "route": "proxy A (env)"}
+{"sdk": "2.14.0", "scenario": "proxy= and HTTP_PROXY", "route": "proxy B (proxy=)"}
+{"sdk": "2.14.0", "scenario": "proxy= and ALL_PROXY", "route": "proxy B (proxy=)"}
+{"sdk": "2.14.0", "scenario": "proxy= and NO_PROXY=localhost", "route": "proxy B (proxy=)"}
+{"sdk": "2.14.0", "scenario": "proxy=, HTTP_PROXY, NO_PROXY=localhost", "route": "proxy B (proxy=)"}
+{"sdk": "2.14.0", "scenario": "trust_env=False and HTTP_PROXY", "route": "direct"}
+{"sdk": "2.14.0", "scenario": "proxy= plus mounts bypass for localhost", "route": "direct"}
+{"sdk": "2.14.0", "scenario": "HTTP_PROXY with NO_PROXY=localhost", "route": "direct"}

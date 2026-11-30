@@ -1,0 +1,57 @@
+{
+  "anthropic": "2.14.0",
+  "routes": {
+    "no proxy settings": {
+      "route": "direct",
+      "matched_pattern": null
+    },
+    "HTTP_PROXY only": {
+      "route": "http://proxy-a.bookstore.test:3128",
+      "matched_pattern": "http://"
+    },
+    "proxy= and HTTP_PROXY": {
+      "route": "http://proxy-b.bookstore.test:3128",
+      "matched_pattern": "all://"
+    },
+    "proxy= and ALL_PROXY": {
+      "route": "http://proxy-b.bookstore.test:3128",
+      "matched_pattern": "all://"
+    },
+    "proxy= and NO_PROXY=localhost": {
+      "route": "http://proxy-b.bookstore.test:3128",
+      "matched_pattern": "all://"
+    },
+    "proxy=, HTTP_PROXY, NO_PROXY=localhost": {
+      "route": "http://proxy-b.bookstore.test:3128",
+      "matched_pattern": "all://"
+    },
+    "trust_env=False and HTTP_PROXY": {
+      "route": "direct",
+      "matched_pattern": null
+    },
+    "proxy= plus mounts bypass for localhost": {
+      "route": "direct",
+      "matched_pattern": "all://localhost"
+    },
+    "HTTP_PROXY with NO_PROXY=localhost": {
+      "route": "direct",
+      "matched_pattern": "all://localhost"
+    },
+    "API host: proxy= and HTTPS_PROXY": {
+      "route": "http://proxy-b.bookstore.test:3128",
+      "matched_pattern": "all://"
+    },
+    "API host: proxy= and NO_PROXY=.anthropic.com": {
+      "route": "http://proxy-b.bookstore.test:3128",
+      "matched_pattern": "all://"
+    },
+    "API host: proxy= and NO_PROXY=*": {
+      "route": "http://proxy-b.bookstore.test:3128",
+      "matched_pattern": "all://"
+    },
+    "API host: HTTPS_PROXY, NO_PROXY=anthropic.com": {
+      "route": "direct",
+      "matched_pattern": "all://*anthropic.com"
+    }
+  }
+}

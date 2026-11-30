@@ -1,0 +1,144 @@
+{
+  "author": "Sandeep Belgavi",
+  "note": "Response-shaped synthetic dictionaries; ollama_recorded_40_tokens holds the text recorded in measured-ollama.json.",
+  "truncated_text": "{\"lines\": [{\"isbn\": \"9780000000011\", \"title\": \"Field Notes on Rivers\", \"qty\": 2}, {\"isbn\": \"9780000000028\", \"title\": \"A Year of Small Gardens\", \"qty\": 1}, {\"isbn\": \"9780000000035\", \"title\": \"Maps for Walkers\", \"qty\": 3}, {\"isbn\": \"97800000",
+  "cases": [
+    {
+      "name": "openai_chat_length",
+      "provider": "openai_chat",
+      "budget": 400,
+      "cap": 4000,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "message": {
+              "role": "assistant",
+              "content": "{\"lines\": [{\"isbn\": \"9780000000011\", \"title\": \"Field Notes on Rivers\", \"qty\": 2}, {\"isbn\": \"9780000000028\", \"title\": \"A Year of Small Gardens\", \"qty\": 1}, {\"isbn\": \"9780000000035\", \"title\": \"Maps for Walkers\", \"qty\": 3}, {\"isbn\": \"97800000"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "openai_responses_incomplete",
+      "provider": "openai_responses",
+      "budget": 400,
+      "cap": 4000,
+      "response": {
+        "status": "incomplete",
+        "incomplete_details": {
+          "reason": "max_output_tokens"
+        },
+        "output": [
+          {
+            "type": "message",
+            "content": [
+              {
+                "type": "output_text",
+                "text": "{\"lines\": [{\"isbn\": \"9780000000011\", \"title\": \"Field Notes on Rivers\", \"qty\": 2}, {\"isbn\": \"9780000000028\", \"title\": \"A Year of Small Gardens\", \"qty\": 1}, {\"isbn\": \"9780000000035\", \"title\": \"Maps for Walkers\", \"qty\": 3}, {\"isbn\": \"97800000"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "anthropic_max_tokens_near_cap",
+      "provider": "anthropic",
+      "budget": 3000,
+      "cap": 4000,
+      "response": {
+        "stop_reason": "max_tokens",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"lines\": [{\"isbn\": \"9780000000011\", \"title\": \"Field Notes on Rivers\", \"qty\": 2}, {\"isbn\": \"9780000000028\", \"title\": \"A Year of Small Gardens\", \"qty\": 1}, {\"isbn\": \"9780000000035\", \"title\": \"Maps for Walkers\", \"qty\": 3}, {\"isbn\": \"97800000"
+          }
+        ]
+      }
+    },
+    {
+      "name": "anthropic_context_window",
+      "provider": "anthropic",
+      "budget": 400,
+      "cap": 4000,
+      "response": {
+        "stop_reason": "model_context_window_exceeded",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"lines\": [{\"isbn\": \"9780000000011\", \"title\": \"Field Notes on Rivers\", \"qty\": 2}, {\"isbn\": \"9780000000028\", \"title\": \"A Year of Small Gardens\", \"qty\": 1}, {\"isbn\": \"9780000000035\", \"title\": \"Maps for Walkers\", \"qty\": 3}, {\"isbn\": \"97800000"
+          }
+        ]
+      }
+    },
+    {
+      "name": "gemini_max_tokens",
+      "provider": "gemini",
+      "budget": 400,
+      "cap": 4000,
+      "response": {
+        "candidates": [
+          {
+            "finishReason": "MAX_TOKENS",
+            "content": {
+              "parts": [
+                {
+                  "text": "{\"lines\": [{\"isbn\": \"9780000000011\", \"title\": \"Field Notes on Rivers\", \"qty\": 2}, {\"isbn\": \"9780000000028\", \"title\": \"A Year of Small Gardens\", \"qty\": 1}, {\"isbn\": \"9780000000035\", \"title\": \"Maps for Walkers\", \"qty\": 3}, {\"isbn\": \"97800000"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ollama_recorded_40_tokens",
+      "provider": "ollama",
+      "budget": 40,
+      "cap": 4000,
+      "response": {
+        "done_reason": "length",
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"order\": [\n    {\n      \"isbn\": \"9780201705500\",\n      \"title\": \"The Great Gatsby\",\n      \"qty"
+        }
+      }
+    },
+    {
+      "name": "anthropic_complete",
+      "provider": "anthropic",
+      "budget": 400,
+      "cap": 4000,
+      "expected_items": 6,
+      "response": {
+        "stop_reason": "end_turn",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"lines\": [{\"isbn\": \"9780000000000\", \"title\": \"Title 0\", \"qty\": 1}, {\"isbn\": \"9780000000011\", \"title\": \"Title 1\", \"qty\": 1}, {\"isbn\": \"9780000000022\", \"title\": \"Title 2\", \"qty\": 1}, {\"isbn\": \"9780000000033\", \"title\": \"Title 3\", \"qty\": 1}, {\"isbn\": \"9780000000044\", \"title\": \"Title 4\", \"qty\": 1}, {\"isbn\": \"9780000000055\", \"title\": \"Title 5\", \"qty\": 1}]}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "openai_chat_stop_but_short",
+      "provider": "openai_chat",
+      "budget": 400,
+      "cap": 4000,
+      "expected_items": 6,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "{\"lines\": [{\"isbn\": \"9780000000000\", \"title\": \"Title 0\", \"qty\": 1}, {\"isbn\": \"9780000000011\", \"title\": \"Title 1\", \"qty\": 1}, {\"isbn\": \"9780000000022\", \"title\": \"Title 2\", \"qty\": 1}, {\"isbn\": \"9780000000033\", \"title\": \"Title 3\", \"qty\": 1}]}"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

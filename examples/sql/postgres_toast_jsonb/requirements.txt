@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Recorded with these versions:
+psycopg[binary]==3.2.10

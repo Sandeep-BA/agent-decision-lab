@@ -1,0 +1,12 @@
+en-US sensitive key=title|upper=ISBN|price=1234.50|grouped=1,234,567|concat=12.5|parse=12.5
+en-US fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50
+tr-TR sensitive key=tıtle|upper=İSBN|price=1234,50|grouped=1.234.567|concat=12.5|parse=1250
+tr-TR fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50
+de-DE sensitive key=title|upper=ISBN|price=1234,50|grouped=1.234.567|concat=12.5|parse=1250
+de-DE fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50
+fr-FR sensitive key=title|upper=ISBN|price=1234,50|grouped=1 234 567|concat=12.5|parse=12
+fr-FR fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50
+hi-IN sensitive key=title|upper=ISBN|price=1234.50|grouped=1,234,567|concat=12.5|parse=12.5
+hi-IN fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50
+ar-EG sensitive key=title|upper=ISBN|price=١٢٣٤٫٥٠|grouped=١٬٢٣٤٬٥٦٧|concat=12.5|parse=12
+ar-EG fixed     key=title|upper=ISBN|price=1234.50|plain=1234.50|parse=12.50

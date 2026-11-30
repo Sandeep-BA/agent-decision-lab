@@ -1,0 +1,4 @@
+# Author: Sandeep Belgavi. example.py and the tests use only the standard library.
+# probe.py and probe_mounts.py need one of these in their own virtual environment:
+#   anthropic==2.13.0   (pulls httpx2==2.16.2)
+#   anthropic==2.14.0   (pulls httpx2==2.16.2)

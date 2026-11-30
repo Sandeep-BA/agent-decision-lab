@@ -1,0 +1,123 @@
+{
+  "author": "Sandeep Belgavi",
+  "proxy_a": "http://proxy-a.bookstore.test:3128",
+  "proxy_b": "http://proxy-b.bookstore.test:3128",
+  "scenarios": [
+    {
+      "name": "no proxy settings",
+      "url": "http://localhost:8080/v1/messages",
+      "env": {},
+      "measured": true
+    },
+    {
+      "name": "HTTP_PROXY only",
+      "url": "http://localhost:8080/v1/messages",
+      "env": {
+        "HTTP_PROXY": "http://proxy-a.bookstore.test:3128"
+      },
+      "measured": true
+    },
+    {
+      "name": "proxy= and HTTP_PROXY",
+      "url": "http://localhost:8080/v1/messages",
+      "env": {
+        "HTTP_PROXY": "http://proxy-a.bookstore.test:3128"
+      },
+      "measured": true,
+      "proxy": "http://proxy-b.bookstore.test:3128"
+    },
+    {
+      "name": "proxy= and ALL_PROXY",
+      "url": "http://localhost:8080/v1/messages",
+      "env": {
+        "ALL_PROXY": "http://proxy-a.bookstore.test:3128"
+      },
+      "measured": true,
+      "proxy": "http://proxy-b.bookstore.test:3128"
+    },
+    {
+      "name": "proxy= and NO_PROXY=localhost",
+      "url": "http://localhost:8080/v1/messages",
+      "env": {
+        "NO_PROXY": "localhost"
+      },
+      "measured": true,
+      "proxy": "http://proxy-b.bookstore.test:3128"
+    },
+    {
+      "name": "proxy=, HTTP_PROXY, NO_PROXY=localhost",
+      "url": "http://localhost:8080/v1/messages",
+      "env": {
+        "HTTP_PROXY": "http://proxy-a.bookstore.test:3128",
+        "NO_PROXY": "localhost"
+      },
+      "measured": true,
+      "proxy": "http://proxy-b.bookstore.test:3128"
+    },
+    {
+      "name": "trust_env=False and HTTP_PROXY",
+      "url": "http://localhost:8080/v1/messages",
+      "env": {
+        "HTTP_PROXY": "http://proxy-a.bookstore.test:3128"
+      },
+      "measured": true,
+      "trust_env": false
+    },
+    {
+      "name": "proxy= plus mounts bypass for localhost",
+      "url": "http://localhost:8080/v1/messages",
+      "env": {},
+      "measured": true,
+      "proxy": "http://proxy-b.bookstore.test:3128",
+      "mounts": {
+        "all://localhost": null
+      }
+    },
+    {
+      "name": "HTTP_PROXY with NO_PROXY=localhost",
+      "url": "http://localhost:8080/v1/messages",
+      "env": {
+        "HTTP_PROXY": "http://proxy-a.bookstore.test:3128",
+        "NO_PROXY": "localhost"
+      },
+      "measured": true
+    },
+    {
+      "name": "API host: proxy= and HTTPS_PROXY",
+      "url": "https://api.anthropic.com/v1/messages",
+      "env": {
+        "HTTPS_PROXY": "http://proxy-a.bookstore.test:3128"
+      },
+      "measured": false,
+      "proxy": "http://proxy-b.bookstore.test:3128"
+    },
+    {
+      "name": "API host: proxy= and NO_PROXY=.anthropic.com",
+      "url": "https://api.anthropic.com/v1/messages",
+      "env": {
+        "NO_PROXY": ".anthropic.com"
+      },
+      "measured": false,
+      "proxy": "http://proxy-b.bookstore.test:3128"
+    },
+    {
+      "name": "API host: proxy= and NO_PROXY=*",
+      "url": "https://api.anthropic.com/v1/messages",
+      "env": {
+        "NO_PROXY": "*",
+        "HTTPS_PROXY": "http://proxy-a.bookstore.test:3128"
+      },
+      "measured": false,
+      "proxy": "http://proxy-b.bookstore.test:3128"
+    },
+    {
+      "name": "API host: HTTPS_PROXY, NO_PROXY=anthropic.com",
+      "url": "https://api.anthropic.com/v1/messages",
+      "env": {
+        "HTTPS_PROXY": "http://proxy-a.bookstore.test:3128",
+        "NO_PROXY": "anthropic.com"
+      },
+      "measured": false
+    }
+  ]
+}
