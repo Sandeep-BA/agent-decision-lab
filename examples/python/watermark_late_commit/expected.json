@@ -1,0 +1,74 @@
+{
+  "late_commit_naive": {
+    "verdict": "1 committed change(s) were never delivered",
+    "delivered": 1,
+    "missed": 1,
+    "repeatedReads": 0,
+    "rowsRead": 1,
+    "maxLatency": 19,
+    "finalWatermark": 40
+  },
+  "late_commit_lookback_short": {
+    "verdict": "1 committed change(s) were never delivered",
+    "delivered": 1,
+    "missed": 1,
+    "repeatedReads": 4,
+    "rowsRead": 5,
+    "maxLatency": 19,
+    "finalWatermark": 40
+  },
+  "late_commit_lookback_long": {
+    "verdict": "every committed change was delivered, with 7 repeated read(s)",
+    "delivered": 2,
+    "missed": 0,
+    "repeatedReads": 7,
+    "rowsRead": 9,
+    "maxLatency": 19,
+    "finalWatermark": 40
+  },
+  "late_commit_capped": {
+    "verdict": "every committed change was delivered, with 1 repeated read(s)",
+    "delivered": 2,
+    "missed": 0,
+    "repeatedReads": 1,
+    "rowsRead": 3,
+    "maxLatency": 19,
+    "finalWatermark": 40
+  },
+  "late_commit_commit_order": {
+    "verdict": "every committed change was delivered exactly once",
+    "delivered": 2,
+    "missed": 0,
+    "repeatedReads": 0,
+    "rowsRead": 2,
+    "maxLatency": 19,
+    "finalWatermark": "-"
+  },
+  "idle_transaction_capped": {
+    "verdict": "every committed change was delivered, with 28 repeated read(s)",
+    "delivered": 5,
+    "missed": 0,
+    "repeatedReads": 28,
+    "rowsRead": 33,
+    "maxLatency": 19,
+    "finalWatermark": 100
+  },
+  "app_clock_stamp_capped": {
+    "verdict": "1 committed change(s) were never delivered",
+    "delivered": 1,
+    "missed": 1,
+    "repeatedReads": 0,
+    "rowsRead": 1,
+    "maxLatency": 29,
+    "finalWatermark": 30
+  },
+  "short_transactions_naive": {
+    "verdict": "every committed change was delivered exactly once",
+    "delivered": 4,
+    "missed": 0,
+    "repeatedReads": 0,
+    "rowsRead": 4,
+    "maxLatency": 19,
+    "finalWatermark": 100
+  }
+}
