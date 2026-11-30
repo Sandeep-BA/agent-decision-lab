@@ -1,0 +1,194 @@
+{
+ "model": {
+  "plainwait": {
+   "done": 2,
+   "dead": 0,
+   "wait_ms": 900,
+   "rejected_finishes": 0,
+   "empty_claims": 0,
+   "still_waiting": 0,
+   "queued_left": 1,
+   "orphaned_running": 0,
+   "processed_twice": 0,
+   "out_of_order": 0,
+   "completion_order": "1 2",
+   "verdict": "consistent"
+  },
+  "skip": {
+   "done": 0,
+   "dead": 0,
+   "wait_ms": 0,
+   "rejected_finishes": 0,
+   "empty_claims": 1,
+   "still_waiting": 0,
+   "queued_left": 3,
+   "orphaned_running": 0,
+   "processed_twice": 0,
+   "out_of_order": 0,
+   "completion_order": "-",
+   "verdict": "consistent"
+  },
+  "txcrash": {
+   "done": 1,
+   "dead": 0,
+   "wait_ms": 0,
+   "rejected_finishes": 0,
+   "empty_claims": 0,
+   "still_waiting": 0,
+   "queued_left": 1,
+   "orphaned_running": 0,
+   "processed_twice": 0,
+   "out_of_order": 0,
+   "completion_order": "1",
+   "verdict": "consistent"
+  },
+  "leaseblind": {
+   "done": 2,
+   "dead": 0,
+   "wait_ms": 0,
+   "rejected_finishes": 0,
+   "empty_claims": 1,
+   "still_waiting": 0,
+   "queued_left": 0,
+   "orphaned_running": 0,
+   "processed_twice": 1,
+   "out_of_order": 1,
+   "completion_order": "2 1",
+   "verdict": "work repeated"
+  },
+  "leaseguarded": {
+   "done": 2,
+   "dead": 0,
+   "wait_ms": 0,
+   "rejected_finishes": 1,
+   "empty_claims": 1,
+   "still_waiting": 0,
+   "queued_left": 0,
+   "orphaned_running": 0,
+   "processed_twice": 1,
+   "out_of_order": 1,
+   "completion_order": "2 1",
+   "verdict": "work repeated"
+  },
+  "leasecrash": {
+   "done": 2,
+   "dead": 0,
+   "wait_ms": 0,
+   "rejected_finishes": 0,
+   "empty_claims": 1,
+   "still_waiting": 0,
+   "queued_left": 0,
+   "orphaned_running": 0,
+   "processed_twice": 0,
+   "out_of_order": 1,
+   "completion_order": "2 1",
+   "verdict": "consistent"
+  },
+  "poison": {
+   "done": 1,
+   "dead": 1,
+   "wait_ms": 0,
+   "rejected_finishes": 0,
+   "empty_claims": 0,
+   "still_waiting": 0,
+   "queued_left": 0,
+   "orphaned_running": 0,
+   "processed_twice": 0,
+   "out_of_order": 0,
+   "completion_order": "2",
+   "verdict": "dead-lettered"
+  },
+  "order": {
+   "done": 6,
+   "dead": 0,
+   "wait_ms": 0,
+   "rejected_finishes": 0,
+   "empty_claims": 0,
+   "still_waiting": 0,
+   "queued_left": 0,
+   "orphaned_running": 0,
+   "processed_twice": 0,
+   "out_of_order": 1,
+   "completion_order": "2 3 4 5 1 6",
+   "verdict": "consistent"
+  }
+ },
+ "recorded": {
+  "server_version": "18.4",
+  "isolation": "read committed",
+  "plain_for_update": {
+   "a_claimed": [
+    1
+   ],
+   "b_blocked_after_1s": true,
+   "b_rows_after_a_commits": [
+    2
+   ],
+   "b_wait_ms_at_least": 1000
+  },
+  "skip_locked": {
+   "a": [
+    1
+   ],
+   "b": [
+    2
+   ],
+   "c": [
+    3
+   ],
+   "d_when_all_locked": [],
+   "b_wait_under_ms": 200
+  },
+  "tx_claim_worker_killed": {
+   "a_claimed": [
+    1
+   ],
+   "b_after_kill": [
+    1
+   ]
+  },
+  "lease_claim": {
+   "w1_first": [
+    [
+     1,
+     1,
+     "w1"
+    ]
+   ],
+   "w2_second": [
+    [
+     2,
+     1,
+     "w2"
+    ]
+   ],
+   "w2_third_before_expiry": [],
+   "w2_after_expiry": [
+    [
+     1,
+     2,
+     "w2"
+    ]
+   ],
+   "w1_blind_finish_rows": 1,
+   "w1_guarded_finish_rows": 0
+  },
+  "completion_order": [
+   2,
+   3,
+   4,
+   6,
+   7,
+   5,
+   8,
+   1,
+   9
+  ],
+  "plan": [
+   "Limit",
+   "  ->  LockRows",
+   "        ->  Index Scan using jobs_claimable on jobs",
+   "              Filter: (status = 'queued'::text)"
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "model": "all-minilm",
+ "pair_cosines": {
+  "978-0-13-468599-1 vs 978-0-13-468598-4": 0.975,
+  "978-0-13-468599-1 vs 978-1-49-207800-5": 0.9054,
+  "CASE-1042 vs CASE-1043": 0.955,
+  "CASE-1042 vs CASE-2401": 0.7873,
+  "CASE-1042 vs CASE-9917": 0.8062,
+  "order 55012 vs order 55021": 0.9145,
+  "refund request vs return request": 0.5326,
+  "refund request vs shipping delay": 0.2301
+ },
+ "vector_top1_correct": {
+  "case": 5,
+  "isbn": 1,
+  "of_each": 8
+ },
+ "routed_correct": 16,
+ "queries": 16,
+ "route_examples": {
+  "Did case-1042 get its refund?": {
+   "mode": "exact",
+   "case_ids": [
+    "CASE-1042"
+   ],
+   "isbns": [],
+   "invalid_isbns": []
+  },
+  "Which case is about ISBN 978-0-13-468599-1?": {
+   "mode": "exact",
+   "case_ids": [],
+   "isbns": [
+    "9780134685991"
+   ],
+   "invalid_isbns": []
+  },
+  "Which case is about ISBN 978-0-13-468599-7?": {
+   "mode": "reject",
+   "invalid_isbns": [
+    "9780134685997"
+   ]
+  },
+  "Customers asking about damaged covers": {
+   "mode": "vector"
+  }
+ }
+}

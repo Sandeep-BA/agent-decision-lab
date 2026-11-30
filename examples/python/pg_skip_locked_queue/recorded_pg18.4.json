@@ -1,0 +1,78 @@
+{
+ "server_version": "18.4",
+ "isolation": "read committed",
+ "plain_for_update": {
+  "a_claimed": [
+   1
+  ],
+  "b_blocked_after_1s": true,
+  "b_rows_after_a_commits": [
+   2
+  ],
+  "b_wait_ms_at_least": 1000
+ },
+ "skip_locked": {
+  "a": [
+   1
+  ],
+  "b": [
+   2
+  ],
+  "c": [
+   3
+  ],
+  "d_when_all_locked": [],
+  "b_wait_under_ms": 200
+ },
+ "tx_claim_worker_killed": {
+  "a_claimed": [
+   1
+  ],
+  "b_after_kill": [
+   1
+  ]
+ },
+ "lease_claim": {
+  "w1_first": [
+   [
+    1,
+    1,
+    "w1"
+   ]
+  ],
+  "w2_second": [
+   [
+    2,
+    1,
+    "w2"
+   ]
+  ],
+  "w2_third_before_expiry": [],
+  "w2_after_expiry": [
+   [
+    1,
+    2,
+    "w2"
+   ]
+  ],
+  "w1_blind_finish_rows": 1,
+  "w1_guarded_finish_rows": 0
+ },
+ "completion_order": [
+  2,
+  3,
+  4,
+  6,
+  7,
+  5,
+  8,
+  1,
+  9
+ ],
+ "plan": [
+  "Limit",
+  "  ->  LockRows",
+  "        ->  Index Scan using jobs_claimable on jobs",
+  "              Filter: (status = 'queued'::text)"
+ ]
+}

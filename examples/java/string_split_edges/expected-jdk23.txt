@@ -1,0 +1,25 @@
+java.version=23.0.2
+row.split(",") -> length 3 ["CASE-1042", "Jenya", "refund"]
+row.split(",", -1) -> length 5 ["CASE-1042", "Jenya", "refund", "", ""]
+row.split(",", 0) -> length 3 ["CASE-1042", "Jenya", "refund"]
+row.split(",", 3) -> length 3 ["CASE-1042", "Jenya", "refund,,"]
+",,,".split(",") -> length 0 []
+"".split(",") -> length 1 [""]
+"".split(",", -1) -> length 1 [""]
+",a".split(",") -> length 2 ["", "a"]
+piped.split("|") -> length 22 ["C", "A", "S", "E", "-", "1", "0", "4", "2", "|", "J", "e", "n", "y", "a", "|", "r", "e", "f", "u", "n", "d"]
+piped.split("\\|") -> length 3 ["CASE-1042", "Jenya", "refund"]
+piped.split(Pattern.quote("|")) -> length 3 ["CASE-1042", "Jenya", "refund"]
+dotted.split(".") -> length 0 []
+dotted.split("\\.") -> length 5 ["978", "0", "13", "468599", "1"]
+"a  b".split(" ") -> length 3 ["a", "", "b"]
+"a,,b".split(",") -> length 3 ["a", "", "b"]
+"a  b".split(" +") -> length 2 ["a", "b"]
+" a b".split(" +") -> length 3 ["", "a", "b"]
+"abc".split("") -> length 3 ["a", "b", "c"]
+Pattern.compile(",").split(row, -1) -> length 5 ["CASE-1042", "Jenya", "refund", "", ""]
+Pattern.compile(",").splitAsStream(row).count() -> 3
+row.splitWithDelimiters(",", -1) -> length 9 ["CASE-1042", ",", "Jenya", ",", "refund", ",", "", ",", ""]
+StringTokenizer tokens=3
+StringTokenizer middle-empty tokens=2
+Scanner tokens=4 [CASE-1042, Jenya, refund, ]

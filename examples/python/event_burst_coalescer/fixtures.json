@@ -1,0 +1,5 @@
+{"note": "Synthetic re-sync burst for one order of the fictional Belgavi's Book Store. Each event: [seconds, entity, version, kind].",
+ "events": [[0, "ORD-7781", 3, "ItemBackordered"], [3, "ORD-7781", 4, "ItemBackordered"], [5, "ORD-7781", 5, "StatusChanged"],
+            [14, "ORD-7781", 6, "ShipmentDelayed"], [16, "ORD-7781", 7, "StatusChanged"], [30, "ORD-7781", 8, "ItemBackordered"],
+            [32, "ORD-7781", 9, "AddressChanged"], [35, "ORD-7781", 10, "StatusChanged"], [50, "ORD-7781", 11, "ShipmentDelayed"],
+            [52, "ORD-7781", 12, "StatusChanged"], [66, "ORD-7781", 13, "StatusChanged"], [80, "ORD-7781", 14, "ShipmentDelayed"]]}

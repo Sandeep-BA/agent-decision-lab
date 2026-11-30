@@ -1,0 +1,16 @@
+{"note": "Synthetic shell commands from three coding agents on one 8 GiB host. peak = true peak MiB (unknown to the scheduler), estimate = the agent's hint. All values invented for teaching.",
+ "host_mib": 8192, "reserve_mib": 1024,
+ "commands": [
+  {"id": 1, "agent": "jenya-agent", "name": "pip install -r requirements.txt", "arrive": 0, "duration": 25, "peak": 900, "estimate": 800},
+  {"id": 2, "agent": "tanishka-agent", "name": "npm ci", "arrive": 0, "duration": 35, "peak": 1400, "estimate": 1200},
+  {"id": 3, "agent": "geetha-agent", "name": "pytest -n 4", "arrive": 2, "duration": 40, "peak": 2600, "estimate": 2400},
+  {"id": 4, "agent": "jenya-agent", "name": "build search index", "arrive": 5, "duration": 50, "peak": 3200, "estimate": 1500},
+  {"id": 5, "agent": "tanishka-agent", "name": "npm run build", "arrive": 8, "duration": 30, "peak": 1800, "estimate": 1600},
+  {"id": 6, "agent": "geetha-agent", "name": "grep -rn TODO src", "arrive": 9, "duration": 2, "peak": 40, "estimate": 50},
+  {"id": 7, "agent": "jenya-agent", "name": "git log --stat", "arrive": 10, "duration": 1, "peak": 60, "estimate": 50},
+  {"id": 8, "agent": "tanishka-agent", "name": "npm test", "arrive": 12, "duration": 25, "peak": 1500, "estimate": 1500},
+  {"id": 9, "agent": "geetha-agent", "name": "mvn -q package", "arrive": 15, "duration": 45, "peak": 2200, "estimate": 2000},
+  {"id": 10, "agent": "jenya-agent", "name": "pytest tests/unit", "arrive": 20, "duration": 15, "peak": 700, "estimate": 600},
+  {"id": 11, "agent": "geetha-agent", "name": "ls -la build", "arrive": 22, "duration": 1, "peak": 20, "estimate": 50},
+  {"id": 12, "agent": "tanishka-agent", "name": "eslint .", "arrive": 25, "duration": 10, "peak": 600, "estimate": 500}
+ ]}

@@ -1,0 +1,123 @@
+{
+ "retry119": {
+  "metrics": {
+   "applied": 2,
+   "misapplied": 1,
+   "ignored": 0,
+   "refused": 0,
+   "errors": 0,
+   "completed": "yes",
+   "answers": "q1=yes, q2=yes",
+   "verdict": "wrong answer applied"
+  },
+  "outcomes": [
+   "paused",
+   "applied",
+   "applied"
+  ]
+ },
+ "retry120": {
+  "metrics": {
+   "applied": 2,
+   "misapplied": 1,
+   "ignored": 0,
+   "refused": 0,
+   "errors": 0,
+   "completed": "yes",
+   "answers": "q1=yes, q2=yes",
+   "verdict": "wrong answer applied"
+  },
+  "outcomes": [
+   "paused",
+   "applied",
+   "applied"
+  ]
+ },
+ "retrystrict": {
+  "metrics": {
+   "applied": 2,
+   "misapplied": 0,
+   "ignored": 0,
+   "refused": 1,
+   "errors": 0,
+   "completed": "yes",
+   "answers": "q1=yes, q2=no",
+   "verdict": "consistent"
+  },
+  "outcomes": [
+   "paused",
+   "applied",
+   "refused: not_pending",
+   "applied"
+  ]
+ },
+ "strict119": {
+  "metrics": {
+   "applied": 2,
+   "misapplied": 1,
+   "ignored": 0,
+   "refused": 0,
+   "errors": 0,
+   "completed": "yes",
+   "answers": "q1=yes, q2=yes",
+   "verdict": "wrong answer applied"
+  },
+  "outcomes": [
+   "paused",
+   "applied",
+   "applied"
+  ]
+ },
+ "emptymap": {
+  "metrics": {
+   "applied": 1,
+   "misapplied": 0,
+   "ignored": 0,
+   "refused": 1,
+   "errors": 0,
+   "completed": "no",
+   "answers": "q1=yes",
+   "verdict": "consistent"
+  },
+  "outcomes": [
+   "paused",
+   "refused: empty_map",
+   "applied"
+  ]
+ },
+ "ambiguous": {
+  "metrics": {
+   "applied": 2,
+   "misapplied": 0,
+   "ignored": 0,
+   "refused": 1,
+   "errors": 0,
+   "completed": "yes",
+   "answers": "q1=yes, q2=no",
+   "verdict": "consistent"
+  },
+  "outcomes": [
+   "paused",
+   "refused: ambiguous",
+   "applied"
+  ]
+ },
+ "unknown": {
+  "metrics": {
+   "applied": 2,
+   "misapplied": 0,
+   "ignored": 1,
+   "refused": 0,
+   "errors": 0,
+   "completed": "yes",
+   "answers": "q1=yes, q2=no",
+   "verdict": "answer dropped silently"
+  },
+  "outcomes": [
+   "paused",
+   "ignored: graph pauses again",
+   "applied",
+   "applied"
+  ]
+ }
+}
