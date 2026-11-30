@@ -1,0 +1,153 @@
+{
+  "client_side_apply": [
+    {
+      "step": "CI: kubectl apply (client-side), replicas 3",
+      "result": "ok",
+      "replicas": 3,
+      "replica_owners": [
+        "kubectl-client-side-apply"
+      ]
+    },
+    {
+      "step": "autoscaler scales to 7",
+      "result": "ok",
+      "replicas": 7,
+      "replica_owners": [
+        "autoscaler"
+      ]
+    },
+    {
+      "step": "CI: kubectl apply again",
+      "result": "ok",
+      "replicas": 3,
+      "replica_owners": [
+        "kubectl-client-side-apply"
+      ]
+    },
+    {
+      "step": "autoscaler scales to 7 again",
+      "result": "ok",
+      "replicas": 7,
+      "replica_owners": [
+        "autoscaler"
+      ]
+    }
+  ],
+  "server_side_apply": [
+    {
+      "step": "CI: kubectl apply --server-side, replicas 3",
+      "result": "ok",
+      "replicas": 3,
+      "replica_owners": [
+        "ci"
+      ]
+    },
+    {
+      "step": "autoscaler scales to 7",
+      "result": "ok",
+      "replicas": 7,
+      "replica_owners": [
+        "autoscaler"
+      ]
+    },
+    {
+      "step": "CI: apply again",
+      "result": "conflict: spec.replicas (owned by ['autoscaler'])",
+      "replicas": 7,
+      "replica_owners": [
+        "autoscaler"
+      ]
+    }
+  ],
+  "server_side_apply_forced": [
+    {
+      "step": "CI: kubectl apply --server-side, replicas 3",
+      "result": "ok",
+      "replicas": 3,
+      "replica_owners": [
+        "ci"
+      ]
+    },
+    {
+      "step": "autoscaler scales to 7",
+      "result": "ok",
+      "replicas": 7,
+      "replica_owners": [
+        "autoscaler"
+      ]
+    },
+    {
+      "step": "CI: apply again with --force-conflicts",
+      "result": "ok",
+      "replicas": 3,
+      "replica_owners": [
+        "ci"
+      ]
+    }
+  ],
+  "remove_replicas_too_early": [
+    {
+      "step": "CI: server-side apply, replicas 3",
+      "result": "ok",
+      "replicas": 3,
+      "replica_owners": [
+        "ci"
+      ]
+    },
+    {
+      "step": "CI: apply manifest without replicas before the autoscaler wrote",
+      "result": "ok",
+      "replicas": 1,
+      "replica_owners": []
+    }
+  ],
+  "documented_handover": [
+    {
+      "step": "CI: server-side apply, replicas 3",
+      "result": "ok",
+      "replicas": 3,
+      "replica_owners": [
+        "ci"
+      ]
+    },
+    {
+      "step": "handover-to-hpa applies replicas 3 only",
+      "result": "ok",
+      "replicas": 3,
+      "replica_owners": [
+        "ci",
+        "handover-to-hpa"
+      ]
+    },
+    {
+      "step": "CI: apply manifest without replicas",
+      "result": "ok",
+      "replicas": 3,
+      "replica_owners": [
+        "handover-to-hpa"
+      ]
+    },
+    {
+      "step": "autoscaler scales to 7",
+      "result": "ok",
+      "replicas": 7,
+      "replica_owners": [
+        "autoscaler"
+      ]
+    },
+    {
+      "step": "CI: apply manifest without replicas again",
+      "result": "ok",
+      "replicas": 7,
+      "replica_owners": [
+        "autoscaler"
+      ]
+    }
+  ],
+  "ci_lint": {
+    "with_replicas": [
+      "Deployment/catalog-api in shop sets spec.replicas but is scaled by an HPA"
+    ],
+    "without_replicas": []
+  }
+}

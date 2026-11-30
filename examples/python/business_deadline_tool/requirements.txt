@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Standard library zoneinfo; Windows has no system time zone database, so pin tzdata there.
+tzdata==2026.1; sys_platform == "win32"

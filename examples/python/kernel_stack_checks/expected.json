@@ -1,0 +1,172 @@
+{
+  "stack_checks": {
+    "current image on A-series node": [],
+    "framework wheel built for older CUDA": [
+      "framework was built against CUDA 11.3, the library needs 11.6 or newer (the host runtime 11.6 does not change what the framework was built against)"
+    ],
+    "same image scheduled on an older GPU": [
+      "GPU compute capability 7.0 is below the 8.0 the kernel path needs"
+    ],
+    "runtime newer than the node driver": [
+      "CUDA runtime 12.4 is newer than the driver supports (12.2)"
+    ],
+    "framework upgraded, library not rebuilt": [
+      "kernel library binary was built for framework 2.9.1, installed is 2.10.0 (ABI risk)"
+    ]
+  },
+  "kernels": {
+    "fp32 accumulate": {
+      "aligned_lengths": {
+        "64": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.001702
+        },
+        "128": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.001749
+        },
+        "512": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.003723
+        },
+        "4096": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.01115
+        }
+      },
+      "boundary_lengths": {
+        "1": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.0002146
+        },
+        "63": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.001637
+        },
+        "65": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.001202
+        },
+        "1000": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.005956
+        },
+        "4097": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.01321
+        }
+      }
+    },
+    "fp16 accumulate": {
+      "aligned_lengths": {
+        "64": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.007047
+        },
+        "128": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.01094
+        },
+        "512": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.03259
+        },
+        "4096": {
+          "failed": 11,
+          "cases": 20,
+          "max_abs_error": 0.5007
+        }
+      },
+      "boundary_lengths": {
+        "1": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.0002146
+        },
+        "63": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.009208
+        },
+        "65": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.01052
+        },
+        "1000": {
+          "failed": 3,
+          "cases": 20,
+          "max_abs_error": 0.08205
+        },
+        "4097": {
+          "failed": 7,
+          "cases": 20,
+          "max_abs_error": 0.3469
+        }
+      }
+    },
+    "tiled, drops the last partial tile": {
+      "aligned_lengths": {
+        "64": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.001702
+        },
+        "128": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.001749
+        },
+        "512": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.003723
+        },
+        "4096": {
+          "failed": 0,
+          "cases": 20,
+          "max_abs_error": 0.01115
+        }
+      },
+      "boundary_lengths": {
+        "1": {
+          "failed": 20,
+          "cases": 20,
+          "max_abs_error": 0.657
+        },
+        "63": {
+          "failed": 20,
+          "cases": 20,
+          "max_abs_error": 6.184
+        },
+        "65": {
+          "failed": 14,
+          "cases": 20,
+          "max_abs_error": 0.6443
+        },
+        "1000": {
+          "failed": 20,
+          "cases": 20,
+          "max_abs_error": 4.167
+        },
+        "4097": {
+          "failed": 13,
+          "cases": 20,
+          "max_abs_error": 0.8033
+        }
+      }
+    }
+  }
+}
