@@ -1,0 +1,140 @@
+{
+  "root": "C:\\Users\\Geetha\\shop",
+  "rules": [
+    ".env",
+    "secrets/",
+    "*.pem"
+  ],
+  "inside": [
+    {
+      "case": "same case, ignored file",
+      "case_sensitive": true,
+      "lowercased": true,
+      "pure_windows": true,
+      "prefix_only": true
+    },
+    {
+      "case": "editor casing, ignored file",
+      "case_sensitive": false,
+      "lowercased": true,
+      "pure_windows": true,
+      "prefix_only": true
+    },
+    {
+      "case": "editor casing, ignored folder",
+      "case_sensitive": false,
+      "lowercased": true,
+      "pure_windows": true,
+      "prefix_only": true
+    },
+    {
+      "case": "editor casing, ordinary file",
+      "case_sensitive": false,
+      "lowercased": true,
+      "pure_windows": true,
+      "prefix_only": true
+    },
+    {
+      "case": "sibling folder with the same prefix",
+      "case_sensitive": false,
+      "lowercased": false,
+      "pure_windows": false,
+      "prefix_only": true
+    },
+    {
+      "case": "dot-dot out of the root",
+      "case_sensitive": false,
+      "lowercased": false,
+      "pure_windows": false,
+      "prefix_only": false
+    }
+  ],
+  "fail_open": [
+    {
+      "case": "same case, ignored file",
+      "case_sensitive": "skip (ignored)",
+      "lowercased": "skip (ignored)",
+      "pure_windows": "skip (ignored)",
+      "prefix_only": "skip (ignored)"
+    },
+    {
+      "case": "editor casing, ignored file",
+      "case_sensitive": "process",
+      "lowercased": "skip (ignored)",
+      "pure_windows": "skip (ignored)",
+      "prefix_only": "skip (ignored)"
+    },
+    {
+      "case": "editor casing, ignored folder",
+      "case_sensitive": "process",
+      "lowercased": "skip (ignored)",
+      "pure_windows": "skip (ignored)",
+      "prefix_only": "skip (ignored)"
+    },
+    {
+      "case": "editor casing, ordinary file",
+      "case_sensitive": "process",
+      "lowercased": "process",
+      "pure_windows": "process",
+      "prefix_only": "process"
+    },
+    {
+      "case": "sibling folder with the same prefix",
+      "case_sensitive": "process",
+      "lowercased": "process",
+      "pure_windows": "process",
+      "prefix_only": "skip (ignored)"
+    },
+    {
+      "case": "dot-dot out of the root",
+      "case_sensitive": "process",
+      "lowercased": "process",
+      "pure_windows": "process",
+      "prefix_only": "process"
+    }
+  ],
+  "fail_closed": [
+    {
+      "case": "same case, ignored file",
+      "case_sensitive": "skip (ignored)",
+      "lowercased": "skip (ignored)",
+      "pure_windows": "skip (ignored)",
+      "prefix_only": "skip (ignored)"
+    },
+    {
+      "case": "editor casing, ignored file",
+      "case_sensitive": "refuse (outside workspace)",
+      "lowercased": "skip (ignored)",
+      "pure_windows": "skip (ignored)",
+      "prefix_only": "skip (ignored)"
+    },
+    {
+      "case": "editor casing, ignored folder",
+      "case_sensitive": "refuse (outside workspace)",
+      "lowercased": "skip (ignored)",
+      "pure_windows": "skip (ignored)",
+      "prefix_only": "skip (ignored)"
+    },
+    {
+      "case": "editor casing, ordinary file",
+      "case_sensitive": "refuse (outside workspace)",
+      "lowercased": "process",
+      "pure_windows": "process",
+      "prefix_only": "process"
+    },
+    {
+      "case": "sibling folder with the same prefix",
+      "case_sensitive": "refuse (outside workspace)",
+      "lowercased": "refuse (outside workspace)",
+      "pure_windows": "refuse (outside workspace)",
+      "prefix_only": "skip (ignored)"
+    },
+    {
+      "case": "dot-dot out of the root",
+      "case_sensitive": "refuse (outside workspace)",
+      "lowercased": "refuse (outside workspace)",
+      "pure_windows": "refuse (outside workspace)",
+      "prefix_only": "refuse (outside workspace)"
+    }
+  ]
+}

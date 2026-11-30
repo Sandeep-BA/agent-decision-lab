@@ -1,0 +1,82 @@
+{
+  "sqlite_window_functions": "available",
+  "presets": {
+    "one_row_per_day": {
+      "rows": 22,
+      "duplicate_day_rows": 0,
+      "islands_found": 7,
+      "reference_islands": 7,
+      "longest_run_days": 6,
+      "reference_longest_run_days": 6,
+      "correct": "yes",
+      "rows_on_another_day_than_utc": 0,
+      "reference_islands_by_utc_day": 7
+    },
+    "duplicates_row_number": {
+      "rows": 24,
+      "duplicate_day_rows": 4,
+      "islands_found": 9,
+      "reference_islands": 9,
+      "longest_run_days": 13,
+      "reference_longest_run_days": 5,
+      "correct": "no",
+      "rows_on_another_day_than_utc": 0,
+      "reference_islands_by_utc_day": 9
+    },
+    "duplicates_dense_rank": {
+      "rows": 24,
+      "duplicate_day_rows": 4,
+      "islands_found": 9,
+      "reference_islands": 9,
+      "longest_run_days": 5,
+      "reference_longest_run_days": 5,
+      "correct": "yes",
+      "rows_on_another_day_than_utc": 0,
+      "reference_islands_by_utc_day": 9
+    },
+    "tolerance_one_day": {
+      "rows": 22,
+      "duplicate_day_rows": 0,
+      "islands_found": 2,
+      "reference_islands": 2,
+      "longest_run_days": 22,
+      "reference_longest_run_days": 22,
+      "correct": "yes",
+      "rows_on_another_day_than_utc": 0,
+      "reference_islands_by_utc_day": 2
+    },
+    "local_day_offset": {
+      "rows": 22,
+      "duplicate_day_rows": 4,
+      "islands_found": 9,
+      "reference_islands": 9,
+      "longest_run_days": 4,
+      "reference_longest_run_days": 4,
+      "correct": "yes",
+      "rows_on_another_day_than_utc": 8,
+      "reference_islands_by_utc_day": 7
+    },
+    "two_queues_not_partitioned": {
+      "rows": 44,
+      "duplicate_day_rows": 0,
+      "islands_found": 5,
+      "reference_islands": 15,
+      "longest_run_days": 7,
+      "reference_longest_run_days": 7,
+      "correct": "no",
+      "rows_on_another_day_than_utc": 0,
+      "reference_islands_by_utc_day": 15
+    }
+  },
+  "sql_equals_model_on_every_preset": true,
+  "missing_invoice_numbers": [
+    [
+      1004,
+      1005
+    ],
+    [
+      1008,
+      1009
+    ]
+  ]
+}

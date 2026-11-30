@@ -1,0 +1,1 @@
+# Author: Sandeep Belgavi. Standard library only (sqlite3 with window functions, SQLite 3.25 or newer); nothing to install.

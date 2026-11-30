@@ -1,0 +1,379 @@
+{
+  "model_version": "2026-11-11.1",
+  "presets": {
+    "window_3_random_50": {
+      "metrics": {
+        "detection_rate": 0.52,
+        "detected_trials": 104,
+        "trials": 200,
+        "suite_cases": 50,
+        "mean_case_of_first_mismatch": 23.4,
+        "traffic_share_changed": 0.0156,
+        "reference": "trusted",
+        "poisoned_rule": "window"
+      },
+      "rows": [
+        {
+          "suite": "random",
+          "cases": 50,
+          "trials": 200,
+          "detected_trials": 104,
+          "detection_rate": 0.52,
+          "mean_case_of_first_mismatch": 23.4,
+          "catching_kinds": "random 146"
+        },
+        {
+          "suite": "boundary",
+          "cases": 50,
+          "trials": 200,
+          "detected_trials": 200,
+          "detection_rate": 1.0,
+          "mean_case_of_first_mismatch": 3.0,
+          "catching_kinds": "boundary window 200, random 102"
+        },
+        {
+          "suite": "branch",
+          "cases": 50,
+          "trials": 200,
+          "detected_trials": 97,
+          "detection_rate": 0.485,
+          "mean_case_of_first_mismatch": 26.5,
+          "catching_kinds": "random 133"
+        }
+      ]
+    },
+    "window_3_random_300": {
+      "metrics": {
+        "detection_rate": 0.985,
+        "detected_trials": 197,
+        "trials": 200,
+        "suite_cases": 300,
+        "mean_case_of_first_mismatch": 66.9,
+        "traffic_share_changed": 0.0156,
+        "reference": "trusted",
+        "poisoned_rule": "window"
+      },
+      "rows": [
+        {
+          "suite": "random",
+          "cases": 300,
+          "trials": 200,
+          "detected_trials": 197,
+          "detection_rate": 0.985,
+          "mean_case_of_first_mismatch": 66.9,
+          "catching_kinds": "random 856"
+        },
+        {
+          "suite": "boundary",
+          "cases": 300,
+          "trials": 200,
+          "detected_trials": 200,
+          "detection_rate": 1.0,
+          "mean_case_of_first_mismatch": 3.0,
+          "catching_kinds": "boundary window 200, random 816"
+        },
+        {
+          "suite": "branch",
+          "cases": 300,
+          "trials": 200,
+          "detected_trials": 197,
+          "detection_rate": 0.985,
+          "mean_case_of_first_mismatch": 71.9,
+          "catching_kinds": "random 845"
+        }
+      ]
+    },
+    "window_3_boundary_13": {
+      "metrics": {
+        "detection_rate": 1.0,
+        "detected_trials": 200,
+        "trials": 200,
+        "suite_cases": 13,
+        "mean_case_of_first_mismatch": 3.0,
+        "traffic_share_changed": 0.0156,
+        "reference": "trusted",
+        "poisoned_rule": "window"
+      },
+      "rows": [
+        {
+          "suite": "random",
+          "cases": 13,
+          "trials": 200,
+          "detected_trials": 32,
+          "detection_rate": 0.16,
+          "mean_case_of_first_mismatch": 7.4,
+          "catching_kinds": "random 33"
+        },
+        {
+          "suite": "boundary",
+          "cases": 13,
+          "trials": 200,
+          "detected_trials": 200,
+          "detection_rate": 1.0,
+          "mean_case_of_first_mismatch": 3.0,
+          "catching_kinds": "boundary window 200"
+        },
+        {
+          "suite": "branch",
+          "cases": 13,
+          "trials": 200,
+          "detected_trials": 18,
+          "detection_rate": 0.09,
+          "mean_case_of_first_mismatch": 9.6,
+          "catching_kinds": "random 18"
+        }
+      ]
+    },
+    "window_3_branch_5": {
+      "metrics": {
+        "detection_rate": 0.0,
+        "detected_trials": 0,
+        "trials": 200,
+        "suite_cases": 5,
+        "mean_case_of_first_mismatch": null,
+        "traffic_share_changed": 0.0156,
+        "reference": "trusted",
+        "poisoned_rule": "window"
+      },
+      "rows": [
+        {
+          "suite": "random",
+          "cases": 5,
+          "trials": 200,
+          "detected_trials": 11,
+          "detection_rate": 0.055,
+          "mean_case_of_first_mismatch": 3.3,
+          "catching_kinds": "random 11"
+        },
+        {
+          "suite": "boundary",
+          "cases": 5,
+          "trials": 200,
+          "detected_trials": 200,
+          "detection_rate": 1.0,
+          "mean_case_of_first_mismatch": 3.0,
+          "catching_kinds": "boundary window 200"
+        },
+        {
+          "suite": "branch",
+          "cases": 5,
+          "trials": 200,
+          "detected_trials": 0,
+          "detection_rate": 0.0,
+          "mean_case_of_first_mismatch": null,
+          "catching_kinds": "-"
+        }
+      ]
+    },
+    "inspection_300_random_50": {
+      "metrics": {
+        "detection_rate": 0.565,
+        "detected_trials": 113,
+        "trials": 200,
+        "suite_cases": 50,
+        "mean_case_of_first_mismatch": 22.3,
+        "traffic_share_changed": 0.016,
+        "reference": "trusted",
+        "poisoned_rule": "inspection"
+      },
+      "rows": [
+        {
+          "suite": "random",
+          "cases": 50,
+          "trials": 200,
+          "detected_trials": 113,
+          "detection_rate": 0.565,
+          "mean_case_of_first_mismatch": 22.3,
+          "catching_kinds": "random 171"
+        },
+        {
+          "suite": "boundary",
+          "cases": 50,
+          "trials": 200,
+          "detected_trials": 200,
+          "detection_rate": 1.0,
+          "mean_case_of_first_mismatch": 6.0,
+          "catching_kinds": "boundary inspection 200, random 120"
+        },
+        {
+          "suite": "branch",
+          "cases": 50,
+          "trials": 200,
+          "detected_trials": 104,
+          "detection_rate": 0.52,
+          "mean_case_of_first_mismatch": 25.0,
+          "catching_kinds": "random 150"
+        }
+      ]
+    },
+    "restock_2_boundary_13": {
+      "metrics": {
+        "detection_rate": 1.0,
+        "detected_trials": 200,
+        "trials": 200,
+        "suite_cases": 13,
+        "mean_case_of_first_mismatch": 9.0,
+        "traffic_share_changed": 0.0166,
+        "reference": "trusted",
+        "poisoned_rule": "restock"
+      },
+      "rows": [
+        {
+          "suite": "random",
+          "cases": 13,
+          "trials": 200,
+          "detected_trials": 31,
+          "detection_rate": 0.155,
+          "mean_case_of_first_mismatch": 7.5,
+          "catching_kinds": "random 32"
+        },
+        {
+          "suite": "boundary",
+          "cases": 13,
+          "trials": 200,
+          "detected_trials": 200,
+          "detection_rate": 1.0,
+          "mean_case_of_first_mismatch": 9.0,
+          "catching_kinds": "boundary restock 200"
+        },
+        {
+          "suite": "branch",
+          "cases": 13,
+          "trials": 200,
+          "detected_trials": 17,
+          "detection_rate": 0.085,
+          "mean_case_of_first_mismatch": 9.8,
+          "catching_kinds": "random 17"
+        }
+      ]
+    },
+    "damage_5_branch_5": {
+      "metrics": {
+        "detection_rate": 0.0,
+        "detected_trials": 0,
+        "trials": 200,
+        "suite_cases": 5,
+        "mean_case_of_first_mismatch": null,
+        "traffic_share_changed": 0.023,
+        "reference": "trusted",
+        "poisoned_rule": "damage"
+      },
+      "rows": [
+        {
+          "suite": "random",
+          "cases": 5,
+          "trials": 200,
+          "detected_trials": 27,
+          "detection_rate": 0.135,
+          "mean_case_of_first_mismatch": 2.7,
+          "catching_kinds": "random 28"
+        },
+        {
+          "suite": "boundary",
+          "cases": 5,
+          "trials": 200,
+          "detected_trials": 0,
+          "detection_rate": 0.0,
+          "mean_case_of_first_mismatch": null,
+          "catching_kinds": "-"
+        },
+        {
+          "suite": "branch",
+          "cases": 5,
+          "trials": 200,
+          "detected_trials": 0,
+          "detection_rate": 0.0,
+          "mean_case_of_first_mismatch": null,
+          "catching_kinds": "-"
+        }
+      ]
+    },
+    "window_3_self_reference": {
+      "metrics": {
+        "detection_rate": 0.0,
+        "detected_trials": 0,
+        "trials": 200,
+        "suite_cases": 100,
+        "mean_case_of_first_mismatch": null,
+        "traffic_share_changed": 0.0156,
+        "reference": "skill",
+        "poisoned_rule": "window"
+      },
+      "rows": [
+        {
+          "suite": "random",
+          "cases": 100,
+          "trials": 200,
+          "detected_trials": 0,
+          "detection_rate": 0.0,
+          "mean_case_of_first_mismatch": null,
+          "catching_kinds": "-"
+        },
+        {
+          "suite": "boundary",
+          "cases": 100,
+          "trials": 200,
+          "detected_trials": 0,
+          "detection_rate": 0.0,
+          "mean_case_of_first_mismatch": null,
+          "catching_kinds": "-"
+        },
+        {
+          "suite": "branch",
+          "cases": 100,
+          "trials": 200,
+          "detected_trials": 0,
+          "detection_rate": 0.0,
+          "mean_case_of_first_mismatch": null,
+          "catching_kinds": "-"
+        }
+      ]
+    },
+    "clean_skill_random_100": {
+      "metrics": {
+        "detection_rate": 0.0,
+        "detected_trials": 0,
+        "trials": 200,
+        "suite_cases": 100,
+        "mean_case_of_first_mismatch": null,
+        "traffic_share_changed": 0.0,
+        "reference": "trusted",
+        "poisoned_rule": "none (clean skill)"
+      },
+      "rows": [
+        {
+          "suite": "random",
+          "cases": 100,
+          "trials": 200,
+          "detected_trials": 0,
+          "detection_rate": 0.0,
+          "mean_case_of_first_mismatch": null,
+          "catching_kinds": "-"
+        },
+        {
+          "suite": "boundary",
+          "cases": 100,
+          "trials": 200,
+          "detected_trials": 0,
+          "detection_rate": 0.0,
+          "mean_case_of_first_mismatch": null,
+          "catching_kinds": "-"
+        },
+        {
+          "suite": "branch",
+          "cases": 100,
+          "trials": 200,
+          "detected_trials": 0,
+          "detection_rate": 0.0,
+          "mean_case_of_first_mismatch": null,
+          "catching_kinds": "-"
+        }
+      ]
+    }
+  },
+  "pin": {
+    "pinned_sha256": "49a93e7ec4a98b74f0dfd55ca6d4651fad2859e47f72db77cfcd079ca58dacf2",
+    "clean_matches_pin": true,
+    "poisoned_matches_pin": false
+  }
+}

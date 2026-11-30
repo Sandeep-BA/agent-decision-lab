@@ -1,0 +1,1 @@
+# Author: Sandeep Belgavi. Standard library only; nothing to install. Results depend on the Unicode version of your Python build (3.13 ships Unicode 15.1).
