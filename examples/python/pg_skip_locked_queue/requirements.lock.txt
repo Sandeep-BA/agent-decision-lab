@@ -1,0 +1,4 @@
+# Author: Sandeep Belgavi. Exact environment of the recorded PostgreSQL probe (uv pip freeze, CPython 3.13.5).
+psycopg==3.2.10
+psycopg-binary==3.2.10
+tzdata==2026.6

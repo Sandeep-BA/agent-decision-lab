@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Only the optional live probe needs this.
+psycopg[binary]==3.2.10

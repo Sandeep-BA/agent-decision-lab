@@ -1,0 +1,251 @@
+{
+ "events": 12,
+ "span_s": 80,
+ "gaps_s": [
+  3,
+  2,
+  9,
+  2,
+  14,
+  2,
+  3,
+  15,
+  2,
+  14,
+  14
+ ],
+ "runs": [
+  {
+   "quiet_s": null,
+   "max_wait_s": null,
+   "wakeups": 12,
+   "first_wake_delay_s": 0,
+   "wakes": [
+    {
+     "at": 0,
+     "entity": "ORD-7781",
+     "version": 3,
+     "count": 1,
+     "kinds": [
+      "ItemBackordered"
+     ]
+    },
+    {
+     "at": 3,
+     "entity": "ORD-7781",
+     "version": 4,
+     "count": 1,
+     "kinds": [
+      "ItemBackordered"
+     ]
+    },
+    {
+     "at": 5,
+     "entity": "ORD-7781",
+     "version": 5,
+     "count": 1,
+     "kinds": [
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 14,
+     "entity": "ORD-7781",
+     "version": 6,
+     "count": 1,
+     "kinds": [
+      "ShipmentDelayed"
+     ]
+    },
+    {
+     "at": 16,
+     "entity": "ORD-7781",
+     "version": 7,
+     "count": 1,
+     "kinds": [
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 30,
+     "entity": "ORD-7781",
+     "version": 8,
+     "count": 1,
+     "kinds": [
+      "ItemBackordered"
+     ]
+    },
+    {
+     "at": 32,
+     "entity": "ORD-7781",
+     "version": 9,
+     "count": 1,
+     "kinds": [
+      "AddressChanged"
+     ]
+    },
+    {
+     "at": 35,
+     "entity": "ORD-7781",
+     "version": 10,
+     "count": 1,
+     "kinds": [
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 50,
+     "entity": "ORD-7781",
+     "version": 11,
+     "count": 1,
+     "kinds": [
+      "ShipmentDelayed"
+     ]
+    },
+    {
+     "at": 52,
+     "entity": "ORD-7781",
+     "version": 12,
+     "count": 1,
+     "kinds": [
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 66,
+     "entity": "ORD-7781",
+     "version": 13,
+     "count": 1,
+     "kinds": [
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 80,
+     "entity": "ORD-7781",
+     "version": 14,
+     "count": 1,
+     "kinds": [
+      "ShipmentDelayed"
+     ]
+    }
+   ]
+  },
+  {
+   "quiet_s": 10,
+   "max_wait_s": 120,
+   "wakeups": 5,
+   "first_wake_delay_s": 26.0,
+   "wakes": [
+    {
+     "at": 26.0,
+     "entity": "ORD-7781",
+     "version": 7,
+     "count": 5,
+     "kinds": [
+      "ItemBackordered",
+      "ShipmentDelayed",
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 45.0,
+     "entity": "ORD-7781",
+     "version": 10,
+     "count": 3,
+     "kinds": [
+      "AddressChanged",
+      "ItemBackordered",
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 62.0,
+     "entity": "ORD-7781",
+     "version": 12,
+     "count": 2,
+     "kinds": [
+      "ShipmentDelayed",
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 76.0,
+     "entity": "ORD-7781",
+     "version": 13,
+     "count": 1,
+     "kinds": [
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 90.0,
+     "entity": "ORD-7781",
+     "version": 14,
+     "count": 1,
+     "kinds": [
+      "ShipmentDelayed"
+     ]
+    }
+   ]
+  },
+  {
+   "quiet_s": 20,
+   "max_wait_s": 120,
+   "wakeups": 1,
+   "first_wake_delay_s": 100.0,
+   "wakes": [
+    {
+     "at": 100.0,
+     "entity": "ORD-7781",
+     "version": 14,
+     "count": 12,
+     "kinds": [
+      "AddressChanged",
+      "ItemBackordered",
+      "ShipmentDelayed",
+      "StatusChanged"
+     ]
+    }
+   ]
+  },
+  {
+   "quiet_s": 20,
+   "max_wait_s": 60,
+   "wakeups": 2,
+   "first_wake_delay_s": 60.0,
+   "wakes": [
+    {
+     "at": 60.0,
+     "entity": "ORD-7781",
+     "version": 12,
+     "count": 10,
+     "kinds": [
+      "AddressChanged",
+      "ItemBackordered",
+      "ShipmentDelayed",
+      "StatusChanged"
+     ]
+    },
+    {
+     "at": 100.0,
+     "entity": "ORD-7781",
+     "version": 14,
+     "count": 2,
+     "kinds": [
+      "ShipmentDelayed",
+      "StatusChanged"
+     ]
+    }
+   ]
+  }
+ ],
+ "stale_send": {
+  "sent": false,
+  "reason": "order changed",
+  "current_version": 15
+ },
+ "fresh_send": {
+  "sent": true
+ }
+}

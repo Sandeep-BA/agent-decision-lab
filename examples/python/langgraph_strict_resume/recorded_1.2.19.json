@@ -1,0 +1,95 @@
+{
+ "langgraph": "1.2.19",
+ "lenient": {
+  "retry_first_answer": {
+   "first_id": "d2568506",
+   "second_id": "d2568506",
+   "ids_equal": true,
+   "after_first": {
+    "ok": true,
+    "interrupts": [
+     "Send the apology email for CASE-1042?"
+    ],
+    "log": []
+   },
+   "after_retry": {
+    "ok": true,
+    "interrupts": [],
+    "log": [
+     "refund=yes",
+     "email=yes"
+    ]
+   },
+   "pending_after_retry": []
+  },
+  "empty_map": {
+   "ok": true,
+   "interrupts": [
+    "Approve refund for CASE-1042?"
+   ],
+   "log": []
+  },
+  "bare_value_two_pending": {
+   "ok": false,
+   "error": "RuntimeError",
+   "reason": null,
+   "msg": "When there are multiple pending interrupts, you must specify the interrupt id when resuming. Docs: https://docs.langchain.com/oss/python/langgraph/add-human-in-"
+  },
+  "unknown_id": {
+   "ok": true,
+   "interrupts": [
+    "Approve refund for CASE-1042?"
+   ],
+   "log": [],
+   "pending_after": [
+    "Approve refund for CASE-1042?"
+   ]
+  }
+ },
+ "strict": {
+  "retry_first_answer": {
+   "first_id": "4b0bcdb8",
+   "second_id": "4b0bcdb8",
+   "ids_equal": true,
+   "after_first": {
+    "ok": true,
+    "interrupts": [
+     "Send the apology email for CASE-1042?"
+    ],
+    "log": []
+   },
+   "after_retry": {
+    "ok": true,
+    "interrupts": [],
+    "log": [
+     "refund=yes",
+     "email=yes"
+    ]
+   },
+   "pending_after_retry": []
+  },
+  "empty_map": {
+   "ok": true,
+   "interrupts": [
+    "Approve refund for CASE-1042?"
+   ],
+   "log": []
+  },
+  "bare_value_two_pending": {
+   "ok": false,
+   "error": "RuntimeError",
+   "reason": null,
+   "msg": "When there are multiple pending interrupts, you must specify the interrupt id when resuming. Docs: https://docs.langchain.com/oss/python/langgraph/add-human-in-"
+  },
+  "unknown_id": {
+   "ok": true,
+   "interrupts": [
+    "Approve refund for CASE-1042?"
+   ],
+   "log": [],
+   "pending_after": [
+    "Approve refund for CASE-1042?"
+   ]
+  }
+ }
+}

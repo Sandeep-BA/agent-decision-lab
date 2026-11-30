@@ -1,0 +1,47 @@
+{
+ "naive": {
+  "agent_saw": [
+   {
+    "status": "error",
+    "message": "request failed"
+   },
+   {
+    "status": "error",
+    "message": "request failed"
+   }
+  ],
+  "refunds_recorded": 2,
+  "service_calls": 2
+ },
+ "reconciling": {
+  "first": {
+   "status": "refunded",
+   "refund_id": "R-5571",
+   "reference": "CASE-1042:refund:damaged-cover"
+  },
+  "second_request": {
+   "status": "already_refunded",
+   "refund_id": "R-5571",
+   "reference": "CASE-1042:refund:damaged-cover"
+  },
+  "refunds_recorded": 1,
+  "service_calls": 1
+ },
+ "lookup_unavailable": {
+  "result": {
+   "status": "pending_reconciliation",
+   "reference": "CASE-1042:refund:damaged-cover"
+  },
+  "refunds_recorded": 1,
+  "journal_state": "pending_reconciliation"
+ },
+ "fast_reply": {
+  "status": "refunded",
+  "refund_id": "R-5571",
+  "reference": "CASE-1042:refund:damaged-cover"
+ },
+ "known_failure": {
+  "status": "rejected",
+  "reason": "amount must be positive"
+ }
+}

@@ -1,0 +1,5 @@
+# Author: Sandeep Belgavi. Live probe: ADK at the parent commit or at the fix.
+google-adk @ git+https://github.com/google/adk-python@245f5d590a49783efe6700f7a8231908c23e0a18
+# google-adk @ git+https://github.com/google/adk-python@6b2d45523b06fd2e5a8ba5f52c2270f93d1607a4
+sqlalchemy[asyncio]==2.1.8
+aiosqlite==0.22.1

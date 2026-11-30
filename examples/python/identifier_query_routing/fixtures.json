@@ -1,0 +1,53 @@
+{
+ "note": "Synthetic help-desk case notes for the fictional Belgavi's Book Store; ISBNs have valid ISBN-13 check digits but are invented.",
+ "cases": [
+  [
+   "CASE-1042",
+   "Jenya",
+   "978-0-13-468599-1",
+   "damaged cover"
+  ],
+  [
+   "CASE-1043",
+   "Tanishka",
+   "978-0-13-468598-4",
+   "wrong edition"
+  ],
+  [
+   "CASE-1024",
+   "Geetha",
+   "978-1-49-207800-5",
+   "late delivery"
+  ],
+  [
+   "CASE-1402",
+   "Dinky",
+   "978-0-59-651798-4",
+   "missing pages"
+  ],
+  [
+   "CASE-2041",
+   "Hansini",
+   "978-0-13-235088-4",
+   "duplicate charge"
+  ],
+  [
+   "CASE-1044",
+   "Jenya",
+   "978-0-13-468597-7",
+   "damaged cover"
+  ],
+  [
+   "CASE-1049",
+   "Geetha",
+   "978-0-13-468596-0",
+   "refund pending"
+  ],
+  [
+   "CASE-4012",
+   "Tanishka",
+   "978-1-49-207801-2",
+   "late delivery"
+  ]
+ ]
+}

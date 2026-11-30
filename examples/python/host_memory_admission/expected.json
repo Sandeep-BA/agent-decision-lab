@@ -1,0 +1,998 @@
+{
+ "host_mib": 8192,
+ "reserve_mib": 1024,
+ "commands": 12,
+ "runs": {
+  "unscheduled": {
+   "completed": 9,
+   "oom_kills_host": 9,
+   "killed_by_own_limit": 0,
+   "failed": 3,
+   "peak_mib": 11000,
+   "wait_s": 0,
+   "makespan_s": 38
+  },
+  "cap_2": {
+   "completed": 12,
+   "oom_kills_host": 0,
+   "killed_by_own_limit": 0,
+   "failed": 0,
+   "peak_mib": 5800,
+   "wait_s": 722,
+   "makespan_s": 140
+  },
+  "cap_4": {
+   "completed": 12,
+   "oom_kills_host": 1,
+   "killed_by_own_limit": 0,
+   "failed": 0,
+   "peak_mib": 9000,
+   "wait_s": 173,
+   "makespan_s": 105
+  },
+  "budget": {
+   "completed": 12,
+   "oom_kills_host": 2,
+   "killed_by_own_limit": 0,
+   "failed": 0,
+   "peak_mib": 9100,
+   "wait_s": 148,
+   "makespan_s": 106
+  },
+  "budget_limit_corrected": {
+   "completed": 12,
+   "oom_kills_host": 0,
+   "killed_by_own_limit": 1,
+   "failed": 0,
+   "peak_mib": 7360,
+   "wait_s": 203,
+   "makespan_s": 88
+  }
+ },
+ "logs": {
+  "unscheduled": [
+   [
+    0,
+    "start",
+    "jenya-agent",
+    "pip install -r requirements.txt",
+    "estimate 800"
+   ],
+   [
+    0,
+    "start",
+    "tanishka-agent",
+    "npm ci",
+    "estimate 1200"
+   ],
+   [
+    2,
+    "start",
+    "geetha-agent",
+    "pytest -n 4",
+    "estimate 2400"
+   ],
+   [
+    5,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 1500"
+   ],
+   [
+    8,
+    "start",
+    "tanishka-agent",
+    "npm run build",
+    "estimate 1600"
+   ],
+   [
+    8,
+    "host OOM kill",
+    "jenya-agent",
+    "build search index",
+    "host at 9900 MiB"
+   ],
+   [
+    9,
+    "start",
+    "geetha-agent",
+    "grep -rn TODO src",
+    "estimate 50"
+   ],
+   [
+    10,
+    "start",
+    "jenya-agent",
+    "git log --stat",
+    "estimate 50"
+   ],
+   [
+    11,
+    "done",
+    "geetha-agent",
+    "grep -rn TODO src"
+   ],
+   [
+    11,
+    "done",
+    "jenya-agent",
+    "git log --stat"
+   ],
+   [
+    12,
+    "start",
+    "tanishka-agent",
+    "npm test",
+    "estimate 1500"
+   ],
+   [
+    12,
+    "host OOM kill",
+    "geetha-agent",
+    "pytest -n 4",
+    "host at 8200 MiB"
+   ],
+   [
+    13,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 1500"
+   ],
+   [
+    13,
+    "host OOM kill",
+    "jenya-agent",
+    "build search index",
+    "host at 8800 MiB"
+   ],
+   [
+    15,
+    "start",
+    "geetha-agent",
+    "mvn -q package",
+    "estimate 2000"
+   ],
+   [
+    17,
+    "start",
+    "geetha-agent",
+    "pytest -n 4",
+    "estimate 2400"
+   ],
+   [
+    17,
+    "host OOM kill",
+    "geetha-agent",
+    "pytest -n 4",
+    "host at 10400 MiB"
+   ],
+   [
+    18,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 1500"
+   ],
+   [
+    18,
+    "host OOM kill",
+    "jenya-agent",
+    "build search index",
+    "host at 11000 MiB"
+   ],
+   [
+    18,
+    "gave up",
+    "jenya-agent",
+    "build search index"
+   ],
+   [
+    20,
+    "start",
+    "jenya-agent",
+    "pytest tests/unit",
+    "estimate 600"
+   ],
+   [
+    20,
+    "host OOM kill",
+    "geetha-agent",
+    "mvn -q package",
+    "host at 8500 MiB"
+   ],
+   [
+    22,
+    "start",
+    "geetha-agent",
+    "pytest -n 4",
+    "estimate 2400"
+   ],
+   [
+    22,
+    "start",
+    "geetha-agent",
+    "ls -la build",
+    "estimate 50"
+   ],
+   [
+    22,
+    "host OOM kill",
+    "geetha-agent",
+    "pytest -n 4",
+    "host at 8920 MiB"
+   ],
+   [
+    22,
+    "gave up",
+    "geetha-agent",
+    "pytest -n 4"
+   ],
+   [
+    23,
+    "done",
+    "geetha-agent",
+    "ls -la build"
+   ],
+   [
+    25,
+    "done",
+    "jenya-agent",
+    "pip install -r requirements.txt"
+   ],
+   [
+    25,
+    "start",
+    "geetha-agent",
+    "mvn -q package",
+    "estimate 2000"
+   ],
+   [
+    25,
+    "start",
+    "tanishka-agent",
+    "eslint .",
+    "estimate 500"
+   ],
+   [
+    25,
+    "host OOM kill",
+    "geetha-agent",
+    "mvn -q package",
+    "host at 8200 MiB"
+   ],
+   [
+    30,
+    "start",
+    "geetha-agent",
+    "mvn -q package",
+    "estimate 2000"
+   ],
+   [
+    30,
+    "host OOM kill",
+    "geetha-agent",
+    "mvn -q package",
+    "host at 8200 MiB"
+   ],
+   [
+    30,
+    "gave up",
+    "geetha-agent",
+    "mvn -q package"
+   ],
+   [
+    35,
+    "done",
+    "tanishka-agent",
+    "npm ci"
+   ],
+   [
+    35,
+    "done",
+    "jenya-agent",
+    "pytest tests/unit"
+   ],
+   [
+    35,
+    "done",
+    "tanishka-agent",
+    "eslint ."
+   ],
+   [
+    37,
+    "done",
+    "tanishka-agent",
+    "npm test"
+   ],
+   [
+    38,
+    "done",
+    "tanishka-agent",
+    "npm run build"
+   ]
+  ],
+  "cap_2": [
+   [
+    0,
+    "start",
+    "jenya-agent",
+    "pip install -r requirements.txt",
+    "estimate 800"
+   ],
+   [
+    0,
+    "start",
+    "tanishka-agent",
+    "npm ci",
+    "estimate 1200"
+   ],
+   [
+    25,
+    "done",
+    "jenya-agent",
+    "pip install -r requirements.txt"
+   ],
+   [
+    25,
+    "start",
+    "geetha-agent",
+    "pytest -n 4",
+    "estimate 2400"
+   ],
+   [
+    35,
+    "done",
+    "tanishka-agent",
+    "npm ci"
+   ],
+   [
+    35,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 1500"
+   ],
+   [
+    65,
+    "done",
+    "geetha-agent",
+    "pytest -n 4"
+   ],
+   [
+    65,
+    "start",
+    "tanishka-agent",
+    "npm run build",
+    "estimate 1600"
+   ],
+   [
+    85,
+    "done",
+    "jenya-agent",
+    "build search index"
+   ],
+   [
+    85,
+    "start",
+    "geetha-agent",
+    "grep -rn TODO src",
+    "estimate 50"
+   ],
+   [
+    87,
+    "done",
+    "geetha-agent",
+    "grep -rn TODO src"
+   ],
+   [
+    87,
+    "start",
+    "jenya-agent",
+    "git log --stat",
+    "estimate 50"
+   ],
+   [
+    88,
+    "done",
+    "jenya-agent",
+    "git log --stat"
+   ],
+   [
+    88,
+    "start",
+    "tanishka-agent",
+    "npm test",
+    "estimate 1500"
+   ],
+   [
+    95,
+    "done",
+    "tanishka-agent",
+    "npm run build"
+   ],
+   [
+    95,
+    "start",
+    "geetha-agent",
+    "mvn -q package",
+    "estimate 2000"
+   ],
+   [
+    113,
+    "done",
+    "tanishka-agent",
+    "npm test"
+   ],
+   [
+    113,
+    "start",
+    "jenya-agent",
+    "pytest tests/unit",
+    "estimate 600"
+   ],
+   [
+    128,
+    "done",
+    "jenya-agent",
+    "pytest tests/unit"
+   ],
+   [
+    128,
+    "start",
+    "geetha-agent",
+    "ls -la build",
+    "estimate 50"
+   ],
+   [
+    129,
+    "done",
+    "geetha-agent",
+    "ls -la build"
+   ],
+   [
+    129,
+    "start",
+    "tanishka-agent",
+    "eslint .",
+    "estimate 500"
+   ],
+   [
+    139,
+    "done",
+    "tanishka-agent",
+    "eslint ."
+   ],
+   [
+    140,
+    "done",
+    "geetha-agent",
+    "mvn -q package"
+   ]
+  ],
+  "cap_4": [
+   [
+    0,
+    "start",
+    "jenya-agent",
+    "pip install -r requirements.txt",
+    "estimate 800"
+   ],
+   [
+    0,
+    "start",
+    "tanishka-agent",
+    "npm ci",
+    "estimate 1200"
+   ],
+   [
+    2,
+    "start",
+    "geetha-agent",
+    "pytest -n 4",
+    "estimate 2400"
+   ],
+   [
+    5,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 1500"
+   ],
+   [
+    25,
+    "done",
+    "jenya-agent",
+    "pip install -r requirements.txt"
+   ],
+   [
+    25,
+    "start",
+    "tanishka-agent",
+    "npm run build",
+    "estimate 1600"
+   ],
+   [
+    25,
+    "host OOM kill",
+    "jenya-agent",
+    "build search index",
+    "host at 9000 MiB"
+   ],
+   [
+    26,
+    "start",
+    "geetha-agent",
+    "grep -rn TODO src",
+    "estimate 50"
+   ],
+   [
+    28,
+    "done",
+    "geetha-agent",
+    "grep -rn TODO src"
+   ],
+   [
+    28,
+    "start",
+    "jenya-agent",
+    "git log --stat",
+    "estimate 50"
+   ],
+   [
+    29,
+    "done",
+    "jenya-agent",
+    "git log --stat"
+   ],
+   [
+    29,
+    "start",
+    "tanishka-agent",
+    "npm test",
+    "estimate 1500"
+   ],
+   [
+    35,
+    "done",
+    "tanishka-agent",
+    "npm ci"
+   ],
+   [
+    35,
+    "start",
+    "geetha-agent",
+    "mvn -q package",
+    "estimate 2000"
+   ],
+   [
+    42,
+    "done",
+    "geetha-agent",
+    "pytest -n 4"
+   ],
+   [
+    42,
+    "start",
+    "jenya-agent",
+    "pytest tests/unit",
+    "estimate 600"
+   ],
+   [
+    54,
+    "done",
+    "tanishka-agent",
+    "npm test"
+   ],
+   [
+    54,
+    "start",
+    "geetha-agent",
+    "ls -la build",
+    "estimate 50"
+   ],
+   [
+    55,
+    "done",
+    "tanishka-agent",
+    "npm run build"
+   ],
+   [
+    55,
+    "done",
+    "geetha-agent",
+    "ls -la build"
+   ],
+   [
+    55,
+    "start",
+    "tanishka-agent",
+    "eslint .",
+    "estimate 500"
+   ],
+   [
+    55,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 1500"
+   ],
+   [
+    57,
+    "done",
+    "jenya-agent",
+    "pytest tests/unit"
+   ],
+   [
+    65,
+    "done",
+    "tanishka-agent",
+    "eslint ."
+   ],
+   [
+    80,
+    "done",
+    "geetha-agent",
+    "mvn -q package"
+   ],
+   [
+    105,
+    "done",
+    "jenya-agent",
+    "build search index"
+   ]
+  ],
+  "budget": [
+   [
+    0,
+    "start",
+    "jenya-agent",
+    "pip install -r requirements.txt",
+    "estimate 800"
+   ],
+   [
+    0,
+    "start",
+    "tanishka-agent",
+    "npm ci",
+    "estimate 1200"
+   ],
+   [
+    2,
+    "start",
+    "geetha-agent",
+    "pytest -n 4",
+    "estimate 2400"
+   ],
+   [
+    5,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 1500"
+   ],
+   [
+    25,
+    "done",
+    "jenya-agent",
+    "pip install -r requirements.txt"
+   ],
+   [
+    25,
+    "start",
+    "tanishka-agent",
+    "npm run build",
+    "estimate 1600"
+   ],
+   [
+    25,
+    "start",
+    "geetha-agent",
+    "grep -rn TODO src",
+    "estimate 50"
+   ],
+   [
+    25,
+    "start",
+    "jenya-agent",
+    "git log --stat",
+    "estimate 50"
+   ],
+   [
+    25,
+    "host OOM kill",
+    "jenya-agent",
+    "build search index",
+    "host at 9100 MiB"
+   ],
+   [
+    26,
+    "done",
+    "jenya-agent",
+    "git log --stat"
+   ],
+   [
+    26,
+    "start",
+    "tanishka-agent",
+    "npm test",
+    "estimate 1500"
+   ],
+   [
+    27,
+    "done",
+    "geetha-agent",
+    "grep -rn TODO src"
+   ],
+   [
+    35,
+    "done",
+    "tanishka-agent",
+    "npm ci"
+   ],
+   [
+    42,
+    "done",
+    "geetha-agent",
+    "pytest -n 4"
+   ],
+   [
+    42,
+    "start",
+    "geetha-agent",
+    "mvn -q package",
+    "estimate 2000"
+   ],
+   [
+    42,
+    "start",
+    "jenya-agent",
+    "pytest tests/unit",
+    "estimate 600"
+   ],
+   [
+    42,
+    "start",
+    "geetha-agent",
+    "ls -la build",
+    "estimate 50"
+   ],
+   [
+    42,
+    "start",
+    "tanishka-agent",
+    "eslint .",
+    "estimate 500"
+   ],
+   [
+    43,
+    "done",
+    "geetha-agent",
+    "ls -la build"
+   ],
+   [
+    51,
+    "done",
+    "tanishka-agent",
+    "npm test"
+   ],
+   [
+    51,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 1500"
+   ],
+   [
+    51,
+    "host OOM kill",
+    "jenya-agent",
+    "build search index",
+    "host at 8500 MiB"
+   ],
+   [
+    52,
+    "done",
+    "tanishka-agent",
+    "eslint ."
+   ],
+   [
+    55,
+    "done",
+    "tanishka-agent",
+    "npm run build"
+   ],
+   [
+    56,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 1500"
+   ],
+   [
+    57,
+    "done",
+    "jenya-agent",
+    "pytest tests/unit"
+   ],
+   [
+    87,
+    "done",
+    "geetha-agent",
+    "mvn -q package"
+   ],
+   [
+    106,
+    "done",
+    "jenya-agent",
+    "build search index"
+   ]
+  ],
+  "budget_limit_corrected": [
+   [
+    0,
+    "start",
+    "jenya-agent",
+    "pip install -r requirements.txt",
+    "estimate 800"
+   ],
+   [
+    0,
+    "start",
+    "tanishka-agent",
+    "npm ci",
+    "estimate 1200"
+   ],
+   [
+    2,
+    "start",
+    "geetha-agent",
+    "pytest -n 4",
+    "estimate 2400"
+   ],
+   [
+    5,
+    "killed by own limit",
+    "jenya-agent",
+    "build search index",
+    "peak 3200 > limit 2250"
+   ],
+   [
+    8,
+    "start",
+    "tanishka-agent",
+    "npm run build",
+    "estimate 1600"
+   ],
+   [
+    9,
+    "start",
+    "geetha-agent",
+    "grep -rn TODO src",
+    "estimate 50"
+   ],
+   [
+    11,
+    "done",
+    "geetha-agent",
+    "grep -rn TODO src"
+   ],
+   [
+    25,
+    "done",
+    "jenya-agent",
+    "pip install -r requirements.txt"
+   ],
+   [
+    35,
+    "done",
+    "tanishka-agent",
+    "npm ci"
+   ],
+   [
+    38,
+    "done",
+    "tanishka-agent",
+    "npm run build"
+   ],
+   [
+    38,
+    "start",
+    "jenya-agent",
+    "build search index",
+    "estimate 3200"
+   ],
+   [
+    38,
+    "start",
+    "jenya-agent",
+    "git log --stat",
+    "estimate 50"
+   ],
+   [
+    38,
+    "start",
+    "tanishka-agent",
+    "npm test",
+    "estimate 1500"
+   ],
+   [
+    39,
+    "done",
+    "jenya-agent",
+    "git log --stat"
+   ],
+   [
+    42,
+    "done",
+    "geetha-agent",
+    "pytest -n 4"
+   ],
+   [
+    42,
+    "start",
+    "geetha-agent",
+    "mvn -q package",
+    "estimate 2000"
+   ],
+   [
+    63,
+    "done",
+    "tanishka-agent",
+    "npm test"
+   ],
+   [
+    63,
+    "start",
+    "jenya-agent",
+    "pytest tests/unit",
+    "estimate 600"
+   ],
+   [
+    63,
+    "start",
+    "geetha-agent",
+    "ls -la build",
+    "estimate 50"
+   ],
+   [
+    63,
+    "start",
+    "tanishka-agent",
+    "eslint .",
+    "estimate 500"
+   ],
+   [
+    64,
+    "done",
+    "geetha-agent",
+    "ls -la build"
+   ],
+   [
+    73,
+    "done",
+    "tanishka-agent",
+    "eslint ."
+   ],
+   [
+    78,
+    "done",
+    "jenya-agent",
+    "pytest tests/unit"
+   ],
+   [
+    87,
+    "done",
+    "geetha-agent",
+    "mvn -q package"
+   ],
+   [
+    88,
+    "done",
+    "jenya-agent",
+    "build search index"
+   ]
+  ]
+ }
+}

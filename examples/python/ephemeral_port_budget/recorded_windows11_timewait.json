@@ -1,0 +1,10 @@
+{
+ "os": "Windows-11-10.0.26300-SP0",
+ "python": "3.13.5",
+ "connections": 3000,
+ "seconds": 1.74,
+ "time_wait_client_side_before": 0,
+ "time_wait_client_side_after": 2981,
+ "time_wait_server_side_after": 0,
+ "dynamic_port_range": "Protocol tcp Dynamic Port Range --------------------------------- Start Port : 49152 Number of Ports : 16384"
+}

@@ -1,0 +1,21 @@
+{
+ "read_merge_write": [
+  "user:pref_3"
+ ],
+ "with_lock": [
+  "user:pref_0",
+  "user:pref_1",
+  "user:pref_2",
+  "user:pref_3"
+ ],
+ "single_statement": [
+  "user:pref_0",
+  "user:pref_1",
+  "user:pref_2",
+  "user:pref_3"
+ ],
+ "json_patch_null_deletes_key": {
+  "user:lang": "kn"
+ },
+ "sqlite_version": "3.49.1"
+}

@@ -1,0 +1,180 @@
+{
+ "model": "all-minilm",
+ "dims": 384,
+ "pairs": [
+  {
+   "a": "978-0-13-468599-1",
+   "b": "978-0-13-468598-4",
+   "cosine": 0.975
+  },
+  {
+   "a": "978-0-13-468599-1",
+   "b": "978-1-49-207800-5",
+   "cosine": 0.9054
+  },
+  {
+   "a": "CASE-1042",
+   "b": "CASE-1043",
+   "cosine": 0.955
+  },
+  {
+   "a": "CASE-1042",
+   "b": "CASE-2401",
+   "cosine": 0.7873
+  },
+  {
+   "a": "CASE-1042",
+   "b": "CASE-9917",
+   "cosine": 0.8062
+  },
+  {
+   "a": "order 55012",
+   "b": "order 55021",
+   "cosine": 0.9145
+  },
+  {
+   "a": "refund request",
+   "b": "return request",
+   "cosine": 0.5326
+  },
+  {
+   "a": "refund request",
+   "b": "shipping delay",
+   "cosine": 0.2301
+  }
+ ],
+ "case_queries_top1_correct": 5,
+ "case_queries": 8,
+ "isbn_queries_top1_correct": 1,
+ "isbn_queries": 8,
+ "rows": [
+  {
+   "query": "What is the status of CASE-1042?",
+   "expected": "CASE-1042",
+   "top1": "CASE-1043",
+   "rank_of_expected": 3,
+   "top1_score": 0.48,
+   "expected_score": 0.4485
+  },
+  {
+   "query": "What is the status of CASE-1043?",
+   "expected": "CASE-1043",
+   "top1": "CASE-1043",
+   "rank_of_expected": 1,
+   "top1_score": 0.4922,
+   "expected_score": 0.4922
+  },
+  {
+   "query": "What is the status of CASE-1024?",
+   "expected": "CASE-1024",
+   "top1": "CASE-1024",
+   "rank_of_expected": 1,
+   "top1_score": 0.4401,
+   "expected_score": 0.4401
+  },
+  {
+   "query": "What is the status of CASE-1402?",
+   "expected": "CASE-1402",
+   "top1": "CASE-4012",
+   "rank_of_expected": 2,
+   "top1_score": 0.4565,
+   "expected_score": 0.4381
+  },
+  {
+   "query": "What is the status of CASE-2041?",
+   "expected": "CASE-2041",
+   "top1": "CASE-2041",
+   "rank_of_expected": 1,
+   "top1_score": 0.4342,
+   "expected_score": 0.4342
+  },
+  {
+   "query": "What is the status of CASE-1044?",
+   "expected": "CASE-1044",
+   "top1": "CASE-1043",
+   "rank_of_expected": 5,
+   "top1_score": 0.4708,
+   "expected_score": 0.4214
+  },
+  {
+   "query": "What is the status of CASE-1049?",
+   "expected": "CASE-1049",
+   "top1": "CASE-1049",
+   "rank_of_expected": 1,
+   "top1_score": 0.4432,
+   "expected_score": 0.4432
+  },
+  {
+   "query": "What is the status of CASE-4012?",
+   "expected": "CASE-4012",
+   "top1": "CASE-4012",
+   "rank_of_expected": 1,
+   "top1_score": 0.5877,
+   "expected_score": 0.5877
+  },
+  {
+   "query": "Which case is about ISBN 978-0-13-468599-1?",
+   "expected": "CASE-1042",
+   "top1": "CASE-1402",
+   "rank_of_expected": 4,
+   "top1_score": 0.6319,
+   "expected_score": 0.568
+  },
+  {
+   "query": "Which case is about ISBN 978-0-13-468598-4?",
+   "expected": "CASE-1043",
+   "top1": "CASE-1402",
+   "rank_of_expected": 3,
+   "top1_score": 0.6394,
+   "expected_score": 0.592
+  },
+  {
+   "query": "Which case is about ISBN 978-1-49-207800-5?",
+   "expected": "CASE-1024",
+   "top1": "CASE-1402",
+   "rank_of_expected": 7,
+   "top1_score": 0.6455,
+   "expected_score": 0.4605
+  },
+  {
+   "query": "Which case is about ISBN 978-0-59-651798-4?",
+   "expected": "CASE-1402",
+   "top1": "CASE-1402",
+   "rank_of_expected": 1,
+   "top1_score": 0.6454,
+   "expected_score": 0.6454
+  },
+  {
+   "query": "Which case is about ISBN 978-0-13-235088-4?",
+   "expected": "CASE-2041",
+   "top1": "CASE-1402",
+   "rank_of_expected": 2,
+   "top1_score": 0.6438,
+   "expected_score": 0.6042
+  },
+  {
+   "query": "Which case is about ISBN 978-0-13-468597-7?",
+   "expected": "CASE-1044",
+   "top1": "CASE-1402",
+   "rank_of_expected": 5,
+   "top1_score": 0.6404,
+   "expected_score": 0.56
+  },
+  {
+   "query": "Which case is about ISBN 978-0-13-468596-0?",
+   "expected": "CASE-1049",
+   "top1": "CASE-1402",
+   "rank_of_expected": 8,
+   "top1_score": 0.6274,
+   "expected_score": 0.4282
+  },
+  {
+   "query": "Which case is about ISBN 978-1-49-207801-2?",
+   "expected": "CASE-4012",
+   "top1": "CASE-1402",
+   "rank_of_expected": 6,
+   "top1_score": 0.6546,
+   "expected_score": 0.5431
+  }
+ ]
+}

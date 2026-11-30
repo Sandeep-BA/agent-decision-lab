@@ -1,0 +1,93 @@
+{
+ "langgraph": "1.2.20",
+ "lenient": {
+  "retry_first_answer": {
+   "first_id": "f092e3aa",
+   "second_id": "a8fc8f05",
+   "ids_equal": false,
+   "after_first": {
+    "ok": true,
+    "interrupts": [
+     "Send the apology email for CASE-1042?"
+    ],
+    "log": []
+   },
+   "after_retry": {
+    "ok": true,
+    "interrupts": [],
+    "log": [
+     "refund=yes",
+     "email=yes"
+    ]
+   },
+   "pending_after_retry": []
+  },
+  "empty_map": {
+   "ok": true,
+   "interrupts": [
+    "Approve refund for CASE-1042?"
+   ],
+   "log": []
+  },
+  "bare_value_two_pending": {
+   "ok": false,
+   "error": "RuntimeError",
+   "reason": null,
+   "msg": "When there are multiple pending interrupts, you must specify the interrupt id when resuming. Docs: https://docs.langchain.com/oss/python/langgraph/interrupts#ha"
+  },
+  "unknown_id": {
+   "ok": true,
+   "interrupts": [
+    "Approve refund for CASE-1042?"
+   ],
+   "log": [],
+   "pending_after": [
+    "Approve refund for CASE-1042?"
+   ]
+  }
+ },
+ "strict": {
+  "retry_first_answer": {
+   "first_id": "7faa142a",
+   "second_id": "c72a8a64",
+   "ids_equal": false,
+   "after_first": {
+    "ok": true,
+    "interrupts": [
+     "Send the apology email for CASE-1042?"
+    ],
+    "log": []
+   },
+   "after_retry": {
+    "ok": false,
+    "error": "UnknownInterruptError",
+    "reason": "not_pending",
+    "msg": "Unknown or already-consumed interrupt: 7faa142a11bcb1f2faca37a5a642c4c4"
+   },
+   "pending_after_retry": [
+    "Send the apology email for CASE-1042?"
+   ]
+  },
+  "empty_map": {
+   "ok": false,
+   "error": "UnknownInterruptError",
+   "reason": "empty_map",
+   "msg": "The resume map names no interrupt"
+  },
+  "bare_value_two_pending": {
+   "ok": false,
+   "error": "UnknownInterruptError",
+   "reason": "ambiguous",
+   "msg": "When there are multiple pending interrupts, you must specify the interrupt id when resuming. Docs: https://docs.langchain.com/oss/python/langgraph/interrupts#ha"
+  },
+  "unknown_id": {
+   "ok": false,
+   "error": "UnknownInterruptError",
+   "reason": "not_pending",
+   "msg": "Unknown or already-consumed interrupt: 00000000000000000000000000000000",
+   "pending_after": [
+    "Approve refund for CASE-1042?"
+   ]
+  }
+ }
+}
