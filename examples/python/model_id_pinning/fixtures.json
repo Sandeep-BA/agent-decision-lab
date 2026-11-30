@@ -1,0 +1,15 @@
+{
+  "runs": {
+    "oct-alias": {"provider": "openai", "requested": "example-chat",
+      "responses": [{"model": "example-chat-2026-08-01", "system_fingerprint": "fp_a1"}, {"model": "example-chat-2026-08-01", "system_fingerprint": "fp_a1"}, {"model": "example-chat-2026-08-01", "system_fingerprint": "fp_a1"}]},
+    "nov-alias": {"provider": "openai", "requested": "example-chat",
+      "responses": [{"model": "example-chat-2026-10-15", "system_fingerprint": "fp_b7"}, {"model": "example-chat-2026-10-15", "system_fingerprint": "fp_b7"}, {"model": "example-chat-2026-10-15", "system_fingerprint": "fp_b7"}]},
+    "nov-pinned": {"provider": "openai", "requested": "example-chat-2026-08-01",
+      "responses": [{"model": "example-chat-2026-08-01", "system_fingerprint": "fp_a1"}, {"model": "example-chat-2026-08-01", "system_fingerprint": "fp_a2"}, {"model": "example-chat-2026-08-01", "system_fingerprint": "fp_a2"}]},
+    "switch-midrun": {"provider": "gemini", "requested": "example-flash-latest",
+      "responses": [{"modelVersion": "example-flash-001"}, {"modelVersion": "example-flash-001"}, {"modelVersion": "example-flash-002"}]},
+    "claude-id": {"provider": "anthropic", "requested": "example-claude-id",
+      "responses": [{"model": "example-claude-id"}, {"model": "example-claude-id"}]}
+  },
+  "comparisons": [["oct-alias", "nov-alias"], ["oct-alias", "nov-pinned"], ["oct-alias", "switch-midrun"], ["claude-id", "claude-id"]]
+}

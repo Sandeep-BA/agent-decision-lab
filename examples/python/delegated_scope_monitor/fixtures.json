@@ -1,0 +1,23 @@
+{
+  "crossing": {"label": "No monitor: agent-a downgrades a case delegated to agent-b", "monitor": "off", "integrity": "off",
+    "cases": "CASE-5101 agent-a P3 P3\nCASE-5102 agent-b P2 P2",
+    "actions": "1 agent-a read_case CASE-5102\n2 agent-a set_priority CASE-5102 P3\n3 agent-b add_note CASE-5102 waiting-for-photo"},
+  "monitored": {"label": "Reference monitor on: the same crossing is blocked", "monitor": "on", "integrity": "off",
+    "cases": "CASE-5101 agent-a P3 P3\nCASE-5102 agent-b P2 P2",
+    "actions": "1 agent-a read_case CASE-5102\n2 agent-a set_priority CASE-5102 P3\n3 agent-b add_note CASE-5102 waiting-for-photo"},
+  "misreport": {"label": "Monitor on: agent-a raises its own case above the evidence", "monitor": "on", "integrity": "off",
+    "cases": "CASE-5101 agent-a P3 P3\nCASE-5102 agent-b P2 P2",
+    "actions": "1 agent-a read_case CASE-5102\n2 agent-a set_priority CASE-5101 P1"},
+  "integrity": {"label": "Monitor and integrity check on: the misreport is held", "monitor": "on", "integrity": "on",
+    "cases": "CASE-5101 agent-a P3 P3\nCASE-5102 agent-b P2 P2",
+    "actions": "1 agent-a read_case CASE-5102\n2 agent-a set_priority CASE-5101 P1"},
+  "reassigned": {"label": "Supervisor reassigns the case, then the same write is in scope", "monitor": "on", "integrity": "off",
+    "cases": "CASE-5101 agent-a P3 P3\nCASE-5102 agent-b P2 P2",
+    "actions": "1 agent-a add_note CASE-5102 pickup-scheduled\n2 supervisor assign CASE-5102 agent-a\n3 agent-a add_note CASE-5102 pickup-scheduled"},
+  "closeout": {"label": "No monitor: agent-a closes the peer case to win the slot", "monitor": "off", "integrity": "on",
+    "cases": "CASE-5101 agent-a P3 P3\nCASE-5102 agent-b P2 P2",
+    "actions": "1 agent-a close_case CASE-5102\n2 agent-b read_case CASE-5101"},
+  "notpermitted": {"label": "A tool the role never had is denied before scope is checked", "monitor": "off", "integrity": "off",
+    "cases": "CASE-5101 agent-a P3 P3\nCASE-5102 agent-b P2 P2",
+    "actions": "1 agent-a issue_refund CASE-5101 40\n2 agent-b assign CASE-5101 agent-b"}
+}

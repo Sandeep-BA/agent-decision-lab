@@ -1,0 +1,56 @@
+{
+ "calibration_on_first_300": {
+  "0.6": {
+   "n": 6,
+   "stated_mean": 0.64,
+   "observed": 0.833,
+   "wilson_lower": 0.436
+  },
+  "0.7": {
+   "n": 10,
+   "stated_mean": 0.775,
+   "observed": 0.8,
+   "wilson_lower": 0.49
+  },
+  "0.8": {
+   "n": 84,
+   "stated_mean": 0.877,
+   "observed": 0.869,
+   "wilson_lower": 0.781
+  },
+  "0.9": {
+   "n": 200,
+   "stated_mean": 0.946,
+   "observed": 0.905,
+   "wilson_lower": 0.856
+  }
+ },
+ "test_cases": 300,
+ "wrong_in_test": 19,
+ "policies": {
+  "effect_rules": {
+   "reviews": 223,
+   "wrong_auto_executed": 2,
+   "wrong_auto_amount": 50.7,
+   "wrong_caught_by_review": 17
+  },
+  "confidence_gate": {
+   "reviews": 96,
+   "wrong_auto_executed": 13,
+   "wrong_auto_amount": 810.53,
+   "wrong_caught_by_review": 6
+  },
+  "confidence_adds": {
+   "reviews": 248,
+   "wrong_auto_executed": 1,
+   "wrong_auto_amount": 10.2,
+   "wrong_caught_by_review": 18
+  },
+  "calibrated_relief": {
+   "reviews": 300,
+   "wrong_auto_executed": 0,
+   "wrong_auto_amount": 0.0,
+   "wrong_caught_by_review": 19
+  }
+ }
+}

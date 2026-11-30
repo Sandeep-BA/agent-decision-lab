@@ -1,0 +1,1 @@
+# Author: Sandeep Belgavi. Standard library only (sqlite3 ships with CPython); nothing to install.

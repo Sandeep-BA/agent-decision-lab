@@ -1,0 +1,82 @@
+{
+ "replacement-to-refund": {
+  "decisions": [
+   "compensate",
+   "adopt",
+   "keep"
+  ],
+  "schedule": [
+   "release_stock",
+   "refund_card",
+   "email_customer"
+  ],
+  "escalate": [
+   "email:CASE-6204:replacement"
+  ],
+  "net": {
+   "stock:CASE-6204:978-0-14-044913-6": 0,
+   "courier:CASE-6204": 1,
+   "email:CASE-6204:replacement": 1,
+   "refund:CASE-6204": 1,
+   "email:CASE-6204:refund": 1
+  },
+  "naive_net": {
+   "stock:CASE-6204:978-0-14-044913-6": 1,
+   "courier:CASE-6204": 2,
+   "email:CASE-6204:replacement": 1,
+   "refund:CASE-6204": 1,
+   "email:CASE-6204:refund": 1
+  }
+ },
+ "credit-amount-changed": {
+  "decisions": [
+   "amend"
+  ],
+  "schedule": [
+   "revoke_store_credit",
+   "issue_store_credit",
+   "email_customer"
+  ],
+  "escalate": [],
+  "net": {
+   "credit:CASE-6211": 1,
+   "email:CASE-6211:credit": 1
+  },
+  "naive_net": {
+   "credit:CASE-6211": 2,
+   "email:CASE-6211:credit": 1
+  }
+ },
+ "same-plan-again": {
+  "decisions": [
+   "adopt"
+  ],
+  "schedule": [
+   "schedule_pickup"
+  ],
+  "escalate": [],
+  "net": {
+   "stock:CASE-6230:978-0-19-953556-9": 1,
+   "courier:CASE-6230": 1
+  },
+  "naive_net": {
+   "stock:CASE-6230:978-0-19-953556-9": 2,
+   "courier:CASE-6230": 1
+  }
+ },
+ "irreversible-changed": {
+  "decisions": [
+   "keep"
+  ],
+  "schedule": [],
+  "escalate": [
+   "refund:CASE-6242"
+  ],
+  "net": {
+   "refund:CASE-6242": 1
+  },
+  "naive_net": {
+   "refund:CASE-6242": 2
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "runs": {
+  "oct-alias": {
+   "run": "oct-alias",
+   "provider": "openai",
+   "requested": "example-chat",
+   "served": {
+    "example-chat-2026-08-01": 3
+   },
+   "fingerprints": [
+    "fp_a1"
+   ],
+   "pinned": false
+  },
+  "nov-alias": {
+   "run": "nov-alias",
+   "provider": "openai",
+   "requested": "example-chat",
+   "served": {
+    "example-chat-2026-10-15": 3
+   },
+   "fingerprints": [
+    "fp_b7"
+   ],
+   "pinned": false
+  },
+  "nov-pinned": {
+   "run": "nov-pinned",
+   "provider": "openai",
+   "requested": "example-chat-2026-08-01",
+   "served": {
+    "example-chat-2026-08-01": 3
+   },
+   "fingerprints": [
+    "fp_a1",
+    "fp_a2"
+   ],
+   "pinned": true
+  },
+  "switch-midrun": {
+   "run": "switch-midrun",
+   "provider": "gemini",
+   "requested": "example-flash-latest",
+   "served": {
+    "example-flash-001": 2,
+    "example-flash-002": 1
+   },
+   "fingerprints": [],
+   "pinned": false
+  },
+  "claude-id": {
+   "run": "claude-id",
+   "provider": "anthropic",
+   "requested": "example-claude-id",
+   "served": {
+    "example-claude-id": 2
+   },
+   "fingerprints": [],
+   "pinned": true
+  }
+ },
+ "comparisons": {
+  "oct-alias vs nov-alias": {
+   "comparable": "no",
+   "reasons": [
+    "served models differ: example-chat-2026-08-01 vs example-chat-2026-10-15"
+   ]
+  },
+  "oct-alias vs nov-pinned": {
+   "comparable": "with caution",
+   "reasons": [
+    "same model, different backend fingerprint: compare with care"
+   ]
+  },
+  "oct-alias vs switch-midrun": {
+   "comparable": "no",
+   "reasons": [
+    "switch-midrun was served by 2 models: ['example-flash-001', 'example-flash-002']"
+   ]
+  },
+  "claude-id vs claude-id": {
+   "comparable": "yes",
+   "reasons": []
+  }
+ }
+}

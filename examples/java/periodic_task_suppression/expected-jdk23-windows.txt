@@ -1,0 +1,9 @@
+java.version=23.0.2
+scheduleAtFixedRate, no catch: runs=3 isDone=true isCancelled=false
+  future.get() -> java.lang.IllegalStateException: supplier feed returned no rows on run 3
+scheduleWithFixedDelay, no catch: runs=3 isDone=true isCancelled=false
+  future.get() -> java.lang.IllegalStateException: supplier feed returned no rows on run 3
+  [stock-sync] run failed and was logged: supplier feed returned no rows on run 3
+scheduleAtFixedRate, catching wrapper: kept running after run 3=true isDone=false
+  failures logged=1 (still scheduled: true)
+heartbeat checker: job stopped after runs=3; stale heartbeat detected yes (threshold 3 periods = 150 ms)

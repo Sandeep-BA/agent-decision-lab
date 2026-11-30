@@ -1,0 +1,74 @@
+[
+ {
+  "reply": "fenced",
+  "stored_as": "message_only",
+  "replay_parser": "parse_without_fence",
+  "result": "resume fails: JSONDecodeError"
+ },
+ {
+  "reply": "fenced",
+  "stored_as": "message_only",
+  "replay_parser": "parse_schema_reply",
+  "result": "same as live"
+ },
+ {
+  "reply": "fenced",
+  "stored_as": "parsed",
+  "replay_parser": "parse_without_fence",
+  "result": "same as live"
+ },
+ {
+  "reply": "fenced",
+  "stored_as": "parsed",
+  "replay_parser": "parse_schema_reply",
+  "result": "same as live"
+ },
+ {
+  "reply": "plain",
+  "stored_as": "message_only",
+  "replay_parser": "parse_without_fence",
+  "result": "same as live"
+ },
+ {
+  "reply": "plain",
+  "stored_as": "message_only",
+  "replay_parser": "parse_schema_reply",
+  "result": "same as live"
+ },
+ {
+  "reply": "plain",
+  "stored_as": "parsed",
+  "replay_parser": "parse_without_fence",
+  "result": "same as live"
+ },
+ {
+  "reply": "plain",
+  "stored_as": "parsed",
+  "replay_parser": "parse_schema_reply",
+  "result": "same as live"
+ },
+ {
+  "reply": "fenced-no-lang",
+  "stored_as": "message_only",
+  "replay_parser": "parse_without_fence",
+  "result": "resume fails: JSONDecodeError"
+ },
+ {
+  "reply": "fenced-no-lang",
+  "stored_as": "message_only",
+  "replay_parser": "parse_schema_reply",
+  "result": "same as live"
+ },
+ {
+  "reply": "fenced-no-lang",
+  "stored_as": "parsed",
+  "replay_parser": "parse_without_fence",
+  "result": "same as live"
+ },
+ {
+  "reply": "fenced-no-lang",
+  "stored_as": "parsed",
+  "replay_parser": "parse_schema_reply",
+  "result": "same as live"
+ }
+]
