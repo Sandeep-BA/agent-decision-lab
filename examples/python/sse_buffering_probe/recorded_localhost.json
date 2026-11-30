@@ -1,0 +1,49 @@
+{
+  "python": "3.13.5",
+  "os": "Windows",
+  "events": 20,
+  "interval_s": 0.1,
+  "buffer_threshold_bytes": 4096,
+  "results": [
+    {
+      "mode": "direct",
+      "events": 20,
+      "first_event_s": 0.002,
+      "median_lag_s": 0.008,
+      "max_lag_s": 0.012,
+      "bursts": 20
+    },
+    {
+      "mode": "passthrough",
+      "events": 20,
+      "first_event_s": 0.003,
+      "median_lag_s": 0.008,
+      "max_lag_s": 0.014,
+      "bursts": 20
+    },
+    {
+      "mode": "buffer",
+      "events": 20,
+      "first_event_s": 2.014,
+      "median_lag_s": 1.114,
+      "max_lag_s": 2.014,
+      "bursts": 1
+    },
+    {
+      "mode": "gzip",
+      "events": 20,
+      "first_event_s": 2.015,
+      "median_lag_s": 1.115,
+      "max_lag_s": 2.015,
+      "bursts": 1
+    },
+    {
+      "mode": "gzip_flush",
+      "events": 20,
+      "first_event_s": 0.004,
+      "median_lag_s": 0.008,
+      "max_lag_s": 0.013,
+      "bursts": 20
+    }
+  ]
+}

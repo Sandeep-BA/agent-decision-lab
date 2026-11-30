@@ -1,0 +1,40 @@
+{
+  "findings": [
+    {
+      "list": "allow",
+      "detector": "env assignment",
+      "fingerprint": "sha256:b4cf8c1a2f (19 chars)"
+    },
+    {
+      "list": "allow",
+      "detector": "sshpass -p",
+      "fingerprint": "sha256:4588e4e38b (19 chars)"
+    },
+    {
+      "list": "allow",
+      "detector": "mysql -p",
+      "fingerprint": "sha256:7d9e91802e (19 chars)"
+    },
+    {
+      "list": "allow",
+      "detector": "curl -u",
+      "fingerprint": "sha256:e96d85a1b7 (19 chars)"
+    },
+    {
+      "list": "allow",
+      "detector": "URL userinfo",
+      "fingerprint": "sha256:30b1837e94 (19 chars)"
+    },
+    {
+      "list": "allow",
+      "detector": "Authorization header",
+      "fingerprint": "sha256:725808d979 (28 chars)"
+    }
+  ],
+  "format_only_scanner_flags": 0,
+  "reference_not_flagged": true,
+  "history": {
+    "findings_in_history": 6,
+    "still_in_current_tree": 0
+  }
+}

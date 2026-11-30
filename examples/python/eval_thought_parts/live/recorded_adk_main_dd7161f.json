@@ -1,0 +1,9 @@
+{
+ "google_adk": "2.14.0",
+ "google_genai": "2.34.0",
+ "results": {
+  "thought_then_answer": "Your order CASE-4127 is eligible for a refund of the full amount. You will see it in 3 to 5 days.",
+  "thought_only": "",
+  "answer_only": "Your order CASE-4127 is eligible for a refund of the full amount. You will see it in 3 to 5 days."
+ }
+}
