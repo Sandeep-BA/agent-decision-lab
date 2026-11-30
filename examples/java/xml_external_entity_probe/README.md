@@ -1,8 +1,8 @@
-# Java XML Parsers and External Entities: What JDK 17 and JDK 23 Resolve by Default and the Settings That Stop It
+# Java XML Parsers and External Entities: What JDK 23 Resolves by Default and the Settings That Stop It
 
 Author: **Sandeep Belgavi**.
 
-Original teaching example, companion to *Java XML Parsers and External Entities: What JDK 17 and JDK 23 Resolve by Default and the Settings That Stop It* (https://aicassindra.com/blogs/security/java_xml_external_entities_jdk.html).
+Original teaching example, companion to *Java XML Parsers and External Entities: What JDK 23 Resolves by Default and the Settings That Stop It* (https://aicassindra.com/blogs/security/java_xml_external_entities_jdk.html).
 
 `src/XxeProbe.java` writes a synthetic secret file, then parses a document whose DOCTYPE declares an external entity pointing at it with DocumentBuilderFactory, SAXParserFactory, XMLInputFactory and TransformerFactory, each with default settings and with the hardening settings. `run.sh` runs it three times: defaults, `-Djdk.xml.dtd.support=deny`, and the JDK `jaxp-strict.properties.template` as `java.xml.config.file`.
 
