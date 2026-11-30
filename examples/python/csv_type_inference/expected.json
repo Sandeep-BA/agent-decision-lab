@@ -1,0 +1,69 @@
+{
+ "report": {
+  "order_id": {
+   "risks": [],
+   "dtype": "int64",
+   "blank_is_missing": false
+  },
+  "isbn": {
+   "risks": [
+    "leading zeros in 2 values (for example 0143127748) would be dropped by integer inference"
+   ],
+   "dtype": "string",
+   "blank_is_missing": false
+  },
+  "customer_code": {
+   "risks": [
+    "leading zeros in 3 values (for example 00412) would be dropped by integer inference"
+   ],
+   "dtype": "string",
+   "blank_is_missing": false
+  },
+  "region": {
+   "risks": [
+    "values NA, null are default NA strings and would load as missing"
+   ],
+   "dtype": "string",
+   "blank_is_missing": false
+  },
+  "qty": {
+   "risks": [],
+   "dtype": "Int64",
+   "blank_is_missing": true
+  },
+  "ref": {
+   "risks": [
+    "values N/A, null are default NA strings and would load as missing"
+   ],
+   "dtype": "string",
+   "blank_is_missing": false
+  },
+  "parent_order_id": {
+   "risks": [
+    "2 integers above 2**53 with 1 blank(s): the column would become float64 and lose exactness"
+   ],
+   "dtype": "string",
+   "blank_is_missing": true
+  }
+ },
+ "contract": {
+  "dtype": {
+   "order_id": "int64",
+   "isbn": "string",
+   "customer_code": "string",
+   "region": "string",
+   "qty": "Int64",
+   "ref": "string",
+   "parent_order_id": "string"
+  },
+  "keep_default_na": false,
+  "na_values": {
+   "qty": [
+    ""
+   ],
+   "parent_order_id": [
+    ""
+   ]
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "checked": [
+  "fetch",
+  "list",
+  "open",
+  "dict",
+  "lookup_order",
+  "input",
+  "refund-status",
+  "match",
+  "lookup_order"
+ ],
+ "problems": {
+  "list": [
+   "a Python builtin; a builtins-first sandbox calls the builtin instead"
+  ],
+  "open": [
+   "a Python builtin; a builtins-first sandbox calls the builtin instead"
+  ],
+  "dict": [
+   "a Python builtin; a builtins-first sandbox calls the builtin instead"
+  ],
+  "lookup_order": [
+   "registered 2 times"
+  ],
+  "input": [
+   "a Python builtin; a builtins-first sandbox calls the builtin instead"
+  ],
+  "refund-status": [
+   "not a Python identifier, so generated code cannot call it"
+  ]
+ },
+ "prefixed": {
+  "dict": "shop_dict",
+  "fetch": "shop_fetch",
+  "input": "shop_input",
+  "list": "shop_list",
+  "lookup_order": "shop_lookup_order",
+  "match": "shop_match",
+  "open": "shop_open",
+  "refund-status": "shop_refund-status"
+ },
+ "problems_after_prefix": {
+  "shop_refund-status": [
+   "not a Python identifier, so generated code cannot call it"
+  ]
+ }
+}

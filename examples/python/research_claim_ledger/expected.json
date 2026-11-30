@@ -1,0 +1,39 @@
+{
+ "status": {
+  "C1": {
+   "status": "supported",
+   "contributed_by": [
+    "model"
+   ],
+   "reasons": []
+  },
+  "C2": {
+   "status": "supported",
+   "contributed_by": [
+    "model",
+    "person"
+   ],
+   "reasons": []
+  },
+  "C3": {
+   "status": "candidate",
+   "contributed_by": [
+    "model"
+   ],
+   "reasons": [
+    "open check K3: rule out the October price change as the cause",
+    "open objection O1 by jenya"
+   ]
+  }
+ },
+ "refused": [
+  {
+   "refused": "K2",
+   "reason": "narrative is not accepted evidence"
+  },
+  {
+   "refused": "O1",
+   "reason": "narrative cannot close an objection"
+  }
+ ]
+}

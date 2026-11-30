@@ -1,0 +1,34 @@
+{
+ "pydantic_monty": "1.6.0",
+ "python": "3.13.5",
+ "monty": [
+  {
+   "code": "list()",
+   "result": "[]",
+   "host_calls": []
+  },
+  {
+   "code": "fetch()",
+   "result": "{'case': 'CASE-4101', 'status': 'open'}",
+   "host_calls": [
+    "fetch"
+   ]
+  },
+  {
+   "code": "len([1, 2])",
+   "result": "2",
+   "host_calls": []
+  },
+  {
+   "code": "list(range(3))",
+   "result": "[0, 1, 2]",
+   "host_calls": []
+  }
+ ],
+ "cpython": {
+  "list() with host list in globals": "['CASE-4101', 'CASE-4102']",
+  "host_calls": [
+   "list"
+  ]
+ }
+}

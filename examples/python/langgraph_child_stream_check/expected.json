@@ -1,0 +1,178 @@
+{
+ "fixed_release_namespace_consumer": {
+  "metrics": {
+   "release": "1.2.22",
+   "child_config": "own_thread_id",
+   "subgraphs": "yes",
+   "consumer": "namespace",
+   "final_result_check": "pass",
+   "stream_contract_check": "fail",
+   "events_delivered": 12,
+   "child_chunks_expected": 7,
+   "child_chunks_delivered": 7,
+   "child_chunks_in_child_panel": 0,
+   "child_chunks_in_parent_bubble": 7,
+   "child_whole_messages": 0,
+   "parent_chunks_delivered": 5,
+   "parent_chunks_misfiled": 0,
+   "child_namespace": "()",
+   "leaked_into_caller_stream": false
+  },
+  "problems": [
+   "7 child chunks were filed in the parent bubble"
+  ]
+ },
+ "fixed_release_node_consumer": {
+  "metrics": {
+   "release": "1.2.22",
+   "child_config": "own_thread_id",
+   "subgraphs": "yes",
+   "consumer": "node_metadata",
+   "final_result_check": "pass",
+   "stream_contract_check": "pass",
+   "events_delivered": 12,
+   "child_chunks_expected": 7,
+   "child_chunks_delivered": 7,
+   "child_chunks_in_child_panel": 7,
+   "child_chunks_in_parent_bubble": 0,
+   "child_whole_messages": 0,
+   "parent_chunks_delivered": 5,
+   "parent_chunks_misfiled": 0,
+   "child_namespace": "()",
+   "leaked_into_caller_stream": false
+  },
+  "problems": []
+ },
+ "regression_own_thread_id": {
+  "metrics": {
+   "release": "1.2.19-1.2.21",
+   "child_config": "own_thread_id",
+   "subgraphs": "yes",
+   "consumer": "namespace",
+   "final_result_check": "pass",
+   "stream_contract_check": "fail",
+   "events_delivered": 6,
+   "child_chunks_expected": 7,
+   "child_chunks_delivered": 0,
+   "child_chunks_in_child_panel": 0,
+   "child_chunks_in_parent_bubble": 0,
+   "child_whole_messages": 1,
+   "parent_chunks_delivered": 5,
+   "parent_chunks_misfiled": 0,
+   "child_namespace": "not delivered",
+   "leaked_into_caller_stream": false
+  },
+  "problems": [
+   "subgraphs=True asked for the child's events but 7 of 7 child chunks never arrived"
+  ]
+ },
+ "regression_inherit_control": {
+  "metrics": {
+   "release": "1.2.19-1.2.21",
+   "child_config": "inherit",
+   "subgraphs": "yes",
+   "consumer": "namespace",
+   "final_result_check": "pass",
+   "stream_contract_check": "pass",
+   "events_delivered": 12,
+   "child_chunks_expected": 7,
+   "child_chunks_delivered": 7,
+   "child_chunks_in_child_panel": 7,
+   "child_chunks_in_parent_bubble": 0,
+   "child_whole_messages": 0,
+   "parent_chunks_delivered": 5,
+   "parent_chunks_misfiled": 0,
+   "child_namespace": "('delegate:<task-id>',)",
+   "leaked_into_caller_stream": false
+  },
+  "problems": []
+ },
+ "old_release_leak_without_subgraphs": {
+  "metrics": {
+   "release": "1.2.18",
+   "child_config": "own_thread_id",
+   "subgraphs": "no",
+   "consumer": "namespace",
+   "final_result_check": "pass",
+   "stream_contract_check": "fail",
+   "events_delivered": 12,
+   "child_chunks_expected": 0,
+   "child_chunks_delivered": 7,
+   "child_chunks_in_child_panel": 0,
+   "child_chunks_in_parent_bubble": 7,
+   "child_whole_messages": 0,
+   "parent_chunks_delivered": 5,
+   "parent_chunks_misfiled": 0,
+   "child_namespace": "no namespace",
+   "leaked_into_caller_stream": true
+  },
+  "problems": [
+   "subgraphs=False but 7 child chunks arrived as the caller's own"
+  ]
+ },
+ "fixed_release_without_subgraphs": {
+  "metrics": {
+   "release": "1.2.22",
+   "child_config": "own_thread_id",
+   "subgraphs": "no",
+   "consumer": "namespace",
+   "final_result_check": "pass",
+   "stream_contract_check": "pass",
+   "events_delivered": 6,
+   "child_chunks_expected": 0,
+   "child_chunks_delivered": 0,
+   "child_chunks_in_child_panel": 0,
+   "child_chunks_in_parent_bubble": 0,
+   "child_whole_messages": 1,
+   "parent_chunks_delivered": 5,
+   "parent_chunks_misfiled": 0,
+   "child_namespace": "not delivered",
+   "leaked_into_caller_stream": false
+  },
+  "problems": []
+ },
+ "own_checkpoint_ns_fixed": {
+  "metrics": {
+   "release": "1.2.22",
+   "child_config": "own_checkpoint_ns",
+   "subgraphs": "yes",
+   "consumer": "namespace",
+   "final_result_check": "pass",
+   "stream_contract_check": "fail",
+   "events_delivered": 12,
+   "child_chunks_expected": 7,
+   "child_chunks_delivered": 7,
+   "child_chunks_in_child_panel": 0,
+   "child_chunks_in_parent_bubble": 7,
+   "child_whole_messages": 0,
+   "parent_chunks_delivered": 5,
+   "parent_chunks_misfiled": 0,
+   "child_namespace": "()",
+   "leaked_into_caller_stream": false
+  },
+  "problems": [
+   "7 child chunks were filed in the parent bubble"
+  ]
+ },
+ "inherit_namespace_consumer": {
+  "metrics": {
+   "release": "1.2.22",
+   "child_config": "inherit",
+   "subgraphs": "yes",
+   "consumer": "namespace",
+   "final_result_check": "pass",
+   "stream_contract_check": "pass",
+   "events_delivered": 12,
+   "child_chunks_expected": 7,
+   "child_chunks_delivered": 7,
+   "child_chunks_in_child_panel": 7,
+   "child_chunks_in_parent_bubble": 0,
+   "child_whole_messages": 0,
+   "parent_chunks_delivered": 5,
+   "parent_chunks_misfiled": 0,
+   "child_namespace": "('delegate:<task-id>',)",
+   "leaked_into_caller_stream": false
+  },
+  "problems": []
+ }
+}

@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Only for the optional live probe (run_probe.py); example.py and the tests need nothing.
+psycopg[binary]==3.2.10

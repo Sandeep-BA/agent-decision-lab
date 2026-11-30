@@ -1,0 +1,32 @@
+  ok SELECT version() -> [('PostgreSQL 18.4 on x86_64-windows, compiled by msvc-19.44.35226, 64-bit',)]
+  ok DROP TABLE IF EXISTS refund_audit, refunds
+  ok CREATE TABLE refunds (
+  ok CREATE TABLE refund_audit (
+  ok CREATE OR REPLACE FUNCTION audit_refund() RETURNS trigger LANGUAGE plp
+  ok CREATE TRIGGER refunds_audit BEFORE UPDATE ON refunds FOR EACH ROW EXE
+  ok INSERT INTO refunds(id, case_id, amount, status) VALUES (1, 'CASE-2101
+--- request 1: agent run, transaction-local settings
+  ok BEGIN
+  ok SELECT set_config('app.actor_type', 'agent', true), set_config('app.ac -> [('agent', 'refund-agent', 'geetha', 'run-7f3a', 'model-2026-11-01')]
+  ok UPDATE refunds SET status = 'approved' WHERE id = 1
+  ok COMMIT
+--- request 2 on the same pooled session, nothing set: must fail
+  ERROR UPDATE refunds SET status = 'approved' WHERE id = 2 -> refund 2 changed without an actor (set app.actor_type and app.actor_id in this transaction)
+--- request 3: session-level SET by a careless handler
+  ok SET app.actor_type = 'agent'
+  ok SET app.actor_id = 'refund-agent'
+  ok SET app.on_behalf_of = 'geetha'
+  ok SET app.run_id = 'run-7f3a'
+  ok UPDATE refunds SET status = 'approved' WHERE id = 2
+--- request 4: a different person (Jenya) reuses the session and sets nothing: inherits the agent identity
+  ok UPDATE refunds SET status = 'rejected' WHERE id = 3
+  ok RESET ALL
+--- request 5: after RESET ALL nothing leaks
+  ERROR UPDATE refunds SET status = 'approved' WHERE id = 3 -> refund 3 changed without an actor (set app.actor_type and app.actor_id in this transaction)
+--- request 6: agent without on_behalf_of: must fail
+  ok BEGIN
+  ok SELECT set_config('app.actor_type', 'agent', true), set_config('app.ac -> [('agent', 'refund-agent')]
+  ERROR UPDATE refunds SET status = 'approved' WHERE id = 3 -> agent change to refund 3 needs on_behalf_of and run_id
+  ok ROLLBACK
+  ok SELECT refund_id, old_status, new_status, db_role, actor_type, actor_i -> [(1, 'proposed', 'approved', 'postgres', 'agent', 'refund-agent', 'geetha', 'run-7f3a', 'model-2026-11-01'), (2, 'proposed', 'approved', 'postgres', 'agent', 'refund-agent', 'geetha', 'run-7f3a', None), (3, 'proposed', 'rejected', 'postgres', 'agent', 'refund-agent', 'geetha', 'run-7f3a', None)]
+  ok SELECT id, status, updated_by FROM refunds ORDER BY id -> [(1, 'approved', 'postgres'), (2, 'approved', 'postgres'), (3, 'rejected', 'postgres')]

@@ -1,0 +1,119 @@
+{
+ "langgraph": "1.2.18",
+ "langchain_core": "1.8.1",
+ "python": "3.13.5",
+ "cases": [
+  {
+   "child_config": "inherit",
+   "subgraphs": false,
+   "events": 6,
+   "token_chunks": 0,
+   "token_namespaces": [],
+   "parent_token_chunks": 5,
+   "parent_token_namespaces": [
+    "null"
+   ],
+   "nodes": [
+    "delegate",
+    "reply"
+   ],
+   "non_chunk_events": [
+    [
+     "delegate",
+     "AIMessage",
+     "null"
+    ]
+   ]
+  },
+  {
+   "child_config": "inherit",
+   "subgraphs": true,
+   "events": 12,
+   "token_chunks": 7,
+   "token_namespaces": [
+    "[\"delegate:<task-id>\"]"
+   ],
+   "parent_token_chunks": 5,
+   "parent_token_namespaces": [
+    "[]"
+   ],
+   "nodes": [
+    "draft",
+    "reply"
+   ],
+   "non_chunk_events": []
+  },
+  {
+   "child_config": "own_thread_id",
+   "subgraphs": false,
+   "events": 12,
+   "token_chunks": 7,
+   "token_namespaces": [
+    "null"
+   ],
+   "parent_token_chunks": 5,
+   "parent_token_namespaces": [
+    "null"
+   ],
+   "nodes": [
+    "draft",
+    "reply"
+   ],
+   "non_chunk_events": []
+  },
+  {
+   "child_config": "own_thread_id",
+   "subgraphs": true,
+   "events": 12,
+   "token_chunks": 7,
+   "token_namespaces": [
+    "[]"
+   ],
+   "parent_token_chunks": 5,
+   "parent_token_namespaces": [
+    "[]"
+   ],
+   "nodes": [
+    "draft",
+    "reply"
+   ],
+   "non_chunk_events": []
+  },
+  {
+   "child_config": "own_checkpoint_ns",
+   "subgraphs": false,
+   "events": 12,
+   "token_chunks": 7,
+   "token_namespaces": [
+    "null"
+   ],
+   "parent_token_chunks": 5,
+   "parent_token_namespaces": [
+    "null"
+   ],
+   "nodes": [
+    "draft",
+    "reply"
+   ],
+   "non_chunk_events": []
+  },
+  {
+   "child_config": "own_checkpoint_ns",
+   "subgraphs": true,
+   "events": 12,
+   "token_chunks": 7,
+   "token_namespaces": [
+    "[]"
+   ],
+   "parent_token_chunks": 5,
+   "parent_token_namespaces": [
+    "[]"
+   ],
+   "nodes": [
+    "draft",
+    "reply"
+   ],
+   "non_chunk_events": []
+  }
+ ]
+}

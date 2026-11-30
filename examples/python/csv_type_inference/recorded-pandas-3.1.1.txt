@@ -1,0 +1,260 @@
+{
+ "pandas": "3.1.1",
+ "python": "3.13.5",
+ "cases": [
+  {
+   "label": "defaults",
+   "kwargs": {},
+   "columns": {
+    "order_id": {
+     "dtype": "int64",
+     "values": [
+      9007199254740993,
+      9007199254740995,
+      9007199254740997
+     ]
+    },
+    "isbn": {
+     "dtype": "int64",
+     "values": [
+      143127748,
+      306406152,
+      9780306406157
+     ]
+    },
+    "customer_code": {
+     "dtype": "int64",
+     "values": [
+      412,
+      977,
+      1200
+     ]
+    },
+    "region": {
+     "dtype": "str",
+     "values": [
+      null,
+      "EU",
+      null
+     ]
+    },
+    "qty": {
+     "dtype": "float64",
+     "values": [
+      2.0,
+      null,
+      1.0
+     ]
+    },
+    "ref": {
+     "dtype": "str",
+     "values": [
+      null,
+      null,
+      "ok"
+     ]
+    }
+   }
+  },
+  {
+   "label": "dtype_str",
+   "kwargs": {
+    "dtype": "<class 'str'>"
+   },
+   "columns": {
+    "order_id": {
+     "dtype": "str",
+     "values": [
+      "9007199254740993",
+      "9007199254740995",
+      "9007199254740997"
+     ]
+    },
+    "isbn": {
+     "dtype": "str",
+     "values": [
+      "0143127748",
+      "0306406152",
+      "9780306406157"
+     ]
+    },
+    "customer_code": {
+     "dtype": "str",
+     "values": [
+      "00412",
+      "00977",
+      "01200"
+     ]
+    },
+    "region": {
+     "dtype": "str",
+     "values": [
+      null,
+      "EU",
+      null
+     ]
+    },
+    "qty": {
+     "dtype": "str",
+     "values": [
+      "2",
+      null,
+      "1"
+     ]
+    },
+    "ref": {
+     "dtype": "str",
+     "values": [
+      null,
+      null,
+      "ok"
+     ]
+    }
+   }
+  },
+  {
+   "label": "dtype_str_no_default_na",
+   "kwargs": {
+    "dtype": "<class 'str'>",
+    "keep_default_na": "False",
+    "na_values": "['']"
+   },
+   "columns": {
+    "order_id": {
+     "dtype": "str",
+     "values": [
+      "9007199254740993",
+      "9007199254740995",
+      "9007199254740997"
+     ]
+    },
+    "isbn": {
+     "dtype": "str",
+     "values": [
+      "0143127748",
+      "0306406152",
+      "9780306406157"
+     ]
+    },
+    "customer_code": {
+     "dtype": "str",
+     "values": [
+      "00412",
+      "00977",
+      "01200"
+     ]
+    },
+    "region": {
+     "dtype": "str",
+     "values": [
+      "NA",
+      "EU",
+      "null"
+     ]
+    },
+    "qty": {
+     "dtype": "str",
+     "values": [
+      "2",
+      null,
+      "1"
+     ]
+    },
+    "ref": {
+     "dtype": "str",
+     "values": [
+      "null",
+      "N/A",
+      "ok"
+     ]
+    }
+   }
+  },
+  {
+   "label": "typed_contract",
+   "kwargs": {
+    "dtype": "{'order_id': 'string', 'isbn': 'string', 'customer_code': 'string', 'region': 'string', 'ref': 'string', 'qty': 'Int64'}",
+    "keep_default_na": "False",
+    "na_values": "{'qty': ['']}"
+   },
+   "columns": {
+    "order_id": {
+     "dtype": "string",
+     "values": [
+      "9007199254740993",
+      "9007199254740995",
+      "9007199254740997"
+     ]
+    },
+    "isbn": {
+     "dtype": "string",
+     "values": [
+      "0143127748",
+      "0306406152",
+      "9780306406157"
+     ]
+    },
+    "customer_code": {
+     "dtype": "string",
+     "values": [
+      "00412",
+      "00977",
+      "01200"
+     ]
+    },
+    "region": {
+     "dtype": "string",
+     "values": [
+      "NA",
+      "EU",
+      "null"
+     ]
+    },
+    "qty": {
+     "dtype": "Int64",
+     "values": [
+      2,
+      null,
+      1
+     ]
+    },
+    "ref": {
+     "dtype": "string",
+     "values": [
+      "null",
+      "N/A",
+      "ok"
+     ]
+    }
+   }
+  }
+ ],
+ "order_id_default_exact": [
+  "9007199254740993",
+  "9007199254740995",
+  "9007199254740997"
+ ]
+}
+{
+ "blank_in_long_id_default": {
+  "dtype": "float64",
+  "as_int": [
+   9007199254740992,
+   null,
+   9007199254740996
+  ],
+  "repr": [
+   "9007199254740992.0",
+   "nan",
+   "9007199254740996.0"
+  ]
+ },
+ "blank_in_long_id_Int64": {
+  "dtype": "Int64",
+  "values": [
+   9007199254740993,
+   null,
+   9007199254740995
+  ]
+ }
+}

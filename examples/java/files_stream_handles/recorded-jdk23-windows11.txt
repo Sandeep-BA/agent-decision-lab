@@ -1,0 +1,18 @@
+java 23.0.2 on Windows 11
+1 lines().count() without close: count=2, delete -> deleted
+2 lines() in try-with-resources: count=2, delete -> deleted
+3 readAllLines: size=3, delete -> deleted
+4 list().count() without close: entries=1, delete dir -> deleted
+5 list() in try-with-resources: entries=1, delete dir -> deleted
+6 exception in pipeline: bad row
+6 after exception with try-with-resources, delete -> deleted
+7 walk() collected without close: files=1, delete leaf dir -> deleted
+7 after System.gc(), delete leaf dir -> NoSuchFileException
+---
+java 23.0.2 on Windows 11, n=2000
+baseline=342
+after 2000 closed Files.lines=347 (delta +5)
+after 2000 unclosed Files.lines=769 (delta +422)
+after 2000 unclosed Files.list still referenced=2767 (delta +1998)
+after System.gc()=2350 (delta -417)
+after closing the Files.list streams=353 (delta -1997)
