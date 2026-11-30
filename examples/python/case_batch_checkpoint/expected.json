@@ -1,0 +1,66 @@
+{
+  "crash after 263 items, chunk=10, keyed=True": {
+    "attempts": 2,
+    "model_calls": 503,
+    "redone_model_calls": 3,
+    "tags_applied": 495,
+    "cases_tagged_twice": 0,
+    "duplicates_prevented_by_key": 3,
+    "skipped": 5
+  },
+  "crash after 263 items, chunk=10, keyed=False": {
+    "attempts": 2,
+    "model_calls": 503,
+    "redone_model_calls": 3,
+    "tags_applied": 498,
+    "cases_tagged_twice": 3,
+    "duplicates_prevented_by_key": 0,
+    "skipped": 5
+  },
+  "crash after 263 items, chunk=50, keyed=True": {
+    "attempts": 2,
+    "model_calls": 513,
+    "redone_model_calls": 13,
+    "tags_applied": 495,
+    "cases_tagged_twice": 0,
+    "duplicates_prevented_by_key": 13,
+    "skipped": 5
+  },
+  "crash after 263 items, chunk=50, keyed=False": {
+    "attempts": 2,
+    "model_calls": 513,
+    "redone_model_calls": 13,
+    "tags_applied": 508,
+    "cases_tagged_twice": 13,
+    "duplicates_prevented_by_key": 0,
+    "skipped": 5
+  },
+  "crash after 263 items, chunk=200, keyed=True": {
+    "attempts": 2,
+    "model_calls": 563,
+    "redone_model_calls": 63,
+    "tags_applied": 495,
+    "cases_tagged_twice": 0,
+    "duplicates_prevented_by_key": 63,
+    "skipped": 5
+  },
+  "crash after 263 items, chunk=200, keyed=False": {
+    "attempts": 2,
+    "model_calls": 563,
+    "redone_model_calls": 63,
+    "tags_applied": 558,
+    "cases_tagged_twice": 63,
+    "duplicates_prevented_by_key": 0,
+    "skipped": 5
+  },
+  "no crash, chunk=50": {
+    "attempts": 1,
+    "model_calls": 500,
+    "redone_model_calls": 0,
+    "tags_applied": 495,
+    "cases_tagged_twice": 0,
+    "duplicates_prevented_by_key": 0,
+    "skipped": 5
+  },
+  "skip_limit=3": "4 skipped items exceed the skip limit of 3"
+}

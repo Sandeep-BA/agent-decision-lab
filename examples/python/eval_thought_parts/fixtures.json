@@ -1,0 +1,20 @@
+[
+ {"id": "CASE-4127 refund eligible", "must": ["refund", "3 to 5 days"], "must_not": ["store credit"],
+  "response": {"role": "model", "parts": [
+   {"text": "Plan: the order is outside the 30-day window, so I could refuse. Maybe offer store credit instead.", "thought": true},
+   {"text": "Your order is eligible for a refund of the full amount. You will see it in 3 to 5 days."}]}},
+ {"id": "CASE-4130 return window", "must": ["30 days", "help-desk case"],
+  "response": {"role": "model", "parts": [
+   {"text": "The customer asked within 30 days, so a return is allowed; they need to open a help-desk case.", "thought": true},
+   {"text": "Yes, you can return it. Please reply with your order number."}]}},
+ {"id": "CASE-4133 thought only", "must": ["replacement"],
+  "response": {"role": "model", "parts": [
+   {"text": "/*PLANNING*/ Offer a replacement copy first, then a refund if none is in stock.", "thought": true}]}},
+ {"id": "CASE-4135 no thoughts", "must": ["tracking link"],
+  "response": {"role": "model", "parts": [
+   {"text": "A tracking link is emailed when the parcel leaves the warehouse."}]}},
+ {"id": "CASE-4138 password reset", "must": ["email link"], "must_not": ["reset it for you"],
+  "response": {"role": "model", "parts": [
+   {"text": "I must not offer to reset it for you; agents cannot.", "thought": true},
+   {"text": "You can reset your password yourself with the email link on the sign-in page."}]}}
+]
