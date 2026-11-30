@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Live probe only (pg_probe.py); the model and tests need nothing.
+psycopg[binary]==3.2.10

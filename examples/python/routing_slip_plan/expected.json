@@ -1,0 +1,19 @@
+{
+  "bad_plan": [
+    "step 0: reserve_refund must come after verify_order",
+    "step 0: reserve_refund must come after check_return_window",
+    "step 2: amount 900 is outside 1..150; route to a person instead"
+  ],
+  "after_three_steps": {
+    "cursor": 3,
+    "status": "running"
+  },
+  "skip_ahead": "issue_refund received the slip but the cursor points at notify_customer",
+  "tampered": "itinerary does not match its signature",
+  "failed": {
+    "status": "failed",
+    "compensate": [
+      "release_refund"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "v1 400/0 (labels built here)": {
+    "chunks": 7,
+    "by_frozen_ids": "7/8",
+    "by_span_contains": "7/8",
+    "by_span_half_overlap": "7/8",
+    "questions_where_id_and_span_disagree": []
+  },
+  "v2 200/40": {
+    "chunks": 14,
+    "by_frozen_ids": "3/8",
+    "by_span_contains": "5/8",
+    "by_span_half_overlap": "7/8",
+    "questions_where_id_and_span_disagree": [
+      "How long do refunds take to reach my card?",
+      "Can I return a signed copy?",
+      "What happens to returns after 30 days?",
+      "What happens to a parcel nobody collects?",
+      "When are shipping fees refunded?",
+      "Can a help-desk agent reset my password?"
+    ]
+  },
+  "v3 120/0": {
+    "chunks": 20,
+    "by_frozen_ids": "1/8",
+    "by_span_contains": "2/8",
+    "by_span_half_overlap": "8/8",
+    "questions_where_id_and_span_disagree": [
+      "Can I return a signed copy?",
+      "What happens to returns after 30 days?",
+      "How fast is express delivery?"
+    ]
+  },
+  "v4 600/100": {
+    "chunks": 6,
+    "by_frozen_ids": "6/8",
+    "by_span_contains": "8/8",
+    "by_span_half_overlap": "8/8",
+    "questions_where_id_and_span_disagree": [
+      "How long do refunds take to reach my card?",
+      "Can a help-desk agent reset my password?"
+    ]
+  }
+}
