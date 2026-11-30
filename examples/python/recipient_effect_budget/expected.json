@@ -1,0 +1,116 @@
+{
+ "reminders": [
+  {
+   "at_h": 0.0,
+   "run": "run-1",
+   "allowed": true,
+   "reason": "reserved",
+   "limit": "2 per 24 h",
+   "used_count": 1,
+   "used_value": 0.0,
+   "next_allowed_at": null
+  },
+  {
+   "at_h": 0.01,
+   "run": "run-1",
+   "allowed": true,
+   "reason": "same idempotency key: returning the earlier reservation",
+   "limit": "2 per 24 h",
+   "used_count": 1,
+   "used_value": 0.0,
+   "next_allowed_at": null
+  },
+  {
+   "at_h": 2.0,
+   "run": "run-2",
+   "allowed": true,
+   "reason": "reserved",
+   "limit": "2 per 24 h",
+   "used_count": 2,
+   "used_value": 0.0,
+   "next_allowed_at": null
+  },
+  {
+   "at_h": 5.0,
+   "run": "run-3",
+   "allowed": false,
+   "reason": "count_budget_exhausted",
+   "limit": "2 per 24 h",
+   "used_count": 2,
+   "used_value": 0.0,
+   "next_allowed_at": 86400
+  },
+  {
+   "at_h": 9.0,
+   "run": "run-4",
+   "allowed": false,
+   "reason": "count_budget_exhausted",
+   "limit": "2 per 24 h",
+   "used_count": 2,
+   "used_value": 0.0,
+   "next_allowed_at": 86400
+  },
+  {
+   "at_h": 25.0,
+   "run": "run-5",
+   "allowed": true,
+   "reason": "reserved",
+   "limit": "2 per 24 h",
+   "used_count": 2,
+   "used_value": 0.0,
+   "next_allowed_at": null
+  }
+ ],
+ "goodwill_points": [
+  {
+   "at_h": 0.0,
+   "value": 20,
+   "allowed": true,
+   "reason": "reserved",
+   "limit": "value 30 per 30 days",
+   "used_count": 1,
+   "used_value": 20.0,
+   "next_allowed_at": null
+  },
+  {
+   "at_h": 1.0,
+   "value": 15,
+   "allowed": false,
+   "reason": "value_budget_exhausted",
+   "limit": "value 30 per 30 days",
+   "used_count": 1,
+   "used_value": 20.0,
+   "next_allowed_at": 2592000
+  },
+  {
+   "at_h": 2.0,
+   "value": 10,
+   "allowed": true,
+   "reason": "reserved",
+   "limit": "value 30 per 30 days",
+   "used_count": 2,
+   "used_value": 30.0,
+   "next_allowed_at": null
+  },
+  {
+   "at_h": 744.0,
+   "value": 25,
+   "allowed": true,
+   "reason": "reserved",
+   "limit": "value 30 per 30 days",
+   "used_count": 1,
+   "used_value": 25.0,
+   "next_allowed_at": null
+  }
+ ],
+ "release_returns_budget": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "race_granted_of_8_limit_2": {
+  "naive": 8,
+  "atomic": 2
+ }
+}

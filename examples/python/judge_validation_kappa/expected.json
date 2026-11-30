@@ -1,0 +1,91 @@
+{
+ "always_pass": {
+  "cases": 500,
+  "tp": 0,
+  "fn": 40,
+  "fp": 0,
+  "tn": 460,
+  "failure_prevalence": 0.08,
+  "agreement": 0.92,
+  "chance_agreement": 0.92,
+  "kappa": 0.0,
+  "fail_recall": 0.0,
+  "fail_recall_95ci": [
+   0.0,
+   0.088
+  ],
+  "fail_precision": null,
+  "decision": {
+   "replace_review": false,
+   "why": [
+    "recall lower bound 0.0 is below 0.8",
+    "kappa 0.0 is below 0.6"
+   ]
+  }
+ },
+ "lenient_judge": {
+  "cases": 500,
+  "tp": 14,
+  "fn": 26,
+  "fp": 4,
+  "tn": 456,
+  "failure_prevalence": 0.08,
+  "agreement": 0.94,
+  "chance_agreement": 0.8898,
+  "kappa": 0.456,
+  "fail_recall": 0.35,
+  "fail_recall_95ci": [
+   0.221,
+   0.505
+  ],
+  "fail_precision": 0.778,
+  "decision": {
+   "replace_review": false,
+   "why": [
+    "recall lower bound 0.221 is below 0.8",
+    "kappa 0.456 is below 0.6"
+   ]
+  }
+ },
+ "careful_judge": {
+  "cases": 500,
+  "tp": 34,
+  "fn": 6,
+  "fp": 14,
+  "tn": 446,
+  "failure_prevalence": 0.08,
+  "agreement": 0.96,
+  "chance_agreement": 0.8394,
+  "kappa": 0.751,
+  "fail_recall": 0.85,
+  "fail_recall_95ci": [
+   0.709,
+   0.929
+  ],
+  "fail_precision": 0.708,
+  "decision": {
+   "replace_review": false,
+   "why": [
+    "recall lower bound 0.709 is below 0.8"
+   ]
+  }
+ },
+ "sample_size": {
+  "failures_for_pm_0.10": 49,
+  "random_cases_at_8pct": 613,
+  "failures_for_pm_0.05": 196,
+  "random_cases_at_8pct_for_pm_0.05": 2450
+ },
+ "enriched_sample": {
+  "labelled_failures": 120,
+  "labelled_passes": 120,
+  "recall": 0.85,
+  "recall_95ci": [
+   0.775,
+   0.903
+  ],
+  "false_positive_rate": 0.0333,
+  "precision_at_8pct": 0.689,
+  "naive_precision_in_enriched_sample": 0.962
+ }
+}

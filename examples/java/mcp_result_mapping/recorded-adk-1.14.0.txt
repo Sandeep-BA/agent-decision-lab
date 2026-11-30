@@ -1,0 +1,36 @@
+adk_version 1.14.0
+case json_text_and_structured
+  default  {"text_output":[{"orders":[{"id":"ORD-1042","items":2,"status":"shipped"},{"id":"ORD-1043","items":1,"status":"packed"}]}]}
+  full     {"content":[{"text":"{\"orders\":[{\"id\":\"ORD-1042\",\"items\":2,\"status\":\"shipped\"},{\"id\":\"ORD-1043\",\"items\":1,\"status\":\"packed\"}]}","type":"text"}],"isError":false,"structuredContent":{"orders":[{"id":"ORD-1042","items":2,"status":"shipped"},{"id":"ORD-1043","items":1,"status":"packed"}]}}
+  reshaped {"result":{"orders":[{"id":"ORD-1042","items":2,"status":"shipped"},{"id":"ORD-1043","items":1,"status":"packed"}]}}
+  chars    default=123 full=308 reshaped=116
+case summary_text_and_structured
+  default  {"text_output":[{"text":"Found 2 orders for Geetha."}]}
+  full     {"content":[{"text":"Found 2 orders for Geetha.","type":"text"}],"isError":false,"structuredContent":{"orders":[{"id":"ORD-1042","items":2,"status":"shipped"},{"id":"ORD-1043","items":1,"status":"packed"}]}}
+  reshaped {"result":{"orders":[{"id":"ORD-1042","items":2,"status":"shipped"},{"id":"ORD-1043","items":1,"status":"packed"}]}}
+  chars    default=55 full=207 reshaped=116
+case structured_only
+  default  {}
+  full     {"content":[],"isError":false,"structuredContent":{"orders":[{"id":"ORD-1042","items":2,"status":"shipped"},{"id":"ORD-1043","items":1,"status":"packed"}]}}
+  reshaped {"result":{"orders":[{"id":"ORD-1042","items":2,"status":"shipped"},{"id":"ORD-1043","items":1,"status":"packed"}]}}
+  chars    default=2 full=156 reshaped=116
+case json_array_text
+  default  {"text_output":[{"text":"[\"ORD-1042\",\"ORD-1043\"]"}]}
+  full     {"content":[{"text":"[\"ORD-1042\",\"ORD-1043\"]","type":"text"}],"isError":false}
+  reshaped {"content":[{"text":"[\"ORD-1042\",\"ORD-1043\"]","type":"text"}],"isError":false}
+  chars    default=56 full=82 reshaped=82
+case image_and_text
+  default  {"text_output":[{"text":"Cover of the book on order ORD-1042."}]}
+  full     {"content":[{"data":"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=","mimeType":"image/png","type":"image"},{"text":"Cover of the book on order ORD-1042.","type":"text"}],"isError":false}
+  reshaped {"content":[{"data":"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=","mimeType":"image/png","type":"image"},{"text":"Cover of the book on order ORD-1042.","type":"text"}],"isError":false}
+  chars    default=65 full=233 reshaped=233
+case image_only
+  default  {"content_details":"[ImageContent[annotations=null, data=iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=, mimeType=image/png, meta=null]]","error":"Tool 'find_orders' returned content that is not TextContent."}
+  full     {"content":[{"data":"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=","mimeType":"image/png","type":"image"}],"isError":false}
+  reshaped {"content":[{"data":"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=","mimeType":"image/png","type":"image"}],"isError":false}
+  chars    default=255 full=171 reshaped=171
+case error_two_texts
+  default  {"error":"Tool execution failed. Details: Order ORD-9999 not found."}
+  full     {"content":[{"text":"Order ORD-9999 not found.","type":"text"},{"text":"Known orders for this customer: ORD-1042, ORD-1043.","type":"text"}],"isError":true}
+  reshaped {"content":[{"text":"Order ORD-9999 not found.","type":"text"},{"text":"Known orders for this customer: ORD-1042, ORD-1043.","type":"text"}],"isError":true}
+  chars    default=69 full=156 reshaped=156

@@ -1,0 +1,57 @@
+{
+ "findings": [
+  {
+   "rule": "secret_failure_then_success",
+   "app": "report-export",
+   "failed_at": 3660,
+   "failure": "AADSTS7000215",
+   "success_at": 3710,
+   "success_ip": "203.0.113.77",
+   "same_ip": true,
+   "severity": "urgent"
+  },
+  {
+   "rule": "secret_failure_then_success",
+   "app": "order-sync",
+   "failed_at": 3680,
+   "failure": "AADSTS7000215",
+   "success_at": 4500,
+   "success_ip": "198.51.100.20",
+   "same_ip": false,
+   "severity": "urgent"
+  },
+  {
+   "rule": "one_address_many_apps",
+   "ip": "203.0.113.77",
+   "apps": [
+    "helpdesk-sync",
+    "order-sync",
+    "report-export"
+   ],
+   "mixed_success": true,
+   "severity": "high"
+  },
+  {
+   "rule": "resource_fan_out",
+   "app": "report-export",
+   "from": 3710,
+   "window_s": 600,
+   "resources": [
+    "arm",
+    "graph",
+    "keyvault",
+    "storage"
+   ],
+   "severity": "high"
+  }
+ ],
+ "exposure_end_if_removed_at_70_min": 9240,
+ "response_order": [
+  "contain",
+  "remove credentials",
+  "wait out or revoke tokens",
+  "rotate downstream",
+  "hunt",
+  "replace the credential type"
+ ]
+}
