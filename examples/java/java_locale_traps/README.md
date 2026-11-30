@@ -22,7 +22,7 @@ sh run.sh
 
 ## Expected output
 
-`expected-jdk23-windows.txt` is a recorded run: Turkish lower-cases `TITLE` to `tıtle`, German and French format 1234.5 as `1234,50`, and `NumberFormat` parses `12.50` as 1250 (tr, de) or 12 (fr, ar). The check mode prints `OK: Locale.ROOT output identical in 6 locales`.
+`expected-jdk23-windows.txt` is a recorded run: Turkish lower-cases `TITLE` to `tıtle`, German and French format 1234.5 as `1234,50`, and `NumberFormat` parses `12.50` as 1250 (tr, de) or 12 (fr, ar); a `dd MMM yyyy` formatter without a locale cannot parse `05 Oct 2026` under de-DE or tr-TR. The check mode prints `OK: Locale.ROOT output identical in 6 locales`.
 
 ## Limitations
 

@@ -6,6 +6,9 @@
 import java.math.BigDecimal;
 import java.text.NumberFormat;
 import java.text.ParseException;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.time.format.DateTimeParseException;
 import java.util.Locale;
 
 public class LocaleTraps {
@@ -15,13 +18,18 @@ public class LocaleTraps {
         String parsed;
         try { parsed = String.valueOf(NumberFormat.getInstance().parse("12.50")); }
         catch (ParseException e) { parsed = "ParseException"; }
+        String date;
+        try { date = LocalDate.parse("05 Oct 2026", DateTimeFormatter.ofPattern("dd MMM yyyy")).toString(); }
+        catch (DateTimeParseException e) { date = "DateTimeParseException"; }
         return String.join("|",
             "key=" + "TITLE".toLowerCase(),
             "upper=" + "isbn".toUpperCase(),
             "price=" + String.format("%.2f", 1234.5),
             "grouped=" + String.format("%,d", 1234567),
             "concat=" + 12.5,
-            "parse=" + parsed);
+            "parse=" + parsed,
+            "month=" + LocalDate.of(2026, 10, 5).format(DateTimeFormatter.ofPattern("dd MMM yyyy")),
+            "date=" + date);
     }
 
     static String fixed() {
@@ -30,7 +38,8 @@ public class LocaleTraps {
             "upper=" + "isbn".toUpperCase(Locale.ROOT),
             "price=" + String.format(Locale.ROOT, "%.2f", 1234.5),
             "plain=" + new BigDecimal("1234.50").toPlainString(),
-            "parse=" + new BigDecimal("12.50"));
+            "parse=" + new BigDecimal("12.50"),
+            "date=" + LocalDate.parse("05 Oct 2026", DateTimeFormatter.ofPattern("dd MMM yyyy", Locale.ROOT)));
     }
 
     public static void main(String[] args) {
