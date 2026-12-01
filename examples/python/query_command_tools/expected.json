@@ -1,0 +1,111 @@
+{
+  "single_call": {
+    "mixed": {
+      "tool_calls": 1,
+      "copies_reserved": 1,
+      "left_on_shelf": 2,
+      "reserved_per_customer": {
+        "Geetha": 1
+      }
+    },
+    "split": {
+      "tool_calls": 1,
+      "copies_reserved": 1,
+      "left_on_shelf": 2,
+      "reserved_per_customer": {
+        "Geetha": 1
+      }
+    }
+  },
+  "timeout_then_retry": {
+    "mixed": {
+      "tool_calls": 2,
+      "copies_reserved": 2,
+      "left_on_shelf": 1,
+      "reserved_per_customer": {
+        "Geetha": 2
+      }
+    },
+    "split": {
+      "tool_calls": 2,
+      "copies_reserved": 1,
+      "left_on_shelf": 2,
+      "reserved_per_customer": {
+        "Geetha": 1
+      }
+    }
+  },
+  "duplicate_parallel_call": {
+    "mixed": {
+      "tool_calls": 2,
+      "copies_reserved": 2,
+      "left_on_shelf": 1,
+      "reserved_per_customer": {
+        "Geetha": 2
+      }
+    },
+    "split": {
+      "tool_calls": 2,
+      "copies_reserved": 1,
+      "left_on_shelf": 2,
+      "reserved_per_customer": {
+        "Geetha": 1
+      }
+    }
+  },
+  "checks_while_planning": {
+    "mixed": {
+      "tool_calls": 3,
+      "copies_reserved": 3,
+      "left_on_shelf": 0,
+      "reserved_per_customer": {
+        "Geetha": 3
+      }
+    },
+    "split": {
+      "tool_calls": 3,
+      "copies_reserved": 1,
+      "left_on_shelf": 2,
+      "reserved_per_customer": {
+        "Geetha": 1
+      }
+    }
+  },
+  "busy_turn_then_next_customer": {
+    "mixed": {
+      "tool_calls": 5,
+      "copies_reserved": 3,
+      "left_on_shelf": 0,
+      "reserved_per_customer": {
+        "Geetha": 3
+      }
+    },
+    "split": {
+      "tool_calls": 5,
+      "copies_reserved": 2,
+      "left_on_shelf": 1,
+      "reserved_per_customer": {
+        "Geetha": 1,
+        "Jenya": 1
+      }
+    }
+  },
+  "host_cache_on_reads": {
+    "mixed": {
+      "tool_calls": 2,
+      "copies_reserved": 2,
+      "left_on_shelf": 1,
+      "reserved_per_customer": {
+        "Geetha": 2
+      }
+    },
+    "split": {
+      "tool_calls": 3,
+      "copies_reserved": 1,
+      "left_on_shelf": 2,
+      "reserved_per_customer": {
+        "Geetha": 1
+      }
+    }
+  }
+}

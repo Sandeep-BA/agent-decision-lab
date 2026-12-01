@@ -1,0 +1,100 @@
+{
+ "ollama": "0.40.18",
+ "python": "3.13.5",
+ "settings": {
+  "temperature": 0,
+  "seed": 7
+ },
+ "runs": {
+  "qwen2.5:0.5b-instruct": {
+   "no_stop": {
+    "done_reason": "stop",
+    "eval_count": 342,
+    "chars": 1481,
+    "has_code_fence": true,
+    "ends_with": "indicating that the order was not found."
+   },
+   "stop_fence": {
+    "done_reason": "stop",
+    "eval_count": 134,
+    "chars": 559,
+    "has_code_fence": false,
+    "ends_with": "nstrates how to check an order status:\n\n"
+   },
+   "stop_blank_line": {
+    "done_reason": "stop",
+    "eval_count": 16,
+    "chars": 69,
+    "has_code_fence": false,
+    "ends_with": " book store, you can follow these steps:"
+   },
+   "num_predict_20": {
+    "done_reason": "length",
+    "eval_count": 20,
+    "chars": 80,
+    "has_code_fence": false,
+    "ends_with": ", you can follow these steps:\n\n1. Log in"
+   },
+   "compat_no_stop": {
+    "finish_reason": "stop",
+    "chars": 1338,
+    "completion_tokens": 305
+   },
+   "compat_stop_fence": {
+    "finish_reason": "stop",
+    "chars": 559,
+    "completion_tokens": 134
+   },
+   "compat_max_tokens_20": {
+    "finish_reason": "length",
+    "chars": 80,
+    "completion_tokens": 20
+   }
+  },
+  "qwen2.5:1.5b": {
+   "no_stop": {
+    "done_reason": "stop",
+    "eval_count": 505,
+    "chars": 2268,
+    "has_code_fence": true,
+    "ends_with": " implementation of the book store's API."
+   },
+   "stop_fence": {
+    "done_reason": "stop",
+    "eval_count": 221,
+    "chars": 959,
+    "has_code_fence": false,
+    "ends_with": "at simulates checking an order status:\n\n"
+   },
+   "stop_blank_line": {
+    "done_reason": "stop",
+    "eval_count": 16,
+    "chars": 69,
+    "has_code_fence": false,
+    "ends_with": " book store, you can follow these steps:"
+   },
+   "num_predict_20": {
+    "done_reason": "length",
+    "eval_count": 20,
+    "chars": 79,
+    "has_code_fence": false,
+    "ends_with": "e, you can follow these steps:\n\n1. **Log"
+   },
+   "compat_no_stop": {
+    "finish_reason": "stop",
+    "chars": 1621,
+    "completion_tokens": 370
+   },
+   "compat_stop_fence": {
+    "finish_reason": "stop",
+    "chars": 959,
+    "completion_tokens": 221
+   },
+   "compat_max_tokens_20": {
+    "finish_reason": "length",
+    "chars": 79,
+    "completion_tokens": 20
+   }
+  }
+ }
+}

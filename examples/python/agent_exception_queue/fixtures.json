@@ -1,0 +1,12 @@
+{
+  "author": "Sandeep Belgavi",
+  "note": "Synthetic returns-desk shift for Belgavi's Book Store. Rates are inputs, not measurements of any model.",
+  "scenarios": {
+    "human_only": {"volume": 2000, "rejectPct": 4, "autoPct": 60, "wrongPct": 5, "reviewers": 3, "scratchMin": 6, "reviewMin": 2, "hours": 8, "route": "human_only"},
+    "agent_proposes": {"volume": 2000, "rejectPct": 4, "autoPct": 60, "wrongPct": 5, "reviewers": 3, "scratchMin": 6, "reviewMin": 2, "hours": 8, "route": "agent_proposes"},
+    "agent_auto": {"volume": 2000, "rejectPct": 4, "autoPct": 60, "wrongPct": 5, "reviewers": 3, "scratchMin": 6, "reviewMin": 2, "hours": 8, "route": "agent_auto"},
+    "agent_everything": {"volume": 2000, "rejectPct": 4, "autoPct": 60, "wrongPct": 5, "reviewers": 3, "scratchMin": 6, "reviewMin": 2, "hours": 8, "route": "agent_everything"},
+    "reject_spike": {"volume": 2000, "rejectPct": 12, "autoPct": 60, "wrongPct": 5, "reviewers": 3, "scratchMin": 6, "reviewMin": 2, "hours": 8, "route": "agent_proposes"},
+    "auto_everything_unreviewed": {"volume": 2000, "rejectPct": 4, "autoPct": 100, "wrongPct": 5, "reviewers": 3, "scratchMin": 6, "reviewMin": 2, "hours": 8, "route": "agent_auto"}
+  }
+}

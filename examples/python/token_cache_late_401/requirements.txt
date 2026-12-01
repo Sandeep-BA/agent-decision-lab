@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Only the live SDK test needs a package; recorded with CPython 3.13.5.
+anthropic==2.15.0

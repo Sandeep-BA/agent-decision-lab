@@ -1,0 +1,34 @@
+{
+ "config_file_only": {
+  "error": "node: bad option: --config-file=<example dir>\\node.config.json"
+ },
+ "permission_flag_plus_config": {
+  "error": "node: bad option: --config-file=<example dir>\\grants-only.config.json"
+ },
+ "command_line_only": {
+  "node": "v24.22.0",
+  "parentPermission": true,
+  "parentWrite": "ERR_ACCESS_DENIED",
+  "child": {
+   "permission": true,
+   "read": true,
+   "write": false,
+   "spawn": true,
+   "wrote": false,
+   "err": "ERR_ACCESS_DENIED"
+  }
+ },
+ "experimental_flag_plus_config": {
+  "node": "v24.22.0",
+  "parentPermission": true,
+  "parentWrite": "ERR_ACCESS_DENIED",
+  "child": {
+   "permission": true,
+   "read": false,
+   "write": false,
+   "spawn": false,
+   "wrote": false,
+   "err": "ERR_ACCESS_DENIED"
+  }
+ }
+}

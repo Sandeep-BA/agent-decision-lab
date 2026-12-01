@@ -1,0 +1,1 @@
+# Author: Sandeep Belgavi. Standard library only; nothing to install. Live mode needs a local Ollama server (recorded with 0.40.18).

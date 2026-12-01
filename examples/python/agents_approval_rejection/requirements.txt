@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Recorded with CPython 3.13.5; no API key is used (scripted local model).
+openai-agents==0.26.1

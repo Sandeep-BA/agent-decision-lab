@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Recorded with CPython 3.13.5.
+pyarrow==26.0.1

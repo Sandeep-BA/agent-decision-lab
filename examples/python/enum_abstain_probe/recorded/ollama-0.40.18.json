@@ -1,0 +1,236 @@
+{
+ "ollama": "0.40.18",
+ "python": "3.13.5",
+ "settings": {
+  "temperature": 0,
+  "seed": 7
+ },
+ "runs": {
+  "qwen2.5:0.5b-instruct | closed": {
+   "model": "qwen2.5:0.5b-instruct",
+   "labels": [
+    "return_request",
+    "order_status",
+    "gift_card",
+    "damaged_item"
+   ],
+   "in_domain": [
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request"
+   ],
+   "out_of_domain": [
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request"
+   ]
+  },
+  "qwen2.5:0.5b-instruct | with_abstain": {
+   "model": "qwen2.5:0.5b-instruct",
+   "labels": [
+    "return_request",
+    "order_status",
+    "gift_card",
+    "damaged_item",
+    "none_of_these"
+   ],
+   "in_domain": [
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request"
+   ],
+   "out_of_domain": [
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request"
+   ]
+  },
+  "qwen2.5:1.5b | closed": {
+   "model": "qwen2.5:1.5b",
+   "labels": [
+    "return_request",
+    "order_status",
+    "gift_card",
+    "damaged_item"
+   ],
+   "in_domain": [
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "gift_card",
+    "gift_card",
+    "gift_card",
+    "damaged_item",
+    "damaged_item",
+    "damaged_item"
+   ],
+   "out_of_domain": [
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request"
+   ]
+  },
+  "qwen2.5:1.5b | with_abstain": {
+   "model": "qwen2.5:1.5b",
+   "labels": [
+    "return_request",
+    "order_status",
+    "gift_card",
+    "damaged_item",
+    "none_of_these"
+   ],
+   "in_domain": [
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "gift_card",
+    "return_request",
+    "gift_card",
+    "damaged_item",
+    "damaged_item",
+    "damaged_item"
+   ],
+   "out_of_domain": [
+    "none_of_these",
+    "return_request",
+    "return_request",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "return_request"
+   ]
+  },
+  "qwen2.5:1.5b | reversed_with_abstain_last": {
+   "model": "qwen2.5:1.5b",
+   "labels": [
+    "damaged_item",
+    "gift_card",
+    "order_status",
+    "return_request",
+    "none_of_these"
+   ],
+   "in_domain": [
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "order_status",
+    "return_request",
+    "gift_card",
+    "return_request",
+    "gift_card",
+    "return_request",
+    "return_request",
+    "return_request"
+   ],
+   "out_of_domain": [
+    "none_of_these",
+    "none_of_these",
+    "return_request",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "return_request"
+   ]
+  },
+  "qwen2.5:1.5b | abstain_first": {
+   "model": "qwen2.5:1.5b",
+   "labels": [
+    "none_of_these",
+    "return_request",
+    "order_status",
+    "gift_card",
+    "damaged_item"
+   ],
+   "in_domain": [
+    "return_request",
+    "return_request",
+    "return_request",
+    "return_request",
+    "order_status",
+    "return_request",
+    "gift_card",
+    "gift_card",
+    "gift_card",
+    "damaged_item",
+    "damaged_item",
+    "damaged_item"
+   ],
+   "out_of_domain": [
+    "none_of_these",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "return_request",
+    "none_of_these",
+    "return_request",
+    "none_of_these",
+    "none_of_these",
+    "return_request"
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "permission": {
+    "allow-fs-read": ["*"],
+    "allow-child-process": true
+  }
+}
