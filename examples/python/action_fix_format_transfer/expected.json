@@ -1,0 +1,87 @@
+{
+ "offered_json": "[{\"action\": \"CLICK\", \"text\": \"Returns and refunds\", \"selector\": \"//nav/a[3]\"}, {\"action\": \"CLICK\", \"text\": \"Order history\", \"selector\": \"//nav/a[2]\"}, {\"action\": \"TYPE\", \"text\": \"Order number\", \"selector\": \"//form/input[1]\"}]",
+ "offered_markdown": "1. [CLICK] \"Returns and refunds\"\n   selector: //nav/a[3]\n2. [CLICK] \"Order history\"\n   selector: //nav/a[2]\n3. [TYPE] \"Order number\"\n   selector: //form/input[1]",
+ "gate": {
+  "json": [
+   {
+    "ok": true,
+    "action": [
+     "CLICK",
+     "//nav/a[3]",
+     null
+    ]
+   },
+   {
+    "ok": false,
+    "reason": "CLICK //header/button[1] is not in the offered list"
+   },
+   {
+    "ok": true,
+    "action": [
+     "TYPE",
+     "//form/input[1]",
+     "BB-2210"
+    ]
+   },
+   {
+    "ok": false,
+    "reason": "TYPE needs a value"
+   }
+  ],
+  "markdown": [
+   {
+    "ok": true,
+    "action": [
+     "CLICK",
+     "//nav/a[3]",
+     null
+    ]
+   },
+   {
+    "ok": false,
+    "reason": "CLICK //header/button[1] is not in the offered list"
+   },
+   {
+    "ok": true,
+    "action": [
+     "TYPE",
+     "//form/input[1]",
+     "BB-2210"
+    ]
+   },
+   {
+    "ok": false,
+    "reason": "unparseable: no [ACTION] block"
+   }
+  ]
+ },
+ "report": {
+  "json": {
+   "actions": 200,
+   "invalid_before": 60,
+   "repaired": 51,
+   "repair_rate": 0.85,
+   "valid_before": 140,
+   "damaged": 7,
+   "damage_rate": 0.05,
+   "invalid_share_before": 0.3,
+   "invalid_share_after": 0.08
+  },
+  "markdown": {
+   "actions": 200,
+   "invalid_before": 60,
+   "repaired": 33,
+   "repair_rate": 0.55,
+   "valid_before": 140,
+   "damaged": 7,
+   "damage_rate": 0.05,
+   "invalid_share_before": 0.3,
+   "invalid_share_after": 0.17
+  },
+  "pooled": {
+   "actions": 400,
+   "invalid_share_before": 0.3,
+   "invalid_share_after": 0.125
+  }
+ }
+}

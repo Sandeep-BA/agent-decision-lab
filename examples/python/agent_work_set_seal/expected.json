@@ -1,0 +1,101 @@
+{
+ "empty_queue_slow_planner": {
+  "rule": "empty_queue",
+  "verdict": "premature",
+  "declared_complete_ms": 652,
+  "true_done_ms": 5261,
+  "items_admitted": 12,
+  "children_admitted": 0,
+  "items_after_declaration": 9,
+  "refused_after_seal": 0,
+  "wait_after_last_item_ms": 0
+ },
+ "empty_queue_fast_planner": {
+  "rule": "empty_queue",
+  "verdict": "correct, no wait",
+  "declared_complete_ms": 1061,
+  "true_done_ms": 1061,
+  "items_admitted": 12,
+  "children_admitted": 0,
+  "items_after_declaration": 0,
+  "refused_after_seal": 0,
+  "wait_after_last_item_ms": 0
+ },
+ "quiet_period_short": {
+  "rule": "quiet_period",
+  "verdict": "premature",
+  "declared_complete_ms": 1152,
+  "true_done_ms": 5261,
+  "items_admitted": 12,
+  "children_admitted": 0,
+  "items_after_declaration": 9,
+  "refused_after_seal": 0,
+  "wait_after_last_item_ms": 0
+ },
+ "quiet_period_long": {
+  "rule": "quiet_period",
+  "verdict": "correct, 2000 ms after the last item",
+  "declared_complete_ms": 7261,
+  "true_done_ms": 5261,
+  "items_admitted": 12,
+  "children_admitted": 0,
+  "items_after_declaration": 0,
+  "refused_after_seal": 0,
+  "wait_after_last_item_ms": 2000
+ },
+ "sealed_barrier": {
+  "rule": "sealed_barrier",
+  "verdict": "correct, no wait",
+  "declared_complete_ms": 5261,
+  "true_done_ms": 5261,
+  "items_admitted": 12,
+  "children_admitted": 0,
+  "items_after_declaration": 0,
+  "refused_after_seal": 0,
+  "wait_after_last_item_ms": 0
+ },
+ "sealed_children_before_finish": {
+  "rule": "sealed_barrier",
+  "verdict": "correct, no wait",
+  "declared_complete_ms": 7181,
+  "true_done_ms": 7181,
+  "items_admitted": 30,
+  "children_admitted": 18,
+  "items_after_declaration": 0,
+  "refused_after_seal": 0,
+  "wait_after_last_item_ms": 0
+ },
+ "sealed_children_after_finish": {
+  "rule": "sealed_barrier",
+  "verdict": "premature",
+  "declared_complete_ms": 5892,
+  "true_done_ms": 7181,
+  "items_admitted": 30,
+  "children_admitted": 18,
+  "items_after_declaration": 3,
+  "refused_after_seal": 0,
+  "wait_after_last_item_ms": 0
+ },
+ "sealed_late_admission": {
+  "rule": "sealed_barrier",
+  "verdict": "correct, no wait",
+  "declared_complete_ms": 5261,
+  "true_done_ms": 5261,
+  "items_admitted": 12,
+  "children_admitted": 0,
+  "items_after_declaration": 0,
+  "refused_after_seal": 1,
+  "wait_after_last_item_ms": 0
+ },
+ "empty_queue_late_admission": {
+  "rule": "empty_queue",
+  "verdict": "premature",
+  "declared_complete_ms": 1061,
+  "true_done_ms": 2664,
+  "items_admitted": 13,
+  "children_admitted": 0,
+  "items_after_declaration": 1,
+  "refused_after_seal": 0,
+  "wait_after_last_item_ms": 0
+ }
+}

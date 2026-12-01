@@ -1,0 +1,5 @@
+java 23.0.2; 5 waiting and 2 running tasks cancelled with cancel(true)
+finally covers acquire     limit 2, permits after cancellations 7, peak concurrent calls afterwards 7
+acquire before try         limit 2, permits after cancellations 2, peak concurrent calls afterwards 2
+canceller also releases    limit 2, permits after cancellations 9, peak concurrent calls afterwards 9
+guarded permit             limit 2, permits after cancellations 2, peak concurrent calls afterwards 2

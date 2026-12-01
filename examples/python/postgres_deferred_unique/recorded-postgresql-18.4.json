@@ -1,0 +1,1182 @@
+{
+ "server_version": "18.4",
+ "results": {
+  "not_deferrable": {
+   "shift_down_one_statement": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = position + 1 WHERE list_id = 1",
+      "result": "error",
+      "sqlstate": "23505",
+      "message": "duplicate key value violates unique constraint \"shelf_list_position_key\""
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "swap_one_statement": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = CASE position WHEN 1 THEN 3 WHEN 3 THEN 1 END WHERE list_id = 1 AND position IN (1, 3)",
+      "result": "error",
+      "sqlstate": "23505",
+      "message": "duplicate key value violates unique constraint \"shelf_list_position_key\""
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "swap_two_statements": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = 3 WHERE id = 1",
+      "result": "error",
+      "sqlstate": "23505",
+      "message": "duplicate key value violates unique constraint \"shelf_list_position_key\""
+     },
+     {
+      "sql": "UPDATE shelf SET position = 1 WHERE id = 3",
+      "result": "not run"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "swap_two_statements_set_constraints_deferred": {
+    "steps": [
+     {
+      "sql": "SET CONSTRAINTS shelf_list_position_key DEFERRED",
+      "result": "error",
+      "sqlstate": "42809",
+      "message": "constraint \"shelf_list_position_key\" is not deferrable"
+     },
+     {
+      "sql": "UPDATE shelf SET position = 3 WHERE id = 1",
+      "result": "not run"
+     },
+     {
+      "sql": "UPDATE shelf SET position = 1 WHERE id = 3",
+      "result": "not run"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "close_gap_after_delete": {
+    "steps": [
+     {
+      "sql": "DELETE FROM shelf WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = position - 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      4
+     ]
+    ]
+   },
+   "close_gap_heap_order_seq_scan": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET title = title WHERE id IN (2, 3)",
+      "result": "ok"
+     },
+     {
+      "sql": "DELETE FROM shelf WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "SET LOCAL enable_indexscan = off",
+      "result": "ok"
+     },
+     {
+      "sql": "SET LOCAL enable_bitmapscan = off",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = position - 1 WHERE list_id = 1",
+      "result": "error",
+      "sqlstate": "23505",
+      "message": "duplicate key value violates unique constraint \"shelf_list_position_key\""
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "duplicate_left_at_commit": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = 2 WHERE id = 1",
+      "result": "error",
+      "sqlstate": "23505",
+      "message": "duplicate key value violates unique constraint \"shelf_list_position_key\""
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "negative_offset_two_steps": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = -position WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = -position + 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "insert_on_conflict_arbiter": {
+    "steps": [
+     {
+      "sql": "INSERT INTO shelf VALUES (6,1,5,'Fable of Lamps') ON CONFLICT (list_id, position) DO NOTHING",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "foreign_key_to_the_constraint": {
+    "steps": [
+     {
+      "sql": "CREATE TABLE shelf_ref (list_id int, position int, FOREIGN KEY (list_id, position) REFERENCES shelf (list_id, position))",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   }
+  },
+  "deferrable_initially_immediate": {
+   "shift_down_one_statement": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = position + 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "swap_one_statement": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = CASE position WHEN 1 THEN 3 WHEN 3 THEN 1 END WHERE list_id = 1 AND position IN (1, 3)",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "swap_two_statements": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = 3 WHERE id = 1",
+      "result": "error",
+      "sqlstate": "23505",
+      "message": "duplicate key value violates unique constraint \"shelf_list_position_key\""
+     },
+     {
+      "sql": "UPDATE shelf SET position = 1 WHERE id = 3",
+      "result": "not run"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "swap_two_statements_set_constraints_deferred": {
+    "steps": [
+     {
+      "sql": "SET CONSTRAINTS shelf_list_position_key DEFERRED",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = 3 WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = 1 WHERE id = 3",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "close_gap_after_delete": {
+    "steps": [
+     {
+      "sql": "DELETE FROM shelf WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = position - 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      4
+     ]
+    ]
+   },
+   "close_gap_heap_order_seq_scan": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET title = title WHERE id IN (2, 3)",
+      "result": "ok"
+     },
+     {
+      "sql": "DELETE FROM shelf WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "SET LOCAL enable_indexscan = off",
+      "result": "ok"
+     },
+     {
+      "sql": "SET LOCAL enable_bitmapscan = off",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = position - 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      4
+     ]
+    ]
+   },
+   "duplicate_left_at_commit": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = 2 WHERE id = 1",
+      "result": "error",
+      "sqlstate": "23505",
+      "message": "duplicate key value violates unique constraint \"shelf_list_position_key\""
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "negative_offset_two_steps": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = -position WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = -position + 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "insert_on_conflict_arbiter": {
+    "steps": [
+     {
+      "sql": "INSERT INTO shelf VALUES (6,1,5,'Fable of Lamps') ON CONFLICT (list_id, position) DO NOTHING",
+      "result": "error",
+      "sqlstate": "55000",
+      "message": "ON CONFLICT does not support deferrable unique constraints/exclusion constraints as arbiters"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "foreign_key_to_the_constraint": {
+    "steps": [
+     {
+      "sql": "CREATE TABLE shelf_ref (list_id int, position int, FOREIGN KEY (list_id, position) REFERENCES shelf (list_id, position))",
+      "result": "error",
+      "sqlstate": "55000",
+      "message": "cannot use a deferrable unique constraint for referenced table \"shelf\""
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   }
+  },
+  "deferrable_initially_deferred": {
+   "shift_down_one_statement": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = position + 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "swap_one_statement": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = CASE position WHEN 1 THEN 3 WHEN 3 THEN 1 END WHERE list_id = 1 AND position IN (1, 3)",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "swap_two_statements": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = 3 WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = 1 WHERE id = 3",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "swap_two_statements_set_constraints_deferred": {
+    "steps": [
+     {
+      "sql": "SET CONSTRAINTS shelf_list_position_key DEFERRED",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = 3 WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = 1 WHERE id = 3",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "close_gap_after_delete": {
+    "steps": [
+     {
+      "sql": "DELETE FROM shelf WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = position - 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      4
+     ]
+    ]
+   },
+   "close_gap_heap_order_seq_scan": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET title = title WHERE id IN (2, 3)",
+      "result": "ok"
+     },
+     {
+      "sql": "DELETE FROM shelf WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "SET LOCAL enable_indexscan = off",
+      "result": "ok"
+     },
+     {
+      "sql": "SET LOCAL enable_bitmapscan = off",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = position - 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      4
+     ]
+    ]
+   },
+   "duplicate_left_at_commit": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = 2 WHERE id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "error",
+      "sqlstate": "23505",
+      "message": "duplicate key value violates unique constraint \"shelf_list_position_key\""
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "negative_offset_two_steps": {
+    "steps": [
+     {
+      "sql": "UPDATE shelf SET position = -position WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "UPDATE shelf SET position = -position + 1 WHERE list_id = 1",
+      "result": "ok"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "ok"
+     }
+    ],
+    "committed": true,
+    "final_order": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   },
+   "insert_on_conflict_arbiter": {
+    "steps": [
+     {
+      "sql": "INSERT INTO shelf VALUES (6,1,5,'Fable of Lamps') ON CONFLICT (list_id, position) DO NOTHING",
+      "result": "error",
+      "sqlstate": "55000",
+      "message": "ON CONFLICT does not support deferrable unique constraints/exclusion constraints as arbiters"
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   "foreign_key_to_the_constraint": {
+    "steps": [
+     {
+      "sql": "CREATE TABLE shelf_ref (list_id int, position int, FOREIGN KEY (list_id, position) REFERENCES shelf (list_id, position))",
+      "result": "error",
+      "sqlstate": "55000",
+      "message": "cannot use a deferrable unique constraint for referenced table \"shelf\""
+     },
+     {
+      "sql": "COMMIT",
+      "result": "not run"
+     }
+    ],
+    "committed": false,
+    "final_order": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ]
+   }
+  }
+ },
+ "plan_close_gap_default": [
+  "Update on shelf  (cost=4.20..13.68 rows=0 width=0)",
+  "->  Bitmap Heap Scan on shelf  (cost=4.20..13.68 rows=6 width=10)",
+  "Recheck Cond: (list_id = 1)",
+  "->  Bitmap Index Scan on shelf_list_position_key  (cost=0.00..4.20 rows=6 width=0)",
+  "Index Cond: (list_id = 1)"
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "caches": {
+  "replace": {
+   "stats": {
+    "origin_requests": 4,
+    "conditional": 3,
+    "not_modified": 2,
+    "served_from_cache": 6,
+    "wrong_body": 7
+   },
+   "steps": [
+    {
+     "t": 0,
+     "via": "200",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 1,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 3,
+     "via": "304",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 4,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 10,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 30,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 61,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 62,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 70,
+     "via": "200",
+     "bytes": 119,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 100,
+     "via": "304",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    }
+   ]
+  },
+  "keep_old": {
+   "stats": {
+    "origin_requests": 7,
+    "conditional": 6,
+    "not_modified": 5,
+    "served_from_cache": 3,
+    "wrong_body": 0
+   },
+   "steps": [
+    {
+     "t": 0,
+     "via": "200",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 1,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 3,
+     "via": "304",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 4,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 10,
+     "via": "304",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 30,
+     "via": "304",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 61,
+     "via": "304",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 62,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 70,
+     "via": "200",
+     "bytes": 119,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 100,
+     "via": "304",
+     "bytes": 119,
+     "correct": true,
+     "stored_max_age": 2
+    }
+   ]
+  },
+  "merge_all": {
+   "stats": {
+    "origin_requests": 4,
+    "conditional": 3,
+    "not_modified": 2,
+    "served_from_cache": 6,
+    "wrong_body": 7
+   },
+   "steps": [
+    {
+     "t": 0,
+     "via": "200",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 1,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 3,
+     "via": "304",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 4,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 10,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 30,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 61,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 62,
+     "via": "cache",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    },
+    {
+     "t": 70,
+     "via": "200",
+     "bytes": 119,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 100,
+     "via": "304",
+     "bytes": 0,
+     "correct": false,
+     "stored_max_age": 60
+    }
+   ]
+  },
+  "rfc9111": {
+   "stats": {
+    "origin_requests": 4,
+    "conditional": 3,
+    "not_modified": 2,
+    "served_from_cache": 6,
+    "wrong_body": 0
+   },
+   "steps": [
+    {
+     "t": 0,
+     "via": "200",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 1,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 3,
+     "via": "304",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 60
+    },
+    {
+     "t": 4,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 60
+    },
+    {
+     "t": 10,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 60
+    },
+    {
+     "t": 30,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 60
+    },
+    {
+     "t": 61,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 60
+    },
+    {
+     "t": 62,
+     "via": "cache",
+     "bytes": 99,
+     "correct": true,
+     "stored_max_age": 60
+    },
+    {
+     "t": 70,
+     "via": "200",
+     "bytes": 119,
+     "correct": true,
+     "stored_max_age": 2
+    },
+    {
+     "t": 100,
+     "via": "304",
+     "bytes": 119,
+     "correct": true,
+     "stored_max_age": 60
+    }
+   ]
+  }
+ },
+ "urllib": "raised HTTPError 304, body 0 bytes"
+}

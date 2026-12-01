@@ -1,0 +1,104 @@
+{
+ "eval_set_result_id": "helpdesk_agent_helpdesk_1794787200.0",
+ "cases": 5,
+ "summaries": 4,
+ "findings": [
+  {
+   "eval_id": "address_change",
+   "kind": "missing_repetition_index",
+   "detail": "4 of 4 runs have no repetition_index"
+  },
+  {
+   "eval_id": "address_change",
+   "kind": "missing_summary",
+   "detail": "4 runs but no multi_run_case_summaries entry"
+  },
+  {
+   "eval_id": "gift_card",
+   "kind": "duplicate_repetition_index",
+   "detail": "indices [1, 2] appear more than once; results from two runs were combined"
+  },
+  {
+   "eval_id": "gift_card",
+   "kind": "count_mismatch",
+   "detail": "num_runs: saved 5, recomputed 7"
+  },
+  {
+   "eval_id": "gift_card",
+   "kind": "count_mismatch",
+   "detail": "passed_runs: saved 5, recomputed 6"
+  },
+  {
+   "eval_id": "gift_card",
+   "kind": "count_mismatch",
+   "detail": "failed_runs: saved 0, recomputed 1"
+  },
+  {
+   "eval_id": "gift_card",
+   "kind": "count_mismatch",
+   "detail": "pass_rate: saved 1.0, recomputed 0.8571428571428571"
+  },
+  {
+   "eval_id": "order_status",
+   "kind": "crash_allowance",
+   "detail": "2 crashed runs exceed max_crashed_runs 1 but the case is not FAILED"
+  },
+  {
+   "eval_id": "return_window",
+   "kind": "count_mismatch",
+   "detail": "passed_runs: saved 4, recomputed 3"
+  },
+  {
+   "eval_id": "return_window",
+   "kind": "count_mismatch",
+   "detail": "not_evaluated_runs: saved 0, recomputed 1"
+  },
+  {
+   "eval_id": "return_window",
+   "kind": "count_mismatch",
+   "detail": "pass_rate: saved 0.8, recomputed 0.75"
+  }
+ ],
+ "recomputed": {
+  "address_change": {
+   "num_runs": 4,
+   "passed_runs": 4,
+   "failed_runs": 0,
+   "crashed_runs": 0,
+   "not_evaluated_runs": 0,
+   "pass_rate": 1.0
+  },
+  "gift_card": {
+   "num_runs": 7,
+   "passed_runs": 6,
+   "failed_runs": 1,
+   "crashed_runs": 0,
+   "not_evaluated_runs": 0,
+   "pass_rate": 0.8571428571428571
+  },
+  "order_status": {
+   "num_runs": 4,
+   "passed_runs": 2,
+   "failed_runs": 0,
+   "crashed_runs": 2,
+   "not_evaluated_runs": 0,
+   "pass_rate": 1.0
+  },
+  "refund_policy": {
+   "num_runs": 5,
+   "passed_runs": 4,
+   "failed_runs": 1,
+   "crashed_runs": 0,
+   "not_evaluated_runs": 0,
+   "pass_rate": 0.8
+  },
+  "return_window": {
+   "num_runs": 5,
+   "passed_runs": 3,
+   "failed_runs": 1,
+   "crashed_runs": 0,
+   "not_evaluated_runs": 1,
+   "pass_rate": 0.75
+  }
+ }
+}
