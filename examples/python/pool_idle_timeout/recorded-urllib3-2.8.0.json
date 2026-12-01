@@ -1,0 +1,106 @@
+{
+  "urllib3": "2.8.0",
+  "python": "3.13.5",
+  "idle_timeout_s": 0.6,
+  "scenarios": [
+    {
+      "relay_mode": "fin",
+      "second_method": "GET",
+      "retries": "0",
+      "client_max_idle_s": null,
+      "first_status": 200,
+      "second": {
+        "status": 200,
+        "body": {
+          "served": 2
+        }
+      },
+      "requests_reaching_origin": 2,
+      "connections_opened": 2
+    },
+    {
+      "relay_mode": "fin",
+      "second_method": "POST",
+      "retries": "0",
+      "client_max_idle_s": null,
+      "first_status": 200,
+      "second": {
+        "status": 200,
+        "body": {
+          "served": 2
+        }
+      },
+      "requests_reaching_origin": 2,
+      "connections_opened": 2
+    },
+    {
+      "relay_mode": "rst",
+      "second_method": "GET",
+      "retries": "0",
+      "client_max_idle_s": null,
+      "first_status": 200,
+      "second": {
+        "error": "MaxRetryError",
+        "reason": "ProtocolError"
+      },
+      "requests_reaching_origin": 1,
+      "connections_opened": 1
+    },
+    {
+      "relay_mode": "rst",
+      "second_method": "POST",
+      "retries": "0",
+      "client_max_idle_s": null,
+      "first_status": 200,
+      "second": {
+        "error": "ProtocolError",
+        "reason": "NoneType"
+      },
+      "requests_reaching_origin": 1,
+      "connections_opened": 1
+    },
+    {
+      "relay_mode": "rst",
+      "second_method": "GET",
+      "retries": "Retry(total=3, connect=None, read=None, redirect=None, status=None)",
+      "client_max_idle_s": null,
+      "first_status": 200,
+      "second": {
+        "status": 200,
+        "body": {
+          "served": 2
+        }
+      },
+      "requests_reaching_origin": 2,
+      "connections_opened": 2
+    },
+    {
+      "relay_mode": "rst",
+      "second_method": "POST",
+      "retries": "Retry(total=3, connect=None, read=None, redirect=None, status=None)",
+      "client_max_idle_s": null,
+      "first_status": 200,
+      "second": {
+        "error": "ProtocolError",
+        "reason": "NoneType"
+      },
+      "requests_reaching_origin": 1,
+      "connections_opened": 1
+    },
+    {
+      "relay_mode": "rst",
+      "second_method": "POST",
+      "retries": "0",
+      "client_max_idle_s": 0.3,
+      "first_status": 200,
+      "second": {
+        "status": 200,
+        "body": {
+          "served": 2
+        }
+      },
+      "requests_reaching_origin": 2,
+      "connections_opened": 2
+    }
+  ]
+}

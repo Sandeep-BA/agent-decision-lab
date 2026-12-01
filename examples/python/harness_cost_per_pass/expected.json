@@ -1,0 +1,65 @@
+{
+  "models": {
+    "model_a": {
+      "cells": {
+        "h_lean": {
+          "avg_cost_per_task": 0.3055,
+          "pass_rate": 0.8812,
+          "cost_per_pass": 0.3467,
+          "failure_cost_share": 0.1862
+        },
+        "h_tools": {
+          "avg_cost_per_task": 0.4754,
+          "pass_rate": 0.875,
+          "cost_per_pass": 0.5433,
+          "failure_cost_share": 0.1899
+        },
+        "h_loop": {
+          "avg_cost_per_task": 0.7221,
+          "pass_rate": 0.75,
+          "cost_per_pass": 0.9628,
+          "failure_cost_share": 0.3755
+        }
+      },
+      "cheapest_per_task": "h_lean",
+      "highest_pass_rate": "h_lean",
+      "best_value": "h_lean",
+      "bootstrap_win_pct": {
+        "h_lean": 100.0,
+        "h_tools": 0.1,
+        "h_loop": 0.0
+      }
+    },
+    "model_b": {
+      "cells": {
+        "h_lean": {
+          "avg_cost_per_task": 0.1215,
+          "pass_rate": 0.6438,
+          "cost_per_pass": 0.1887,
+          "failure_cost_share": 0.4972
+        },
+        "h_tools": {
+          "avg_cost_per_task": 0.1975,
+          "pass_rate": 0.6687,
+          "cost_per_pass": 0.2953,
+          "failure_cost_share": 0.4678
+        },
+        "h_loop": {
+          "avg_cost_per_task": 0.1739,
+          "pass_rate": 0.7,
+          "cost_per_pass": 0.2484,
+          "failure_cost_share": 0.5132
+        }
+      },
+      "cheapest_per_task": "h_lean",
+      "highest_pass_rate": "h_loop",
+      "best_value": "h_lean",
+      "bootstrap_win_pct": {
+        "h_lean": 53.6,
+        "h_tools": 1.6,
+        "h_loop": 44.7
+      }
+    }
+  },
+  "trials": 960
+}

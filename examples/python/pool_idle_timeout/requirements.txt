@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. urllib3 2.8.0 (released 15 September 2026) is the version the recording used.
+urllib3==2.8.0
