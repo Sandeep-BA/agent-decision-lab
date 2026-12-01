@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Needed only for probe.py and the live test.
+psycopg[binary]==3.2.13

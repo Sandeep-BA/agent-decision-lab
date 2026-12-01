@@ -1,0 +1,33 @@
+not_deferrable
+  shift_down_one_statement                       ERROR 23505 at UPDATE shelf SET position = po: duplicate key value violates unique constraint "shelf_list_position_ke
+  swap_one_statement                             ERROR 23505 at UPDATE shelf SET position = CA: duplicate key value violates unique constraint "shelf_list_position_ke
+  swap_two_statements                            ERROR 23505 at UPDATE shelf SET position = 3 : duplicate key value violates unique constraint "shelf_list_position_ke
+  swap_two_statements_set_constraints_deferred   ERROR 42809 at SET CONSTRAINTS shelf_list_pos: constraint "shelf_list_position_key" is not deferrable
+  close_gap_after_delete                         committed
+  close_gap_heap_order_seq_scan                  ERROR 23505 at UPDATE shelf SET position = po: duplicate key value violates unique constraint "shelf_list_position_ke
+  duplicate_left_at_commit                       ERROR 23505 at UPDATE shelf SET position = 2 : duplicate key value violates unique constraint "shelf_list_position_ke
+  negative_offset_two_steps                      committed
+  insert_on_conflict_arbiter                     committed
+  foreign_key_to_the_constraint                  committed
+deferrable_initially_immediate
+  shift_down_one_statement                       committed
+  swap_one_statement                             committed
+  swap_two_statements                            ERROR 23505 at UPDATE shelf SET position = 3 : duplicate key value violates unique constraint "shelf_list_position_ke
+  swap_two_statements_set_constraints_deferred   committed
+  close_gap_after_delete                         committed
+  close_gap_heap_order_seq_scan                  committed
+  duplicate_left_at_commit                       ERROR 23505 at UPDATE shelf SET position = 2 : duplicate key value violates unique constraint "shelf_list_position_ke
+  negative_offset_two_steps                      committed
+  insert_on_conflict_arbiter                     ERROR 55000 at INSERT INTO shelf VALUES (6,1,: ON CONFLICT does not support deferrable unique constraints/exclusion c
+  foreign_key_to_the_constraint                  ERROR 55000 at CREATE TABLE shelf_ref (list_i: cannot use a deferrable unique constraint for referenced table "shelf"
+deferrable_initially_deferred
+  shift_down_one_statement                       committed
+  swap_one_statement                             committed
+  swap_two_statements                            committed
+  swap_two_statements_set_constraints_deferred   committed
+  close_gap_after_delete                         committed
+  close_gap_heap_order_seq_scan                  committed
+  duplicate_left_at_commit                       ERROR 23505 at COMMIT: duplicate key value violates unique constraint "shelf_list_position_ke
+  negative_offset_two_steps                      committed
+  insert_on_conflict_arbiter                     ERROR 55000 at INSERT INTO shelf VALUES (6,1,: ON CONFLICT does not support deferrable unique constraints/exclusion c
+  foreign_key_to_the_constraint                  ERROR 55000 at CREATE TABLE shelf_ref (list_i: cannot use a deferrable unique constraint for referenced table "shelf"

@@ -1,0 +1,222 @@
+[
+ {
+  "order": "approve_first",
+  "budget_mode": "carry",
+  "max_requests": 5,
+  "restarts": 0,
+  "status": "stopped: request budget exhausted",
+  "sampling_requests": 5,
+  "over_budget_by": 0,
+  "reviewer_prompts": 3,
+  "prompts_for_invalid_args": 2,
+  "callbacks_run": [
+   "refund",
+   "lookup",
+   "lookup"
+  ],
+  "log": [
+   "sample 1: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": \"twenty\"}",
+   "sample 1: refund args invalid after approval, retryable error to the model",
+   "sample 2: reviewer approves refund {\"order\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 2: refund args invalid after approval, retryable error to the model",
+   "sample 3: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 3: refund runs",
+   "sample 4: lookup runs",
+   "sample 5: lookup runs",
+   "admission 6 refused: 5 of 5 requests used"
+  ]
+ },
+ {
+  "order": "approve_first",
+  "budget_mode": "carry",
+  "max_requests": 5,
+  "restarts": 2,
+  "status": "stopped: request budget exhausted",
+  "sampling_requests": 5,
+  "over_budget_by": 0,
+  "reviewer_prompts": 3,
+  "prompts_for_invalid_args": 2,
+  "callbacks_run": [
+   "refund",
+   "lookup",
+   "lookup"
+  ],
+  "log": [
+   "sample 1: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": \"twenty\"}",
+   "sample 1: refund args invalid after approval, retryable error to the model",
+   "sample 2: reviewer approves refund {\"order\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 2: refund args invalid after approval, retryable error to the model",
+   "sample 3: waiting for approval; checkpoint saved with 3 used; process restart 1",
+   "sample 3: waiting for approval; checkpoint saved with 3 used; process restart 2",
+   "sample 3: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 3: refund runs",
+   "sample 4: lookup runs",
+   "sample 5: lookup runs",
+   "admission 6 refused: 5 of 5 requests used"
+  ]
+ },
+ {
+  "order": "approve_first",
+  "budget_mode": "reset",
+  "max_requests": 5,
+  "restarts": 0,
+  "status": "stopped: request budget exhausted",
+  "sampling_requests": 5,
+  "over_budget_by": 0,
+  "reviewer_prompts": 3,
+  "prompts_for_invalid_args": 2,
+  "callbacks_run": [
+   "refund",
+   "lookup",
+   "lookup"
+  ],
+  "log": [
+   "sample 1: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": \"twenty\"}",
+   "sample 1: refund args invalid after approval, retryable error to the model",
+   "sample 2: reviewer approves refund {\"order\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 2: refund args invalid after approval, retryable error to the model",
+   "sample 3: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 3: refund runs",
+   "sample 4: lookup runs",
+   "sample 5: lookup runs",
+   "admission 6 refused: 5 of 5 requests used"
+  ]
+ },
+ {
+  "order": "approve_first",
+  "budget_mode": "reset",
+  "max_requests": 5,
+  "restarts": 2,
+  "status": "completed",
+  "sampling_requests": 7,
+  "over_budget_by": 2,
+  "reviewer_prompts": 3,
+  "prompts_for_invalid_args": 2,
+  "callbacks_run": [
+   "refund",
+   "lookup",
+   "lookup",
+   "lookup"
+  ],
+  "log": [
+   "sample 1: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": \"twenty\"}",
+   "sample 1: refund args invalid after approval, retryable error to the model",
+   "sample 2: reviewer approves refund {\"order\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 2: refund args invalid after approval, retryable error to the model",
+   "sample 3: waiting for approval; checkpoint saved with 3 used; process restart 1",
+   "sample 3: waiting for approval; checkpoint saved with 0 used; process restart 2",
+   "sample 3: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 3: refund runs",
+   "sample 4: lookup runs",
+   "sample 5: lookup runs",
+   "sample 6: lookup runs",
+   "sample 7: final answer"
+  ]
+ },
+ {
+  "order": "validate_first",
+  "budget_mode": "carry",
+  "max_requests": 5,
+  "restarts": 0,
+  "status": "stopped: request budget exhausted",
+  "sampling_requests": 5,
+  "over_budget_by": 0,
+  "reviewer_prompts": 1,
+  "prompts_for_invalid_args": 0,
+  "callbacks_run": [
+   "refund",
+   "lookup",
+   "lookup"
+  ],
+  "log": [
+   "sample 1: refund args invalid, retryable error to the model, no prompt",
+   "sample 2: refund args invalid, retryable error to the model, no prompt",
+   "sample 3: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 3: refund runs",
+   "sample 4: lookup runs",
+   "sample 5: lookup runs",
+   "admission 6 refused: 5 of 5 requests used"
+  ]
+ },
+ {
+  "order": "validate_first",
+  "budget_mode": "carry",
+  "max_requests": 5,
+  "restarts": 2,
+  "status": "stopped: request budget exhausted",
+  "sampling_requests": 5,
+  "over_budget_by": 0,
+  "reviewer_prompts": 1,
+  "prompts_for_invalid_args": 0,
+  "callbacks_run": [
+   "refund",
+   "lookup",
+   "lookup"
+  ],
+  "log": [
+   "sample 1: refund args invalid, retryable error to the model, no prompt",
+   "sample 2: refund args invalid, retryable error to the model, no prompt",
+   "sample 3: waiting for approval; checkpoint saved with 3 used; process restart 1",
+   "sample 3: waiting for approval; checkpoint saved with 3 used; process restart 2",
+   "sample 3: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 3: refund runs",
+   "sample 4: lookup runs",
+   "sample 5: lookup runs",
+   "admission 6 refused: 5 of 5 requests used"
+  ]
+ },
+ {
+  "order": "validate_first",
+  "budget_mode": "reset",
+  "max_requests": 5,
+  "restarts": 0,
+  "status": "stopped: request budget exhausted",
+  "sampling_requests": 5,
+  "over_budget_by": 0,
+  "reviewer_prompts": 1,
+  "prompts_for_invalid_args": 0,
+  "callbacks_run": [
+   "refund",
+   "lookup",
+   "lookup"
+  ],
+  "log": [
+   "sample 1: refund args invalid, retryable error to the model, no prompt",
+   "sample 2: refund args invalid, retryable error to the model, no prompt",
+   "sample 3: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 3: refund runs",
+   "sample 4: lookup runs",
+   "sample 5: lookup runs",
+   "admission 6 refused: 5 of 5 requests used"
+  ]
+ },
+ {
+  "order": "validate_first",
+  "budget_mode": "reset",
+  "max_requests": 5,
+  "restarts": 2,
+  "status": "completed",
+  "sampling_requests": 7,
+  "over_budget_by": 2,
+  "reviewer_prompts": 1,
+  "prompts_for_invalid_args": 0,
+  "callbacks_run": [
+   "refund",
+   "lookup",
+   "lookup",
+   "lookup"
+  ],
+  "log": [
+   "sample 1: refund args invalid, retryable error to the model, no prompt",
+   "sample 2: refund args invalid, retryable error to the model, no prompt",
+   "sample 3: waiting for approval; checkpoint saved with 3 used; process restart 1",
+   "sample 3: waiting for approval; checkpoint saved with 0 used; process restart 2",
+   "sample 3: reviewer approves refund {\"order_id\": \"BB-2210\", \"amount\": 20.0}",
+   "sample 3: refund runs",
+   "sample 4: lookup runs",
+   "sample 5: lookup runs",
+   "sample 6: lookup runs",
+   "sample 7: final answer"
+  ]
+ }
+]

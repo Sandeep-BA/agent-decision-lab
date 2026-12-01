@@ -1,0 +1,285 @@
+{
+ "request_key": {
+  "score": {
+   "refunds_paid": 6,
+   "duplicate_refunds": 4,
+   "stale_amount_paid": 0,
+   "intents_correct": 0,
+   "intents": 2
+  },
+  "trace": [
+   {
+    "step": "A1 first plan",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "accepted"
+   },
+   {
+    "step": "A1 retry after timeout (same planner)",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "replayed"
+   },
+   {
+    "step": "A1 retry after planner restart (new request key)",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "accepted"
+   },
+   {
+    "step": "A2 revised: shipping is not refundable",
+    "intent_id": "refund:BB-1201",
+    "version": 2,
+    "outcome": "accepted"
+   },
+   {
+    "step": "A bug: v2 resent with a different amount",
+    "intent_id": "refund:BB-1201",
+    "version": 2,
+    "outcome": "accepted"
+   },
+   {
+    "step": "B1 plan for a second order",
+    "intent_id": "refund:BB-1207",
+    "version": 1,
+    "outcome": "accepted"
+   },
+   {
+    "step": "payment job runs",
+    "op": "settle"
+   },
+   {
+    "step": "B2 revision after B1 was paid",
+    "intent_id": "refund:BB-1207",
+    "version": 2,
+    "outcome": "accepted"
+   },
+   {
+    "step": "A1 stale retry arrives late",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "replayed"
+   },
+   {
+    "step": "payment job runs again",
+    "op": "settle"
+   }
+  ],
+  "effects": [
+   {
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "order": "BB-1201",
+    "amount": 30.0,
+    "reason": "damaged"
+   },
+   {
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "order": "BB-1201",
+    "amount": 30.0,
+    "reason": "damaged"
+   },
+   {
+    "intent_id": "refund:BB-1201",
+    "version": 2,
+    "order": "BB-1201",
+    "amount": 24.0,
+    "reason": "damaged"
+   },
+   {
+    "intent_id": "refund:BB-1201",
+    "version": 2,
+    "order": "BB-1201",
+    "amount": 26.0,
+    "reason": "damaged"
+   },
+   {
+    "intent_id": "refund:BB-1207",
+    "version": 1,
+    "order": "BB-1207",
+    "amount": 12.5,
+    "reason": "late"
+   },
+   {
+    "intent_id": "refund:BB-1207",
+    "version": 2,
+    "order": "BB-1207",
+    "amount": 10.0,
+    "reason": "late"
+   }
+  ]
+ },
+ "intent_key": {
+  "score": {
+   "refunds_paid": 2,
+   "duplicate_refunds": 0,
+   "stale_amount_paid": 1,
+   "intents_correct": 1,
+   "intents": 2
+  },
+  "trace": [
+   {
+    "step": "A1 first plan",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "accepted"
+   },
+   {
+    "step": "A1 retry after timeout (same planner)",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "replayed"
+   },
+   {
+    "step": "A1 retry after planner restart (new request key)",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "replayed"
+   },
+   {
+    "step": "A2 revised: shipping is not refundable",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "replayed"
+   },
+   {
+    "step": "A bug: v2 resent with a different amount",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "replayed"
+   },
+   {
+    "step": "B1 plan for a second order",
+    "intent_id": "refund:BB-1207",
+    "version": 1,
+    "outcome": "accepted"
+   },
+   {
+    "step": "payment job runs",
+    "op": "settle"
+   },
+   {
+    "step": "B2 revision after B1 was paid",
+    "intent_id": "refund:BB-1207",
+    "version": 1,
+    "outcome": "replayed"
+   },
+   {
+    "step": "A1 stale retry arrives late",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "replayed"
+   },
+   {
+    "step": "payment job runs again",
+    "op": "settle"
+   }
+  ],
+  "effects": [
+   {
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "order": "BB-1201",
+    "amount": 30.0,
+    "reason": "damaged"
+   },
+   {
+    "intent_id": "refund:BB-1207",
+    "version": 1,
+    "order": "BB-1207",
+    "amount": 12.5,
+    "reason": "late"
+   }
+  ]
+ },
+ "versioned": {
+  "score": {
+   "refunds_paid": 2,
+   "duplicate_refunds": 0,
+   "stale_amount_paid": 0,
+   "intents_correct": 2,
+   "intents": 2
+  },
+  "trace": [
+   {
+    "step": "A1 first plan",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "accepted"
+   },
+   {
+    "step": "A1 retry after timeout (same planner)",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "replayed",
+    "state": "pending"
+   },
+   {
+    "step": "A1 retry after planner restart (new request key)",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "replayed",
+    "state": "pending"
+   },
+   {
+    "step": "A2 revised: shipping is not refundable",
+    "intent_id": "refund:BB-1201",
+    "version": 2,
+    "outcome": "superseded_previous"
+   },
+   {
+    "step": "A bug: v2 resent with a different amount",
+    "intent_id": "refund:BB-1201",
+    "version": 2,
+    "outcome": "refused_payload_mismatch",
+    "detail": "same intent version with a different payload; send a new version"
+   },
+   {
+    "step": "B1 plan for a second order",
+    "intent_id": "refund:BB-1207",
+    "version": 1,
+    "outcome": "accepted"
+   },
+   {
+    "step": "payment job runs",
+    "op": "settle"
+   },
+   {
+    "step": "B2 revision after B1 was paid",
+    "intent_id": "refund:BB-1207",
+    "version": 2,
+    "outcome": "refused_already_applied",
+    "applied_version": 1,
+    "detail": "the earlier version took effect; issue a correction as a new intent"
+   },
+   {
+    "step": "A1 stale retry arrives late",
+    "intent_id": "refund:BB-1201",
+    "version": 1,
+    "outcome": "refused_stale_version",
+    "current_version": 2
+   },
+   {
+    "step": "payment job runs again",
+    "op": "settle"
+   }
+  ],
+  "effects": [
+   {
+    "intent_id": "refund:BB-1201",
+    "version": 2,
+    "order": "BB-1201",
+    "amount": 24.0,
+    "reason": "damaged"
+   },
+   {
+    "intent_id": "refund:BB-1207",
+    "version": 1,
+    "order": "BB-1207",
+    "amount": 12.5,
+    "reason": "late"
+   }
+  ]
+ }
+}
