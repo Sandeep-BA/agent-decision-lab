@@ -1,0 +1,12 @@
+{
+  "author": "Sandeep Belgavi",
+  "note": "Synthetic tool-call sequences for one book with 3 copies. Each step is [kind, request_id, customer].",
+  "scenarios": {
+    "single_call": [["decide", "REQ-501", "Geetha"]],
+    "timeout_then_retry": [["decide", "REQ-501", "Geetha"], ["retry", "REQ-501", "Geetha"]],
+    "duplicate_parallel_call": [["decide", "REQ-501", "Geetha"], ["duplicate", "REQ-501", "Geetha"]],
+    "checks_while_planning": [["plan_check", "REQ-501", "Geetha"], ["plan_check", "REQ-501", "Geetha"], ["decide", "REQ-501", "Geetha"]],
+    "busy_turn_then_next_customer": [["plan_check", "REQ-501", "Geetha"], ["decide", "REQ-501", "Geetha"], ["retry", "REQ-501", "Geetha"], ["duplicate", "REQ-501", "Geetha"], ["decide", "REQ-502", "Jenya"]],
+    "host_cache_on_reads": [["cached", "REQ-501", "Geetha"], ["cached", "REQ-501", "Geetha"], ["decide", "REQ-501", "Geetha"]]
+  }
+}

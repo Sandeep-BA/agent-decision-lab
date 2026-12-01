@@ -1,0 +1,54 @@
+{
+ "config_file_only": {
+  "node": "v24.23.0",
+  "parentPermission": true,
+  "parentWrite": "ERR_ACCESS_DENIED",
+  "child": {
+   "permission": true,
+   "read": true,
+   "write": false,
+   "spawn": true,
+   "wrote": false,
+   "err": "ERR_ACCESS_DENIED"
+  }
+ },
+ "permission_flag_plus_config": {
+  "node": "v24.23.0",
+  "parentPermission": true,
+  "parentWrite": "ERR_ACCESS_DENIED",
+  "child": {
+   "permission": true,
+   "read": true,
+   "write": false,
+   "spawn": true,
+   "wrote": false,
+   "err": "ERR_ACCESS_DENIED"
+  }
+ },
+ "command_line_only": {
+  "node": "v24.23.0",
+  "parentPermission": true,
+  "parentWrite": "ERR_ACCESS_DENIED",
+  "child": {
+   "permission": true,
+   "read": true,
+   "write": false,
+   "spawn": true,
+   "wrote": false,
+   "err": "ERR_ACCESS_DENIED"
+  }
+ },
+ "experimental_flag_plus_config": {
+  "node": "v24.23.0",
+  "parentPermission": true,
+  "parentWrite": "ERR_ACCESS_DENIED",
+  "child": {
+   "permission": true,
+   "read": true,
+   "write": false,
+   "spawn": true,
+   "wrote": false,
+   "err": "ERR_ACCESS_DENIED"
+  }
+ }
+}

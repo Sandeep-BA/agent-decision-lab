@@ -1,0 +1,123 @@
+{
+ "sqlite": "3.49.1",
+ "stored": [
+  [
+   1001,
+   "integer",
+   2,
+   "integer",
+   "1001",
+   "text",
+   12.5,
+   "real"
+  ],
+  [
+   1002,
+   "integer",
+   "two",
+   "text",
+   "1002",
+   "text",
+   12.5,
+   "real"
+  ],
+  [
+   1003,
+   "integer",
+   3,
+   "integer",
+   "B-7",
+   "text",
+   100,
+   "integer"
+  ],
+  [
+   1004,
+   "integer",
+   4.5,
+   "real",
+   "7.0",
+   "text",
+   "abc",
+   "text"
+  ]
+ ],
+ "where_qty_eq_2_text": 1,
+ "where_sku_eq_1001_int": 1,
+ "sum_qty": [
+  9.5,
+  9.5
+ ],
+ "order_by_qty": [
+  2,
+  3,
+  4.5,
+  "two"
+ ],
+ "max_order_no": 1004,
+ "literal_compare": [
+  0,
+  1,
+  0
+ ],
+ "check_typeof": {
+  "3": "accepted",
+  "'3'": "accepted",
+  "'three'": "IntegrityError: CHECK constraint failed: typeof(qty) = 'integer'",
+  "3.0": "accepted",
+  "3.5": "IntegrityError: CHECK constraint failed: typeof(qty) = 'integer'"
+ },
+ "strict": {
+  "int text digits": [
+   "accepted",
+   1001,
+   "integer",
+   2,
+   "integer",
+   "A-1",
+   "text",
+   12.5,
+   "real"
+  ],
+  "qty word": [
+   "IntegrityError: cannot store TEXT value in INTEGER column orders_strict.qty"
+  ],
+  "qty 4.5": [
+   "IntegrityError: cannot store REAL value in INTEGER column orders_strict.qty"
+  ],
+  "qty 4.0": [
+   "accepted",
+   1,
+   "integer",
+   4,
+   "integer",
+   "A",
+   "text",
+   1.0,
+   "real"
+  ],
+  "sku int": [
+   "accepted",
+   1,
+   "integer",
+   1,
+   "integer",
+   "1001",
+   "text",
+   1.0,
+   "real"
+  ],
+  "price text 1e2": [
+   "accepted",
+   1,
+   "integer",
+   1,
+   "integer",
+   "A",
+   "text",
+   100.0,
+   "real"
+  ]
+ },
+ "strict_datetime": "OperationalError: unknown datatype for bad.d: \"DATETIME\""
+}

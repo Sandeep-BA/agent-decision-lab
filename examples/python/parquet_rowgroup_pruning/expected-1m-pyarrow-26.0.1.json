@@ -1,0 +1,38 @@
+{
+ "pyarrow": "26.0.1",
+ "python": "3.13.5",
+ "rows": 1000000,
+ "row_group_size": 50000,
+ "narrow_1000_customers": {
+  "sorted": {
+   "row_groups": 20,
+   "groups_whose_stats_overlap": 2,
+   "rows_returned": 5093,
+   "bytes_read": 505634,
+   "file_bytes": 9036993
+  },
+  "shuffled": {
+   "row_groups": 20,
+   "groups_whose_stats_overlap": 20,
+   "rows_returned": 5093,
+   "bytes_read": 8002493,
+   "file_bytes": 10859471
+  }
+ },
+ "single_customer": {
+  "sorted": {
+   "row_groups": 20,
+   "groups_whose_stats_overlap": 1,
+   "rows_returned": 6,
+   "bytes_read": 285654,
+   "file_bytes": 9036993
+  },
+  "shuffled": {
+   "row_groups": 20,
+   "groups_whose_stats_overlap": 20,
+   "rows_returned": 6,
+   "bytes_read": 8002493,
+   "file_bytes": 10859471
+  }
+ }
+}

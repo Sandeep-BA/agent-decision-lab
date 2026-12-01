@@ -1,0 +1,11 @@
+java 23.0.2 on Windows 11
+MaxRAM  default  MaxRAMPercentage=75  MinRAMPercentage=80   (MiB)
+64m            32        32        52
+128m           64        64       104
+200m          100       100       126
+256m          126       192       126
+512m          128       384       128
+1g            256       768       256
+4g           1024      3072      1024
+16g          4096     12288      4096
+OK: every cell matches the HotSpot rule

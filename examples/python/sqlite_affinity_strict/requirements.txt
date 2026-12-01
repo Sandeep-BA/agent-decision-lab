@@ -1,0 +1,1 @@
+# Author: Sandeep Belgavi. Standard library only (sqlite3); nothing to install. STRICT tests need SQLite 3.37.0 or newer.

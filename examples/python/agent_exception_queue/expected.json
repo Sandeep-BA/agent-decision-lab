@@ -1,0 +1,56 @@
+{
+  "human_only": {
+    "straight_through": 15360,
+    "agent_calls": 0,
+    "auto_applied": 0,
+    "wrong_auto_applied": 0,
+    "backlog_end": 400,
+    "hours_to_clear": 14,
+    "rule_decisions_bypassed": 0
+  },
+  "agent_proposes": {
+    "straight_through": 15360,
+    "agent_calls": 640,
+    "auto_applied": 0,
+    "wrong_auto_applied": 0,
+    "backlog_end": 0,
+    "hours_to_clear": 0,
+    "rule_decisions_bypassed": 0
+  },
+  "agent_auto": {
+    "straight_through": 15360,
+    "agent_calls": 640,
+    "auto_applied": 384,
+    "wrong_auto_applied": 16,
+    "backlog_end": 0,
+    "hours_to_clear": 0,
+    "rule_decisions_bypassed": 0
+  },
+  "agent_everything": {
+    "straight_through": 0,
+    "agent_calls": 16000,
+    "auto_applied": 9600,
+    "wrong_auto_applied": 480,
+    "backlog_end": 5680,
+    "hours_to_clear": 64,
+    "rule_decisions_bypassed": 15360
+  },
+  "reject_spike": {
+    "straight_through": 14080,
+    "agent_calls": 1920,
+    "auto_applied": 0,
+    "wrong_auto_applied": 0,
+    "backlog_end": 1200,
+    "hours_to_clear": 14,
+    "rule_decisions_bypassed": 0
+  },
+  "auto_everything_unreviewed": {
+    "straight_through": 15360,
+    "agent_calls": 640,
+    "auto_applied": 640,
+    "wrong_auto_applied": 32,
+    "backlog_end": 0,
+    "hours_to_clear": 0,
+    "rule_decisions_bypassed": 0
+  }
+}
