@@ -1,0 +1,256 @@
+{
+  "fire_and_forget": {
+    "rows": [
+      {
+        "order": "BB-1501",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": true,
+        "calls": 6,
+        "notes": []
+      },
+      {
+        "order": "BB-1502",
+        "saga_state": "compensated",
+        "money_returned_times": 0,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": false,
+        "calls": 6,
+        "notes": [
+          "reverse_payment failed (Transient), ignored"
+        ]
+      },
+      {
+        "order": "BB-1503",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": true,
+        "calls": 6,
+        "notes": [
+          "reverse_payment failed (Unknown), ignored"
+        ]
+      },
+      {
+        "order": "BB-1504",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": false,
+        "stock_released": true,
+        "consistent": false,
+        "calls": 6,
+        "notes": [
+          "void_label failed (Permanent), ignored"
+        ]
+      },
+      {
+        "order": "BB-1505",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": false,
+        "consistent": false,
+        "calls": 6,
+        "notes": [
+          "release_stock failed (Unknown), ignored"
+        ]
+      },
+      {
+        "order": "BB-1506",
+        "saga_state": "compensated",
+        "money_returned_times": 0,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": false,
+        "calls": 6,
+        "notes": [
+          "reverse_payment failed (Transient), ignored"
+        ]
+      }
+    ],
+    "summary": {
+      "claimed_compensated_but_inconsistent": 4,
+      "money_returned_twice": 0,
+      "parked_for_repair": 0,
+      "consistent": 2
+    }
+  },
+  "agent_improvises": {
+    "rows": [
+      {
+        "order": "BB-1501",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": true,
+        "calls": 6,
+        "notes": []
+      },
+      {
+        "order": "BB-1502",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": true,
+        "calls": 7,
+        "notes": [
+          "reverse_payment failed (Transient); agent chose issue_store_credit"
+        ]
+      },
+      {
+        "order": "BB-1503",
+        "saga_state": "compensated",
+        "money_returned_times": 2,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": false,
+        "calls": 7,
+        "notes": [
+          "reverse_payment failed (Unknown); agent chose issue_store_credit"
+        ]
+      },
+      {
+        "order": "BB-1504",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": false,
+        "stock_released": true,
+        "consistent": false,
+        "calls": 7,
+        "notes": [
+          "void_label failed (Permanent); agent chose manual_note"
+        ]
+      },
+      {
+        "order": "BB-1505",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": false,
+        "consistent": false,
+        "calls": 7,
+        "notes": [
+          "release_stock failed (Unknown); agent chose manual_note"
+        ]
+      },
+      {
+        "order": "BB-1506",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": true,
+        "calls": 7,
+        "notes": [
+          "reverse_payment failed (Transient); agent chose issue_store_credit"
+        ]
+      }
+    ],
+    "summary": {
+      "claimed_compensated_but_inconsistent": 3,
+      "money_returned_twice": 1,
+      "parked_for_repair": 0,
+      "consistent": 3
+    }
+  },
+  "deterministic": {
+    "rows": [
+      {
+        "order": "BB-1501",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": true,
+        "calls": 6,
+        "notes": [
+          "reverse_payment done on attempt 1",
+          "void_label done on attempt 1",
+          "release_stock done on attempt 1"
+        ]
+      },
+      {
+        "order": "BB-1502",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": true,
+        "calls": 8,
+        "notes": [
+          "reverse_payment done on attempt 3",
+          "void_label done on attempt 1",
+          "release_stock done on attempt 1"
+        ]
+      },
+      {
+        "order": "BB-1503",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": true,
+        "calls": 6,
+        "notes": [
+          "reverse_payment timed out but the status check shows it done (attempt 1)",
+          "void_label done on attempt 1",
+          "release_stock done on attempt 1"
+        ]
+      },
+      {
+        "order": "BB-1504",
+        "saga_state": "repair_required",
+        "money_returned_times": 1,
+        "label_voided": false,
+        "stock_released": true,
+        "consistent": false,
+        "calls": 6,
+        "notes": [
+          "reverse_payment done on attempt 1",
+          "void_label refused permanently; repair task opened",
+          "release_stock done on attempt 1"
+        ]
+      },
+      {
+        "order": "BB-1505",
+        "saga_state": "compensated",
+        "money_returned_times": 1,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": true,
+        "calls": 7,
+        "notes": [
+          "reverse_payment done on attempt 1",
+          "void_label done on attempt 1",
+          "release_stock done on attempt 2"
+        ]
+      },
+      {
+        "order": "BB-1506",
+        "saga_state": "repair_required",
+        "money_returned_times": 0,
+        "label_voided": true,
+        "stock_released": true,
+        "consistent": false,
+        "calls": 9,
+        "notes": [
+          "reverse_payment still failing after 4 attempts; repair task opened",
+          "void_label done on attempt 1",
+          "release_stock done on attempt 1"
+        ]
+      }
+    ],
+    "summary": {
+      "claimed_compensated_but_inconsistent": 0,
+      "money_returned_twice": 0,
+      "parked_for_repair": 2,
+      "consistent": 4
+    }
+  }
+}

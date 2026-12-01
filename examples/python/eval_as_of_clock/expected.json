@@ -1,0 +1,81 @@
+{
+  "authored": "2026-10-20",
+  "runs": {
+    "2026-10-20": {
+      "wall_clock_failures": [],
+      "pinned_failures": [],
+      "stale_expectations": [],
+      "pinned_passes": 6
+    },
+    "2026-10-31": {
+      "wall_clock_failures": [
+        "CASE-6103"
+      ],
+      "pinned_failures": [],
+      "stale_expectations": [
+        "CASE-6103"
+      ],
+      "pinned_passes": 6
+    },
+    "2026-11-18": {
+      "wall_clock_failures": [
+        "CASE-6101",
+        "CASE-6102",
+        "CASE-6103",
+        "CASE-6106"
+      ],
+      "pinned_failures": [],
+      "stale_expectations": [
+        "CASE-6101",
+        "CASE-6102",
+        "CASE-6103",
+        "CASE-6106"
+      ],
+      "pinned_passes": 6
+    },
+    "2027-01-05": {
+      "wall_clock_failures": [
+        "CASE-6101",
+        "CASE-6102",
+        "CASE-6103",
+        "CASE-6106"
+      ],
+      "pinned_failures": [],
+      "stale_expectations": [
+        "CASE-6101",
+        "CASE-6102",
+        "CASE-6103",
+        "CASE-6106"
+      ],
+      "pinned_passes": 6
+    }
+  },
+  "boundary_runs": [
+    {
+      "id": "CASE-6101/day 29",
+      "expected": true,
+      "got": true,
+      "passed": true
+    },
+    {
+      "id": "CASE-6101/day 30",
+      "expected": true,
+      "got": true,
+      "passed": true
+    },
+    {
+      "id": "CASE-6101/day 31",
+      "expected": false,
+      "got": false,
+      "passed": true
+    }
+  ],
+  "off_by_one_caught_by": {
+    "original_cases_on_authored_date": [
+      "CASE-6103"
+    ],
+    "boundary_runs": [
+      "CASE-6101/day 30"
+    ]
+  }
+}

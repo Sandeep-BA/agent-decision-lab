@@ -1,0 +1,7 @@
+eq 100 ==:true equals:true
+eq 127 ==:true equals:true
+eq 128 ==:true equals:true
+eq 1000 ==:true equals:true
+eq -128 ==:true equals:true
+eq -129 ==:false equals:true
+Long 127 ==:true Long 128 ==:false

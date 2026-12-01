@@ -1,0 +1,16 @@
+java.version=23.0.2
+eq 100 ==:true equals:true
+eq 127 ==:true equals:true
+eq 128 ==:false equals:true
+eq 1000 ==:false equals:true
+eq -128 ==:true equals:true
+eq -129 ==:false equals:true
+Long 127 ==:true Long 128 ==:false
+map get(int):null get((long) id):Atlas of Rivers containsKey(int):false
+Integer(1201).equals(Long(1201)):false
+after remove(1):[1, 3]
+after remove(Integer.valueOf(1)):[5, 3]
+remove(3) on [1, 5, 3]:IndexOutOfBoundsException
+unbox missing key:NullPointerException
+ternary int/Integer:NullPointerException
+comparator-style ==:false Integer.compare:0 Objects.equals:true

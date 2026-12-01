@@ -1,0 +1,109 @@
+{
+  "paper_rows": {
+    "0.68-0.72": 0.025,
+    "0.35-1.4": 0.602,
+    "0.8-1.75": 2.66,
+    "1.15-1.25": 8.66
+  },
+  "presets": {
+    "pool_all_mixed": {
+      "estimate_from": "pool_all",
+      "design": "mixed",
+      "coverage_pct": 0.0,
+      "missed_tasks": 60,
+      "geometric_mean_interval_score": 4.653083,
+      "mean_width_log10": 0.021197,
+      "median_abs_error_pct": 37.079925,
+      "tasks_using_misfit_above_2x": 60,
+      "experiments_per_task": 6
+    },
+    "pool_all_widened": {
+      "estimate_from": "pool_all",
+      "design": "mixed",
+      "coverage_pct": 0.0,
+      "missed_tasks": 60,
+      "geometric_mean_interval_score": 3.789028,
+      "mean_width_log10": 0.063592,
+      "median_abs_error_pct": 37.079925,
+      "tasks_using_misfit_above_2x": 60,
+      "experiments_per_task": 6
+    },
+    "strongest_signal": {
+      "estimate_from": "strongest_signal",
+      "design": "mixed",
+      "coverage_pct": 0.0,
+      "missed_tasks": 60,
+      "geometric_mean_interval_score": 5.198044,
+      "mean_width_log10": 0.024076,
+      "median_abs_error_pct": 42.468121,
+      "tasks_using_misfit_above_2x": 60,
+      "experiments_per_task": 6
+    },
+    "hard_only_design": {
+      "estimate_from": "pool_all",
+      "design": "hard_only",
+      "coverage_pct": 0.0,
+      "missed_tasks": 60,
+      "geometric_mean_interval_score": 4.99002,
+      "mean_width_log10": 0.015381,
+      "median_abs_error_pct": 39.003693,
+      "tasks_using_misfit_above_2x": 60,
+      "experiments_per_task": 6
+    },
+    "gentle_only": {
+      "estimate_from": "gentle_only",
+      "design": "mixed",
+      "coverage_pct": 76.666667,
+      "missed_tasks": 14,
+      "geometric_mean_interval_score": 0.184268,
+      "mean_width_log10": 0.120378,
+      "median_abs_error_pct": 6.994267,
+      "tasks_using_misfit_above_2x": 0,
+      "experiments_per_task": 6
+    },
+    "gentle_design_more_repeats": {
+      "estimate_from": "gentle_only",
+      "design": "gentle_only_design",
+      "coverage_pct": 43.333333,
+      "missed_tasks": 34,
+      "geometric_mean_interval_score": 0.191931,
+      "mean_width_log10": 0.056551,
+      "median_abs_error_pct": 7.762681,
+      "tasks_using_misfit_above_2x": 0,
+      "experiments_per_task": 15
+    },
+    "misfit_filter": {
+      "estimate_from": "misfit_filter",
+      "design": "gentle_and_hard",
+      "coverage_pct": 76.666667,
+      "missed_tasks": 14,
+      "geometric_mean_interval_score": 0.161537,
+      "mean_width_log10": 0.107669,
+      "median_abs_error_pct": 7.896645,
+      "tasks_using_misfit_above_2x": 0,
+      "experiments_per_task": 8
+    },
+    "extrapolate_zero": {
+      "estimate_from": "extrapolate_zero",
+      "design": "gentle_and_hard",
+      "coverage_pct": 96.666667,
+      "missed_tasks": 2,
+      "geometric_mean_interval_score": 0.128324,
+      "mean_width_log10": 0.123635,
+      "median_abs_error_pct": 4.757711,
+      "tasks_using_misfit_above_2x": 60,
+      "experiments_per_task": 8
+    },
+    "simulator_right": {
+      "estimate_from": "pool_all",
+      "design": "mixed",
+      "coverage_pct": 95.0,
+      "missed_tasks": 3,
+      "geometric_mean_interval_score": 0.022011,
+      "mean_width_log10": 0.021197,
+      "median_abs_error_pct": 1.05625,
+      "tasks_using_misfit_above_2x": 0,
+      "experiments_per_task": 6
+    }
+  }
+}

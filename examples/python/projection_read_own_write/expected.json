@@ -1,0 +1,137 @@
+{
+  "read_immediately": {
+    "metrics": {
+      "strategy": "read_immediately",
+      "stale_decisions": 28,
+      "duplicate_effects": 28,
+      "duplicates_suppressed": 0,
+      "timeouts": 0,
+      "pending_replies": 0,
+      "write_model_reads": 0,
+      "correct_replies": 12,
+      "mean_wait_ms": 0.0,
+      "max_wait_ms": 0,
+      "max_projection_lag_ms": 145
+    }
+  },
+  "read_immediately_dedupe": {
+    "metrics": {
+      "strategy": "read_immediately",
+      "stale_decisions": 28,
+      "duplicate_effects": 0,
+      "duplicates_suppressed": 28,
+      "timeouts": 0,
+      "pending_replies": 0,
+      "write_model_reads": 0,
+      "correct_replies": 12,
+      "mean_wait_ms": 0.0,
+      "max_wait_ms": 0,
+      "max_projection_lag_ms": 145
+    }
+  },
+  "read_immediately_backlog": {
+    "metrics": {
+      "strategy": "read_immediately",
+      "stale_decisions": 40,
+      "duplicate_effects": 40,
+      "duplicates_suppressed": 0,
+      "timeouts": 0,
+      "pending_replies": 0,
+      "write_model_reads": 0,
+      "correct_replies": 0,
+      "mean_wait_ms": 0.0,
+      "max_wait_ms": 0,
+      "max_projection_lag_ms": 910
+    }
+  },
+  "wait_for_position": {
+    "metrics": {
+      "strategy": "wait_for_position",
+      "stale_decisions": 0,
+      "duplicate_effects": 0,
+      "duplicates_suppressed": 0,
+      "timeouts": 0,
+      "pending_replies": 0,
+      "write_model_reads": 0,
+      "correct_replies": 40,
+      "mean_wait_ms": 35.0,
+      "max_wait_ms": 50,
+      "max_projection_lag_ms": 145
+    }
+  },
+  "wait_backlog": {
+    "metrics": {
+      "strategy": "wait_for_position",
+      "stale_decisions": 0,
+      "duplicate_effects": 0,
+      "duplicates_suppressed": 0,
+      "timeouts": 0,
+      "pending_replies": 0,
+      "write_model_reads": 0,
+      "correct_replies": 40,
+      "mean_wait_ms": 440.0,
+      "max_wait_ms": 850,
+      "max_projection_lag_ms": 910
+    }
+  },
+  "wait_stall_write_model": {
+    "metrics": {
+      "strategy": "wait_for_position",
+      "stale_decisions": 0,
+      "duplicate_effects": 0,
+      "duplicates_suppressed": 0,
+      "timeouts": 21,
+      "pending_replies": 0,
+      "write_model_reads": 21,
+      "correct_replies": 40,
+      "mean_wait_ms": 540.0,
+      "max_wait_ms": 1000,
+      "max_projection_lag_ms": 1618
+    }
+  },
+  "wait_stall_report_pending": {
+    "metrics": {
+      "strategy": "wait_for_position",
+      "stale_decisions": 0,
+      "duplicate_effects": 0,
+      "duplicates_suppressed": 0,
+      "timeouts": 21,
+      "pending_replies": 21,
+      "write_model_reads": 0,
+      "correct_replies": 19,
+      "mean_wait_ms": 540.0,
+      "max_wait_ms": 1000,
+      "max_projection_lag_ms": 1618
+    }
+  },
+  "wait_stall_act_on_stale": {
+    "metrics": {
+      "strategy": "wait_for_position",
+      "stale_decisions": 21,
+      "duplicate_effects": 21,
+      "duplicates_suppressed": 0,
+      "timeouts": 21,
+      "pending_replies": 0,
+      "write_model_reads": 0,
+      "correct_replies": 19,
+      "mean_wait_ms": 540.0,
+      "max_wait_ms": 1000,
+      "max_projection_lag_ms": 1618
+    }
+  },
+  "read_write_model": {
+    "metrics": {
+      "strategy": "read_write_model",
+      "stale_decisions": 0,
+      "duplicate_effects": 0,
+      "duplicates_suppressed": 0,
+      "timeouts": 0,
+      "pending_replies": 0,
+      "write_model_reads": 40,
+      "correct_replies": 40,
+      "mean_wait_ms": 0.0,
+      "max_wait_ms": 0,
+      "max_projection_lag_ms": 1618
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "server_version": "18.4",
+  "rollback_gap": [
+    1,
+    3
+  ],
+  "on_conflict_gap": [
+    1,
+    3,
+    5
+  ],
+  "failed_insert_error": "23502",
+  "failed_insert_gap": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "cache_20_two_sessions": [
+    [
+      "a",
+      1
+    ],
+    [
+      "b",
+      21
+    ],
+    [
+      "a",
+      2
+    ],
+    [
+      "b",
+      22
+    ]
+  ],
+  "commit_order": {
+    "visible_while_first_open": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "after_first_commits": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      9
+    ]
+  },
+  "gapless_after_rollback": [
+    1,
+    2
+  ],
+  "second_writer": {
+    "sqlstate": "55P03",
+    "waited_at_least_ms": 300,
+    "waited_under_2s": true
+  },
+  "counter_after_both": 2
+}

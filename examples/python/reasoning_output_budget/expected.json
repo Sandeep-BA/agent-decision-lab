@@ -1,0 +1,154 @@
+{
+  "calibration_reasoning_tokens": {
+    "order_lookup": {
+      "p50": 309,
+      "p95": 648,
+      "max": 1050
+    },
+    "return_policy_question": {
+      "p50": 1832,
+      "p95": 4244,
+      "max": 8050
+    },
+    "refund_reconciliation": {
+      "p50": 6547,
+      "p95": 19445,
+      "max": 42309
+    }
+  },
+  "caps_from_calibration": {
+    "order_lookup": 1000,
+    "return_policy_question": 5500,
+    "refund_reconciliation": 24100
+  },
+  "fixed_2000": {
+    "requests": 600,
+    "answers": 307,
+    "cut_before_answer": 278,
+    "cut_mid_answer": 15,
+    "retried": 0,
+    "answers_after_retry": 0,
+    "billed_output_tokens": 831646,
+    "billed_on_incomplete": 586000,
+    "by_class": {
+      "order_lookup": {
+        "answers": 200,
+        "incomplete": 0
+      },
+      "return_policy_question": {
+        "answers": 107,
+        "incomplete": 93
+      },
+      "refund_reconciliation": {
+        "answers": 0,
+        "incomplete": 200
+      }
+    },
+    "incomplete_share_pct": 48.8,
+    "wasted_share_pct": 70.5
+  },
+  "fixed_2000_retry_once": {
+    "requests": 600,
+    "answers": 307,
+    "cut_before_answer": 278,
+    "cut_mid_answer": 15,
+    "retried": 293,
+    "answers_after_retry": 97,
+    "billed_output_tokens": 1905899,
+    "billed_on_incomplete": 1370000,
+    "by_class": {
+      "order_lookup": {
+        "answers": 200,
+        "incomplete": 0
+      },
+      "return_policy_question": {
+        "answers": 107,
+        "incomplete": 93
+      },
+      "refund_reconciliation": {
+        "answers": 0,
+        "incomplete": 200
+      }
+    },
+    "incomplete_share_pct": 48.8,
+    "wasted_share_pct": 71.9
+  },
+  "fixed_25000": {
+    "requests": 600,
+    "answers": 597,
+    "cut_before_answer": 3,
+    "cut_mid_answer": 0,
+    "retried": 0,
+    "answers_after_retry": 0,
+    "billed_output_tokens": 2338059,
+    "billed_on_incomplete": 75000,
+    "by_class": {
+      "order_lookup": {
+        "answers": 200,
+        "incomplete": 0
+      },
+      "return_policy_question": {
+        "answers": 200,
+        "incomplete": 0
+      },
+      "refund_reconciliation": {
+        "answers": 197,
+        "incomplete": 3
+      }
+    },
+    "incomplete_share_pct": 0.5,
+    "wasted_share_pct": 3.2
+  },
+  "per_class_p95": {
+    "requests": 600,
+    "answers": 589,
+    "cut_before_answer": 9,
+    "cut_mid_answer": 2,
+    "retried": 0,
+    "answers_after_retry": 0,
+    "billed_output_tokens": 2325881,
+    "billed_on_incomplete": 111800,
+    "by_class": {
+      "order_lookup": {
+        "answers": 199,
+        "incomplete": 1
+      },
+      "return_policy_question": {
+        "answers": 193,
+        "incomplete": 7
+      },
+      "refund_reconciliation": {
+        "answers": 197,
+        "incomplete": 3
+      }
+    },
+    "incomplete_share_pct": 1.8,
+    "wasted_share_pct": 4.8
+  },
+  "per_class_p95_retry_once": {
+    "requests": 600,
+    "answers": 589,
+    "cut_before_answer": 9,
+    "cut_mid_answer": 2,
+    "retried": 11,
+    "answers_after_retry": 10,
+    "billed_output_tokens": 2464945,
+    "billed_on_incomplete": 143800,
+    "by_class": {
+      "order_lookup": {
+        "answers": 199,
+        "incomplete": 1
+      },
+      "return_policy_question": {
+        "answers": 193,
+        "incomplete": 7
+      },
+      "refund_reconciliation": {
+        "answers": 197,
+        "incomplete": 3
+      }
+    },
+    "incomplete_share_pct": 1.8,
+    "wasted_share_pct": 5.8
+  }
+}
