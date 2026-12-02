@@ -44,6 +44,15 @@ class CellsAndShuffleSharding(unittest.TestCase):
         other = subprocess.run([sys.executable, '-c', code], capture_output=True, text=True, check=True).stdout.strip()
         self.assertEqual(other, str(place('T-0042', 1, 16, 2)))
 
+    def test_lab_model_presets(self):
+        import model
+        m = {k: model.run_preset(k)['metrics'] for k in model.PRESETS}
+        self.assertEqual(m['shared_pool']['down'], m['shared_pool']['other_tenants'])
+        self.assertEqual((m['shuffle_k2']['pct_requests_failing'], m['no_retry_inside_shard']['pct_requests_failing']), (0.8, 13.11))
+        self.assertEqual(m['shuffle_k2']['exact_pct_down_one_poison'], 0.83)
+        with self.assertRaises(ValueError):
+            model.run(dict(model.BASE, shard_size=17))
+
 
 if __name__ == '__main__':
     unittest.main()
