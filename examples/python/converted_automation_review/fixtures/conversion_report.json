@@ -1,0 +1,13 @@
+[
+  {"kind": "agent", "name": "stock-checker", "status": "converted", "reason": "dropped: actions, enable_planning"},
+  {"kind": "trigger", "name": "stock-checker (periodic)", "status": "converted", "reason": "time zone Asia/Kolkata"},
+  {"kind": "trigger", "name": "nightly-returns-digest", "status": "converted", "reason": "server time zone has no name; runs in UTC"},
+  {"kind": "trigger", "name": "weekly-supplier-summary", "status": "dropped", "reason": "cron text with month or day names"},
+  {"kind": "connector", "name": "Agent: MCP server 1", "status": "converted", "reason": "", "connector_type": "mcp"},
+  {"kind": "connector", "name": "Agent: MCP server 2", "status": "dropped", "reason": "local MCP command of a non-administrator owner"},
+  {"kind": "connector", "name": "help-desk-bot", "status": "converted", "reason": "2 allowlist entries without a name or ID left out", "connector_type": "telegram"},
+  {"kind": "agent", "name": "Returns helper", "status": "converted", "reason": "renamed to Returns helper (2)"},
+  {"kind": "skill", "name": "refund-policy", "status": "converted", "reason": ""},
+  {"kind": "agent", "name": "catalogue-tagger", "status": "failed", "reason": "collections off; converts at a start with the collections on"},
+  {"kind": "chat", "name": "Geetha: October returns", "status": "converted", "reason": "3 attachments not kept"}
+]

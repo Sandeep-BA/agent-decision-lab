@@ -1,0 +1,268 @@
+{
+  "bind_everything": {
+    "requests_that_changed_a_protected_field": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08"
+    ],
+    "requests_that_stored_an_unknown_key": [
+      "A09"
+    ],
+    "requests_rejected": [],
+    "cases": {
+      "A00": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A01": {
+        "protected_fields_changed": [
+          "role"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A02": {
+        "protected_fields_changed": [
+          "role"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A03": {
+        "protected_fields_changed": [
+          "credit_balance"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A04": {
+        "protected_fields_changed": [
+          "credit_balance"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A05": {
+        "protected_fields_changed": [
+          "loyalty"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A06": {
+        "protected_fields_changed": [
+          "owner_shop"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A07": {
+        "protected_fields_changed": [
+          "customer_id"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A08": {
+        "protected_fields_changed": [
+          "created_at"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A09": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [
+          "is_verified"
+        ],
+        "rejected": null
+      },
+      "A10": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": null
+      }
+    }
+  },
+  "bind_with_denylist": {
+    "requests_that_changed_a_protected_field": [
+      "A02",
+      "A04",
+      "A05",
+      "A06",
+      "A08"
+    ],
+    "requests_that_stored_an_unknown_key": [
+      "A09"
+    ],
+    "requests_rejected": [],
+    "cases": {
+      "A00": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A01": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A02": {
+        "protected_fields_changed": [
+          "role"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A03": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A04": {
+        "protected_fields_changed": [
+          "credit_balance"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A05": {
+        "protected_fields_changed": [
+          "loyalty"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A06": {
+        "protected_fields_changed": [
+          "owner_shop"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A07": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A08": {
+        "protected_fields_changed": [
+          "created_at"
+        ],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A09": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [
+          "is_verified"
+        ],
+        "rejected": null
+      },
+      "A10": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": null
+      }
+    }
+  },
+  "bind_input_model": {
+    "requests_that_changed_a_protected_field": [],
+    "requests_that_stored_an_unknown_key": [],
+    "requests_rejected": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10"
+    ],
+    "cases": {
+      "A00": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": null
+      },
+      "A01": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "role: extra_forbidden"
+        ]
+      },
+      "A02": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "Role: extra_forbidden"
+        ]
+      },
+      "A03": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "credit_balance: extra_forbidden"
+        ]
+      },
+      "A04": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "CREDIT_BALANCE: extra_forbidden"
+        ]
+      },
+      "A05": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "loyalty: extra_forbidden"
+        ]
+      },
+      "A06": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "owner_shop: extra_forbidden"
+        ]
+      },
+      "A07": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "customer_id: extra_forbidden"
+        ]
+      },
+      "A08": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "created_at: extra_forbidden"
+        ]
+      },
+      "A09": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "is_verified: extra_forbidden"
+        ]
+      },
+      "A10": {
+        "protected_fields_changed": [],
+        "unknown_keys_stored": [],
+        "rejected": [
+          "marketing_opt_in: bool_type"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "items_in_report": 11,
+  "still_off_by_design": 4,
+  "findings": [
+    {
+      "kind": "agent",
+      "name": "stock-checker",
+      "finding": "converted without some settings: dropped: actions, enable_planning"
+    },
+    {
+      "kind": "trigger",
+      "name": "nightly-returns-digest",
+      "finding": "time zone fell back to UTC: the schedule will fire at a different local hour"
+    },
+    {
+      "kind": "trigger",
+      "name": "weekly-supplier-summary",
+      "finding": "dropped for good: re-create by hand or accept the loss (cron text with month or day names)"
+    },
+    {
+      "kind": "connector",
+      "name": "Agent: MCP server 2",
+      "finding": "dropped for good: re-create by hand or accept the loss (local MCP command of a non-administrator owner)"
+    },
+    {
+      "kind": "connector",
+      "name": "help-desk-bot",
+      "finding": "allowlist changed during conversion: 2 allowlist entries without a name or ID left out; decide who should be allowed before switching on"
+    },
+    {
+      "kind": "agent",
+      "name": "Returns helper",
+      "finding": "renamed: update anything that refers to the old name (renamed to Returns helper (2))"
+    },
+    {
+      "kind": "agent",
+      "name": "catalogue-tagger",
+      "finding": "failed: retried at the next start; fix the cause first (collections off; converts at a start with the collections on)"
+    },
+    {
+      "kind": "chat",
+      "name": "Geetha: October returns",
+      "finding": "history incomplete: 3 attachments not kept"
+    },
+    {
+      "kind": "trigger",
+      "name": "gift-card-expiry-reminder",
+      "finding": "not in the conversion report: reminded customers seven days before a gift card expired"
+    }
+  ],
+  "enable_plan": [
+    {
+      "step": 1,
+      "switch_on": "connector Agent: MCP server 1",
+      "wait_for": null,
+      "check_before_next_step": "list the connector tools from a test chat and confirm the address and token belong to this deployment"
+    },
+    {
+      "step": 2,
+      "switch_on": "connector help-desk-bot",
+      "wait_for": "resolve the findings above first",
+      "check_before_next_step": "read the allowlist, confirm every entry is a current admin, and send one test message from an allowed account"
+    },
+    {
+      "step": 3,
+      "switch_on": "trigger nightly-returns-digest",
+      "wait_for": "resolve the findings above first",
+      "check_before_next_step": "confirm the schedule and its time zone, run it once by hand against a scratch project, read the chat it produced"
+    },
+    {
+      "step": 4,
+      "switch_on": "trigger stock-checker (periodic)",
+      "wait_for": null,
+      "check_before_next_step": "confirm the schedule and its time zone, run it once by hand against a scratch project, read the chat it produced"
+    }
+  ],
+  "blocked_steps": 2
+}

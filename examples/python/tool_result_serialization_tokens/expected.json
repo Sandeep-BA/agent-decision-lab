@@ -1,0 +1,204 @@
+{
+  "tiktoken_encodings": [
+    "o200k_base",
+    "cl100k_base"
+  ],
+  "rows": {
+    "1": {
+      "pretty_json": {
+        "chars": 379,
+        "tokens_o200k_base": 129,
+        "tokens_cl100k_base": 129,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 100.0
+      },
+      "compact_json": {
+        "chars": 236,
+        "tokens_o200k_base": 86,
+        "tokens_cl100k_base": 84,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 66.7
+      },
+      "short_key_json": {
+        "chars": 321,
+        "tokens_o200k_base": 121,
+        "tokens_cl100k_base": 118,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 93.8
+      },
+      "columnar_json": {
+        "chars": 246,
+        "tokens_o200k_base": 87,
+        "tokens_cl100k_base": 86,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 67.4
+      },
+      "csv": {
+        "chars": 165,
+        "tokens_o200k_base": 69,
+        "tokens_cl100k_base": 69,
+        "fields_changed_by_round_trip": {
+          "total": 1,
+          "items": 1,
+          "customer_note": 1,
+          "gift": 1
+        },
+        "o200k_vs_pretty_json_pct": 53.5
+      },
+      "kv_lines": {
+        "chars": 205,
+        "tokens_o200k_base": 75,
+        "tokens_cl100k_base": 75,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 58.1
+      }
+    },
+    "5": {
+      "pretty_json": {
+        "chars": 2372,
+        "tokens_o200k_base": 774,
+        "tokens_cl100k_base": 776,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 100.0
+      },
+      "compact_json": {
+        "chars": 1473,
+        "tokens_o200k_base": 519,
+        "tokens_cl100k_base": 516,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 67.1
+      },
+      "short_key_json": {
+        "chars": 1382,
+        "tokens_o200k_base": 542,
+        "tokens_cl100k_base": 538,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 70.0
+      },
+      "columnar_json": {
+        "chars": 1155,
+        "tokens_o200k_base": 448,
+        "tokens_cl100k_base": 450,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 57.9
+      },
+      "csv": {
+        "chars": 806,
+        "tokens_o200k_base": 370,
+        "tokens_cl100k_base": 372,
+        "fields_changed_by_round_trip": {
+          "total": 5,
+          "items": 5,
+          "customer_note": 1,
+          "gift": 5
+        },
+        "o200k_vs_pretty_json_pct": 47.8
+      },
+      "kv_lines": {
+        "chars": 1370,
+        "tokens_o200k_base": 495,
+        "tokens_cl100k_base": 498,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 64.0
+      }
+    },
+    "25": {
+      "pretty_json": {
+        "chars": 12166,
+        "tokens_o200k_base": 3954,
+        "tokens_cl100k_base": 3963,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 100.0
+      },
+      "compact_json": {
+        "chars": 7487,
+        "tokens_o200k_base": 2648,
+        "tokens_cl100k_base": 2634,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 67.0
+      },
+      "short_key_json": {
+        "chars": 6516,
+        "tokens_o200k_base": 2611,
+        "tokens_cl100k_base": 2596,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 66.0
+      },
+      "columnar_json": {
+        "chars": 5529,
+        "tokens_o200k_base": 2199,
+        "tokens_cl100k_base": 2210,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 55.6
+      },
+      "csv": {
+        "chars": 3816,
+        "tokens_o200k_base": 1821,
+        "tokens_cl100k_base": 1824,
+        "fields_changed_by_round_trip": {
+          "total": 25,
+          "items": 25,
+          "customer_note": 10,
+          "gift": 25
+        },
+        "o200k_vs_pretty_json_pct": 46.1
+      },
+      "kv_lines": {
+        "chars": 7024,
+        "tokens_o200k_base": 2544,
+        "tokens_cl100k_base": 2556,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 64.3
+      }
+    },
+    "100": {
+      "pretty_json": {
+        "chars": 49007,
+        "tokens_o200k_base": 15908,
+        "tokens_cl100k_base": 15946,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 100.0
+      },
+      "compact_json": {
+        "chars": 30153,
+        "tokens_o200k_base": 10654,
+        "tokens_cl100k_base": 10603,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 67.0
+      },
+      "short_key_json": {
+        "chars": 25882,
+        "tokens_o200k_base": 10392,
+        "tokens_cl100k_base": 10340,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 65.3
+      },
+      "columnar_json": {
+        "chars": 22045,
+        "tokens_o200k_base": 8802,
+        "tokens_cl100k_base": 8851,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 55.3
+      },
+      "csv": {
+        "chars": 15234,
+        "tokens_o200k_base": 7298,
+        "tokens_cl100k_base": 7311,
+        "fields_changed_by_round_trip": {
+          "total": 100,
+          "items": 100,
+          "customer_note": 37,
+          "gift": 100
+        },
+        "o200k_vs_pretty_json_pct": 45.9
+      },
+      "kv_lines": {
+        "chars": 28340,
+        "tokens_o200k_base": 10262,
+        "tokens_cl100k_base": 10312,
+        "fields_changed_by_round_trip": {},
+        "o200k_vs_pretty_json_pct": 64.5
+      }
+    }
+  }
+}

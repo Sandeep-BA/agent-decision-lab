@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. tiktoken is used only to count tokens; the encoding files download on first use.
+tiktoken==0.13.0

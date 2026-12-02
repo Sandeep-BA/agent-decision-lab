@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Only probe.py needs this; the recorded tests use the standard library.
+psycopg[binary]==3.2.10

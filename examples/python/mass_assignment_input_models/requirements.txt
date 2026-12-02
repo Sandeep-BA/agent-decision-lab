@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. pydantic validates the input model.
+pydantic==2.13.3

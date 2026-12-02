@@ -1,0 +1,76 @@
+{
+  "server_version": "18.4",
+  "same_row_three_sessions": {
+    "Asia/Kolkata": {
+      "ts": "2026-11-19 09:30:00",
+      "tstz": "2026-11-19 09:30:00+05:30",
+      "epoch_ts": 1795080600,
+      "epoch_tstz": 1795060800
+    },
+    "Europe/London": {
+      "ts": "2026-11-19 09:30:00",
+      "tstz": "2026-11-19 04:00:00+00",
+      "epoch_ts": 1795080600,
+      "epoch_tstz": 1795060800
+    },
+    "America/New_York": {
+      "ts": "2026-11-19 09:30:00",
+      "tstz": "2026-11-18 23:00:00-05",
+      "epoch_ts": 1795080600,
+      "epoch_tstz": 1795060800
+    }
+  },
+  "offset_literal_utc_session": {
+    "ts": "2026-11-19 09:30:00",
+    "tstz": "2026-11-19 04:00:00+00"
+  },
+  "cast_ts_to_tstz_epoch": {
+    "Asia/Kolkata": 1795060800,
+    "UTC": 1795080600
+  },
+  "cast_epoch_difference_hours": 5.5,
+  "ts_equals_tstz_by_session": {
+    "Asia/Kolkata": true,
+    "UTC": false
+  },
+  "at_time_zone": {
+    "timestamp_at_kolkata_gives_tstz": "2026-11-19 04:00:00+00",
+    "tstz_at_kolkata_gives_timestamp": "2026-11-19 09:30:00",
+    "applied_twice_to_timestamp": "2026-11-19 09:30:00",
+    "posix_plus_0530_string": "2026-11-18 22:30:00",
+    "interval_plus_0530": "2026-11-19 09:30:00"
+  },
+  "london_dst": {
+    "spring_0130_missing": "2026-03-29 01:30:00+00",
+    "autumn_0130_repeated": "2026-10-25 01:30:00+00",
+    "autumn_first_0130_utc": "2026-10-25 00:30:00+00",
+    "autumn_second_0130_utc": "2026-10-25 01:30:00+00",
+    "autumn_both_render_as": [
+      "2026-10-25 01:30:00",
+      "2026-10-25 01:30:00"
+    ],
+    "day_length_hours_oct25": 25,
+    "plus_1_day": "2026-10-25 12:00:00+00",
+    "plus_24_hours": "2026-10-25 11:00:00+00"
+  },
+  "orders_per_day": {
+    "UTC": {
+      "2026-11-18": 2,
+      "2026-11-19": 2
+    },
+    "Asia/Kolkata": {
+      "2026-11-18": 1,
+      "2026-11-19": 2,
+      "2026-11-20": 1
+    },
+    "explicit_kolkata_in_utc_session": {
+      "2026-11-18": 1,
+      "2026-11-19": 2,
+      "2026-11-20": 1
+    }
+  },
+  "bytes": {
+    "ts": 8,
+    "tstz": 8
+  }
+}

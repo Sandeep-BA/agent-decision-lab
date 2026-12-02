@@ -1,0 +1,8 @@
+[
+  {"proposal_id": "P1", "command_id": "cmd-6101-1", "case": "CASE-6101", "order_id": "BB-3101", "amount": "24.00", "why": "Damaged hardback, photo attached"},
+  {"proposal_id": "P2", "command_id": "cmd-6102-1", "case": "CASE-6102", "order_id": "BB-3102", "amount": "18.50", "why": "Customer says the refund never arrived"},
+  {"proposal_id": "P3", "command_id": "cmd-6103-1", "case": "CASE-6103", "order_id": "BB-3103", "amount": "40.00", "why": "Wrong edition, noticed late"},
+  {"proposal_id": "P4", "command_id": "cmd-6104-1", "case": "CASE-6104", "order_id": "BB-3104", "amount": "15.00", "why": "Refund plus postage"},
+  {"proposal_id": "P5", "command_id": "cmd-6101-1", "case": "CASE-6101", "order_id": "BB-3101", "amount": "24.00", "why": "Agent re-planned and repeated the step"},
+  {"proposal_id": "P6", "command_id": "cmd-6105-1", "case": "CASE-6105", "order_id": "BB-3199", "amount": "9.99", "why": "Order number misread from an email"}
+]

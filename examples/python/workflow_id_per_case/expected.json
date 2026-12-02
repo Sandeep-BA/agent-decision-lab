@@ -1,0 +1,74 @@
+{
+  "random_id_per_trigger": {
+    "strategy": "random_id_per_trigger",
+    "executions_started": 10,
+    "cases_with_duplicate_refunds": 4,
+    "extra_refunds": 4,
+    "cases_refunded": 5,
+    "new_information_not_delivered": 0,
+    "lost_triggers": [],
+    "errors_returned_to_caller": 0,
+    "executions_terminated": 0
+  },
+  "case_id_default_policies": {
+    "strategy": "case_id_default_policies",
+    "executions_started": 7,
+    "cases_with_duplicate_refunds": 1,
+    "extra_refunds": 1,
+    "cases_refunded": 5,
+    "new_information_not_delivered": 1,
+    "lost_triggers": [
+      "T04"
+    ],
+    "errors_returned_to_caller": 3,
+    "executions_terminated": 0
+  },
+  "case_id_use_existing": {
+    "strategy": "case_id_use_existing",
+    "executions_started": 7,
+    "cases_with_duplicate_refunds": 1,
+    "extra_refunds": 1,
+    "cases_refunded": 5,
+    "new_information_not_delivered": 1,
+    "lost_triggers": [
+      "T04"
+    ],
+    "errors_returned_to_caller": 0,
+    "executions_terminated": 0
+  },
+  "case_id_terminate_existing": {
+    "strategy": "case_id_terminate_existing",
+    "executions_started": 10,
+    "cases_with_duplicate_refunds": 2,
+    "extra_refunds": 2,
+    "cases_refunded": 5,
+    "new_information_not_delivered": 0,
+    "lost_triggers": [],
+    "errors_returned_to_caller": 0,
+    "executions_terminated": 3
+  },
+  "case_id_signal_with_start": {
+    "strategy": "case_id_signal_with_start",
+    "executions_started": 7,
+    "cases_with_duplicate_refunds": 1,
+    "extra_refunds": 1,
+    "cases_refunded": 5,
+    "new_information_not_delivered": 0,
+    "lost_triggers": [],
+    "errors_returned_to_caller": 0,
+    "executions_terminated": 0
+  },
+  "case_id_signal_with_start_failed_only": {
+    "strategy": "case_id_signal_with_start_failed_only",
+    "executions_started": 6,
+    "cases_with_duplicate_refunds": 0,
+    "extra_refunds": 0,
+    "cases_refunded": 5,
+    "new_information_not_delivered": 1,
+    "lost_triggers": [
+      "T08"
+    ],
+    "errors_returned_to_caller": 1,
+    "executions_terminated": 0
+  }
+}

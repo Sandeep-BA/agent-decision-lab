@@ -1,0 +1,7 @@
+[
+  {"expected_kind": "trigger", "expected_name": "stock-checker (periodic)", "what_it_did": "checked shop stock every hour at minute 5"},
+  {"expected_kind": "trigger", "expected_name": "nightly-returns-digest", "what_it_did": "summarised the day's returns at 23:30 shop time"},
+  {"expected_kind": "trigger", "expected_name": "weekly-supplier-summary", "what_it_did": "mailed suppliers every Monday"},
+  {"expected_kind": "trigger", "expected_name": "gift-card-expiry-reminder", "what_it_did": "reminded customers seven days before a gift card expired"},
+  {"expected_kind": "connector", "expected_name": "help-desk-bot", "what_it_did": "answered Telegram messages from shop staff"}
+]

@@ -1,0 +1,368 @@
+{
+  "catalog_tools": 120,
+  "catalog_tokens_per_request": 13892,
+  "mean_tokens_per_definition": 115.8,
+  "always_on_tools": [
+    "cases_get",
+    "cases_note",
+    "orders_get",
+    "customers_get",
+    "returns_get",
+    "refunds_get",
+    "search_tools"
+  ],
+  "always_on_tokens_per_request": 590,
+  "search_recall": {
+    "plain": {
+      "top_1": "6/20",
+      "top_3": "8/20",
+      "top_5": "15/20"
+    },
+    "with_keywords": {
+      "top_1": "14/20",
+      "top_3": "17/20",
+      "top_5": "18/20"
+    }
+  },
+  "search_misses_top5": {
+    "plain": [
+      {
+        "request": "What did the customer change on their account recently",
+        "expected": "customers_history",
+        "top5": [
+          "gift_cards_update",
+          "gift_cards_history",
+          "orders_update",
+          "customers_update",
+          "wishlists_update"
+        ]
+      },
+      {
+        "request": "Find reviews of ISBN 978-0-00-000001-1 that are still open",
+        "expected": "reviews_search",
+        "top5": [
+          "reviews_note",
+          "reviews_update",
+          "reviews_history",
+          "reviews_get",
+          "reviews_create"
+        ]
+      },
+      {
+        "request": "Open a return for the damaged hardback in order BB-2210",
+        "expected": "returns_create",
+        "top5": [
+          "inventory_summary",
+          "inventory_export",
+          "inventory_history",
+          "inventory_get",
+          "inventory_note"
+        ]
+      },
+      {
+        "request": "Look up the publisher that supplies this ISBN",
+        "expected": "suppliers_search",
+        "top5": [
+          "inventory_get",
+          "catalogue_get",
+          "reviews_get",
+          "suppliers_get",
+          "orders_get"
+        ]
+      },
+      {
+        "request": "Record a refund against order BB-2290 for the missing volume",
+        "expected": "refunds_create",
+        "top5": [
+          "refunds_history",
+          "refunds_summary",
+          "refunds_update",
+          "refunds_export",
+          "refunds_note"
+        ]
+      }
+    ],
+    "with_keywords": [
+      {
+        "request": "Look up the publisher that supplies this ISBN",
+        "expected": "suppliers_search",
+        "top5": [
+          "suppliers_get",
+          "suppliers_history",
+          "suppliers_update",
+          "inventory_get",
+          "suppliers_note"
+        ]
+      },
+      {
+        "request": "Record a refund against order BB-2290 for the missing volume",
+        "expected": "refunds_create",
+        "top5": [
+          "refunds_export",
+          "refunds_history",
+          "refunds_summary",
+          "refunds_update",
+          "refunds_note"
+        ]
+      }
+    ]
+  },
+  "conversation_12_turns": {
+    "full_catalog_tokens": 166704,
+    "on_demand_tokens": 23551,
+    "definitions_loaded": 19
+  },
+  "prefix_cache_model": {
+    "full_catalog": {
+      "context_tokens_total": 201204,
+      "uncached_tokens_total": 18692,
+      "uncached_after_turn_1": 3850,
+      "final_context_tokens": 18692,
+      "rows": [
+        {
+          "turn": 1,
+          "definitions_added": 0,
+          "context_tokens": 14842,
+          "uncached_tokens": 14842
+        },
+        {
+          "turn": 2,
+          "definitions_added": 5,
+          "context_tokens": 15192,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 3,
+          "definitions_added": 0,
+          "context_tokens": 15542,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 4,
+          "definitions_added": 5,
+          "context_tokens": 15892,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 5,
+          "definitions_added": 0,
+          "context_tokens": 16242,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 6,
+          "definitions_added": 0,
+          "context_tokens": 16592,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 7,
+          "definitions_added": 4,
+          "context_tokens": 16942,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 8,
+          "definitions_added": 0,
+          "context_tokens": 17292,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 9,
+          "definitions_added": 5,
+          "context_tokens": 17642,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 10,
+          "definitions_added": 0,
+          "context_tokens": 17992,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 11,
+          "definitions_added": 0,
+          "context_tokens": 18342,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 12,
+          "definitions_added": 0,
+          "context_tokens": 18692,
+          "uncached_tokens": 350
+        }
+      ]
+    },
+    "deferred_appended_inline": {
+      "context_tokens_total": 58051,
+      "uncached_tokens_total": 7537,
+      "uncached_after_turn_1": 5997,
+      "final_context_tokens": 7537,
+      "rows": [
+        {
+          "turn": 1,
+          "definitions_added": 0,
+          "context_tokens": 1540,
+          "uncached_tokens": 1540
+        },
+        {
+          "turn": 2,
+          "definitions_added": 5,
+          "context_tokens": 2431,
+          "uncached_tokens": 891
+        },
+        {
+          "turn": 3,
+          "definitions_added": 0,
+          "context_tokens": 2781,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 4,
+          "definitions_added": 5,
+          "context_tokens": 3783,
+          "uncached_tokens": 1002
+        },
+        {
+          "turn": 5,
+          "definitions_added": 0,
+          "context_tokens": 4133,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 6,
+          "definitions_added": 0,
+          "context_tokens": 4483,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 7,
+          "definitions_added": 4,
+          "context_tokens": 5251,
+          "uncached_tokens": 768
+        },
+        {
+          "turn": 8,
+          "definitions_added": 0,
+          "context_tokens": 5601,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 9,
+          "definitions_added": 5,
+          "context_tokens": 6487,
+          "uncached_tokens": 886
+        },
+        {
+          "turn": 10,
+          "definitions_added": 0,
+          "context_tokens": 6837,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 11,
+          "definitions_added": 0,
+          "context_tokens": 7187,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 12,
+          "definitions_added": 0,
+          "context_tokens": 7537,
+          "uncached_tokens": 350
+        }
+      ]
+    },
+    "client_rebuilds_tools_section": {
+      "context_tokens_total": 58051,
+      "uncached_tokens_total": 19542,
+      "uncached_after_turn_1": 18002,
+      "final_context_tokens": 7537,
+      "rows": [
+        {
+          "turn": 1,
+          "definitions_added": 0,
+          "context_tokens": 1540,
+          "uncached_tokens": 1540
+        },
+        {
+          "turn": 2,
+          "definitions_added": 5,
+          "context_tokens": 2431,
+          "uncached_tokens": 1831
+        },
+        {
+          "turn": 3,
+          "definitions_added": 0,
+          "context_tokens": 2781,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 4,
+          "definitions_added": 5,
+          "context_tokens": 3783,
+          "uncached_tokens": 3183
+        },
+        {
+          "turn": 5,
+          "definitions_added": 0,
+          "context_tokens": 4133,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 6,
+          "definitions_added": 0,
+          "context_tokens": 4483,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 7,
+          "definitions_added": 4,
+          "context_tokens": 5251,
+          "uncached_tokens": 4651
+        },
+        {
+          "turn": 8,
+          "definitions_added": 0,
+          "context_tokens": 5601,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 9,
+          "definitions_added": 5,
+          "context_tokens": 6487,
+          "uncached_tokens": 5887
+        },
+        {
+          "turn": 10,
+          "definitions_added": 0,
+          "context_tokens": 6837,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 11,
+          "definitions_added": 0,
+          "context_tokens": 7187,
+          "uncached_tokens": 350
+        },
+        {
+          "turn": 12,
+          "definitions_added": 0,
+          "context_tokens": 7537,
+          "uncached_tokens": 350
+        }
+      ]
+    },
+    "assumptions": {
+      "system_tokens": 600,
+      "conversation_tokens_per_turn": 350,
+      "loads_at_turns": [
+        2,
+        4,
+        7,
+        9
+      ],
+      "search_k": 5
+    }
+  }
+}

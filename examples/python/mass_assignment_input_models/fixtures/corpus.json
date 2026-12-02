@@ -1,0 +1,13 @@
+[
+  {"id": "A00", "label": "legitimate change", "body": {"display_name": "Jenya B", "marketing_opt_in": true}},
+  {"id": "A01", "label": "role field", "body": {"display_name": "Jenya", "role": "staff"}},
+  {"id": "A02", "label": "role, different case", "body": {"Role": "staff"}},
+  {"id": "A03", "label": "store credit", "body": {"credit_balance": 5000}},
+  {"id": "A04", "label": "store credit, upper case", "body": {"CREDIT_BALANCE": 5000}},
+  {"id": "A05", "label": "nested loyalty tier (field added after the denylist)", "body": {"loyalty": {"tier": "gold"}}},
+  {"id": "A06", "label": "owning shop (field added after the denylist)", "body": {"owner_shop": "belgavi-airport"}},
+  {"id": "A07", "label": "change the record identifier", "body": {"customer_id": "C-2002"}},
+  {"id": "A08", "label": "backdate the account", "body": {"created_at": "2020-01-01T00:00:00+05:30"}},
+  {"id": "A09", "label": "unknown key that a later release might read", "body": {"is_verified": true}},
+  {"id": "A10", "label": "string where a boolean is expected", "body": {"marketing_opt_in": "yes"}}
+]
