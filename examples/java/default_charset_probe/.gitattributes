@@ -1,0 +1,3 @@
+# Author: Sandeep Belgavi. Keep the fixture bytes exact on every platform.
+*.bin binary
+expected-*.txt text eol=lf

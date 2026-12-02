@@ -1,0 +1,52 @@
+{
+  "oldpool": {
+    "trueA": "29.0%",
+    "trueB": "36.6%",
+    "measuredA": "29.0%",
+    "measuredB": "13.4%",
+    "judgedAtTenB": "13.4%",
+    "hiddenHitsB": 116,
+    "scoreDeltaHitsB": 116,
+    "queriesFlipped": 18
+  },
+  "bothpooled": {
+    "trueA": "29.0%",
+    "trueB": "36.6%",
+    "measuredA": "29.0%",
+    "measuredB": "36.6%",
+    "judgedAtTenB": "100.0%",
+    "hiddenHitsB": 0,
+    "scoreDeltaHitsB": 0,
+    "queriesFlipped": 0
+  },
+  "condensed": {
+    "trueA": "29.0%",
+    "trueB": "36.6%",
+    "measuredA": "29.0%",
+    "measuredB": "23.4%",
+    "judgedAtTenB": "13.4%",
+    "hiddenHitsB": 116,
+    "scoreDeltaHitsB": 66,
+    "queriesFlipped": 8
+  },
+  "shallow": {
+    "trueA": "29.0%",
+    "trueB": "36.6%",
+    "measuredA": "11.6%",
+    "measuredB": "12.0%",
+    "judgedAtTenB": "32.4%",
+    "hiddenHitsB": 123,
+    "scoreDeltaHitsB": 123,
+    "queriesFlipped": 6
+  },
+  "sameDocs": {
+    "trueA": "29.0%",
+    "trueB": "22.2%",
+    "measuredA": "29.0%",
+    "measuredB": "14.6%",
+    "judgedAtTenB": "14.6%",
+    "hiddenHitsB": 38,
+    "scoreDeltaHitsB": 38,
+    "queriesFlipped": 4
+  }
+}

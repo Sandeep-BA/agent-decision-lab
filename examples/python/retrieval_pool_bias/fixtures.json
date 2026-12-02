@@ -1,0 +1,55 @@
+{
+  "about": "Author: Sandeep Belgavi. Synthetic scenarios; same presets as the lab.",
+  "scenarios": {
+    "oldpool": {
+      "pool": "A",
+      "scoring": "nonrelevant",
+      "queries": 50,
+      "relevant": 8,
+      "hitsA": 4,
+      "hitsB": 6,
+      "sharedPct": 50,
+      "depth": 10
+    },
+    "bothpooled": {
+      "pool": "AB",
+      "scoring": "nonrelevant",
+      "queries": 50,
+      "relevant": 8,
+      "hitsA": 4,
+      "hitsB": 6,
+      "sharedPct": 50,
+      "depth": 10
+    },
+    "condensed": {
+      "pool": "A",
+      "scoring": "condensed",
+      "queries": 50,
+      "relevant": 8,
+      "hitsA": 4,
+      "hitsB": 6,
+      "sharedPct": 50,
+      "depth": 10
+    },
+    "shallow": {
+      "pool": "AB",
+      "scoring": "nonrelevant",
+      "queries": 50,
+      "relevant": 8,
+      "hitsA": 4,
+      "hitsB": 6,
+      "sharedPct": 50,
+      "depth": 3
+    },
+    "sameDocs": {
+      "pool": "A",
+      "scoring": "nonrelevant",
+      "queries": 50,
+      "relevant": 8,
+      "hitsA": 4,
+      "hitsB": 4,
+      "sharedPct": 100,
+      "depth": 10
+    }
+  }
+}

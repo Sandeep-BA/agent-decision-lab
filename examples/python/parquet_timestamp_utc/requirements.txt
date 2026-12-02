@@ -1,0 +1,7 @@
+# Author: Sandeep Belgavi. Versions used for expected.json (CPython 3.13.5, Windows x64).
+pyarrow==26.0.1
+pandas==3.1.2
+duckdb==2.0.1
+numpy==2.5.5
+python-dateutil==4.0.0
+tzdata==2026.6

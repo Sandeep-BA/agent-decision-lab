@@ -1,0 +1,100 @@
+{
+  "0.13.10 wheel under /team/private/simple/shelfnote/": {
+    "exit": 2,
+    "resolved": [],
+    "requests": [
+      {
+        "path": "/team/shelfnote/",
+        "user_sent": "team",
+        "status": 200
+      },
+      {
+        "path": "/team/private/simple/shelfnote/",
+        "user_sent": "private",
+        "status": 200
+      },
+      {
+        "path": "/team/private/simple/shelfnote/shelfnote-0.1.0-py3-none-any.whl",
+        "user_sent": "team",
+        "status": 401
+      }
+    ]
+  },
+  "0.13.11 wheel under /team/private/simple/shelfnote/": {
+    "exit": 0,
+    "resolved": [
+      "shelfnote==0.1.0"
+    ],
+    "requests": [
+      {
+        "path": "/team/shelfnote/",
+        "user_sent": "team",
+        "status": 200
+      },
+      {
+        "path": "/team/private/simple/shelfnote/",
+        "user_sent": "private",
+        "status": 200
+      },
+      {
+        "path": "/team/private/simple/shelfnote/shelfnote-0.1.0-py3-none-any.whl",
+        "user_sent": "private",
+        "status": 200
+      },
+      {
+        "path": "/team/private/simple/shelfnote/shelfnote-0.1.0-py3-none-any.whl",
+        "user_sent": "private",
+        "status": 200
+      }
+    ]
+  },
+  "0.13.10 wheel under /team/private/files/": {
+    "exit": 2,
+    "resolved": [],
+    "requests": [
+      {
+        "path": "/team/shelfnote/",
+        "user_sent": "team",
+        "status": 200
+      },
+      {
+        "path": "/team/private/simple/shelfnote/",
+        "user_sent": "private",
+        "status": 200
+      },
+      {
+        "path": "/team/private/files/shelfnote-0.1.0-py3-none-any.whl",
+        "user_sent": "team",
+        "status": 401
+      }
+    ]
+  },
+  "0.13.11 wheel under /team/private/files/": {
+    "exit": 0,
+    "resolved": [
+      "shelfnote==0.1.0"
+    ],
+    "requests": [
+      {
+        "path": "/team/shelfnote/",
+        "user_sent": "team",
+        "status": 200
+      },
+      {
+        "path": "/team/private/simple/shelfnote/",
+        "user_sent": "private",
+        "status": 200
+      },
+      {
+        "path": "/team/private/files/shelfnote-0.1.0-py3-none-any.whl",
+        "user_sent": "private",
+        "status": 200
+      },
+      {
+        "path": "/team/private/files/shelfnote-0.1.0-py3-none-any.whl",
+        "user_sent": "private",
+        "status": 200
+      }
+    ]
+  }
+}

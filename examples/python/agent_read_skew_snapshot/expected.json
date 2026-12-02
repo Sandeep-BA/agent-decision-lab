@@ -1,0 +1,72 @@
+{
+  "separate": {
+    "mixedPlans": 16,
+    "mixedApplied": 16,
+    "staleApplied": 40,
+    "rejected": 0,
+    "gaveUp": 0,
+    "clean": 144,
+    "toolReads": 600,
+    "mixedRate": "8.0%"
+  },
+  "validate": {
+    "mixedPlans": 0,
+    "mixedApplied": 0,
+    "staleApplied": 41,
+    "rejected": 0,
+    "gaveUp": 0,
+    "clean": 159,
+    "toolReads": 651,
+    "mixedRate": "0.0%"
+  },
+  "snapshot": {
+    "mixedPlans": 0,
+    "mixedApplied": 0,
+    "staleApplied": 56,
+    "rejected": 0,
+    "gaveUp": 0,
+    "clean": 144,
+    "toolReads": 600,
+    "mixedRate": "0.0%"
+  },
+  "snapcheck": {
+    "mixedPlans": 0,
+    "mixedApplied": 0,
+    "staleApplied": 0,
+    "rejected": 56,
+    "gaveUp": 0,
+    "clean": 144,
+    "toolReads": 600,
+    "mixedRate": "0.0%"
+  },
+  "busy": {
+    "mixedPlans": 151,
+    "mixedApplied": 0,
+    "staleApplied": 0,
+    "rejected": 49,
+    "gaveUp": 151,
+    "clean": 0,
+    "toolReads": 1551,
+    "mixedRate": "75.5%"
+  },
+  "slowtools": {
+    "mixedPlans": 120,
+    "mixedApplied": 120,
+    "staleApplied": 40,
+    "rejected": 0,
+    "gaveUp": 0,
+    "clean": 40,
+    "toolReads": 1000,
+    "mixedRate": "60.0%"
+  },
+  "separate_version": {
+    "mixedPlans": 16,
+    "mixedApplied": 0,
+    "staleApplied": 0,
+    "rejected": 56,
+    "gaveUp": 0,
+    "clean": 144,
+    "toolReads": 600,
+    "mixedRate": "8.0%"
+  }
+}

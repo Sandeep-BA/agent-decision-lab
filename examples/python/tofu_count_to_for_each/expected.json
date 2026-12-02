@@ -1,0 +1,80 @@
+{
+  "tofu": "OpenTofu v1.13.11",
+  "steps": [
+    {
+      "step": "count: remove beta from the middle of the list",
+      "create": 1,
+      "delete": 2,
+      "moved": 0,
+      "changes": [
+        "terraform_data.shelf[1] delete+create",
+        "terraform_data.shelf[2] delete"
+      ],
+      "gate": [
+        "terraform_data.shelf[1]: delete+create",
+        "terraform_data.shelf[2]: delete"
+      ]
+    },
+    {
+      "step": "for_each without moved blocks",
+      "create": 3,
+      "delete": 3,
+      "moved": 0,
+      "changes": [
+        "terraform_data.shelf[\"alpha\"] create",
+        "terraform_data.shelf[\"beta\"] create",
+        "terraform_data.shelf[\"gamma\"] create",
+        "terraform_data.shelf[0] delete",
+        "terraform_data.shelf[1] delete",
+        "terraform_data.shelf[2] delete"
+      ],
+      "gate": [
+        "terraform_data.shelf[0]: delete",
+        "terraform_data.shelf[1]: delete",
+        "terraform_data.shelf[2]: delete",
+        "terraform_data.shelf[\"alpha\"]: create",
+        "terraform_data.shelf[\"beta\"]: create",
+        "terraform_data.shelf[\"gamma\"]: create"
+      ]
+    },
+    {
+      "step": "for_each with moved blocks, beta and gamma swapped",
+      "create": 2,
+      "delete": 2,
+      "moved": 3,
+      "changes": [
+        "terraform_data.shelf[\"alpha\"] no-op from terraform_data.shelf[0]",
+        "terraform_data.shelf[\"beta\"] delete+create from terraform_data.shelf[2]",
+        "terraform_data.shelf[\"gamma\"] delete+create from terraform_data.shelf[1]"
+      ],
+      "gate": [
+        "terraform_data.shelf[\"beta\"]: delete+create",
+        "terraform_data.shelf[\"gamma\"]: delete+create"
+      ]
+    },
+    {
+      "step": "for_each with moved blocks in the right order",
+      "create": 0,
+      "delete": 0,
+      "moved": 3,
+      "changes": [
+        "terraform_data.shelf[\"alpha\"] no-op from terraform_data.shelf[0]",
+        "terraform_data.shelf[\"beta\"] no-op from terraform_data.shelf[1]",
+        "terraform_data.shelf[\"gamma\"] no-op from terraform_data.shelf[2]"
+      ],
+      "gate": []
+    },
+    {
+      "step": "after that apply, remove beta",
+      "create": 0,
+      "delete": 1,
+      "moved": 0,
+      "changes": [
+        "terraform_data.shelf[\"beta\"] delete"
+      ],
+      "gate": [
+        "terraform_data.shelf[\"beta\"]: delete"
+      ]
+    }
+  ]
+}
