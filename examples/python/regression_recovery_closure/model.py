@@ -100,7 +100,7 @@ def run(p):
                      'onset_h': onset, 'merge_h': merge, 'measure_h': measure, 'closed_h': closed, 'outcome': outcome,
                      'closed_while_regressed': resolved_only and true < p['full_threshold']})
         if len(trace) < TRACE:
-            seen = (f'measured {measured}% at hour {measure}' if p['policy'] == 'measured' else 'not measured')
+            seen = (f'measured {measured:.1f}% at hour {measure}' if p['policy'] == 'measured' else 'not measured')
             trace.append(f'{task}: {reg}% slower from hour {onset}; fix merged at hour {merge} recovers {true}% ({fix}); '
                          f'{seen}; {outcome}' + (' -- still regressed' if rows[-1]['closed_while_regressed'] else ''))
     bad = [x for x in rows if x['closed_while_regressed']]

@@ -109,7 +109,7 @@ def run(p):
     p_any = p_any / cells
     metrics = {
         'other_tenants': others, 'down': down, 'degraded': degraded, 'untouched': others - down - degraded,
-        'workers_down': len(dead), 'workers_total': cells * n, 'distinct_shards_per_cell': int(total) if total < 1e15 else None,
+        'workers_down': len(dead), 'workers_total': cells * n, 'distinct_shards_per_cell': round(total) if total < 1e15 else None,
         'exact_pct_down_one_poison': r2(100 * p_down), 'exact_pct_touched_one_poison': r2(100 * p_any),
         'pct_requests_failing': r2(100 * fail_share / others),
     }
