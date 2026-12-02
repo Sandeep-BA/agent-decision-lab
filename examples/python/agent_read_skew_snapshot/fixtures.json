@@ -1,0 +1,75 @@
+{
+  "about": "Author: Sandeep Belgavi. Synthetic scenarios; same presets as the lab.",
+  "scenarios": {
+    "separate": {
+      "mode": "separate",
+      "cases": 200,
+      "rate": 6,
+      "tools": 3,
+      "gap": 800,
+      "think": 4000,
+      "retries": 2,
+      "commitCheck": "none"
+    },
+    "validate": {
+      "mode": "validate",
+      "cases": 200,
+      "rate": 6,
+      "tools": 3,
+      "gap": 800,
+      "think": 4000,
+      "retries": 2,
+      "commitCheck": "none"
+    },
+    "snapshot": {
+      "mode": "snapshot",
+      "cases": 200,
+      "rate": 6,
+      "tools": 3,
+      "gap": 800,
+      "think": 4000,
+      "retries": 2,
+      "commitCheck": "none"
+    },
+    "snapcheck": {
+      "mode": "snapshot",
+      "cases": 200,
+      "rate": 6,
+      "tools": 3,
+      "gap": 800,
+      "think": 4000,
+      "retries": 2,
+      "commitCheck": "version"
+    },
+    "busy": {
+      "mode": "validate",
+      "cases": 200,
+      "rate": 60,
+      "tools": 3,
+      "gap": 800,
+      "think": 4000,
+      "retries": 2,
+      "commitCheck": "version"
+    },
+    "slowtools": {
+      "mode": "separate",
+      "cases": 200,
+      "rate": 6,
+      "tools": 5,
+      "gap": 3000,
+      "think": 4000,
+      "retries": 2,
+      "commitCheck": "none"
+    },
+    "separate_version": {
+      "mode": "separate",
+      "cases": 200,
+      "rate": 6,
+      "tools": 3,
+      "gap": 800,
+      "think": 4000,
+      "retries": 2,
+      "commitCheck": "version"
+    }
+  }
+}

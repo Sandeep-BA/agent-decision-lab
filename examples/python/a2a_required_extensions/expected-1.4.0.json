@@ -1,0 +1,60 @@
+{
+  "a2a-sdk": "1.4.0",
+  "has_option": true,
+  "rows": [
+    {
+      "option": "not set",
+      "declared": "none",
+      "outcome": "executor ran",
+      "executor_ran": true
+    },
+    {
+      "option": "not set",
+      "declared": "exact URI",
+      "outcome": "executor ran",
+      "executor_ran": true
+    },
+    {
+      "option": "not set",
+      "declared": "trailing slash",
+      "outcome": "executor ran",
+      "executor_ran": true
+    },
+    {
+      "option": false,
+      "declared": "none",
+      "outcome": "executor ran",
+      "executor_ran": true
+    },
+    {
+      "option": false,
+      "declared": "exact URI",
+      "outcome": "executor ran",
+      "executor_ran": true
+    },
+    {
+      "option": false,
+      "declared": "trailing slash",
+      "outcome": "executor ran",
+      "executor_ran": true
+    },
+    {
+      "option": true,
+      "declared": "none",
+      "outcome": "rejected: ExtensionSupportRequiredError",
+      "executor_ran": false
+    },
+    {
+      "option": true,
+      "declared": "exact URI",
+      "outcome": "executor ran",
+      "executor_ran": true
+    },
+    {
+      "option": true,
+      "declared": "trailing slash",
+      "outcome": "rejected: ExtensionSupportRequiredError",
+      "executor_ran": false
+    }
+  ]
+}

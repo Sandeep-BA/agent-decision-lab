@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {"matcher": "^Bash$", "hooks": [{"type": "command", "command": "python3 guard.py", "async": true, "onFailure": "block"}]}
+    ],
+    "SessionEnd": [
+      {"hooks": [{"type": "mcp_tool", "server": "scanner", "tool": "check", "onFailure": "block"}]}
+    ],
+    "PreModelRequest": [
+      {"hooks": [{"type": "command", "command": "python3 audit.py", "onFailure": "block"}]}
+    ],
+    "Stop": [
+      {"hooks": [{"type": "command", "command": "python3 final_check.py", "onFailure": "always"}]}
+    ]
+  }
+}

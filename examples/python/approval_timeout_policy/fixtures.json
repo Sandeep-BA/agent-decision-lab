@@ -1,0 +1,34 @@
+{
+  "about": "Author: Sandeep Belgavi. Synthetic requests raised at 09:00; times are minutes after 09:00.",
+  "scenarios": {
+    "morning": {
+      "requests": {"CASE-5101": "low", "CASE-5102": "low", "CASE-5103": "medium", "CASE-5104": "medium",
+                   "CASE-5105": "medium", "CASE-5106": "high", "CASE-5107": "high", "CASE-5108": "medium"},
+      "events": [
+        {"at": 20, "type": "approve", "id": "CASE-5101", "by": "reviewer_a"},
+        {"at": 60, "type": "sweep"},
+        {"at": 90, "type": "deny", "id": "CASE-5103", "by": "reviewer_a"},
+        {"at": 120, "type": "sweep"},
+        {"at": 121, "type": "approve", "id": "CASE-5108", "by": "reviewer_a"},
+        {"at": 150, "type": "approve", "id": "CASE-5104", "by": "reviewer_b"},
+        {"at": 180, "type": "sweep"},
+        {"at": 239, "type": "approve", "id": "CASE-5107", "by": "reviewer_a"},
+        {"at": 240, "type": "sweep"},
+        {"at": 250, "type": "approve", "id": "CASE-5106", "by": "reviewer_a"}
+      ]
+    },
+    "delayed_sweeper": {
+      "requests": {"CASE-5101": "low", "CASE-5102": "low", "CASE-5103": "medium", "CASE-5104": "medium",
+                   "CASE-5105": "medium", "CASE-5106": "high", "CASE-5107": "high", "CASE-5108": "medium"},
+      "events": [
+        {"at": 20, "type": "approve", "id": "CASE-5101", "by": "reviewer_a"},
+        {"at": 90, "type": "deny", "id": "CASE-5103", "by": "reviewer_a"},
+        {"at": 121, "type": "approve", "id": "CASE-5108", "by": "reviewer_a"},
+        {"at": 150, "type": "approve", "id": "CASE-5104", "by": "reviewer_b"},
+        {"at": 239, "type": "approve", "id": "CASE-5107", "by": "reviewer_a"},
+        {"at": 250, "type": "approve", "id": "CASE-5106", "by": "reviewer_a"},
+        {"at": 260, "type": "sweep"}
+      ]
+    }
+  }
+}

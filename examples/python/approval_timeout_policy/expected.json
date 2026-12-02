@@ -1,0 +1,271 @@
+{
+  "morning": {
+    "outcomes": {
+      "CASE-5101": {
+        "state": "approved",
+        "decided_by": "reviewer_a",
+        "at": "09:20"
+      },
+      "CASE-5102": {
+        "state": "applied",
+        "decided_by": null,
+        "at": "10:00"
+      },
+      "CASE-5103": {
+        "state": "denied",
+        "decided_by": "reviewer_a",
+        "at": "10:30"
+      },
+      "CASE-5104": {
+        "state": "approved",
+        "decided_by": "reviewer_b",
+        "at": "11:30"
+      },
+      "CASE-5105": {
+        "state": "denied",
+        "decided_by": null,
+        "at": "12:00"
+      },
+      "CASE-5106": {
+        "state": "expired",
+        "decided_by": null,
+        "at": "13:00"
+      },
+      "CASE-5107": {
+        "state": "approved",
+        "decided_by": "reviewer_a",
+        "at": "12:59"
+      },
+      "CASE-5108": {
+        "state": "approved",
+        "decided_by": "reviewer_a",
+        "at": "11:01"
+      }
+    },
+    "counts": {
+      "applied": 1,
+      "approved": 4,
+      "denied": 2,
+      "expired": 1
+    },
+    "outbox": {
+      "CASE-5101": "execute",
+      "CASE-5102": "execute_then_review",
+      "CASE-5104": "execute",
+      "CASE-5107": "execute",
+      "CASE-5108": "execute"
+    },
+    "events": [
+      {
+        "at": "09:20",
+        "id": "CASE-5101",
+        "event": "approve by reviewer_a",
+        "won": true
+      },
+      {
+        "at": "10:00",
+        "sweep": [
+          [
+            "CASE-5102",
+            "applied"
+          ]
+        ]
+      },
+      {
+        "at": "10:30",
+        "id": "CASE-5103",
+        "event": "deny by reviewer_a",
+        "won": true
+      },
+      {
+        "at": "11:00",
+        "sweep": [
+          [
+            "CASE-5104",
+            "escalated"
+          ],
+          [
+            "CASE-5105",
+            "escalated"
+          ],
+          [
+            "CASE-5108",
+            "escalated"
+          ]
+        ]
+      },
+      {
+        "at": "11:01",
+        "id": "CASE-5108",
+        "event": "approve by reviewer_a",
+        "won": true
+      },
+      {
+        "at": "11:30",
+        "id": "CASE-5104",
+        "event": "approve by reviewer_b",
+        "won": true
+      },
+      {
+        "at": "12:00",
+        "sweep": [
+          [
+            "CASE-5105",
+            "denied"
+          ]
+        ]
+      },
+      {
+        "at": "12:59",
+        "id": "CASE-5107",
+        "event": "approve by reviewer_a",
+        "won": true
+      },
+      {
+        "at": "13:00",
+        "sweep": [
+          [
+            "CASE-5106",
+            "expired"
+          ]
+        ]
+      },
+      {
+        "at": "13:10",
+        "id": "CASE-5106",
+        "event": "approve by reviewer_a",
+        "won": false
+      }
+    ]
+  },
+  "delayed_sweeper": {
+    "outcomes": {
+      "CASE-5101": {
+        "state": "approved",
+        "decided_by": "reviewer_a",
+        "at": "09:20"
+      },
+      "CASE-5102": {
+        "state": "applied",
+        "decided_by": null,
+        "at": "13:20"
+      },
+      "CASE-5103": {
+        "state": "denied",
+        "decided_by": "reviewer_a",
+        "at": "10:30"
+      },
+      "CASE-5104": {
+        "state": "denied",
+        "decided_by": null,
+        "at": "13:20"
+      },
+      "CASE-5105": {
+        "state": "denied",
+        "decided_by": null,
+        "at": "13:20"
+      },
+      "CASE-5106": {
+        "state": "expired",
+        "decided_by": null,
+        "at": "13:20"
+      },
+      "CASE-5107": {
+        "state": "approved",
+        "decided_by": "reviewer_a",
+        "at": "12:59"
+      },
+      "CASE-5108": {
+        "state": "denied",
+        "decided_by": null,
+        "at": "13:20"
+      }
+    },
+    "counts": {
+      "applied": 1,
+      "approved": 2,
+      "denied": 4,
+      "expired": 1
+    },
+    "outbox": {
+      "CASE-5101": "execute",
+      "CASE-5102": "execute_then_review",
+      "CASE-5107": "execute"
+    },
+    "events": [
+      {
+        "at": "09:20",
+        "id": "CASE-5101",
+        "event": "approve by reviewer_a",
+        "won": true
+      },
+      {
+        "at": "10:30",
+        "id": "CASE-5103",
+        "event": "deny by reviewer_a",
+        "won": true
+      },
+      {
+        "at": "11:01",
+        "id": "CASE-5108",
+        "event": "approve by reviewer_a",
+        "won": false
+      },
+      {
+        "at": "11:30",
+        "id": "CASE-5104",
+        "event": "approve by reviewer_b",
+        "won": false
+      },
+      {
+        "at": "12:59",
+        "id": "CASE-5107",
+        "event": "approve by reviewer_a",
+        "won": true
+      },
+      {
+        "at": "13:10",
+        "id": "CASE-5106",
+        "event": "approve by reviewer_a",
+        "won": false
+      },
+      {
+        "at": "13:20",
+        "sweep": [
+          [
+            "CASE-5102",
+            "applied"
+          ],
+          [
+            "CASE-5104",
+            "escalated"
+          ],
+          [
+            "CASE-5105",
+            "escalated"
+          ],
+          [
+            "CASE-5106",
+            "expired"
+          ],
+          [
+            "CASE-5108",
+            "escalated"
+          ],
+          [
+            "CASE-5104",
+            "denied"
+          ],
+          [
+            "CASE-5105",
+            "denied"
+          ],
+          [
+            "CASE-5108",
+            "denied"
+          ]
+        ]
+      }
+    ]
+  }
+}

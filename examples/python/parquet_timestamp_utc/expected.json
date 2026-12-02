@@ -1,0 +1,96 @@
+{
+  "versions": {
+    "pyarrow": "26.0.1",
+    "pandas": "3.1.2",
+    "duckdb": "2.0.1"
+  },
+  "utc_adjusted": {
+    "placed_local": false,
+    "placed_utc": true,
+    "placed_kolkata": true
+  },
+  "arrow_types": {
+    "order_id": "int64",
+    "placed_local": "timestamp[us]",
+    "placed_utc": "timestamp[us, tz=UTC]",
+    "placed_kolkata": "timestamp[us, tz=Asia/Kolkata]"
+  },
+  "pandas_dtypes": {
+    "order_id": "int64",
+    "placed_local": "datetime64[us]",
+    "placed_utc": "datetime64[us, UTC]",
+    "placed_kolkata": "datetime64[us, Asia/Kolkata]"
+  },
+  "check_documented_meaning": [],
+  "check_naive_utc_file": [
+    "placed: documented as an instant but written without UTC adjustment"
+  ],
+  "duckdb_types": [
+    "TIMESTAMP",
+    "TIMESTAMP WITH TIME ZONE",
+    "TIMESTAMP WITH TIME ZONE"
+  ],
+  "dates_by_session": {
+    "UTC": {
+      "5101": {
+        "placed_local": "2026-11-30",
+        "placed_utc": "2026-11-30"
+      },
+      "5102": {
+        "placed_local": "2026-12-01",
+        "placed_utc": "2026-11-30"
+      },
+      "5103": {
+        "placed_local": "2026-12-01",
+        "placed_utc": "2026-12-01"
+      }
+    },
+    "Asia/Kolkata": {
+      "5101": {
+        "placed_local": "2026-11-30",
+        "placed_utc": "2026-11-30"
+      },
+      "5102": {
+        "placed_local": "2026-12-01",
+        "placed_utc": "2026-12-01"
+      },
+      "5103": {
+        "placed_local": "2026-12-01",
+        "placed_utc": "2026-12-01"
+      }
+    },
+    "America/New_York": {
+      "5101": {
+        "placed_local": "2026-11-30",
+        "placed_utc": "2026-11-30"
+      },
+      "5102": {
+        "placed_local": "2026-12-01",
+        "placed_utc": "2026-11-30"
+      },
+      "5103": {
+        "placed_local": "2026-12-01",
+        "placed_utc": "2026-11-30"
+      }
+    }
+  },
+  "naive_utc_in_kolkata_session": {
+    "5101": [
+      "2026-11-30 18:15:00",
+      "2026-11-30"
+    ],
+    "5102": [
+      "2026-11-30 18:45:00",
+      "2026-11-30"
+    ],
+    "5103": [
+      "2026-12-01 04:00:00",
+      "2026-12-01"
+    ]
+  },
+  "business_day_kolkata": {
+    "5101": "2026-11-30",
+    "5102": "2026-12-01",
+    "5103": "2026-12-01"
+  }
+}

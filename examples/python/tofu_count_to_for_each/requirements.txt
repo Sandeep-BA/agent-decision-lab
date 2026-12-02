@@ -1,0 +1,1 @@
+# Author: Sandeep Belgavi. Standard library only; OpenTofu 1.13.11 is downloaded with a pinned checksum.
