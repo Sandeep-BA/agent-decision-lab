@@ -1,0 +1,12 @@
+[
+  {"id": "T01", "t": 0, "case": "CASE-5101", "source": "payment webhook", "note": "Refund approved for a damaged hardback"},
+  {"id": "T02", "t": 1, "case": "CASE-5101", "source": "payment webhook (retry)", "note": "Same delivery resent after a timeout", "duplicate_delivery": true},
+  {"id": "T03", "t": 0, "case": "CASE-5102", "source": "email", "note": "Geetha reports a torn dust jacket"},
+  {"id": "T04", "t": 4, "case": "CASE-5102", "source": "chat", "note": "Geetha adds a photo of the spine"},
+  {"id": "T05", "t": 0, "case": "CASE-5103", "source": "email", "note": "Jenya reports a missing volume", "fails_after": 2},
+  {"id": "T06", "t": 10, "case": "CASE-5103", "source": "email", "note": "Jenya asks why nothing happened"},
+  {"id": "T07", "t": 0, "case": "CASE-5104", "source": "email", "note": "Tanishka returns a duplicate gift"},
+  {"id": "T08", "t": 30, "case": "CASE-5104", "source": "email", "note": "Tanishka asks when the refund arrives"},
+  {"id": "T09", "t": 0, "case": "CASE-5105", "source": "agent tool call", "note": "The agent opens the refund workflow"},
+  {"id": "T10", "t": 2, "case": "CASE-5105", "source": "agent tool call (re-plan)", "note": "The agent re-plans and calls the same tool again", "duplicate_delivery": true}
+]

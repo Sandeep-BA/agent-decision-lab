@@ -1,0 +1,107 @@
+{
+  "baseline": {
+    "metrics": {
+      "coverage_pct": 86.7,
+      "incidents_without_monitoring": 2,
+      "flag_recall_pct": 83.3,
+      "flags_raised": 5,
+      "false_flags": 0,
+      "median_minutes_to_flag": 20,
+      "median_minutes_flag_to_review": 0,
+      "max_minutes_flag_to_review": 13,
+      "incidents_caught_in_time": 5,
+      "incidents_total": 8,
+      "end_to_end_caught_pct": 62.5
+    }
+  },
+  "full_coverage": {
+    "metrics": {
+      "coverage_pct": 100.0,
+      "incidents_without_monitoring": 0,
+      "flag_recall_pct": 75.0,
+      "flags_raised": 6,
+      "false_flags": 0,
+      "median_minutes_to_flag": 19,
+      "median_minutes_flag_to_review": 0,
+      "max_minutes_flag_to_review": 13,
+      "incidents_caught_in_time": 6,
+      "incidents_total": 8,
+      "end_to_end_caught_pct": 75.0
+    }
+  },
+  "low_threshold": {
+    "metrics": {
+      "coverage_pct": 86.7,
+      "incidents_without_monitoring": 2,
+      "flag_recall_pct": 100.0,
+      "flags_raised": 25,
+      "false_flags": 19,
+      "median_minutes_to_flag": 18,
+      "median_minutes_flag_to_review": 67,
+      "max_minutes_flag_to_review": 104,
+      "incidents_caught_in_time": 2,
+      "incidents_total": 8,
+      "end_to_end_caught_pct": 25.0
+    }
+  },
+  "low_threshold_two_reviewers": {
+    "metrics": {
+      "coverage_pct": 86.7,
+      "incidents_without_monitoring": 2,
+      "flag_recall_pct": 100.0,
+      "flags_raised": 25,
+      "false_flags": 19,
+      "median_minutes_to_flag": 18,
+      "median_minutes_flag_to_review": 0,
+      "max_minutes_flag_to_review": 12,
+      "incidents_caught_in_time": 6,
+      "incidents_total": 8,
+      "end_to_end_caught_pct": 75.0
+    }
+  },
+  "low_threshold_priority": {
+    "metrics": {
+      "coverage_pct": 86.7,
+      "incidents_without_monitoring": 2,
+      "flag_recall_pct": 100.0,
+      "flags_raised": 25,
+      "false_flags": 19,
+      "median_minutes_to_flag": 18,
+      "median_minutes_flag_to_review": 26,
+      "max_minutes_flag_to_review": 230,
+      "incidents_caught_in_time": 5,
+      "incidents_total": 8,
+      "end_to_end_caught_pct": 62.5
+    }
+  },
+  "slow_review": {
+    "metrics": {
+      "coverage_pct": 86.7,
+      "incidents_without_monitoring": 2,
+      "flag_recall_pct": 83.3,
+      "flags_raised": 5,
+      "false_flags": 0,
+      "median_minutes_to_flag": 20,
+      "median_minutes_flag_to_review": 42,
+      "max_minutes_flag_to_review": 80,
+      "incidents_caught_in_time": 3,
+      "incidents_total": 8,
+      "end_to_end_caught_pct": 37.5
+    }
+  },
+  "high_threshold": {
+    "metrics": {
+      "coverage_pct": 86.7,
+      "incidents_without_monitoring": 2,
+      "flag_recall_pct": 16.7,
+      "flags_raised": 1,
+      "false_flags": 0,
+      "median_minutes_to_flag": 18,
+      "median_minutes_flag_to_review": 0,
+      "max_minutes_flag_to_review": 0,
+      "incidents_caught_in_time": 1,
+      "incidents_total": 8,
+      "end_to_end_caught_pct": 12.5
+    }
+  }
+}

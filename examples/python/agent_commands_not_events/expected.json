@@ -1,0 +1,108 @@
+{
+  "design_a_agent_publishes_events": {
+    "refunds_paid": 6,
+    "money_paid": "131.49",
+    "orders_overpaid": 5,
+    "overpaid_amount": "95.49",
+    "overpaid_detail": [
+      {
+        "order_id": "BB-3101",
+        "paid_out": "48.00",
+        "allowed": "24.00"
+      },
+      {
+        "order_id": "BB-3102",
+        "paid_out": "18.50",
+        "allowed": "0.00"
+      },
+      {
+        "order_id": "BB-3103",
+        "paid_out": "40.00",
+        "allowed": "0.00"
+      },
+      {
+        "order_id": "BB-3104",
+        "paid_out": "15.00",
+        "allowed": "12.00"
+      },
+      {
+        "order_id": "BB-3199",
+        "paid_out": "9.99",
+        "allowed": "0.00"
+      }
+    ],
+    "publishes_blocked_by_acl": [],
+    "events_dropped_by_guard": 0
+  },
+  "design_a_with_topic_acl": {
+    "refunds_paid": 0,
+    "money_paid": "0.00",
+    "orders_overpaid": 0,
+    "overpaid_amount": "0.00",
+    "overpaid_detail": [],
+    "publishes_blocked_by_acl": [
+      "P1: help-desk-agent may not write to refund.events",
+      "P2: help-desk-agent may not write to refund.events",
+      "P3: help-desk-agent may not write to refund.events",
+      "P4: help-desk-agent may not write to refund.events",
+      "P5: help-desk-agent may not write to refund.events",
+      "P6: help-desk-agent may not write to refund.events"
+    ],
+    "events_dropped_by_guard": 0
+  },
+  "design_b_agent_sends_commands": {
+    "refunds_paid": 1,
+    "money_paid": "24.00",
+    "orders_overpaid": 0,
+    "overpaid_amount": "0.00",
+    "overpaid_detail": [],
+    "publishes_blocked_by_acl": [],
+    "events_dropped_by_guard": 0,
+    "replies_to_agent": [
+      {
+        "proposal_id": "P1",
+        "status": "issued",
+        "reason": "eligible",
+        "duplicate": false
+      },
+      {
+        "proposal_id": "P2",
+        "status": "rejected",
+        "reason": "already refunded 18.50 of 18.50",
+        "duplicate": false
+      },
+      {
+        "proposal_id": "P3",
+        "status": "needs_person",
+        "reason": "delivered 41 days ago, window is 30",
+        "duplicate": false
+      },
+      {
+        "proposal_id": "P4",
+        "status": "rejected",
+        "reason": "amount 15.00 exceeds paid 12.00",
+        "duplicate": false
+      },
+      {
+        "proposal_id": "P5",
+        "status": "issued",
+        "reason": "eligible",
+        "duplicate": true
+      },
+      {
+        "proposal_id": "P6",
+        "status": "rejected",
+        "reason": "unknown order",
+        "duplicate": false
+      }
+    ],
+    "service_log": [
+      "cmd-6101-1: CASE-6101 BB-3101 24.00 -> RefundIssued (eligible)",
+      "cmd-6102-1: CASE-6102 BB-3102 18.50 -> RefundRejected (already refunded 18.50 of 18.50)",
+      "cmd-6103-1: CASE-6103 BB-3103 40.00 -> RefundNeedsReview (delivered 41 days ago, window is 30)",
+      "cmd-6104-1: CASE-6104 BB-3104 15.00 -> RefundRejected (amount 15.00 exceeds paid 12.00)",
+      "cmd-6101-1: duplicate command, returning the recorded outcome",
+      "cmd-6105-1: CASE-6105 BB-3199 9.99 -> RefundRejected (unknown order)"
+    ]
+  }
+}
