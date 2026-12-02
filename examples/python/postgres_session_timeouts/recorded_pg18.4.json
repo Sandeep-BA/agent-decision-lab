@@ -1,0 +1,87 @@
+{
+  "server": "18.4",
+  "1_statement_timeout_autocommit": {
+    "error": "QueryCanceled",
+    "sqlstate": "57014",
+    "message": "canceling statement due to statement timeout",
+    "after_s": 0.5,
+    "closed": false,
+    "broken": false,
+    "tx": "IDLE",
+    "next_query_ok": true
+  },
+  "2_statement_timeout_in_transaction": {
+    "error": "QueryCanceled",
+    "sqlstate": "57014",
+    "message": "canceling statement due to statement timeout",
+    "closed": false,
+    "broken": false,
+    "tx": "INERROR",
+    "next_statement": {
+      "error": "InFailedSqlTransaction",
+      "sqlstate": "25P02",
+      "message": "current transaction is aborted, commands ignored until end of transaction block"
+    },
+    "after_rollback": {
+      "closed": false,
+      "broken": false,
+      "tx": "IDLE"
+    }
+  },
+  "3_idle_in_transaction_session_timeout": {
+    "error": "OperationalError",
+    "sqlstate": null,
+    "message": "consuming input failed: server closed the connection unexpectedly",
+    "closed": true,
+    "broken": true,
+    "tx": "UNKNOWN",
+    "blocked_writer_waited_under_1_5s": true,
+    "qty_after": 15
+  },
+  "4_transaction_timeout_many_short_statements": {
+    "error": "TransactionTimeout",
+    "sqlstate": "25P04",
+    "message": "terminating connection due to transaction timeout",
+    "statements_completed": 3,
+    "after_s": 1.0,
+    "closed": true,
+    "broken": true,
+    "tx": "UNKNOWN"
+  },
+  "5_transaction_timeout_one_autocommit_statement": {
+    "error": "TransactionTimeout",
+    "sqlstate": "25P04",
+    "message": "terminating connection due to transaction timeout",
+    "after_s": 1.0,
+    "closed": true,
+    "broken": true,
+    "tx": "UNKNOWN"
+  },
+  "6_both_set_shorter_fires": {
+    "error": "TransactionTimeout",
+    "sqlstate": "25P04",
+    "message": "terminating connection due to transaction timeout",
+    "after_s": 1.0,
+    "closed": true,
+    "broken": true,
+    "tx": "UNKNOWN"
+  },
+  "7_idle_session_timeout": {
+    "error": "OperationalError",
+    "sqlstate": null,
+    "message": "consuming input failed: server closed the connection unexpectedly",
+    "closed": true,
+    "broken": true,
+    "tx": "UNKNOWN"
+  },
+  "8_role_default_can_be_raised_by_the_session": {
+    "new_session_sees": "1500ms",
+    "after_session_set": "10min"
+  },
+  "server_log_fatal_lines": [
+    "terminating connection due to idle-in-transaction timeout",
+    "terminating connection due to idle-session timeout",
+    "terminating connection due to transaction timeout"
+  ],
+  "psycopg": "3.3.9"
+}

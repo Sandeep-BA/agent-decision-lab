@@ -1,0 +1,6 @@
+a2a-sdk 1.3.1 httpx 0.28.1 python 3.13.5
+U+2028 splitlines parts: 2 | aiter_lines: 3 | parse whole: [('ok', True)] | parse 7-byte chunks: [('ok', True)]
+U+2029 splitlines parts: 2 | aiter_lines: 3 | parse whole: [('ok', True)] | parse 7-byte chunks: [('ok', True)]
+U+0085 splitlines parts: 2 | aiter_lines: 3 | parse whole: [('ok', True)] | parse 7-byte chunks: [('ok', True)]
+plain splitlines parts: 1 | aiter_lines: 2 | parse whole: [('ok', True)] | parse 7-byte chunks: [('ok', True)]
+ensure_ascii=True wire: {"t": "Return label for CASE-1042\u2028second line"}

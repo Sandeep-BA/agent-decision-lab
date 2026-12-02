@@ -1,0 +1,205 @@
+{
+  "happy_path": {
+    "naive": {
+      "stock_available": 2,
+      "funds_available": 70,
+      "oversold": 0,
+      "holds_open_after_coordinator_finished": {
+        "stock": 0,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [
+          "TX-1"
+        ],
+        "payment": [
+          "TX-1"
+        ]
+      }
+    },
+    "robust": {
+      "stock_available": 2,
+      "funds_available": 70,
+      "oversold": 0,
+      "holds_open_after_coordinator_finished": {
+        "stock": 0,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [
+          "TX-1"
+        ],
+        "payment": [
+          "TX-1"
+        ]
+      }
+    },
+    "robust_log": [
+      "t=0 stock: TX-1 hold 1 until t=60",
+      "t=2 stock: TX-1 confirmed 1",
+      "t=0 payment: TX-1 hold 30 until t=60",
+      "t=2 payment: TX-1 confirmed 30"
+    ]
+  },
+  "payment_refused_then_cancel": {
+    "naive": {
+      "stock_available": 3,
+      "funds_available": 100,
+      "oversold": 0,
+      "holds_open_after_coordinator_finished": {
+        "stock": 0,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [],
+        "payment": []
+      }
+    },
+    "robust": {
+      "stock_available": 3,
+      "funds_available": 100,
+      "oversold": 0,
+      "holds_open_after_coordinator_finished": {
+        "stock": 0,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [],
+        "payment": []
+      }
+    },
+    "robust_log": [
+      "t=0 stock: TX-2 hold 1 until t=60",
+      "t=1 stock: TX-2 cancelled, 1 released",
+      "t=0 payment: TX-2 try refused: only 100 available",
+      "t=1 payment: TX-2 cancel before try: tombstone written"
+    ]
+  },
+  "cancel_arrives_before_try": {
+    "naive": {
+      "stock_available": 2,
+      "funds_available": 100,
+      "oversold": 0,
+      "holds_open_after_coordinator_finished": {
+        "stock": 1,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [],
+        "payment": []
+      }
+    },
+    "robust": {
+      "stock_available": 3,
+      "funds_available": 100,
+      "oversold": 0,
+      "holds_open_after_coordinator_finished": {
+        "stock": 0,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [],
+        "payment": []
+      }
+    },
+    "robust_log": [
+      "t=6 stock: TX-3 cancel before try: tombstone written",
+      "t=8 stock: TX-3 try refused: cancel already seen",
+      "t=0 payment: TX-3 hold 30 until t=60",
+      "t=6 payment: TX-3 cancelled, 30 released"
+    ]
+  },
+  "retried_try": {
+    "naive": {
+      "stock_available": 1,
+      "funds_available": 70,
+      "oversold": 0,
+      "holds_open_after_coordinator_finished": {
+        "stock": 0,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [
+          "TX-4"
+        ],
+        "payment": [
+          "TX-4"
+        ]
+      }
+    },
+    "robust": {
+      "stock_available": 2,
+      "funds_available": 70,
+      "oversold": 0,
+      "holds_open_after_coordinator_finished": {
+        "stock": 0,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [
+          "TX-4"
+        ],
+        "payment": [
+          "TX-4"
+        ]
+      }
+    },
+    "robust_log": [
+      "t=0 stock: TX-4 hold 1 until t=60",
+      "t=5 stock: TX-4 duplicate try ignored (TRIED)",
+      "t=7 stock: TX-4 confirmed 1",
+      "t=5 payment: TX-4 hold 30 until t=65",
+      "t=7 payment: TX-4 confirmed 30"
+    ]
+  },
+  "confirm_after_hold_expired": {
+    "naive": {
+      "stock_available": -1,
+      "funds_available": 10,
+      "oversold": 1,
+      "holds_open_after_coordinator_finished": {
+        "stock": 0,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [
+          "TX-5",
+          "TX-6"
+        ],
+        "payment": [
+          "TX-5",
+          "TX-6"
+        ]
+      }
+    },
+    "robust": {
+      "stock_available": 0,
+      "funds_available": 40,
+      "oversold": 0,
+      "holds_open_after_coordinator_finished": {
+        "stock": 0,
+        "payment": 0
+      },
+      "confirmed": {
+        "stock": [
+          "TX-6"
+        ],
+        "payment": [
+          "TX-6"
+        ]
+      }
+    },
+    "robust_log": [
+      "t=0 stock: TX-5 hold 1 until t=60",
+      "t=70 stock: TX-5 hold expired, 1 released",
+      "t=70 stock: TX-6 hold 3 until t=130",
+      "t=71 stock: TX-6 confirmed 3",
+      "t=90 stock: TX-5 confirm refused: hold expired",
+      "t=0 payment: TX-5 hold 30 until t=60",
+      "t=70 payment: TX-5 hold expired, 30 released",
+      "t=70 payment: TX-6 hold 60 until t=130",
+      "t=71 payment: TX-6 confirmed 60",
+      "t=90 payment: TX-5 confirm refused: hold expired"
+    ]
+  }
+}

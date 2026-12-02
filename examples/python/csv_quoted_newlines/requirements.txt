@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Only the optional DuckDB probe needs this.
+duckdb==2.0.1

@@ -1,0 +1,63 @@
+{
+  "unicode_breaks_split_by_str_splitlines": [
+    "U+000A",
+    "U+000B",
+    "U+000C",
+    "U+000D",
+    "U+001C",
+    "U+001D",
+    "U+001E",
+    "U+0085",
+    "U+2028",
+    "U+2029"
+  ],
+  "U+2028 line separator": {
+    "break_sent_raw": true,
+    "splitlines_reader": "json_error: Unterminated string starting at",
+    "spec_reader": "ok",
+    "splitlines_reader_with_ensure_ascii": "ok"
+  },
+  "U+2029 paragraph separator": {
+    "break_sent_raw": true,
+    "splitlines_reader": "json_error: Unterminated string starting at",
+    "spec_reader": "ok",
+    "splitlines_reader_with_ensure_ascii": "ok"
+  },
+  "U+0085 next line": {
+    "break_sent_raw": true,
+    "splitlines_reader": "json_error: Unterminated string starting at",
+    "spec_reader": "ok",
+    "splitlines_reader_with_ensure_ascii": "ok"
+  },
+  "U+000B vertical tab": {
+    "break_sent_raw": false,
+    "splitlines_reader": "ok",
+    "spec_reader": "ok",
+    "splitlines_reader_with_ensure_ascii": "ok"
+  },
+  "U+001E record separator": {
+    "break_sent_raw": false,
+    "splitlines_reader": "ok",
+    "spec_reader": "ok",
+    "splitlines_reader_with_ensure_ascii": "ok"
+  },
+  "escaped LF inside JSON": {
+    "break_sent_raw": false,
+    "splitlines_reader": "ok",
+    "spec_reader": "ok",
+    "splitlines_reader_with_ensure_ascii": "ok"
+  },
+  "plain ASCII": {
+    "break_sent_raw": false,
+    "splitlines_reader": "ok",
+    "spec_reader": "ok",
+    "splitlines_reader_with_ensure_ascii": "ok"
+  },
+  "crlf_split_across_chunks": {
+    "spec_reader_events": 1,
+    "spec_reader_lines": [
+      "data: {\"text\": \"crlf\"}",
+      ""
+    ]
+  }
+}

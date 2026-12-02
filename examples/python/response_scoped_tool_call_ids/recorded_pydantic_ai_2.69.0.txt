@@ -1,0 +1,5 @@
+pydantic-ai-slim 2.69.0
+DEFAULT_PROFILE tool_call_ids_are_response_scoped = False
+resp_7f3a call_0 -> library call_0_gf8BbhGy | ids.py call_0_gf8BbhGy | same True | restored call_0 | old colon form restored call_0
+resp_9c41 call_0 -> library call_0_lNKxXZ8A | ids.py call_0_lNKxXZ8A | same True | restored call_0 | old colon form restored call_0
+resp_9c41 call_1 -> library call_1_lNKxXZ8A | ids.py call_1_lNKxXZ8A | same True | restored call_1 | old colon form restored call_1

@@ -1,0 +1,4 @@
+duckdb 2.0.1
+read_csv count: 20000
+notes containing LF: 589
+read_csv parallel=false count: 20000

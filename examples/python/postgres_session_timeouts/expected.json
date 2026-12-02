@@ -1,0 +1,88 @@
+{
+  "model": {
+    "agent_tx_no_timeouts": {
+      "fires": null,
+      "finished_ms": 4050
+    },
+    "agent_tx_statement_timeout_only": {
+      "fires": null,
+      "finished_ms": 4050
+    },
+    "agent_tx_idle_in_transaction_1s": {
+      "fires": "idle_in_transaction_session_timeout",
+      "at_ms": 1020,
+      "segment": 1,
+      "ends": "session",
+      "client_sees": "OperationalError: server closed the connection (on the next call)",
+      "then": "uncommitted work rolled back, row locks released, the pool must discard the connection"
+    },
+    "agent_tx_transaction_timeout_2s": {
+      "fires": "transaction_timeout",
+      "at_ms": 2000,
+      "segment": 1,
+      "ends": "session",
+      "client_sees": "TransactionTimeout 25P04, connection closed",
+      "then": "uncommitted work rolled back, row locks released, the pool must discard the connection"
+    },
+    "short_tx_all_three": {
+      "fires": null,
+      "finished_ms": 50
+    },
+    "report_statement_timeout_2s_transaction_timeout_1s": {
+      "fires": "transaction_timeout",
+      "at_ms": 1000,
+      "segment": 0,
+      "ends": "session",
+      "client_sees": "TransactionTimeout 25P04, connection closed",
+      "then": "uncommitted work rolled back, row locks released, the pool must discard the connection"
+    },
+    "report_statement_timeout_only": {
+      "fires": "statement_timeout",
+      "at_ms": 2000,
+      "segment": 0,
+      "ends": "statement",
+      "client_sees": "QueryCanceled 57014"
+    }
+  },
+  "recorded_pg18_4": {
+    "1_statement_timeout_autocommit": [
+      "QueryCanceled",
+      "57014",
+      false
+    ],
+    "2_statement_timeout_in_transaction": [
+      "QueryCanceled",
+      "57014",
+      false
+    ],
+    "3_idle_in_transaction_session_timeout": [
+      "OperationalError",
+      null,
+      true
+    ],
+    "4_transaction_timeout_many_short_statements": [
+      "TransactionTimeout",
+      "25P04",
+      true
+    ],
+    "5_transaction_timeout_one_autocommit_statement": [
+      "TransactionTimeout",
+      "25P04",
+      true
+    ],
+    "6_both_set_shorter_fires": [
+      "TransactionTimeout",
+      "25P04",
+      true
+    ],
+    "7_idle_session_timeout": [
+      "OperationalError",
+      null,
+      true
+    ]
+  },
+  "recorded_role_default": {
+    "new_session_sees": "1500ms",
+    "after_session_set": "10min"
+  }
+}

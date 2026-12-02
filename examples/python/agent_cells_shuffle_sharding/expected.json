@@ -1,0 +1,118 @@
+{
+  "shared_pool": {
+    "config": {
+      "cells": 1,
+      "workers_per_cell": 16,
+      "shard_size": 16
+    },
+    "exact": {
+      "distinct_shards_per_cell": 1,
+      "p_down": 1.0,
+      "p_degraded": 0.0,
+      "p_untouched": 0.0
+    },
+    "one_poison_tenant": {
+      "tenants": 999,
+      "down": 999,
+      "degraded": 0,
+      "untouched": 0,
+      "workers_down": 16,
+      "workers_total": 16
+    },
+    "two_poison_tenants": {
+      "tenants": 998,
+      "down": 998,
+      "degraded": 0,
+      "untouched": 0,
+      "workers_down": 16,
+      "workers_total": 16
+    }
+  },
+  "four_cells": {
+    "config": {
+      "cells": 4,
+      "workers_per_cell": 4,
+      "shard_size": 4
+    },
+    "exact": {
+      "distinct_shards_per_cell": 1,
+      "p_down": 0.25,
+      "p_degraded": 0.0,
+      "p_untouched": 0.75
+    },
+    "one_poison_tenant": {
+      "tenants": 999,
+      "down": 249,
+      "degraded": 0,
+      "untouched": 750,
+      "workers_down": 4,
+      "workers_total": 16
+    },
+    "two_poison_tenants": {
+      "tenants": 998,
+      "down": 498,
+      "degraded": 0,
+      "untouched": 500,
+      "workers_down": 8,
+      "workers_total": 16
+    }
+  },
+  "shuffle_shard_k2": {
+    "config": {
+      "cells": 1,
+      "workers_per_cell": 16,
+      "shard_size": 2
+    },
+    "exact": {
+      "distinct_shards_per_cell": 120,
+      "p_down": 0.0083,
+      "p_degraded": 0.2333,
+      "p_untouched": 0.7583
+    },
+    "one_poison_tenant": {
+      "tenants": 999,
+      "down": 4,
+      "degraded": 244,
+      "untouched": 751,
+      "workers_down": 2,
+      "workers_total": 16
+    },
+    "two_poison_tenants": {
+      "tenants": 998,
+      "down": 49,
+      "degraded": 407,
+      "untouched": 542,
+      "workers_down": 4,
+      "workers_total": 16
+    }
+  },
+  "cells_plus_shuffle_k2": {
+    "config": {
+      "cells": 2,
+      "workers_per_cell": 8,
+      "shard_size": 2
+    },
+    "exact": {
+      "distinct_shards_per_cell": 28,
+      "p_down": 0.0179,
+      "p_degraded": 0.2143,
+      "p_untouched": 0.7679
+    },
+    "one_poison_tenant": {
+      "tenants": 999,
+      "down": 16,
+      "degraded": 214,
+      "untouched": 769,
+      "workers_down": 2,
+      "workers_total": 16
+    },
+    "two_poison_tenants": {
+      "tenants": 998,
+      "down": 32,
+      "degraded": 420,
+      "untouched": 546,
+      "workers_down": 4,
+      "workers_total": 16
+    }
+  }
+}
