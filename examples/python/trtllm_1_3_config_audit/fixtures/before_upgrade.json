@@ -1,0 +1,17 @@
+{
+  "_comment": "Synthetic launch description for the catalogue-search assistant at Belgavi's Book Store, running TensorRT-LLM 1.2.1.",
+  "serve_cli_flags": {"max_batch_size": 64, "max_num_tokens": 8192},
+  "yaml_config": {"max_batch_size": 16, "max_num_tokens": 8192, "max_seq_len": 16384},
+  "disaggregated": {
+    "enabled": true,
+    "cache_transceiver_config": {"backend": "NIXL"},
+    "workers": [
+      {"name": "ctx-0", "role": "context", "auth_key_set": true},
+      {"name": "ctx-1", "role": "context", "auth_key_set": true},
+      {"name": "gen-0", "role": "generation", "auth_key_set": false}
+    ]
+  },
+  "slowest_kv_wait_seen_s": 95,
+  "env": {},
+  "client_usage": {"sends_chat_template": true, "max_logprobs_requested": 200, "scrapes_perf_metrics": true}
+}

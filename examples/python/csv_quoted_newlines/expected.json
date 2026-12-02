@@ -1,0 +1,67 @@
+{
+  "records": 20000,
+  "records_with_multiline_note": 589,
+  "physical_lines_like_wc_l": 20785,
+  "split_by_lines": {
+    "5000": {
+      "rows": 20000,
+      "malformed_or_misaligned": 0,
+      "first_bad_row": null
+    },
+    "1000": {
+      "rows": 20000,
+      "malformed_or_misaligned": 0,
+      "first_bad_row": null
+    },
+    "250": {
+      "rows": 20004,
+      "malformed_or_misaligned": 4,
+      "first_bad_row": [
+        "Leave with the front desk.\""
+      ]
+    },
+    "100": {
+      "rows": 20022,
+      "malformed_or_misaligned": 22,
+      "first_bad_row": [
+        "Leave with the front desk.\""
+      ]
+    }
+  },
+  "byte_ranges_resync_at_next_lf": {
+    "4": {
+      "rows": 20000,
+      "malformed_or_misaligned": 0
+    },
+    "16": {
+      "rows": 20001,
+      "malformed_or_misaligned": 1
+    },
+    "64": {
+      "rows": 20004,
+      "malformed_or_misaligned": 4
+    }
+  },
+  "byte_ranges_at_record_boundaries": {
+    "4": {
+      "rows": 20000,
+      "malformed_or_misaligned": 0
+    },
+    "16": {
+      "rows": 20000,
+      "malformed_or_misaligned": 0
+    },
+    "64": {
+      "rows": 20000,
+      "malformed_or_misaligned": 0
+    }
+  },
+  "csv_reader_newline_empty": {
+    "rows": 20000,
+    "notes_keeping_crlf": 195
+  },
+  "csv_reader_newline_default": {
+    "rows": 20000,
+    "notes_keeping_crlf": 0
+  }
+}

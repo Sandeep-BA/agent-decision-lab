@@ -1,0 +1,126 @@
+{
+  "close_on_merge": {
+    "policy": "close_on_merge",
+    "tasks": 40,
+    "resolved": 40,
+    "closed_while_regressed": 16,
+    "hidden_regression_pct_points": 147.3,
+    "follow_ups_opened": 0,
+    "back_to_investigation": 0,
+    "cannot_verify": 0,
+    "misjudged_by_measurement": 0,
+    "mean_hours_onset_to_close": 54.6
+  },
+  "measured": {
+    "policy": "measured",
+    "tasks": 40,
+    "resolved": 19,
+    "closed_while_regressed": 0,
+    "hidden_regression_pct_points": 0.0,
+    "follow_ups_opened": 17,
+    "back_to_investigation": 4,
+    "cannot_verify": 0,
+    "misjudged_by_measurement": 5,
+    "mean_hours_onset_to_close": 91.0
+  },
+  "measured_short_window": {
+    "policy": "measured",
+    "tasks": 40,
+    "resolved": 17,
+    "closed_while_regressed": 2,
+    "hidden_regression_pct_points": 5.8,
+    "follow_ups_opened": 19,
+    "back_to_investigation": 4,
+    "cannot_verify": 0,
+    "misjudged_by_measurement": 11,
+    "mean_hours_onset_to_close": 69.0
+  },
+  "measured_short_retention": {
+    "policy": "measured",
+    "tasks": 40,
+    "resolved": 9,
+    "closed_while_regressed": 0,
+    "hidden_regression_pct_points": 0.0,
+    "follow_ups_opened": 14,
+    "back_to_investigation": 3,
+    "cannot_verify": 14,
+    "misjudged_by_measurement": 4,
+    "mean_hours_onset_to_close": 78.7
+  },
+  "measured_slow_deploys": {
+    "policy": "measured",
+    "tasks": 40,
+    "resolved": 11,
+    "closed_while_regressed": 0,
+    "hidden_regression_pct_points": 0.0,
+    "follow_ups_opened": 14,
+    "back_to_investigation": 3,
+    "cannot_verify": 12,
+    "misjudged_by_measurement": 5,
+    "mean_hours_onset_to_close": 139.2
+  },
+  "mostly_partial_fixes": {
+    "policy": "measured",
+    "tasks": 40,
+    "resolved": 7,
+    "closed_while_regressed": 0,
+    "hidden_regression_pct_points": 0.0,
+    "follow_ups_opened": 29,
+    "back_to_investigation": 4,
+    "cannot_verify": 0,
+    "misjudged_by_measurement": 1,
+    "mean_hours_onset_to_close": 91.0
+  },
+  "mostly_partial_close_on_merge": {
+    "policy": "close_on_merge",
+    "tasks": 40,
+    "resolved": 40,
+    "closed_while_regressed": 32,
+    "hidden_regression_pct_points": 279.5,
+    "follow_ups_opened": 0,
+    "back_to_investigation": 0,
+    "cannot_verify": 0,
+    "misjudged_by_measurement": 0,
+    "mean_hours_onset_to_close": 54.6
+  },
+  "measured_trace_first_6": [
+    "PERF-001: 10% slower from hour 0; fix merged at hour 41 recovers 93% (full); measured 91.8% at hour 75; resolved",
+    "PERF-002: 14% slower from hour 6; fix merged at hour 32 recovers 92% (full); measured 88.0% at hour 69; resolved, follow-up opened",
+    "PERF-003: 20% slower from hour 12; fix merged at hour 70 recovers 87% (partial); measured 83.4% at hour 108; resolved, follow-up opened",
+    "PERF-004: 29% slower from hour 18; fix merged at hour 61 recovers 5% (none); measured 1.8% at hour 97; back to needs investigation",
+    "PERF-005: 12% slower from hour 24; fix merged at hour 92 recovers 90% (full); measured 88.8% at hour 125; resolved, follow-up opened",
+    "PERF-006: 9% slower from hour 30; fix merged at hour 76 recovers 96% (full); measured 97.9% at hour 116; resolved"
+  ],
+  "close_on_merge_still_regressed": [
+    {
+      "task": "PERF-003",
+      "regression_pct": 20,
+      "fix": "partial",
+      "true_recovery_pct": 87
+    },
+    {
+      "task": "PERF-004",
+      "regression_pct": 29,
+      "fix": "none",
+      "true_recovery_pct": 5
+    },
+    {
+      "task": "PERF-008",
+      "regression_pct": 7,
+      "fix": "partial",
+      "true_recovery_pct": 47
+    },
+    {
+      "task": "PERF-011",
+      "regression_pct": 10,
+      "fix": "none",
+      "true_recovery_pct": -8
+    },
+    {
+      "task": "PERF-012",
+      "regression_pct": 12,
+      "fix": "partial",
+      "true_recovery_pct": 81
+    }
+  ]
+}

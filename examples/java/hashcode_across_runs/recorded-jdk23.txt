@@ -1,0 +1,10 @@
+# java version "23.0.2" 2025-01-21
+# Windows 11, x64. Recorded by run.sh; values differ on other JDK builds and machines.
+identical run 1              enumHash=1160460865 partitionByEnumHash=1 partitionByName=4 partitionByCrc32=0
+identical run 2              enumHash=1160460865 partitionByEnumHash=1 partitionByName=4 partitionByCrc32=0
+one earlier identity hash    enumHash=1247233941 partitionByEnumHash=5 partitionByName=4 partitionByCrc32=0
+five earlier identity hashes enumHash=1325547227 partitionByEnumHash=3 partitionByName=4 partitionByCrc32=0
+computed on a new thread     enumHash=71167697 partitionByEnumHash=1 partitionByName=4 partitionByCrc32=0
+class data sharing off       enumHash=1599771323 partitionByEnumHash=3 partitionByName=4 partitionByCrc32=0
+interpreter only             enumHash=1160460865 partitionByEnumHash=1 partitionByName=4 partitionByCrc32=0
+checks passed: identical runs agree, the enum-hash partition took 3 values, name and CRC32 partitions did not move

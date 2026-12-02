@@ -1,0 +1,73 @@
+{
+  "naive_cache_by_call_id": {
+    "tools_executed": [
+      "lookup_order",
+      "lookup_order"
+    ],
+    "refunds_issued": 0,
+    "result_returned_for_issue_refund": {
+      "order": "ORD-5531",
+      "status": "delivered",
+      "paid": "18.50"
+    },
+    "pairing_by_id": [
+      [
+        "lookup_order",
+        "issue_refund"
+      ],
+      [
+        "issue_refund",
+        "issue_refund"
+      ],
+      [
+        "lookup_order",
+        "lookup_order"
+      ]
+    ]
+  },
+  "scoped_by_response": {
+    "tools_executed": [
+      "lookup_order",
+      "issue_refund",
+      "lookup_order"
+    ],
+    "refunds_issued": 1,
+    "result_returned_for_issue_refund": {
+      "order": "ORD-5531",
+      "refunded": "18.50"
+    },
+    "qualified_ids": [
+      "call_0_gf8BbhGy",
+      "call_0_lNKxXZ8A",
+      "call_1_lNKxXZ8A"
+    ]
+  },
+  "ids_for_another_provider": {
+    "colon_form": {
+      "ids": [
+        "resp_7f3a:call_0",
+        "resp_9c41:call_0",
+        "resp_9c41:call_1"
+      ],
+      "unique": true,
+      "accepted_by_strict_pattern": false
+    },
+    "suffix_form": {
+      "ids": [
+        "call_0_gf8BbhGy",
+        "call_0_lNKxXZ8A",
+        "call_1_lNKxXZ8A"
+      ],
+      "unique": true,
+      "accepted_by_strict_pattern": true
+    },
+    "raw_ids": {
+      "ids": [
+        "call_0",
+        "call_0",
+        "call_1"
+      ],
+      "unique": false
+    }
+  }
+}

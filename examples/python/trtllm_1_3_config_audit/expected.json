@@ -1,0 +1,75 @@
+{
+  "before_upgrade": {
+    "effective_under_1_2": {
+      "max_batch_size": 16,
+      "max_num_tokens": 8192,
+      "max_seq_len": 16384
+    },
+    "effective_under_1_3": {
+      "max_batch_size": 64,
+      "max_num_tokens": 8192,
+      "max_seq_len": 16384
+    },
+    "findings": [
+      {
+        "id": "auth-key-mixed",
+        "severity": "high",
+        "finding": "internal_request_auth_key set on ['ctx-0', 'ctx-1'] but not on ['gen-0']: mixed configurations fail KV transfers",
+        "action": "set the same key on every context and generation worker and in the disaggregated server config, and upgrade them together"
+      },
+      {
+        "id": "chat-template-opt-in",
+        "severity": "high",
+        "finding": "clients send a per-request chat template; 1.3 accepts it only with --allow_request_chat_template",
+        "action": "add the flag deliberately, or move the template server-side"
+      },
+      {
+        "id": "cli-over-yaml",
+        "severity": "high",
+        "finding": "max_batch_size: 16 under 1.2, 64 under 1.3 (explicit flag now wins over the YAML)",
+        "action": "remove --max_batch_size from the launch command or make it equal to the YAML value"
+      },
+      {
+        "id": "kv-timeout-default",
+        "severity": "high",
+        "finding": "kv_transfer_timeout_ms unset: 1.3 cancels a request whose KV cache has not arrived in 60 s (no timeout before); slowest wait seen 95 s",
+        "action": "set cache_transceiver_config.kv_transfer_timeout_ms explicitly on every worker"
+      },
+      {
+        "id": "logprobs-cap",
+        "severity": "high",
+        "finding": "clients request logprobs=200; 1.3 raises ValueError above 100",
+        "action": "cap logprobs and prompt_logprobs at 100 in the client"
+      },
+      {
+        "id": "perf-metrics-removed",
+        "severity": "medium",
+        "finding": "monitoring scrapes /perf_metrics, which 1.3 removes",
+        "action": "send the X-TRTLLM-return-metrics: 1 request header and collect metrics from responses"
+      },
+      {
+        "id": "telemetry-on",
+        "severity": "medium",
+        "finding": "usage telemetry is on by default in 1.3 and no opt-out is configured",
+        "action": "decide; to opt out set TRTLLM_NO_USAGE_STATS=1 (or DO_NOT_TRACK=1, TELEMETRY_DISABLED=true, ~/.config/trtllm/do_not_track, --no-telemetry)"
+      }
+    ],
+    "blocking": 5
+  },
+  "after_fixes": {
+    "effective_under_1_2": {
+      "max_num_tokens": 8192,
+      "allow_request_chat_template": true,
+      "max_batch_size": 16,
+      "max_seq_len": 16384
+    },
+    "effective_under_1_3": {
+      "max_num_tokens": 8192,
+      "allow_request_chat_template": true,
+      "max_batch_size": 16,
+      "max_seq_len": 16384
+    },
+    "findings": [],
+    "blocking": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": "The same deployment after the audit's actions were applied.",
+  "serve_cli_flags": {"max_num_tokens": 8192, "allow_request_chat_template": true},
+  "yaml_config": {"max_batch_size": 16, "max_num_tokens": 8192, "max_seq_len": 16384},
+  "disaggregated": {
+    "enabled": true,
+    "cache_transceiver_config": {"backend": "NIXL", "kv_transfer_timeout_ms": 180000},
+    "workers": [
+      {"name": "ctx-0", "role": "context", "auth_key_set": true},
+      {"name": "ctx-1", "role": "context", "auth_key_set": true},
+      {"name": "gen-0", "role": "generation", "auth_key_set": true}
+    ]
+  },
+  "slowest_kv_wait_seen_s": 95,
+  "env": {"TRTLLM_NO_USAGE_STATS": "1"},
+  "client_usage": {"sends_chat_template": true, "max_logprobs_requested": 20, "scrapes_perf_metrics": false}
+}
