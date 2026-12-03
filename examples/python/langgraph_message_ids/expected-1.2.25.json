@@ -1,0 +1,7 @@
+{
+  "langgraph": "1.2.25",
+  "streamed_reply_has_id": true,
+  "streamed_reply_id_equals_saved": true,
+  "user_id_kept_on_replay": true,
+  "reply_id_kept_on_replay": false
+}

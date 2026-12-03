@@ -1,0 +1,82 @@
+{
+ "rawcamel": {
+  "query": "refund",
+  "mode": "raw",
+  "match": "phrase",
+  "acronyms": "keep",
+  "digits": "keep",
+  "minLen": 1,
+  "topK": 8,
+  "relevant": "refunds.py,gift.py,notes.md,v2.ts,orders.sql,readme.md"
+ },
+ "split": {
+  "query": "refund",
+  "mode": "split",
+  "match": "phrase",
+  "acronyms": "keep",
+  "digits": "split",
+  "minLen": 1,
+  "topK": 8,
+  "relevant": "refunds.py,gift.py,notes.md,v2.ts,orders.sql,readme.md"
+ },
+ "exactid": {
+  "query": "issuerefund",
+  "mode": "split",
+  "match": "phrase",
+  "acronyms": "keep",
+  "digits": "keep",
+  "minLen": 1,
+  "topK": 8,
+  "relevant": "refunds.py"
+ },
+ "dual": {
+  "query": "issuerefund",
+  "mode": "dual",
+  "match": "phrase",
+  "acronyms": "keep",
+  "digits": "keep",
+  "minLen": 1,
+  "topK": 8,
+  "relevant": "refunds.py"
+ },
+ "acronym": {
+  "query": "http client",
+  "mode": "split",
+  "match": "phrase",
+  "acronyms": "keep",
+  "digits": "keep",
+  "minLen": 1,
+  "topK": 8,
+  "relevant": "client.java,readme.md"
+ },
+ "snake": {
+  "query": "case",
+  "mode": "underscore",
+  "match": "phrase",
+  "acronyms": "keep",
+  "digits": "keep",
+  "minLen": 1,
+  "topK": 8,
+  "relevant": "returns.py,orders.sql"
+ },
+ "acronym_split": {
+  "query": "http client",
+  "mode": "split",
+  "match": "phrase",
+  "acronyms": "split",
+  "digits": "keep",
+  "minLen": 1,
+  "topK": 8,
+  "relevant": "client.java,readme.md"
+ },
+ "snake_raw": {
+  "query": "case",
+  "mode": "raw",
+  "match": "phrase",
+  "acronyms": "keep",
+  "digits": "keep",
+  "minLen": 1,
+  "topK": 8,
+  "relevant": "returns.py,orders.sql"
+ }
+}

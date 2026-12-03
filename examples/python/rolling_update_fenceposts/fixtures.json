@@ -1,0 +1,8 @@
+[
+  {"service": "catalogue-search", "replicas": 3, "maxSurge": "25%", "maxUnavailable": "25%"},
+  {"service": "order-api", "replicas": 10, "maxSurge": "25%", "maxUnavailable": "25%"},
+  {"service": "helpdesk-worker", "replicas": 3, "maxSurge": "0%", "maxUnavailable": "25%"},
+  {"service": "helpdesk-explicit", "replicas": 3, "maxSurge": 0, "maxUnavailable": 1},
+  {"service": "one-replica", "replicas": 1, "maxSurge": "25%", "maxUnavailable": "25%"},
+  {"service": "four-replicas", "replicas": 4, "maxSurge": "25%", "maxUnavailable": "25%"}
+]

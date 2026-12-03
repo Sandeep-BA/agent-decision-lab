@@ -1,0 +1,51 @@
+{
+  "server_version": "18.4",
+  "parents_deleted": 200,
+  "children_per_parent": 20,
+  "child_rows": 400000,
+  "runs": [
+    {
+      "child_index": false,
+      "trigger_line": "Trigger for constraint order_lines_order_id_fkey: time=20334.046 calls=200",
+      "trigger_ms": 20334.046,
+      "calls": 200,
+      "execution_ms": 20343.116
+    },
+    {
+      "child_index": true,
+      "trigger_line": "Trigger for constraint order_lines_order_id_fkey: time=24.747 calls=200",
+      "trigger_ms": 24.747,
+      "calls": 200,
+      "execution_ms": 25.53
+    },
+    {
+      "child_index": false,
+      "trigger_line": "Trigger for constraint order_lines_order_id_fkey: time=16923.850 calls=200",
+      "trigger_ms": 16923.85,
+      "calls": 200,
+      "execution_ms": 16924.555
+    },
+    {
+      "child_index": true,
+      "trigger_line": "Trigger for constraint order_lines_order_id_fkey: time=21.351 calls=200",
+      "trigger_ms": 21.351,
+      "calls": 200,
+      "execution_ms": 22.155
+    },
+    {
+      "child_index": false,
+      "trigger_line": "Trigger for constraint order_lines_order_id_fkey: time=16906.068 calls=200",
+      "trigger_ms": 16906.068,
+      "calls": 200,
+      "execution_ms": 16907.132
+    },
+    {
+      "child_index": true,
+      "trigger_line": "Trigger for constraint order_lines_order_id_fkey: time=11.813 calls=200",
+      "trigger_ms": 11.813,
+      "calls": 200,
+      "execution_ms": 12.218
+    }
+  ],
+  "note": "Recorded 2026-12-03 by Sandeep Belgavi on a laptop with python example.py against a local PostgreSQL 18.4 scratch server. Synthetic data; timings vary by machine."
+}

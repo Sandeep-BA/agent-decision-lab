@@ -1,0 +1,154 @@
+{
+  "pyarrow": "26.0.1",
+  "rows": 1000000,
+  "cases": {
+    "1000": {
+      "default": {
+        "file_bytes": 151298,
+        "row_groups": 1,
+        "column_bytes": 150892,
+        "dictionary_pages": 1,
+        "first_dict_page_bytes": 5142,
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ]
+      },
+      "dictionary_off": {
+        "file_bytes": 2468697,
+        "row_groups": 1,
+        "column_bytes": 2468300,
+        "dictionary_pages": 0,
+        "first_dict_page_bytes": 0,
+        "encodings": [
+          "PLAIN",
+          "RLE"
+        ]
+      },
+      "limit_16MiB": {
+        "file_bytes": 151298,
+        "row_groups": 1,
+        "column_bytes": 150892,
+        "dictionary_pages": 1,
+        "first_dict_page_bytes": 5142,
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ]
+      },
+      "row_groups_100k": {
+        "file_bytes": 198807,
+        "row_groups": 10,
+        "column_bytes": 197170,
+        "dictionary_pages": 10,
+        "first_dict_page_bytes": 5142,
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ]
+      }
+    },
+    "50000": {
+      "default": {
+        "file_bytes": 6632362,
+        "row_groups": 1,
+        "column_bytes": 6631946,
+        "dictionary_pages": 1,
+        "first_dict_page_bytes": 314713,
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ]
+      },
+      "dictionary_off": {
+        "file_bytes": 6537237,
+        "row_groups": 1,
+        "column_bytes": 6536840,
+        "dictionary_pages": 0,
+        "first_dict_page_bytes": 0,
+        "encodings": [
+          "PLAIN",
+          "RLE"
+        ]
+      },
+      "limit_16MiB": {
+        "file_bytes": 2330541,
+        "row_groups": 1,
+        "column_bytes": 2330132,
+        "dictionary_pages": 1,
+        "first_dict_page_bytes": 326432,
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ]
+      },
+      "row_groups_100k": {
+        "file_bytes": 7479123,
+        "row_groups": 10,
+        "column_bytes": 7477370,
+        "dictionary_pages": 10,
+        "first_dict_page_bytes": 314713,
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ]
+      }
+    },
+    "400000": {
+      "default": {
+        "file_bytes": 7019241,
+        "row_groups": 1,
+        "column_bytes": 7018825,
+        "dictionary_pages": 1,
+        "first_dict_page_bytes": 333397,
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ]
+      },
+      "dictionary_off": {
+        "file_bytes": 6927405,
+        "row_groups": 1,
+        "column_bytes": 6927008,
+        "dictionary_pages": 0,
+        "first_dict_page_bytes": 0,
+        "encodings": [
+          "PLAIN",
+          "RLE"
+        ]
+      },
+      "limit_16MiB": {
+        "file_bytes": 5088298,
+        "row_groups": 1,
+        "column_bytes": 5087888,
+        "dictionary_pages": 1,
+        "first_dict_page_bytes": 2764212,
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ]
+      },
+      "row_groups_100k": {
+        "file_bytes": 7866260,
+        "row_groups": 10,
+        "column_bytes": 7864507,
+        "dictionary_pages": 10,
+        "first_dict_page_bytes": 333397,
+        "encodings": [
+          "PLAIN",
+          "RLE",
+          "RLE_DICTIONARY"
+        ]
+      }
+    }
+  },
+  "note": "Recorded 2026-12-03 by Sandeep Belgavi with python example.py (pyarrow 26.0.1, CPython 3.13, Windows). Synthetic data."
+}

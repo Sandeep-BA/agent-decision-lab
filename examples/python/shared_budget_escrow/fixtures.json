@@ -1,0 +1,68 @@
+{
+ "checkthenact": {
+  "strategy": "checkthenact",
+  "requests": 400,
+  "budget": 6000,
+  "workers": 8,
+  "meanAmount": 20,
+  "gapMs": 200,
+  "thinkMs": 1500,
+  "initialPct": 50,
+  "refill": 200
+ },
+ "central": {
+  "strategy": "central",
+  "requests": 400,
+  "budget": 6000,
+  "workers": 8,
+  "meanAmount": 20,
+  "gapMs": 200,
+  "thinkMs": 1500,
+  "initialPct": 50,
+  "refill": 200
+ },
+ "escrow": {
+  "strategy": "escrow",
+  "requests": 400,
+  "budget": 6000,
+  "workers": 8,
+  "meanAmount": 20,
+  "gapMs": 200,
+  "thinkMs": 1500,
+  "initialPct": 50,
+  "refill": 200
+ },
+ "rebalance": {
+  "strategy": "rebalance",
+  "requests": 400,
+  "budget": 6000,
+  "workers": 8,
+  "meanAmount": 20,
+  "gapMs": 200,
+  "thinkMs": 1500,
+  "initialPct": 50,
+  "refill": 200
+ },
+ "fullsplit": {
+  "strategy": "escrow",
+  "requests": 400,
+  "budget": 6000,
+  "workers": 8,
+  "meanAmount": 20,
+  "gapMs": 200,
+  "thinkMs": 1500,
+  "initialPct": 100,
+  "refill": 200
+ },
+ "busy": {
+  "strategy": "checkthenact",
+  "requests": 400,
+  "budget": 6000,
+  "workers": 8,
+  "meanAmount": 20,
+  "gapMs": 20,
+  "thinkMs": 1500,
+  "initialPct": 50,
+  "refill": 200
+ }
+}

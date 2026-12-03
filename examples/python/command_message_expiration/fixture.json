@@ -1,0 +1,13 @@
+{
+  "note": "Synthetic. Dispatcher down 09:00-12:10, then drains one command every two minutes. Author: Sandeep Belgavi.",
+  "day": "2026-12-03T00:00:00+05:30",
+  "broker_ttl_hours": 2,
+  "commands": [
+    {"id": "cmd-1", "case": "CASE-7101", "kind": "send_message", "decided": "09:05", "executed": "12:10"},
+    {"id": "cmd-2", "case": "CASE-7102", "kind": "hold_copy", "decided": "09:20", "executed": "12:12"},
+    {"id": "cmd-3", "case": "CASE-7103", "kind": "issue_refund", "decided": "10:10", "executed": "12:14"},
+    {"id": "cmd-4", "case": "CASE-7104", "kind": "pickup_notice", "decided": "10:40", "deadline": "17:00", "executed": "12:16"},
+    {"id": "cmd-5", "case": "CASE-7105", "kind": "cancel_order", "decided": "11:15", "executed": "12:18"},
+    {"id": "cmd-6", "case": "CASE-7106", "kind": "status_message", "decided": "11:50", "executed": "12:20"}
+  ]
+}

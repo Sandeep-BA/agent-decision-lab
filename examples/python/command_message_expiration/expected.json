@@ -1,0 +1,20 @@
+{
+  "none": {
+    "executed": 6,
+    "correctly_skipped": 0,
+    "wrongly_executed": 3,
+    "wrongly_skipped": 0
+  },
+  "broker_ttl": {
+    "executed": 3,
+    "correctly_skipped": 2,
+    "wrongly_executed": 1,
+    "wrongly_skipped": 1
+  },
+  "valid_until": {
+    "executed": 3,
+    "correctly_skipped": 3,
+    "wrongly_executed": 0,
+    "wrongly_skipped": 0
+  }
+}

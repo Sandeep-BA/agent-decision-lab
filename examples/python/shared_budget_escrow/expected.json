@@ -1,0 +1,62 @@
+{
+  "checkthenact": {
+    "approved": 298,
+    "approvedAmount": 6131,
+    "overspend": 131,
+    "rejected": 102,
+    "falseRejects": 0,
+    "sharedOps": 400,
+    "peakSharedPerSecond": 10,
+    "stranded": 0
+  },
+  "central": {
+    "approved": 296,
+    "approvedAmount": 6000,
+    "overspend": 0,
+    "rejected": 104,
+    "falseRejects": 0,
+    "sharedOps": 400,
+    "peakSharedPerSecond": 10,
+    "stranded": 0
+  },
+  "escrow": {
+    "approved": 305,
+    "approvedAmount": 5984,
+    "overspend": 0,
+    "rejected": 95,
+    "falseRejects": 79,
+    "sharedOps": 110,
+    "peakSharedPerSecond": 9,
+    "stranded": 16
+  },
+  "rebalance": {
+    "approved": 296,
+    "approvedAmount": 6000,
+    "overspend": 0,
+    "rejected": 104,
+    "falseRejects": 0,
+    "sharedOps": 213,
+    "peakSharedPerSecond": 18,
+    "stranded": 0
+  },
+  "fullsplit": {
+    "approved": 294,
+    "approvedAmount": 5908,
+    "overspend": 0,
+    "rejected": 106,
+    "falseRejects": 106,
+    "sharedOps": 106,
+    "peakSharedPerSecond": 7,
+    "stranded": 92
+  },
+  "busy": {
+    "approved": 366,
+    "approvedAmount": 7494,
+    "overspend": 1494,
+    "rejected": 34,
+    "falseRejects": 0,
+    "sharedOps": 400,
+    "peakSharedPerSecond": 59,
+    "stranded": 0
+  }
+}

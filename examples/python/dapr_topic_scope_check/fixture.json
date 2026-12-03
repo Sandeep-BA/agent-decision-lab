@@ -1,0 +1,16 @@
+{
+  "note": "Synthetic book store component and subscriptions. Author: Sandeep Belgavi.",
+  "metadata": {
+    "protectedTopics": "refunds/approved",
+    "subscriptionScopes": "ledger=refunds/approved;helpdesk=cases/+"
+  },
+  "subscriptions": [
+    {"app": "ledger", "topic": "refunds/approved"},
+    {"app": "helpdesk", "topic": "cases/+"},
+    {"app": "analytics", "topic": "refunds/+"},
+    {"app": "analytics", "topic": "#"},
+    {"app": "search", "topic": "orders/created"},
+    {"app": "search", "topic": "orders/created", "metadata": {"topicsPattern": "persistent://public/default/.*"}},
+    {"app": "helpdesk", "topic": "cases/#"}
+  ]
+}

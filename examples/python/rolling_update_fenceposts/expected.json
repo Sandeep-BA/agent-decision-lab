@@ -1,0 +1,74 @@
+[
+  {
+    "replicas": 3,
+    "maxSurge": "25%",
+    "maxUnavailable": "25%",
+    "surge": 1,
+    "unavailable": 0,
+    "forced": false,
+    "maxPods": 4,
+    "minAvailable": 3,
+    "surgeOnly": true,
+    "service": "catalogue-search"
+  },
+  {
+    "replicas": 10,
+    "maxSurge": "25%",
+    "maxUnavailable": "25%",
+    "surge": 3,
+    "unavailable": 2,
+    "forced": false,
+    "maxPods": 13,
+    "minAvailable": 8,
+    "surgeOnly": false,
+    "service": "order-api"
+  },
+  {
+    "replicas": 3,
+    "maxSurge": "0%",
+    "maxUnavailable": "25%",
+    "surge": 0,
+    "unavailable": 1,
+    "forced": true,
+    "maxPods": 3,
+    "minAvailable": 2,
+    "surgeOnly": false,
+    "service": "helpdesk-worker"
+  },
+  {
+    "replicas": 3,
+    "maxSurge": 0,
+    "maxUnavailable": 1,
+    "surge": 0,
+    "unavailable": 1,
+    "forced": false,
+    "maxPods": 3,
+    "minAvailable": 2,
+    "surgeOnly": false,
+    "service": "helpdesk-explicit"
+  },
+  {
+    "replicas": 1,
+    "maxSurge": "25%",
+    "maxUnavailable": "25%",
+    "surge": 1,
+    "unavailable": 0,
+    "forced": false,
+    "maxPods": 2,
+    "minAvailable": 1,
+    "surgeOnly": true,
+    "service": "one-replica"
+  },
+  {
+    "replicas": 4,
+    "maxSurge": "25%",
+    "maxUnavailable": "25%",
+    "surge": 1,
+    "unavailable": 1,
+    "forced": false,
+    "maxPods": 5,
+    "minAvailable": 3,
+    "surgeOnly": false,
+    "service": "four-replicas"
+  }
+]

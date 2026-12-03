@@ -1,0 +1,62 @@
+{
+  "complete_stop": {
+    "usable": true,
+    "decision": "compacted",
+    "view_length": 1
+  },
+  "absent_reason": {
+    "usable": true,
+    "decision": "compacted",
+    "view_length": 1
+  },
+  "unspecified_reason": {
+    "usable": true,
+    "decision": "compacted",
+    "view_length": 1
+  },
+  "max_tokens": {
+    "usable": false,
+    "decision": "kept history: summary unusable",
+    "view_length": 4
+  },
+  "safety": {
+    "usable": false,
+    "decision": "kept history: summary unusable",
+    "view_length": 4
+  },
+  "other": {
+    "usable": false,
+    "decision": "kept history: summary unusable",
+    "view_length": 4
+  },
+  "custom_reason": {
+    "usable": false,
+    "decision": "kept history: summary unusable",
+    "view_length": 4
+  },
+  "thought_only": {
+    "usable": false,
+    "decision": "kept history: summary unusable",
+    "view_length": 4
+  },
+  "blank_text": {
+    "usable": false,
+    "decision": "kept history: summary unusable",
+    "view_length": 4
+  },
+  "no_parts": {
+    "usable": false,
+    "decision": "kept history: summary unusable",
+    "view_length": 4
+  },
+  "tool_call_only": {
+    "usable": false,
+    "decision": "kept history: summary unusable",
+    "view_length": 4
+  },
+  "omits_refund": {
+    "usable": true,
+    "decision": "kept history: summary omits refund",
+    "view_length": 4
+  }
+}
