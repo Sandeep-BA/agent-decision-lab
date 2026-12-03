@@ -1,0 +1,87 @@
+{
+  "client_now": "2026-11-28T10:02:00+00:00",
+  "server_date": "Sat, 28 Nov 2026 10:00:00 GMT",
+  "cap_seconds": 300.0,
+  "rows": [
+    {
+      "form": "seconds",
+      "value": "120",
+      "seconds_using_server_date": 120.0,
+      "seconds_using_client_clock_only": 120.0,
+      "next_wait": 121.355,
+      "wait_source": "retry-after"
+    },
+    {
+      "form": "seconds with spaces",
+      "value": " 120 ",
+      "seconds_using_server_date": 120.0,
+      "seconds_using_client_clock_only": 120.0,
+      "next_wait": 121.355,
+      "wait_source": "retry-after"
+    },
+    {
+      "form": "IMF-fixdate",
+      "value": "Sat, 28 Nov 2026 10:02:00 GMT",
+      "seconds_using_server_date": 120.0,
+      "seconds_using_client_clock_only": 0.0,
+      "next_wait": 121.355,
+      "wait_source": "retry-after"
+    },
+    {
+      "form": "RFC 850 date",
+      "value": "Saturday, 28-Nov-26 10:02:00 GMT",
+      "seconds_using_server_date": 120.0,
+      "seconds_using_client_clock_only": 0.0,
+      "next_wait": 121.355,
+      "wait_source": "retry-after"
+    },
+    {
+      "form": "asctime date",
+      "value": "Sat Nov 28 10:02:00 2026",
+      "seconds_using_server_date": 120.0,
+      "seconds_using_client_clock_only": 0.0,
+      "next_wait": 121.355,
+      "wait_source": "retry-after"
+    },
+    {
+      "form": "date in the past",
+      "value": "Sat, 28 Nov 2026 09:59:00 GMT",
+      "seconds_using_server_date": 0.0,
+      "seconds_using_client_clock_only": 0.0,
+      "next_wait": 0.0,
+      "wait_source": "retry-after"
+    },
+    {
+      "form": "very long wait",
+      "value": "86400",
+      "seconds_using_server_date": 300.0,
+      "seconds_using_client_clock_only": 300.0,
+      "next_wait": 300.0,
+      "wait_source": "retry-after"
+    },
+    {
+      "form": "negative number",
+      "value": "-5",
+      "seconds_using_server_date": null,
+      "seconds_using_client_clock_only": null,
+      "next_wait": 0.452,
+      "wait_source": "backoff"
+    },
+    {
+      "form": "fraction",
+      "value": "1.5",
+      "seconds_using_server_date": null,
+      "seconds_using_client_clock_only": null,
+      "next_wait": 0.452,
+      "wait_source": "backoff"
+    },
+    {
+      "form": "text",
+      "value": "soon",
+      "seconds_using_server_date": null,
+      "seconds_using_client_clock_only": null,
+      "next_wait": 0.452,
+      "wait_source": "backoff"
+    }
+  ]
+}

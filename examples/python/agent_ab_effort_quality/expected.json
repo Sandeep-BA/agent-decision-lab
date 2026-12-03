@@ -1,0 +1,50 @@
+{
+  "framed": {
+    "quality": {
+      "task_averaged": 0.604,
+      "pooled": 0.6,
+      "finished_only": 0.818,
+      "sessions": 15,
+      "capped": 4
+    },
+    "effort": {
+      "median_turns": 32,
+      "median_seconds": 1171,
+      "cap_rate": 0.267
+    }
+  },
+  "plain": {
+    "quality": {
+      "task_averaged": 0.812,
+      "pooled": 0.812,
+      "finished_only": 0.812,
+      "sessions": 16,
+      "capped": 0
+    },
+    "effort": {
+      "median_turns": 22.5,
+      "median_seconds": 815.5,
+      "cap_rate": 0.0
+    }
+  },
+  "framed_minus_plain": {
+    "pass": {
+      "difference": -0.208,
+      "ci95": [
+        -0.562,
+        0.125
+      ],
+      "share_below_zero": 0.878,
+      "tasks": 8
+    },
+    "turns": {
+      "difference": 9.604,
+      "ci95": [
+        7.833,
+        11.542
+      ],
+      "share_below_zero": 0.0,
+      "tasks": 8
+    }
+  }
+}

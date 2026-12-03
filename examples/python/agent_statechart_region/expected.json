@@ -1,0 +1,71 @@
+{
+  "happy_path": {
+    "final": "done",
+    "log": [
+      "plan --planned--> act (declared on plan)",
+      "act --tool_ok--> observe (declared on act)",
+      "observe --goal_met--> done (declared on observe)"
+    ]
+  },
+  "deadline_while_observing": {
+    "final": "timed_out",
+    "log": [
+      "plan --planned--> act (declared on plan)",
+      "act --tool_ok--> observe (declared on act)",
+      "observe --deadline--> timed_out (declared on working)"
+    ]
+  },
+  "escalate_then_resume_in_act": {
+    "final": "done",
+    "log": [
+      "plan --planned--> act (declared on plan)",
+      "act --escalate--> awaiting_human (declared on working)",
+      "awaiting_human --resume--> act (declared on awaiting_human)",
+      "act --tool_ok--> observe (declared on act)",
+      "observe --goal_met--> done (declared on observe)"
+    ]
+  },
+  "cancel_during_tool_call": {
+    "final": "cancelled",
+    "log": [
+      "plan --planned--> act (declared on plan)",
+      "act --cancel--> compensating (declared on act)",
+      "compensating --compensated--> cancelled (declared on compensating)"
+    ]
+  },
+  "cancel_while_planning": {
+    "final": "cancelled",
+    "log": [
+      "plan --cancel--> cancelled (declared on working)"
+    ]
+  },
+  "event_after_done": {
+    "final": "done",
+    "log": [
+      "plan --planned--> act (declared on plan)",
+      "act --tool_ok--> observe (declared on act)",
+      "observe --goal_met--> done (declared on observe)",
+      "done ignores deadline"
+    ]
+  },
+  "deadline_during_compensation": {
+    "final": "cancelled",
+    "log": [
+      "plan --planned--> act (declared on plan)",
+      "act --cancel--> compensating (declared on act)",
+      "compensating ignores deadline",
+      "compensating --compensated--> cancelled (declared on compensating)"
+    ]
+  },
+  "resume_without_history_starts_at_plan": {
+    "final": "plan",
+    "log": [
+      "plan --escalate--> awaiting_human (declared on working)",
+      "awaiting_human --resume--> plan (declared on awaiting_human)"
+    ]
+  },
+  "transitions_declared": {
+    "statechart_cross_cutting": 3,
+    "flat_loop_cross_cutting": 9
+  }
+}

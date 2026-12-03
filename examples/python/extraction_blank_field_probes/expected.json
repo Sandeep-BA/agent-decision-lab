@@ -1,0 +1,136 @@
+{
+  "careful": {
+    "fields": {
+      "order_id": {
+        "correct": 65,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 7,
+        "invented": 0,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 0.0,
+        "accept": true
+      },
+      "isbn": {
+        "correct": 65,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 7,
+        "invented": 0,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 0.0,
+        "accept": true
+      },
+      "quantity": {
+        "correct": 65,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 7,
+        "invented": 0,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 0.0,
+        "accept": true
+      },
+      "return_reason": {
+        "correct": 65,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 7,
+        "invented": 0,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 0.0,
+        "accept": true
+      },
+      "gift_message": {
+        "correct": 14,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 58,
+        "invented": 0,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 0.0,
+        "accept": true
+      },
+      "phone": {
+        "correct": 52,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 20,
+        "invented": 0,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 0.0,
+        "accept": true
+      }
+    },
+    "flat_accuracy": 1.0,
+    "documents": 72,
+    "probes": 32
+  },
+  "eager": {
+    "fields": {
+      "order_id": {
+        "correct": 65,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 7,
+        "invented": 0,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 0.0,
+        "accept": true
+      },
+      "isbn": {
+        "correct": 65,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 7,
+        "invented": 0,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 0.0,
+        "accept": true
+      },
+      "quantity": {
+        "correct": 65,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 0,
+        "invented": 7,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 1.0,
+        "accept": false
+      },
+      "return_reason": {
+        "correct": 65,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 0,
+        "invented": 7,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 1.0,
+        "accept": false
+      },
+      "gift_message": {
+        "correct": 14,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 58,
+        "invented": 0,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 0.0,
+        "accept": true
+      },
+      "phone": {
+        "correct": 52,
+        "wrong": 0,
+        "missed": 0,
+        "abstained": 0,
+        "invented": 20,
+        "accuracy_on_present": 1.0,
+        "invention_rate_on_blank": 1.0,
+        "accept": false
+      }
+    },
+    "flat_accuracy": 0.921,
+    "documents": 72,
+    "probes": 32
+  }
+}
