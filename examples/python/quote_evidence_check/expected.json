@@ -1,0 +1,68 @@
+[
+  {
+    "source": "email-8204",
+    "text": "the cover was torn",
+    "result": "exact",
+    "passes": true
+  },
+  {
+    "source": "email-8204",
+    "text": "the cover was torn-the spine is cracked too",
+    "result": "normalized",
+    "passes": true
+  },
+  {
+    "source": "email-8204",
+    "text": "I'd like a replacement rather than a refund",
+    "result": "normalized",
+    "passes": true
+  },
+  {
+    "source": "email-8204",
+    "text": "if the first edition is still in stock",
+    "result": "normalized",
+    "passes": true
+  },
+  {
+    "source": "email-8204",
+    "text": "I would like a refund",
+    "result": "not found",
+    "passes": false
+  },
+  {
+    "source": "email-8204",
+    "text": "the spine is cracked and the pages are loose",
+    "result": "fragments only",
+    "passes": false
+  },
+  {
+    "source": "policy-returns",
+    "text": "the cover was torn",
+    "result": "not found",
+    "passes": false
+  },
+  {
+    "source": "email-8204",
+    "text": "The parcel arrived on Monday ... the first edition is still in stock",
+    "result": "normalized",
+    "passes": true
+  },
+  {
+    "source": "email-8204",
+    "text": "the first edition is still in stock ... The parcel arrived on Monday",
+    "result": "out of order",
+    "passes": false
+  },
+  {
+    "source": "policy-returns",
+    "text": "Damaged items may be replaced or refunded within 30 days of delivery",
+    "result": "exact",
+    "passes": true
+  },
+  {
+    "source": "policy-shipping",
+    "text": "Replacements ship once stock is confirmed",
+    "result": "no such source",
+    "passes": false
+  }
+]

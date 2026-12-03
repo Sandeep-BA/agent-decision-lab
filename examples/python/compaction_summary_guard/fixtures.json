@@ -1,0 +1,24 @@
+{
+  "note": "Synthetic help desk session at a book store. Response shapes mirror the cases in ADK Java's CompactionSummaryValidationTest. Author: Sandeep Belgavi.",
+  "history": [
+    {"role": "user", "text": "Jenya: I want to return CASE-5307, the copy arrived damaged."},
+    {"role": "model", "text": "Return label sent for CASE-5307."},
+    {"role": "model", "text": "Replacement for CASE-5307 is out of stock."},
+    {"role": "model", "text": "Refund approved for CASE-5307 instead of a replacement."}
+  ],
+  "required_facts": ["CASE-5307", "refund"],
+  "responses": {
+    "complete_stop": {"finishReason": "STOP", "parts": [{"text": "Jenya returned CASE-5307; label sent; replacement out of stock, so a refund was approved."}]},
+    "absent_reason": {"parts": [{"text": "Thinking about the order...", "thought": true}, {"text": "CASE-5307: label sent, replacement out of stock, refund approved."}]},
+    "unspecified_reason": {"finishReason": "FINISH_REASON_UNSPECIFIED", "parts": [{"text": "CASE-5307 ended with a refund after the replacement ran out."}]},
+    "max_tokens": {"finishReason": "MAX_TOKENS", "parts": [{"text": "Jenya returned CASE-5307; label sent; replacement out of st"}]},
+    "safety": {"finishReason": "SAFETY", "parts": []},
+    "other": {"finishReason": "OTHER", "parts": [{"text": "CASE-5307 refund approved."}]},
+    "custom_reason": {"finishReason": "CUSTOM_INCOMPLETE", "parts": [{"text": "CASE-5307 refund approved."}]},
+    "thought_only": {"finishReason": "STOP", "parts": [{"text": "Let me think about the order...", "thought": true}]},
+    "blank_text": {"finishReason": "STOP", "parts": [{"text": "   "}]},
+    "no_parts": {"finishReason": "STOP", "parts": []},
+    "tool_call_only": {"finishReason": "STOP", "parts": [{"functionCall": {"name": "lookup_order"}}]},
+    "omits_refund": {"finishReason": "STOP", "parts": [{"text": "Jenya returned CASE-5307; label sent; replacement out of stock."}]}
+  }
+}

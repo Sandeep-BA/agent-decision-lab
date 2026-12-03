@@ -1,0 +1,37 @@
+[
+  {
+    "app": "ledger",
+    "topic": "refunds/approved",
+    "verdict": "unchanged"
+  },
+  {
+    "app": "helpdesk",
+    "topic": "cases/+",
+    "verdict": "unchanged"
+  },
+  {
+    "app": "analytics",
+    "topic": "refunds/+",
+    "verdict": "refused: wildcard on a component with protectedTopics"
+  },
+  {
+    "app": "analytics",
+    "topic": "#",
+    "verdict": "refused: wildcard on a component with protectedTopics"
+  },
+  {
+    "app": "search",
+    "topic": "orders/created",
+    "verdict": "unchanged"
+  },
+  {
+    "app": "search",
+    "topic": "orders/created",
+    "verdict": "refused: topicsPattern in subscription metadata"
+  },
+  {
+    "app": "helpdesk",
+    "topic": "cases/#",
+    "verdict": "refused: wildcard on a component with protectedTopics"
+  }
+]

@@ -1,0 +1,4 @@
+# Author: Sandeep Belgavi. Environment used for recorded-pg18.4.json (CPython 3.13, Windows x64).
+psycopg==3.3.9
+psycopg-binary==3.3.9
+tzdata==2026.6

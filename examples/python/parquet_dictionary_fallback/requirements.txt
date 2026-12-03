@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Environment used for recorded-pyarrow-26.0.1.json (CPython 3.13, Windows x64).
+pyarrow==26.0.1

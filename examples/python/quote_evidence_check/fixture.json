@@ -1,0 +1,20 @@
+{
+  "note": "Synthetic help desk case. Author: Sandeep Belgavi.",
+  "sources": {
+    "email-8204": "From: Geetha\nSubject: CASE-8204 damaged copy\n\nThe parcel arrived on Monday and the cover was torn—the spine is cracked too. I’d like a replace-\nment rather than a refund, if the ﬁrst edition is still in stock.",
+    "policy-returns": "Damaged items may be replaced or refunded within 30 days of delivery. Replacements ship once stock is confirmed."
+  },
+  "quotes": [
+    {"source": "email-8204", "text": "the cover was torn"},
+    {"source": "email-8204", "text": "the cover was torn-the spine is cracked too"},
+    {"source": "email-8204", "text": "I'd like a replacement rather than a refund"},
+    {"source": "email-8204", "text": "if the first edition is still in stock"},
+    {"source": "email-8204", "text": "I would like a refund"},
+    {"source": "email-8204", "text": "the spine is cracked and the pages are loose"},
+    {"source": "policy-returns", "text": "the cover was torn"},
+    {"source": "email-8204", "text": "The parcel arrived on Monday ... the first edition is still in stock"},
+    {"source": "email-8204", "text": "the first edition is still in stock ... The parcel arrived on Monday"},
+    {"source": "policy-returns", "text": "Damaged items may be replaced or refunded within 30 days of delivery"},
+    {"source": "policy-shipping", "text": "Replacements ship once stock is confirmed"}
+  ]
+}

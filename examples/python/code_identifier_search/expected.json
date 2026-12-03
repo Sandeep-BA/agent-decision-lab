@@ -1,0 +1,187 @@
+{
+  "sqlite": "3.49.1",
+  "probe": {
+    "A unicode61, raw text": {
+      "refund": [
+        "notes.md"
+      ],
+      "issueRefund": [
+        "refunds.py"
+      ],
+      "issuerefund": [
+        "refunds.py"
+      ],
+      "open_return_case": [
+        "returns.py"
+      ],
+      "case": [
+        "returns.py"
+      ],
+      "gift card": []
+    },
+    "B unicode61 tokenchars _": {
+      "refund": [
+        "notes.md"
+      ],
+      "issueRefund": [
+        "refunds.py"
+      ],
+      "issuerefund": [
+        "refunds.py"
+      ],
+      "open_return_case": [
+        "returns.py"
+      ],
+      "case": [],
+      "gift card": []
+    },
+    "C split identifiers only": {
+      "refund": [
+        "gift.py",
+        "notes.md",
+        "refunds.py"
+      ],
+      "issueRefund": [
+        "refunds.py"
+      ],
+      "issuerefund": [],
+      "open_return_case": [
+        "returns.py"
+      ],
+      "case": [
+        "returns.py"
+      ],
+      "gift card": [
+        "gift.py"
+      ]
+    },
+    "D original plus split, query either form": {
+      "refund": [
+        "gift.py",
+        "notes.md",
+        "refunds.py"
+      ],
+      "issueRefund": [
+        "refunds.py"
+      ],
+      "issuerefund": [
+        "refunds.py"
+      ],
+      "open_return_case": [
+        "returns.py"
+      ],
+      "case": [
+        "returns.py"
+      ],
+      "gift card": [
+        "gift.py"
+      ]
+    }
+  },
+  "model": {
+    "rawcamel": {
+      "queryTokens": "refund",
+      "returned": [
+        "notes.md",
+        "orders.sql",
+        "readme.md"
+      ],
+      "relevantFound": 3,
+      "relevantTotal": 6,
+      "recall": "50.0%",
+      "precision": "100.0%",
+      "missed": [
+        "gift.py",
+        "refunds.py",
+        "v2.ts"
+      ]
+    },
+    "split": {
+      "queryTokens": "refund",
+      "returned": [
+        "gift.py",
+        "notes.md",
+        "orders.sql",
+        "readme.md",
+        "refunds.py",
+        "v2.ts"
+      ],
+      "relevantFound": 6,
+      "relevantTotal": 6,
+      "recall": "100.0%",
+      "precision": "100.0%",
+      "missed": []
+    },
+    "exactid": {
+      "queryTokens": "issuerefund",
+      "returned": [],
+      "relevantFound": 0,
+      "relevantTotal": 1,
+      "recall": "0.0%",
+      "precision": "0.0%",
+      "missed": [
+        "refunds.py"
+      ]
+    },
+    "dual": {
+      "queryTokens": "issuerefund | issuerefund",
+      "returned": [
+        "refunds.py"
+      ],
+      "relevantFound": 1,
+      "relevantTotal": 1,
+      "recall": "100.0%",
+      "precision": "100.0%",
+      "missed": []
+    },
+    "acronym": {
+      "queryTokens": "http client",
+      "returned": [
+        "readme.md"
+      ],
+      "relevantFound": 1,
+      "relevantTotal": 2,
+      "recall": "50.0%",
+      "precision": "100.0%",
+      "missed": [
+        "client.java"
+      ]
+    },
+    "snake": {
+      "queryTokens": "case",
+      "returned": [],
+      "relevantFound": 0,
+      "relevantTotal": 2,
+      "recall": "0.0%",
+      "precision": "0.0%",
+      "missed": [
+        "orders.sql",
+        "returns.py"
+      ]
+    },
+    "acronym_split": {
+      "queryTokens": "http client",
+      "returned": [
+        "client.java",
+        "readme.md"
+      ],
+      "relevantFound": 2,
+      "relevantTotal": 2,
+      "recall": "100.0%",
+      "precision": "100.0%",
+      "missed": []
+    },
+    "snake_raw": {
+      "queryTokens": "case",
+      "returned": [
+        "orders.sql",
+        "returns.py"
+      ],
+      "relevantFound": 2,
+      "relevantTotal": 2,
+      "recall": "100.0%",
+      "precision": "100.0%",
+      "missed": []
+    }
+  }
+}
