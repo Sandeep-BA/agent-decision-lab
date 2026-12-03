@@ -1,0 +1,2 @@
+# Optional: only the croniter cross-check test uses it.
+croniter==7.0.0

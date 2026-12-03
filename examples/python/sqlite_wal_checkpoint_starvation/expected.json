@@ -1,0 +1,80 @@
+{
+  "sqlite_version": "3.49.1",
+  "scenarios": [
+    {
+      "scenario": "no_reader",
+      "commits": 6000,
+      "page_size": 4096,
+      "wal_bytes_at_end": 4128272,
+      "wal_peak_bytes": 4128272,
+      "passive_while_reader_open": {
+        "busy": 0,
+        "log_frames": 21,
+        "checkpointed_frames": 21
+      },
+      "wal_bytes_after_reader_closed": 4128272,
+      "rows": 6002
+    },
+    {
+      "scenario": "reader_held_open",
+      "commits": 6000,
+      "page_size": 4096,
+      "wal_bytes_at_end": 37207752,
+      "wal_peak_bytes": 37207752,
+      "passive_while_reader_open": {
+        "busy": 0,
+        "log_frames": 9031,
+        "checkpointed_frames": 17
+      },
+      "wal_bytes_after_reader_closed": 37220112,
+      "rows": 6002
+    },
+    {
+      "scenario": "reader_with_gaps",
+      "commits": 6000,
+      "page_size": 4096,
+      "wal_bytes_at_end": 6233592,
+      "wal_peak_bytes": 6233592,
+      "passive_while_reader_open": {
+        "busy": 0,
+        "log_frames": 147,
+        "checkpointed_frames": 147
+      },
+      "wal_bytes_after_reader_closed": 6233592,
+      "rows": 6002
+    },
+    {
+      "scenario": "held_then_truncate",
+      "commits": 6000,
+      "page_size": 4096,
+      "wal_bytes_at_end": 37207752,
+      "wal_peak_bytes": 37207752,
+      "passive_while_reader_open": {
+        "busy": 0,
+        "log_frames": 9031,
+        "checkpointed_frames": 17
+      },
+      "truncate_result": [
+        0,
+        0,
+        0
+      ],
+      "wal_bytes_after_reader_closed": 0,
+      "rows": 6000
+    },
+    {
+      "scenario": "held_then_size_limit",
+      "commits": 6000,
+      "page_size": 4096,
+      "wal_bytes_at_end": 37207752,
+      "wal_peak_bytes": 37207752,
+      "passive_while_reader_open": {
+        "busy": 0,
+        "log_frames": 9031,
+        "checkpointed_frames": 17
+      },
+      "wal_bytes_after_reader_closed": 1048576,
+      "rows": 6002
+    }
+  ]
+}

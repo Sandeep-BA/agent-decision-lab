@@ -1,0 +1,103 @@
+{
+  "model_version": "2026-11-28.1",
+  "presets": {
+    "target_only_no_mix": {
+      "rule": "target_only",
+      "chosen_step": 525,
+      "chosen_target": 45.6,
+      "chosen_retention": 4.4,
+      "target_gain": 39.6,
+      "retention_drop": 42.6,
+      "violates_tolerance": "yes",
+      "target_only_step": 525,
+      "target_only_retention": 4.4,
+      "first_step_over_tolerance": 25,
+      "steps_trained": 600,
+      "evaluations": 25
+    },
+    "guarded_no_mix": {
+      "rule": "guarded",
+      "chosen_step": 0,
+      "chosen_target": 6.0,
+      "chosen_retention": 47.0,
+      "target_gain": 0.0,
+      "retention_drop": 0.0,
+      "violates_tolerance": "no",
+      "target_only_step": 525,
+      "target_only_retention": 4.4,
+      "first_step_over_tolerance": 25,
+      "steps_trained": 600,
+      "evaluations": 25
+    },
+    "early_stop_no_mix": {
+      "rule": "early_stop",
+      "chosen_step": 0,
+      "chosen_target": 6.0,
+      "chosen_retention": 47.0,
+      "target_gain": 0.0,
+      "retention_drop": 0.0,
+      "violates_tolerance": "no",
+      "target_only_step": 525,
+      "target_only_retention": 4.4,
+      "first_step_over_tolerance": 25,
+      "steps_trained": 25,
+      "evaluations": 25
+    },
+    "slow_forgetting": {
+      "rule": "target_only",
+      "chosen_step": 575,
+      "chosen_target": 43.9,
+      "chosen_retention": 44.8,
+      "target_gain": 37.9,
+      "retention_drop": 2.2,
+      "violates_tolerance": "yes",
+      "target_only_step": 575,
+      "target_only_retention": 44.8,
+      "first_step_over_tolerance": 525,
+      "steps_trained": 600,
+      "evaluations": 25
+    },
+    "mixed_retention_data": {
+      "rule": "target_only",
+      "chosen_step": 525,
+      "chosen_target": 45.6,
+      "chosen_retention": 46.4,
+      "target_gain": 39.6,
+      "retention_drop": 0.6,
+      "violates_tolerance": "no",
+      "target_only_step": 525,
+      "target_only_retention": 46.4,
+      "first_step_over_tolerance": null,
+      "steps_trained": 600,
+      "evaluations": 25
+    },
+    "small_mix": {
+      "rule": "guarded",
+      "chosen_step": 50,
+      "chosen_target": 37.4,
+      "chosen_retention": 45.1,
+      "target_gain": 31.4,
+      "retention_drop": 1.9,
+      "violates_tolerance": "no",
+      "target_only_step": 525,
+      "target_only_retention": 25.4,
+      "first_step_over_tolerance": 75,
+      "steps_trained": 600,
+      "evaluations": 25
+    },
+    "noisy_evals": {
+      "rule": "guarded",
+      "chosen_step": 525,
+      "chosen_target": 46.9,
+      "chosen_retention": 45.1,
+      "target_gain": 40.9,
+      "retention_drop": 1.9,
+      "violates_tolerance": "no",
+      "target_only_step": 525,
+      "target_only_retention": 45.1,
+      "first_step_over_tolerance": 25,
+      "steps_trained": 600,
+      "evaluations": 25
+    }
+  }
+}
