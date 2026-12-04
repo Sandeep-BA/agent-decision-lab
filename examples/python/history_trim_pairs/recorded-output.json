@@ -1,0 +1,77 @@
+{
+  "tested": true,
+  "naive": {
+    "kept": [
+      {
+        "turn": 2,
+        "kind": "result",
+        "cost": 8,
+        "id": "2"
+      },
+      {
+        "turn": 2,
+        "kind": "assistant",
+        "cost": 2,
+        "id": null
+      },
+      {
+        "turn": 3,
+        "kind": "user",
+        "cost": 5,
+        "id": null
+      },
+      {
+        "turn": 3,
+        "kind": "call",
+        "cost": 10,
+        "id": "3"
+      },
+      {
+        "turn": 3,
+        "kind": "result",
+        "cost": 40,
+        "id": "3"
+      },
+      {
+        "turn": 3,
+        "kind": "assistant",
+        "cost": 5,
+        "id": null
+      }
+    ],
+    "total": 100,
+    "errors": [
+      "orphan"
+    ]
+  },
+  "complete": {
+    "kept": [
+      {
+        "turn": 3,
+        "kind": "user",
+        "cost": 5,
+        "id": null
+      },
+      {
+        "turn": 3,
+        "kind": "call",
+        "cost": 10,
+        "id": "3"
+      },
+      {
+        "turn": 3,
+        "kind": "result",
+        "cost": 40,
+        "id": "3"
+      },
+      {
+        "turn": 3,
+        "kind": "assistant",
+        "cost": 5,
+        "id": null
+      }
+    ],
+    "total": 90,
+    "errors": []
+  }
+}

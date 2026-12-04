@@ -1,0 +1,23 @@
+{
+  "tested": true,
+  "version": "2.78.0",
+  "harness": "0.78.0",
+  "graceful": {
+    "outcome": "answer",
+    "reason": "timeout",
+    "observed": [
+      "A-1",
+      "A-2",
+      "A-3"
+    ]
+  },
+  "disabled": {
+    "outcome": "timeout",
+    "observed": [
+      "A-1",
+      "A-2",
+      "A-3",
+      "A-4"
+    ]
+  }
+}

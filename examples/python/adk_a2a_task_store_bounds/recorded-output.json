@@ -1,0 +1,10 @@
+{
+  "tested": true,
+  "google-adk": "2.16.0",
+  "a2a-sdk": "1.4.0",
+  "owner_isolation": true,
+  "capacity_eviction": true,
+  "terminal_expiry": true,
+  "active_retained_below_capacity": true,
+  "private_api_probe": true
+}

@@ -1,0 +1,35 @@
+# Synthetic artifact component series. Author: Sandeep Belgavi.
+# PromQL backtick strings are raw, so \| reaches RE2 as an escaped pipe.
+rule_files: []
+evaluation_interval: 1m
+tests:
+  - interval: 1m
+    input_series:
+      - series: 'artifact_backlog{components="|parser|"}'
+        values: '5x3'
+      - series: 'artifact_backlog{components="|lexer|parser|"}'
+        values: '7x3'
+      - series: 'artifact_backlog{components="|parser-review|"}'
+        values: '40x3'
+      - series: 'artifact_backlog{components="|pre-parser|"}'
+        values: '11x3'
+    promql_expr_test:
+      - expr: 'artifact_backlog{components=~`.*\|(parser)\|.*`}'
+        eval_time: 2m
+        exp_samples:
+          - labels: 'artifact_backlog{components="|parser|"}'
+            value: 5
+          - labels: 'artifact_backlog{components="|lexer|parser|"}'
+            value: 7
+      - expr: 'sum(artifact_backlog{components=~`.*\|(parser)\|.*`})'
+        eval_time: 2m
+        exp_samples:
+          - labels: '{}'
+            value: 12
+      - expr: 'artifact_backlog{components=~`.*\|parser\|.*`}'
+        eval_time: 2m
+        exp_samples:
+          - labels: 'artifact_backlog{components="|parser|"}'
+            value: 5
+          - labels: 'artifact_backlog{components="|lexer|parser|"}'
+            value: 7

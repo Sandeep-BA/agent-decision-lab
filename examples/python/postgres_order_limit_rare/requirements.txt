@@ -1,0 +1,2 @@
+# Pinned. Author: Sandeep Belgavi.
+psycopg[binary]==3.2.13
