@@ -1,0 +1,18 @@
+{
+  "tested": true,
+  "fixture_sha256": "5046d36c157b3be7afc7b825688aca9e6dc2a1b9f125bee750146e72919ade33",
+  "versions": {
+    "3.13.5": {
+      "exit_code": 1,
+      "stdout": "\n\n\n",
+      "stderr": "  FAILED:\n    expr: \"artifact_backlog{components=~`.*\\\\|(parser)\\\\|.*`}\", time: 2m,\n        exp: {__name__=\"artifact_backlog\", components=\"|lexer|parser|\"} 7E+00, {__name__=\"artifact_backlog\", components=\"|parser|\"} 5E+00\n        got: {__name__=\"artifact_backlog\", components=\"|lexer|parser|\"} 7E+00, {__name__=\"artifact_backlog\", components=\"|parser-review|\"} 4E+01, {__name__=\"artifact_backlog\", components=\"|parser|\"} 5E+00, {__name__=\"artifact_backlog\", components=\"|pre-parser|\"} 1.1E+01\n    expr: \"sum(artifact_backlog{components=~`.*\\\\|(parser)\\\\|.*`})\", time: 2m,\n        exp: {} 1.2E+01\n        got: {} 6.3E+01\n",
+      "sha256": "d70c14b59196dad72ccdb7f31df9793c5b1c534ed9a8ce6aaa3547f577e88d8a"
+    },
+    "3.13.6": {
+      "exit_code": 0,
+      "stdout": "  SUCCESS\n\n",
+      "stderr": "",
+      "sha256": "8b6721a39bc7621ffa8472e4cf0a4d9169abee2184fa9025af4227b5f82f34ab"
+    }
+  }
+}

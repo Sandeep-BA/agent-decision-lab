@@ -1,0 +1,30 @@
+{
+  "tested": true,
+  "accepted": {
+    "artifact_id": "A-17",
+    "digest": "synthetic-digest",
+    "evidence": {
+      "D-1": "parser unavailable"
+    },
+    "enrichment": {
+      "status": "accepted",
+      "summary": "Parser unavailable",
+      "suggested_category": "parser",
+      "evidence_ids": [
+        "D-1"
+      ]
+    }
+  },
+  "rejected": {
+    "artifact_id": "A-17",
+    "digest": "synthetic-digest",
+    "evidence": {
+      "D-1": "parser unavailable"
+    },
+    "enrichment": {
+      "status": "rejected_fields",
+      "summary": "Artifact requires inspection",
+      "suggested_category": "unknown"
+    }
+  }
+}

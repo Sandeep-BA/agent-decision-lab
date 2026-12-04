@@ -1,0 +1,1 @@
+Metadata fixtures are from NVIDIA/garak, tags v0.17.1 and v0.18.0, garak/resources/plugin_cache.json. These are third-party fixtures, not original code by Sandeep Belgavi. Preserve the upstream license.

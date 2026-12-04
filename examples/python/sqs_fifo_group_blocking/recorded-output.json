@@ -1,0 +1,22 @@
+{
+  "tested": true,
+  "trace": [
+    "A1 held until t=10",
+    "B progressed independently",
+    "A1 redelivered before A2"
+  ],
+  "remaining": [
+    {
+      "id": "A2",
+      "group": "A",
+      "visible": 21,
+      "receives": 1
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "visible": 0,
+      "receives": 0
+    }
+  ]
+}

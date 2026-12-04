@@ -1,0 +1,7 @@
+{
+  "tested": true,
+  "requests": "2.33.1",
+  "urllib3": "2.6.3",
+  "blocked_before_close": true,
+  "completed_after_close": true
+}
