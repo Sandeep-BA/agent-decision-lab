@@ -1,0 +1,34 @@
+[
+ {
+  "version": "2.16.0",
+  "results": {
+   "https://auth.example.com/token": "accepted",
+   "http://localhost:8080": "accepted",
+   "http://127.0.0.1:9000": "accepted",
+   "http://[::1]:8080": "accepted",
+   "http://localhost.example.com": "accepted",
+   "http://localhost@example.com": "accepted",
+   "http://127.0.0.1.example.net": "accepted",
+   "http://user@localhost:8080": "rejected",
+   "http://LOCALHOST:8080": "accepted",
+   "http://localhost": "accepted",
+   "http://[::1].example.com": "accepted"
+  }
+ },
+ {
+  "version": "2.17.0",
+  "results": {
+   "https://auth.example.com/token": "accepted",
+   "http://localhost:8080": "accepted",
+   "http://127.0.0.1:9000": "accepted",
+   "http://[::1]:8080": "accepted",
+   "http://localhost.example.com": "rejected",
+   "http://localhost@example.com": "rejected",
+   "http://127.0.0.1.example.net": "rejected",
+   "http://user@localhost:8080": "accepted",
+   "http://LOCALHOST:8080": "accepted",
+   "http://localhost": "accepted",
+   "http://[::1].example.com": "rejected"
+  }
+ }
+]

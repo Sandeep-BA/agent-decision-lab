@@ -1,0 +1,11 @@
+{
+ "python": "3.13.5",
+ "chrome_long_name_len": 304,
+ "http_server_raw": "Content-Disposition: attachment; filename=\"a.pdf\"\r\nSet-Cookie: session=forged\r\n\r\n",
+ "http_client": "ValueError: Invalid header value b'a\\r\\nInjected: 1'",
+ "wsgiref": "Content-Disposition: attachment; filename=\"a.pdf\\\"\r\nX: 1\"\r\n\r\n",
+ "email_set_param": "attachment; filename=\"Géetha return.pdf\"",
+ "email_legacy_rfc2231": "attachment; filename*=utf-8''G%C3%A9etha%20return.pdf",
+ "urllib_quote": "G%C3%A9etha%20return.pdf",
+ "email_get_filename_both": "return.pdf"
+}

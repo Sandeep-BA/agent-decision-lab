@@ -1,0 +1,95 @@
+{
+ "chrome": "158.0.8127.107",
+ "results": [
+  {
+   "name": "plain",
+   "header": "attachment; filename=\"CASE-4107-return.pdf\"",
+   "suggested": "CASE-4107-return.pdf"
+  },
+  {
+   "name": "unquoted_space",
+   "header": "attachment; filename=CASE 4107 return.pdf",
+   "suggested": "CASE 4107 return.pdf"
+  },
+  {
+   "name": "rfc8187_utf8",
+   "header": "attachment; filename=\"return.pdf\"; filename*=UTF-8''G%C3%A9etha%20return.pdf",
+   "suggested": "Géetha return.pdf"
+  },
+  {
+   "name": "star_only",
+   "header": "attachment; filename*=UTF-8''%E0%B2%9C%E0%B3%86%E0%B2%A8%E0%B3%8D%E0%B2%AF.pdf",
+   "suggested": "ಜೆನ್ಯ.pdf"
+  },
+  {
+   "name": "raw_utf8_quoted",
+   "header": "attachment; filename=\"Géetha return.pdf\"",
+   "suggested": "Géetha return.pdf"
+  },
+  {
+   "name": "path_slash",
+   "header": "attachment; filename=\"../../etc/report.pdf\"",
+   "suggested": "_.._etc_report.pdf"
+  },
+  {
+   "name": "path_backslash",
+   "header": "attachment; filename=\"..\\..\\Windows\\report.pdf\"",
+   "suggested": "Windowsreport.pdf"
+  },
+  {
+   "name": "inner_quote_unescaped",
+   "header": "attachment; filename=\"Jenya\"s list.pdf\"",
+   "suggested": "Jenya_s list.pdf"
+  },
+  {
+   "name": "inner_quote_escaped",
+   "header": "attachment; filename=\"Jenya\\\"s list.pdf\"",
+   "suggested": "Jenya_s list.pdf"
+  },
+  {
+   "name": "semicolon_inside_quotes",
+   "header": "attachment; filename=\"a;b.pdf\"",
+   "suggested": "a;b.pdf"
+  },
+  {
+   "name": "exe_extension",
+   "header": "attachment; filename=\"invoice.pdf.exe\"",
+   "suggested": "invoice.pdf.exe"
+  },
+  {
+   "name": "leading_dot",
+   "header": "attachment; filename=\".bashrc\"",
+   "suggested": "bashrc"
+  },
+  {
+   "name": "reserved_windows",
+   "header": "attachment; filename=\"CON.txt\"",
+   "suggested": "_CON.txt"
+  },
+  {
+   "name": "trailing_dot_space",
+   "header": "attachment; filename=\"report.pdf. \"",
+   "suggested": "report.pdf__"
+  },
+  {
+   "name": "control_tab",
+   "header": "attachment; filename=\"a\tb.pdf\"",
+   "suggested": "a b.pdf"
+  },
+  {
+   "name": "percent_in_plain",
+   "header": "attachment; filename=\"G%C3%A9etha.pdf\"",
+   "suggested": "Géetha.pdf"
+  },
+  {
+   "name": "long_name",
+   "header": "attachment; filename=\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.pdf\"",
+   "suggested": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.pdf"
+  },
+  {
+   "name": "inline",
+   "header": "inline; filename=\"view.pdf\"",
+   "suggested": "view.pdf"
+  }
+ ]
+}
