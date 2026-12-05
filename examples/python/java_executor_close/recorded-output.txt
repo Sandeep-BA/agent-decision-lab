@@ -1,0 +1,11 @@
+close_waits_for_slow_task_ms=823
+queued_tasks_completed=4 elapsed_ms=1254
+uninterruptible_task_close_ms=1203 interrupt_flag_restored=true
+interruptible_task_close_ms=317 result=interrupted interrupt_flag_restored=true
+bounded_shutdown_ms=504 clean=false terminated_after_now=true result=interrupted
+virtual_1000_tasks_close_ms=486
+java.version=23.0.2
+delayed task ran
+delayed_close_ms=1517
+policy_false_close_ms=1
+periodic_close_ms=1

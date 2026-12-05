@@ -1,0 +1,1 @@
+# Standard library only. For compare_sdk.py install anthropic==2.16.0 or anthropic==2.17.0 in a separate environment.

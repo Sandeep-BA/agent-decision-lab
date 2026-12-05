@@ -1,0 +1,205 @@
+{
+ "recorded": "2026-12-05",
+ "runtime": "Ollama 0.40.18 (local), nomic-embed-text digest 0a109f422b47",
+ "twelve_passages": {
+  "both_prefixed": {
+   "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 11,
+   "mrr": 0.9583,
+   "mean_margin": 0.1028
+  },
+  "neither": {
+   "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 11,
+   "mrr": 0.9583,
+   "mean_margin": 0.1103
+  },
+  "documents_only": {
+   "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 11,
+   "mrr": 0.9583,
+   "mean_margin": 0.1098
+  },
+  "queries_only": {
+   "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 11,
+   "mrr": 0.9375,
+   "mean_margin": 0.0946
+  }
+ },
+ "twenty_four_passages": {
+  "both_prefixed": {
+   "ranks": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 10,
+   "mrr": 0.9028,
+   "top1_from_unprefixed_docs": 0
+  },
+  "neither": {
+   "ranks": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 10,
+   "mrr": 0.9167,
+   "top1_from_unprefixed_docs": 12
+  },
+  "queries_only": {
+   "ranks": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 10,
+   "mrr": 0.8917,
+   "top1_from_unprefixed_docs": 12
+  },
+  "documents_only": {
+   "ranks": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 10,
+   "mrr": 0.9028,
+   "top1_from_unprefixed_docs": 0
+  },
+  "mixed_gold_unprefixed": {
+   "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 11,
+   "mrr": 0.9375,
+   "top1_from_unprefixed_docs": 12
+  },
+  "mixed_gold_prefixed": {
+   "ranks": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "hit_at_1": 9,
+   "mrr": 0.8472,
+   "top1_from_unprefixed_docs": 3
+  }
+ },
+ "score_shift": {
+  "pairs": 288,
+  "unprefixed_scores_higher": 53,
+  "mean_diff": -0.0248,
+  "min": -0.1018,
+  "max": 0.0558
+ }
+}

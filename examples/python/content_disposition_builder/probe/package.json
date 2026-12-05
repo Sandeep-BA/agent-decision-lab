@@ -1,0 +1,8 @@
+{
+  "name": "content-disposition-chrome-probe",
+  "private": true,
+  "description": "Author: Sandeep Belgavi. Records Chrome suggested download filenames.",
+  "dependencies": {
+    "playwright-core": "1.65.2"
+  }
+}

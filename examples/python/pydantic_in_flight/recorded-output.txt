@@ -1,0 +1,4 @@
+{"mode": "plain_task", "output": "indexing requested", "elapsed_ge_0_3s": false, "at_return": {"finished": false, "cancelled": false, "task_done_at_return": false}}
+{"mode": "drain", "output": "indexing requested", "elapsed_ge_0_3s": true, "at_return": {"finished": true, "cancelled": false}}
+{"mode": "cancel", "output": "indexing requested", "elapsed_ge_0_3s": false, "at_return": {"finished": false, "cancelled": true}}
+{"mode": "start_detach", "tool_return": ["refused:UserError"]}

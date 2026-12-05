@@ -1,0 +1,62 @@
+{
+ "recorded": "2026-12-05",
+ "runtime": "Ollama 0.40.18 (local)",
+ "rows": [
+  {
+   "model": "all-minilm",
+   "filler_words": 136,
+   "tokens_counted_single_input": 169,
+   "cosine_different_tails": 0.929227,
+   "truncate_false_error": false
+  },
+  {
+   "model": "all-minilm",
+   "filler_words": 204,
+   "tokens_counted_single_input": 245,
+   "cosine_different_tails": 0.94968,
+   "truncate_false_error": false
+  },
+  {
+   "model": "all-minilm",
+   "filler_words": 272,
+   "tokens_counted_single_input": 256,
+   "cosine_different_tails": 1.0,
+   "truncate_false_error": true
+  },
+  {
+   "model": "all-minilm",
+   "filler_words": 408,
+   "tokens_counted_single_input": 256,
+   "cosine_different_tails": 1.0,
+   "truncate_false_error": true
+  },
+  {
+   "model": "nomic-embed-text",
+   "filler_words": 1088,
+   "tokens_counted_single_input": 1233,
+   "cosine_different_tails": 0.994874,
+   "truncate_false_error": false
+  },
+  {
+   "model": "nomic-embed-text",
+   "filler_words": 1632,
+   "tokens_counted_single_input": 1841,
+   "cosine_different_tails": 0.997825,
+   "truncate_false_error": false
+  },
+  {
+   "model": "nomic-embed-text",
+   "filler_words": 2176,
+   "tokens_counted_single_input": 2048,
+   "cosine_different_tails": 1.0,
+   "truncate_false_error": true
+  },
+  {
+   "model": "nomic-embed-text",
+   "filler_words": 2720,
+   "tokens_counted_single_input": 2048,
+   "cosine_different_tails": 1.0,
+   "truncate_false_error": true
+  }
+ ]
+}
