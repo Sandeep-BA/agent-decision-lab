@@ -1,0 +1,8 @@
+# java 23.0.2, java Buckets.java, 2026-12-06
+CASE-1001 hash=-854971171 abs=854971171 abs%n=3 %n=-3 floorMod=13 mask=13
+polygenelubricants hash=-2147483648 abs=-2147483648 abs%n=0 %n=0 floorMod=0 mask=0
+GydZG_ hash=-2147483648 abs=-2147483648 abs%n=0 %n=0 floorMod=0 mask=0
+DESIGNING WORKHOUSES hash=-2147483648 abs=-2147483648 abs%n=0 %n=0 floorMod=0 mask=0
+abs(MIN_VALUE)=-2147483648 absExact throws: yes: Overflow to represent absolute value of Integer.MIN_VALUE
+n=10: abs(MIN)%10=-8 floorMod=2 mask=0
+java.version=23.0.2

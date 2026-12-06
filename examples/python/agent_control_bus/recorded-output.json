@@ -1,0 +1,20 @@
+{
+  "lagging_after_publish": [
+    "w-05"
+  ],
+  "lagging_after_w05_step": [],
+  "refund_intake_on_w01": false,
+  "states": {
+    "w-01": "drained",
+    "w-02": "running",
+    "w-03": "drained",
+    "w-04": "drained",
+    "w-05": "drained",
+    "w-06": "drained",
+    "w-07": "drained",
+    "w-08": "drained"
+  },
+  "undrained": [
+    "w-02"
+  ]
+}

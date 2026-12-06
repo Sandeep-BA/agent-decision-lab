@@ -1,0 +1,33 @@
+{
+  "server": "18.4",
+  "trials": [
+    {
+      "statement": "merge",
+      "isolation": "READ COMMITTED",
+      "b": "23505 UniqueViolation",
+      "b_waited_s": 1.0,
+      "final_qty": 3
+    },
+    {
+      "statement": "on_conflict",
+      "isolation": "READ COMMITTED",
+      "b": "committed",
+      "b_waited_s": 1.0,
+      "final_qty": 5
+    },
+    {
+      "statement": "merge",
+      "isolation": "REPEATABLE READ",
+      "b": "23505 UniqueViolation",
+      "b_waited_s": 1.0,
+      "final_qty": 3
+    },
+    {
+      "statement": "on_conflict",
+      "isolation": "REPEATABLE READ",
+      "b": "40001 SerializationFailure",
+      "b_waited_s": 1.0,
+      "final_qty": 3
+    }
+  ]
+}
