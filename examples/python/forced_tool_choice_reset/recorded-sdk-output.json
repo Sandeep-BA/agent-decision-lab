@@ -1,0 +1,50 @@
+[
+  {
+    "reset": true,
+    "tool_choice": "required",
+    "result": "Return for CASE-5120 is approved.",
+    "model_calls": 2,
+    "choices_sent": [
+      "required",
+      null
+    ]
+  },
+  {
+    "reset": true,
+    "tool_choice": "lookup_return",
+    "result": "Return for CASE-5120 is approved.",
+    "model_calls": 2,
+    "choices_sent": [
+      "lookup_return",
+      null
+    ]
+  },
+  {
+    "reset": false,
+    "tool_choice": "required",
+    "result": "MaxTurnsExceeded",
+    "model_calls": 6,
+    "choices_sent": [
+      "required",
+      "required",
+      "required",
+      "required",
+      "required",
+      "required"
+    ]
+  },
+  {
+    "reset": false,
+    "tool_choice": "lookup_return",
+    "result": "MaxTurnsExceeded",
+    "model_calls": 6,
+    "choices_sent": [
+      "lookup_return",
+      "lookup_return",
+      "lookup_return",
+      "lookup_return",
+      "lookup_return",
+      "lookup_return"
+    ]
+  }
+]

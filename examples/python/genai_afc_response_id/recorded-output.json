@@ -1,0 +1,44 @@
+[
+  {
+    "genai": "3.6.1",
+    "requests": 2,
+    "text": "B-1001 shipped, B-1002 packing.",
+    "responses": [
+      {
+        "name": "order_status",
+        "id": null,
+        "response": {
+          "result": "shipped"
+        }
+      },
+      {
+        "name": "order_status",
+        "id": null,
+        "response": {
+          "result": "packing"
+        }
+      }
+    ]
+  },
+  {
+    "genai": "3.7.0",
+    "requests": 2,
+    "text": "B-1001 shipped, B-1002 packing.",
+    "responses": [
+      {
+        "name": "order_status",
+        "id": "call_a",
+        "response": {
+          "result": "shipped"
+        }
+      },
+      {
+        "name": "order_status",
+        "id": "call_b",
+        "response": {
+          "result": "packing"
+        }
+      }
+    ]
+  }
+]
