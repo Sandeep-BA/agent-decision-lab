@@ -7,7 +7,7 @@ import secrets, threading, unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from authtable import decide
 from demo import RESULTS
-from route_probe import DEFAULT_ROUTES, probe
+from route_probe import DEFAULT_ROUTES, main, parse_route, probe
 
 
 class TableTests(unittest.TestCase):
@@ -29,8 +29,8 @@ class TableTests(unittest.TestCase):
 
 
 class ProbeTests(unittest.TestCase):
-    def run_probe(self, api, admin):
-        levels = {path: lvl for lvl, (_, path) in DEFAULT_ROUTES.items()}
+    def run_probe(self, api, admin, routes=DEFAULT_ROUTES, cli=False):
+        levels = {path: lvl for lvl, (_, path) in routes.items()}
 
         class Handler(BaseHTTPRequestHandler):
             def do_POST(self):
@@ -48,7 +48,13 @@ class ProbeTests(unittest.TestCase):
         server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
         threading.Thread(target=server.serve_forever, daemon=True).start()
         try:
-            return probe(f"http://127.0.0.1:{server.server_port}", api, admin)
+            base = f"http://127.0.0.1:{server.server_port}"
+            if cli:
+                import contextlib, io, os
+                os.environ["PROBE_API_KEY"], os.environ["PROBE_ADMIN_KEY"] = api or "", admin or ""
+                with contextlib.redirect_stdout(io.StringIO()):
+                    return main([base, "--admin-optional", "POST" + ":" + routes["admin_optional"][1], "--admin-force", "POST" + ":" + routes["admin_force"][1]])
+            return probe(base, api, admin, routes)
         finally:
             server.shutdown()
 
@@ -57,6 +63,17 @@ class ProbeTests(unittest.TestCase):
             rows = self.run_probe(api, admin)
             self.assertEqual(len(rows), 9)
             self.assertTrue(all(r["match"] for r in rows), rows)
+
+    def test_cli_requires_admin_routes_and_uses_them(self):
+        with self.assertRaises(SystemExit):
+            main(["http://127.0.0.1:9"])
+        custom = {"normal": ("GET", "/v1/models"), "admin_optional": ("POST", "/stand-in/optional"), "admin_force": ("POST", "/stand-in/force")}
+        self.assertEqual(self.run_probe(secrets.token_hex(8), secrets.token_hex(8), custom, cli=True), 0)
+
+    def test_route_parsing(self):
+        self.assertEqual(parse_route("POST:/x"), ("POST", "/x"))
+        with self.assertRaises(ValueError):
+            parse_route("/x")
 
 
 if __name__ == "__main__":

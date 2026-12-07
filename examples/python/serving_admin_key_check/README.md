@@ -14,7 +14,7 @@ Python 3.11 or later. Standard library only; `requirements.txt` is empty on purp
 
 ```text
 python demo.py
-PROBE_API_KEY=... PROBE_ADMIN_KEY=... python route_probe.py http://host:port
+PROBE_API_KEY=... PROBE_ADMIN_KEY=... python route_probe.py http://host:port --admin-optional POST:/your/harmless/route --admin-force POST:/your/harmless/route
 python -m unittest discover -v
 ```
 
@@ -26,6 +26,6 @@ All data is synthetic (Belgavi's Book Store help-desk cases and services). The t
 
 ## Limitations
 
-Written from release notes and source, not copied from SGLang, so it can drift; it describes v1.0.0 only. The stand-in shows the probe logic works, not that SGLang behaves this way. The default admin routes `/flush_cache` and `/configure_logging` have effects; pass your own harmless routes and never probe production without approval.
+Written from release notes and source, not copied from SGLang, so it can drift; it describes v1.0.0 only. The stand-in shows the probe logic works, not that SGLang behaves this way. The CLI requires `--admin-optional` and `--admin-force`, because routes such as `/flush_cache` and `/configure_logging` have effects; choose harmless ones and never probe production without approval. It exits 1 when any status differs from the table.
 
 Views are my own and do not represent any employer, past or present.
