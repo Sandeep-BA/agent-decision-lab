@@ -1,0 +1,184 @@
+{
+  "wall_forward_60": [
+    {
+      "case": "CASE-8101",
+      "result": "done",
+      "ended_at_s": 12.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8102",
+      "result": "timed out",
+      "ended_at_s": 20.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 14.0
+    },
+    {
+      "case": "CASE-8103",
+      "result": "done",
+      "ended_at_s": 16.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8104",
+      "result": "false timeout",
+      "ended_at_s": 20.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 21.0
+    },
+    {
+      "case": "CASE-8105",
+      "result": "done",
+      "ended_at_s": 40.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8106",
+      "result": "timed out",
+      "ended_at_s": 60.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    }
+  ],
+  "wall_backward_60": [
+    {
+      "case": "CASE-8101",
+      "result": "done",
+      "ended_at_s": 12.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8102",
+      "result": "done",
+      "ended_at_s": 45.0,
+      "seconds_past_budget": 11.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8103",
+      "result": "done",
+      "ended_at_s": 16.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8104",
+      "result": "done",
+      "ended_at_s": 41.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8105",
+      "result": "done",
+      "ended_at_s": 40.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8106",
+      "result": "timed out",
+      "ended_at_s": 60.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    }
+  ],
+  "wall_forward_10": [
+    {
+      "case": "CASE-8101",
+      "result": "done",
+      "ended_at_s": 12.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8102",
+      "result": "timed out",
+      "ended_at_s": 24.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 10.0
+    },
+    {
+      "case": "CASE-8103",
+      "result": "done",
+      "ended_at_s": 16.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8104",
+      "result": "false timeout",
+      "ended_at_s": 35.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 6.0
+    },
+    {
+      "case": "CASE-8105",
+      "result": "done",
+      "ended_at_s": 40.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8106",
+      "result": "timed out",
+      "ended_at_s": 60.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    }
+  ],
+  "monotonic_forward_60": [
+    {
+      "case": "CASE-8101",
+      "result": "done",
+      "ended_at_s": 12.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8102",
+      "result": "timed out",
+      "ended_at_s": 34.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8103",
+      "result": "done",
+      "ended_at_s": 16.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8104",
+      "result": "done",
+      "ended_at_s": 41.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8105",
+      "result": "done",
+      "ended_at_s": 40.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    },
+    {
+      "case": "CASE-8106",
+      "result": "timed out",
+      "ended_at_s": 60.0,
+      "seconds_past_budget": 0.0,
+      "downstream_after_cancel_s": 0.0
+    }
+  ],
+  "downstream_budget": {
+    "remaining": 29.5,
+    "absolute_ahead_45": -15.5,
+    "absolute_behind_20": 49.5
+  },
+  "overrun_absolute_behind_20": 14.0
+}

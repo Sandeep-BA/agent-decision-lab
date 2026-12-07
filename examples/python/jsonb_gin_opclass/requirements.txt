@@ -1,0 +1,2 @@
+# Only for live runs (demo.py --live, OPCLASS_DSN); the recorded tests need no packages.
+psycopg[binary]==3.2.10

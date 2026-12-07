@@ -1,0 +1,56 @@
+[
+  {
+    "severity": "error",
+    "rule": "fractional-bytes",
+    "at": "catalogue.yaml:Deployment/catalogue container catalogue requests.memory=128m",
+    "detail": "0.128 bytes; the server warns and rounds up to 1"
+  },
+  {
+    "severity": "error",
+    "rule": "implausibly-small-memory",
+    "at": "catalogue.yaml:Deployment/catalogue container catalogue requests.memory=128m",
+    "detail": "0.128 bytes is under 1Mi; suffix mistake?"
+  },
+  {
+    "severity": "error",
+    "rule": "fractional-bytes",
+    "at": "catalogue.yaml:Deployment/catalogue container catalogue limits.memory=128m",
+    "detail": "0.128 bytes; the server warns and rounds up to 1"
+  },
+  {
+    "severity": "error",
+    "rule": "implausibly-small-memory",
+    "at": "catalogue.yaml:Deployment/catalogue container catalogue limits.memory=128m",
+    "detail": "0.128 bytes is under 1Mi; suffix mistake?"
+  },
+  {
+    "severity": "error",
+    "rule": "unknown-suffix",
+    "at": "checkout.json:Deployment/checkout container checkout requests.ephemeral-storage=250K",
+    "detail": "'250K': unknown suffix 'K'"
+  },
+  {
+    "severity": "error",
+    "rule": "request-above-limit",
+    "at": "checkout.json:Deployment/checkout container checkout cpu",
+    "detail": "request 0.500 > limit 0.250"
+  },
+  {
+    "severity": "warning",
+    "rule": "decimal-suffix",
+    "at": "search.yaml:Deployment/search container search limits.memory=1G",
+    "detail": "1000000000 bytes = 953.674Mi; use the binary suffix if that was meant"
+  },
+  {
+    "severity": "warning",
+    "rule": "heap-at-or-above-limit",
+    "at": "search.yaml:Deployment/search container search -Xmx",
+    "detail": "heap 1Gi >= memory limit 953.674Mi before non-heap memory"
+  },
+  {
+    "severity": "warning",
+    "rule": "sub-millicore-cpu",
+    "at": "search.yaml:Pod/search-warmup container warmup requests.cpu=0.0005",
+    "detail": "rounded up to 1m"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "bytes": 0,
+    "single_end_then_flush": "decodes",
+    "end_loop": "decodes"
+  },
+  {
+    "bytes": 1,
+    "single_end_then_flush": "decodes",
+    "end_loop": "decodes"
+  },
+  {
+    "bytes": 131071,
+    "single_end_then_flush": "decodes",
+    "end_loop": "decodes"
+  },
+  {
+    "bytes": 131072,
+    "single_end_then_flush": "Truncated source",
+    "end_loop": "decodes"
+  },
+  {
+    "bytes": 131073,
+    "single_end_then_flush": "decodes",
+    "end_loop": "decodes"
+  },
+  {
+    "bytes": 200000,
+    "single_end_then_flush": "decodes",
+    "end_loop": "decodes"
+  },
+  {
+    "bytes": 262144,
+    "single_end_then_flush": "Truncated source",
+    "end_loop": "decodes"
+  },
+  {
+    "bytes": 393216,
+    "single_end_then_flush": "Truncated source",
+    "end_loop": "decodes"
+  }
+]

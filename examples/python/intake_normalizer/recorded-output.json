@@ -1,0 +1,55 @@
+[
+  {
+    "case": {
+      "schema_version": 1,
+      "case_id": "CASE-9204",
+      "channel": "email",
+      "customer_ref": "ACC-1001",
+      "order_refs": [
+        "ORD-55102"
+      ],
+      "order_ref_status": "single",
+      "body_text": "The cover of my copy of order ORD-55102 is torn. Can you send a new one?",
+      "received_at": "2026-12-07T04:10:00+00:00",
+      "source_message_id": "<reply-5512@example.com>",
+      "raw_sha256": "4d84c5ad336183f2f7b7736ccf5dc591442b25a43264a47904732d15e3def981"
+    },
+    "order_tools_allowed": true,
+    "naive_last_order": "ORD-41877"
+  },
+  {
+    "case": {
+      "schema_version": 1,
+      "case_id": "CASE-9205",
+      "channel": "chat",
+      "customer_ref": "ACC-1002",
+      "order_refs": [
+        "ORD-55190",
+        "ORD-55191"
+      ],
+      "order_ref_status": "ambiguous",
+      "body_text": "hi\nmy order hasn't arrived\nit's ORD-55190 or maybe ORD-55191, I ordered twice",
+      "received_at": "2026-12-07T04:10:41+00:00",
+      "source_message_id": "chat-20261207-0042:4",
+      "raw_sha256": "89391a0e3b40543d28e831dbd583188f3ab2cd84cdf4d6d3f2140a4f429892d4"
+    },
+    "order_tools_allowed": false,
+    "naive_last_order": "ORD-55191"
+  },
+  {
+    "case": {
+      "schema_version": 1,
+      "case_id": "CASE-9206",
+      "channel": "form",
+      "customer_ref": "ACC-1003",
+      "order_refs": [],
+      "order_ref_status": "none",
+      "body_text": "I would like to return a book that arrived twice.",
+      "received_at": "2026-12-07T05:32:00+00:00",
+      "source_message_id": "form-88213",
+      "raw_sha256": "7caa44dd290a712072eaf9d58212a22c584d3cea03cc1ca43d37db179c087e8d"
+    },
+    "order_tools_allowed": false,
+    "naive_last_order": null
+  }
+]

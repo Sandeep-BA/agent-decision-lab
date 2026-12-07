@@ -1,0 +1,32 @@
+{
+  "containment status": {
+    "jsonb_ops": true,
+    "jsonb_path_ops": true,
+    "expression_btree": false
+  },
+  "containment array element": {
+    "jsonb_ops": true,
+    "jsonb_path_ops": true,
+    "expression_btree": false
+  },
+  "jsonpath exists": {
+    "jsonb_ops": true,
+    "jsonb_path_ops": true,
+    "expression_btree": false
+  },
+  "jsonpath predicate": {
+    "jsonb_ops": true,
+    "jsonb_path_ops": true,
+    "expression_btree": false
+  },
+  "key exists": {
+    "jsonb_ops": true,
+    "jsonb_path_ops": false,
+    "expression_btree": false
+  },
+  "text extraction equality": {
+    "jsonb_ops": false,
+    "jsonb_path_ops": false,
+    "expression_btree": true
+  }
+}

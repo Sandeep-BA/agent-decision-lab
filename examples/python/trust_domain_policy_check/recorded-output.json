@@ -1,0 +1,101 @@
+[
+  {
+    "policy": "checkout/checkout-deny-outside-domain",
+    "file": "checkout.yaml",
+    "rule": 0,
+    "action": "DENY",
+    "enforced_by": "ztunnel",
+    "affected": true,
+    "shape": "trust domain fields only",
+    "before_fix": "never matches: the rule denies nothing",
+    "after_fix": "enforced as written"
+  },
+  {
+    "policy": "checkout/checkout-allow-orders",
+    "file": "checkout.yaml",
+    "rule": 0,
+    "action": "ALLOW",
+    "enforced_by": "ztunnel",
+    "affected": true,
+    "shape": "trust domain fields with other fields",
+    "before_fix": "admits callers outside the requested trust domains: only the other source fields are enforced",
+    "after_fix": "enforced as written"
+  },
+  {
+    "policy": "catalogue/catalogue-deny-partner-search",
+    "file": "shapes.yaml",
+    "rule": 0,
+    "action": "DENY",
+    "enforced_by": "ztunnel",
+    "affected": true,
+    "shape": "trust domain fields with other fields",
+    "before_fix": "denies more than intended: only the other source fields are enforced",
+    "after_fix": "enforced as written"
+  },
+  {
+    "policy": "catalogue/catalogue-allow-own-domain",
+    "file": "shapes.yaml",
+    "rule": 0,
+    "action": "ALLOW",
+    "enforced_by": "ztunnel",
+    "affected": true,
+    "shape": "trust domain fields only",
+    "before_fix": "never matches: intended callers are not allowed",
+    "after_fix": "enforced as written"
+  },
+  {
+    "policy": "returns/returns-deny-condition",
+    "file": "shapes.yaml",
+    "rule": 0,
+    "action": "DENY",
+    "enforced_by": "ztunnel",
+    "affected": true,
+    "shape": "source.trustDomain condition",
+    "before_fix": "never matches: the rule denies nothing",
+    "after_fix": "enforced as written"
+  },
+  {
+    "policy": "returns/returns-allow-condition",
+    "file": "shapes.yaml",
+    "rule": 0,
+    "action": "ALLOW",
+    "enforced_by": "ztunnel",
+    "affected": true,
+    "shape": "source.trustDomain condition",
+    "before_fix": "rule omitted: more restrictive than requested",
+    "after_fix": "enforced as written"
+  },
+  {
+    "policy": "reviews/reviews-allow-wildcard-principals",
+    "file": "shapes.yaml",
+    "rule": 0,
+    "action": "ALLOW",
+    "enforced_by": "ztunnel",
+    "affected": true,
+    "shape": "trust domain fields with other fields",
+    "before_fix": "admits callers outside the requested trust domains: only the other source fields are enforced",
+    "after_fix": "cannot be expressed: rule omitted"
+  },
+  {
+    "policy": "reviews/reviews-deny-odd-wildcard",
+    "file": "shapes.yaml",
+    "rule": 0,
+    "action": "DENY",
+    "enforced_by": "ztunnel",
+    "affected": true,
+    "shape": "trust domain fields only",
+    "before_fix": "never matches: the rule denies nothing",
+    "after_fix": "cannot be expressed: may deny more than requested, up to all traffic in scope"
+  },
+  {
+    "policy": "payments/payments-waypoint-policy",
+    "file": "shapes.yaml",
+    "rule": 0,
+    "action": "DENY",
+    "enforced_by": "waypoint",
+    "affected": false,
+    "shape": "trust domain fields only",
+    "before_fix": "enforced as written (not affected)",
+    "after_fix": "enforced as written"
+  }
+]

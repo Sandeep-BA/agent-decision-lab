@@ -1,0 +1,23 @@
+{
+  "verify_off": {
+    "verify_on_write": false,
+    "step1_untrusted": "ok",
+    "step2_trusted_renders": "SUBSTITUTED-by-repo-A",
+    "trusted_repo_downloads": 0,
+    "audit_mismatched_keys": 1
+  },
+  "verify_on": {
+    "verify_on_write": true,
+    "step1_untrusted": "rejected: downloaded content digest mismatched",
+    "step2_trusted_renders": "trusted-repo-B",
+    "trusted_repo_downloads": 1,
+    "audit_mismatched_keys": 0
+  },
+  "verify_on_after_old_poisoning": {
+    "verify_on_write": true,
+    "step1_untrusted": "cache poisoned by an older client",
+    "step2_trusted_renders": "SUBSTITUTED-by-repo-A",
+    "trusted_repo_downloads": 0,
+    "audit_mismatched_keys": 1
+  }
+}

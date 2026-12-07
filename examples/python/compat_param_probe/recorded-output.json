@@ -1,0 +1,21 @@
+{
+  "server_version": "Ollama 0.40.18, /v1/chat/completions, model qwen2.5:1.5b",
+  "source": "recorded from a live local run on December 7, 2026; not re-measured by the tests",
+  "matrix": {
+    "tool_choice=required": "ignored",
+    "tool_choice=none": "ignored",
+    "tool_choice=named": "ignored",
+    "n=2": "ignored",
+    "stop": "honoured",
+    "max_tokens": "honoured",
+    "max_completion_tokens": "ignored",
+    "response_format=json_schema": "honoured",
+    "logprobs": "honoured",
+    "seed": "inconclusive",
+    "unknown field": "accepted silently"
+  },
+  "notes": {
+    "max_completion_tokens": "111 completion tokens returned for a limit of 5, finish reason stop",
+    "seed": "two of three outputs matched at temperature 0.9"
+  }
+}
