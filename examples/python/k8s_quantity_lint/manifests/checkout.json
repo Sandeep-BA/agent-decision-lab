@@ -1,0 +1,4 @@
+{"apiVersion": "apps/v1", "kind": "Deployment", "metadata": {"name": "checkout"},
+ "spec": {"template": {"spec": {"containers": [{"name": "checkout", "image": "registry.example/books/checkout:3.2.0",
+   "resources": {"requests": {"cpu": "500m", "memory": "512Mi", "ephemeral-storage": "250K"},
+                 "limits": {"cpu": "250m", "memory": "512Mi", "ephemeral-storage": "1Gi"}}}]}}}}

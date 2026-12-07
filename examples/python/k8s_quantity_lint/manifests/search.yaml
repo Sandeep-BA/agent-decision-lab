@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: search
+spec:
+  template:
+    spec:
+      containers:
+        - name: search
+          image: registry.example/books/search:2.0.1
+          command: ["java", "-Xmx1g", "-jar", "/app/search.jar"]
+          resources:
+            requests:
+              cpu: "1"
+              memory: "768Mi"
+            limits:
+              memory: "1G"
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: search-warmup
+spec:
+  containers:
+    - name: warmup
+      image: registry.example/books/search-warmup:2.0.1
+      resources:
+        requests:
+          cpu: "0.0005"
+          memory: "64Mi"
+        limits:
+          memory: "64Mi"

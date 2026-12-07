@@ -1,0 +1,38 @@
+{
+  "describes": "SGLang v1.0.0",
+  "table": {
+    "none": {
+      "normal": "open",
+      "admin_optional": "open",
+      "admin_force": "403 always"
+    },
+    "api_key_only": {
+      "normal": "api key",
+      "admin_optional": "api key",
+      "admin_force": "403 always"
+    },
+    "admin_key_only": {
+      "normal": "open",
+      "admin_optional": "admin key",
+      "admin_force": "admin key"
+    },
+    "both": {
+      "normal": "api key",
+      "admin_optional": "admin key",
+      "admin_force": "admin key"
+    }
+  },
+  "findings": {
+    "none": [
+      "warning: no admin key, so every admin-force route returns 403 (weight updates, LoRA loading, profiling)",
+      "error: no keys, inference and admin-optional routes are open"
+    ],
+    "api_key_only": [
+      "warning: no admin key, so every admin-force route returns 403 (weight updates, LoRA loading, profiling)"
+    ],
+    "admin_key_only": [
+      "error: admin key without API key leaves inference routes open"
+    ],
+    "both": []
+  }
+}

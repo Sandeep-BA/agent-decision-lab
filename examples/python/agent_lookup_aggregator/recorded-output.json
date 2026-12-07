@@ -1,0 +1,105 @@
+{
+  "default": {
+    "outcome": "complete_answer",
+    "completed_at_ms": 1000,
+    "first_decision": "reply_pending",
+    "final_decision": "answer_customer",
+    "versions_sent": 3,
+    "late_arrivals": 2,
+    "discarded_late": 0,
+    "wrong_status_replies": 0,
+    "final_delivery": "delivered",
+    "final_refund": "eligible",
+    "missing_at_first": [
+      "fraud",
+      "returns"
+    ]
+  },
+  "discard_late": {
+    "outcome": "reply_pending",
+    "completed_at_ms": 1000,
+    "first_decision": "reply_pending",
+    "final_decision": "reply_pending",
+    "versions_sent": 1,
+    "late_arrivals": 2,
+    "discarded_late": 2,
+    "wrong_status_replies": 0,
+    "final_delivery": "delivered",
+    "final_refund": "not yet known",
+    "missing_at_first": [
+      "fraud",
+      "returns"
+    ]
+  },
+  "primary_2000": {
+    "outcome": "customer_told_wrong_status",
+    "completed_at_ms": 1500,
+    "first_decision": "answer_customer",
+    "final_decision": "answer_customer",
+    "versions_sent": 2,
+    "late_arrivals": 1,
+    "discarded_late": 0,
+    "wrong_status_replies": 2,
+    "final_delivery": "in_transit",
+    "final_refund": "eligible",
+    "missing_at_first": [
+      "returns"
+    ]
+  },
+  "quorum_2000": {
+    "outcome": "ask_a_person",
+    "completed_at_ms": 1500,
+    "first_decision": "ask_a_person",
+    "final_decision": "ask_a_person",
+    "versions_sent": 2,
+    "late_arrivals": 1,
+    "discarded_late": 0,
+    "wrong_status_replies": 0,
+    "final_delivery": "unknown",
+    "final_refund": "eligible",
+    "missing_at_first": [
+      "returns"
+    ]
+  },
+  "fraud_hold_all_3000": {
+    "outcome": "held_for_review",
+    "completed_at_ms": 1500,
+    "first_decision": "hold_for_review",
+    "final_decision": "hold_for_review",
+    "versions_sent": 1,
+    "late_arrivals": 1,
+    "discarded_late": 1,
+    "wrong_status_replies": 0,
+    "final_delivery": "delivered",
+    "final_refund": "not yet known",
+    "missing_at_first": [
+      "returns"
+    ]
+  },
+  "fraud_hold_no_early_stop": {
+    "outcome": "held_for_review",
+    "completed_at_ms": 2600,
+    "first_decision": "hold_for_review",
+    "final_decision": "hold_for_review",
+    "versions_sent": 1,
+    "late_arrivals": 0,
+    "discarded_late": 0,
+    "wrong_status_replies": 0,
+    "final_delivery": "delivered",
+    "final_refund": "eligible",
+    "missing_at_first": []
+  },
+  "all_3000": {
+    "outcome": "complete_answer",
+    "completed_at_ms": 2600,
+    "first_decision": "answer_customer",
+    "final_decision": "answer_customer",
+    "versions_sent": 1,
+    "late_arrivals": 0,
+    "discarded_late": 0,
+    "wrong_status_replies": 0,
+    "final_delivery": "delivered",
+    "final_refund": "eligible",
+    "missing_at_first": []
+  }
+}

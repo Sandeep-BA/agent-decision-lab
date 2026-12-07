@@ -1,0 +1,12 @@
+size=131071 mode=one-write compressed=131080 -> decoded OK
+size=131071 mode=data-then-empty-last compressed=131080 -> decoded OK
+size=131072 mode=one-write compressed=131084 -> decoded OK
+size=131072 mode=data-then-empty-last compressed=131084 -> decoded OK
+size=131073 mode=one-write compressed=131085 -> decoded OK
+size=131073 mode=data-then-empty-last compressed=131085 -> decoded OK
+size=200000 mode=one-write compressed=200012 -> decoded OK
+size=200000 mode=data-then-empty-last compressed=200012 -> decoded OK
+size=262144 mode=one-write compressed=262159 -> decoded OK
+size=262144 mode=data-then-empty-last compressed=262159 -> decoded OK
+size=393216 mode=one-write compressed=393234 -> decoded OK
+size=393216 mode=data-then-empty-last compressed=393234 -> decoded OK

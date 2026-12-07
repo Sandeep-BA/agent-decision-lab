@@ -1,0 +1,16 @@
+{
+  "source": "Recorded on December 7, 2026 against PostgreSQL 18.4 (Windows build) with the table built by opclass_check.SETUP. Run demo.py --live to regenerate against your own server.",
+  "result": {
+    "containment status": {"opc_ops": ["opc_ops_gin"], "opc_path": ["opc_path_gin"]},
+    "containment array element": {"opc_ops": ["opc_ops_gin"], "opc_path": ["opc_path_gin"]},
+    "jsonpath exists": {"opc_ops": ["opc_ops_gin"], "opc_path": ["opc_path_gin"]},
+    "jsonpath predicate": {"opc_ops": ["opc_ops_gin"], "opc_path": ["opc_path_gin"]},
+    "key exists": {"opc_ops": ["opc_ops_gin"], "opc_path": []},
+    "text extraction equality": {"opc_ops": [], "opc_path": ["opc_path_status"]}
+  },
+  "article_measurements": {
+    "note": "From the larger 200,000-row run described in the article, not re-measured by the tests.",
+    "index_mib": {"jsonb_ops": 30.0, "jsonb_path_ops": 22.2, "status_expression_btree": 1.3},
+    "build_seconds": {"jsonb_ops": 5.91, "jsonb_path_ops": 3.73}
+  }
+}

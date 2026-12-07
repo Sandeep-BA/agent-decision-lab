@@ -1,0 +1,31 @@
+# Synthetic policies for Belgavi's Book Store, trust domain books.internal.
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: checkout-deny-outside-domain
+  namespace: checkout
+spec:
+  selector:
+    matchLabels:
+      app: checkout
+  action: DENY
+  rules:
+    - from:
+        - source:
+            notTrustDomains: ["books.internal"]
+---
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: checkout-allow-orders
+  namespace: checkout
+spec:
+  selector:
+    matchLabels:
+      app: checkout
+  action: ALLOW
+  rules:
+    - from:
+        - source:
+            namespaces: ["orders"]
+            trustDomains: ["books.internal"]

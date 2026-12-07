@@ -1,0 +1,101 @@
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: catalogue-deny-partner-search
+  namespace: catalogue
+spec:
+  action: DENY
+  rules:
+    - from:
+        - source:
+            namespaces: ["search"]
+            trustDomains: ["partner.example"]
+---
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: catalogue-allow-own-domain
+  namespace: catalogue
+spec:
+  action: ALLOW
+  rules:
+    - from:
+        - source:
+            trustDomains: ["books.internal"]
+---
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: returns-deny-condition
+  namespace: returns
+spec:
+  action: DENY
+  rules:
+    - when:
+        - key: source.trustDomain
+          values: ["partner.example"]
+---
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: returns-allow-condition
+  namespace: returns
+spec:
+  action: ALLOW
+  rules:
+    - when:
+        - key: source.trustDomain
+          values: ["books.internal"]
+---
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: reviews-allow-wildcard-principals
+  namespace: reviews
+spec:
+  action: ALLOW
+  rules:
+    - from:
+        - source:
+            principals: ["*/ns/reviews/sa/*"]
+            trustDomains: ["books.internal"]
+---
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: reviews-deny-odd-wildcard
+  namespace: reviews
+spec:
+  action: DENY
+  rules:
+    - from:
+        - source:
+            notTrustDomains: ["books.*.internal"]
+---
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: payments-waypoint-policy
+  namespace: payments
+spec:
+  targetRefs:
+    - kind: Gateway
+      group: gateway.networking.k8s.io
+      name: payments-waypoint
+  action: DENY
+  rules:
+    - from:
+        - source:
+            notTrustDomains: ["books.internal"]
+---
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: search-allow-namespace
+  namespace: search
+spec:
+  action: ALLOW
+  rules:
+    - from:
+        - source:
+            namespaces: ["catalogue"]
