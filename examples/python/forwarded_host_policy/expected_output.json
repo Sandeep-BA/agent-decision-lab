@@ -1,0 +1,16 @@
+{
+  "storefront-behind-lb": [
+    "micronaut.server.host-resolution.allow-x-forwarded is ignored by Micronaut; use micronaut.server.host-resolution.allow-xforwarded",
+    "X-Forwarded-* from the proxy is ignored in 5.3: generated links and HTTPS redirects use the internal host and scheme"
+  ],
+  "storefront-fixed": [],
+  "helpdesk-local-jenya": [
+    "requests for Host helpdesk.test:8080 get 421 Misdirected Request",
+    "requests from origin http://localhost:5173 get 403"
+  ],
+  "helpdesk-local-jenya-fixed": [],
+  "internal-reports": [],
+  "admin-tooling": [
+    "management endpoint calls from origin https://ops.example get 403"
+  ]
+}

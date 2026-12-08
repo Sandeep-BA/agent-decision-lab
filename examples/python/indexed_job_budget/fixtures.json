@@ -1,0 +1,55 @@
+{
+  "_note": "Synthetic. Belgavi's Book Store nightly cover-thumbnail rebuild: 100 shards of the catalog, one pod per shard.",
+  "scripts": {
+    "scattered_transient": {
+      "3": ["fail", "ok"], "11": ["fail", "ok"], "19": ["fail", "ok"], "27": ["fail", "ok"],
+      "38": ["fail", "ok"], "46": ["fail", "ok"], "55": ["fail", "ok"], "63": ["fail", "ok"],
+      "71": ["fail", "ok"], "89": ["fail", "ok"]
+    },
+    "one_bad_shard": {
+      "3": ["fail", "ok"], "11": ["fail", "ok"], "27": ["fail", "ok"], "55": ["fail", "ok"],
+      "71": ["fail", "ok"], "42": ["always_fail"]
+    },
+    "broken_image": {
+      "0": ["always_fail"], "1": ["always_fail"], "2": ["always_fail"], "3": ["always_fail"],
+      "4": ["always_fail"], "5": ["always_fail"], "6": ["always_fail"], "7": ["always_fail"],
+      "8": ["always_fail"], "9": ["always_fail"], "10": ["always_fail"], "11": ["always_fail"],
+      "12": ["always_fail"], "13": ["always_fail"], "14": ["always_fail"], "15": ["always_fail"],
+      "16": ["always_fail"], "17": ["always_fail"], "18": ["always_fail"], "19": ["always_fail"],
+      "20": ["always_fail"], "21": ["always_fail"], "22": ["always_fail"], "23": ["always_fail"],
+      "24": ["always_fail"], "25": ["always_fail"], "26": ["always_fail"], "27": ["always_fail"],
+      "28": ["always_fail"], "29": ["always_fail"], "30": ["always_fail"], "31": ["always_fail"],
+      "32": ["always_fail"], "33": ["always_fail"], "34": ["always_fail"], "35": ["always_fail"],
+      "36": ["always_fail"], "37": ["always_fail"], "38": ["always_fail"], "39": ["always_fail"],
+      "40": ["always_fail"], "41": ["always_fail"], "42": ["always_fail"], "43": ["always_fail"],
+      "44": ["always_fail"], "45": ["always_fail"], "46": ["always_fail"], "47": ["always_fail"],
+      "48": ["always_fail"], "49": ["always_fail"], "50": ["always_fail"], "51": ["always_fail"],
+      "52": ["always_fail"], "53": ["always_fail"], "54": ["always_fail"], "55": ["always_fail"],
+      "56": ["always_fail"], "57": ["always_fail"], "58": ["always_fail"], "59": ["always_fail"],
+      "60": ["always_fail"], "61": ["always_fail"], "62": ["always_fail"], "63": ["always_fail"],
+      "64": ["always_fail"], "65": ["always_fail"], "66": ["always_fail"], "67": ["always_fail"],
+      "68": ["always_fail"], "69": ["always_fail"], "70": ["always_fail"], "71": ["always_fail"],
+      "72": ["always_fail"], "73": ["always_fail"], "74": ["always_fail"], "75": ["always_fail"],
+      "76": ["always_fail"], "77": ["always_fail"], "78": ["always_fail"], "79": ["always_fail"],
+      "80": ["always_fail"], "81": ["always_fail"], "82": ["always_fail"], "83": ["always_fail"],
+      "84": ["always_fail"], "85": ["always_fail"], "86": ["always_fail"], "87": ["always_fail"],
+      "88": ["always_fail"], "89": ["always_fail"], "90": ["always_fail"], "91": ["always_fail"],
+      "92": ["always_fail"], "93": ["always_fail"], "94": ["always_fail"], "95": ["always_fail"],
+      "96": ["always_fail"], "97": ["always_fail"], "98": ["always_fail"], "99": ["always_fail"]
+    }
+  },
+  "cases": [
+    {"name": "transient_global_default", "script": "scattered_transient",
+     "spec": {"completions": 100, "parallelism": 10}},
+    {"name": "transient_per_index_1", "script": "scattered_transient",
+     "spec": {"completions": 100, "parallelism": 10, "backoffLimitPerIndex": 1}},
+    {"name": "bad_shard_global_default", "script": "one_bad_shard",
+     "spec": {"completions": 100, "parallelism": 10}},
+    {"name": "bad_shard_per_index_2", "script": "one_bad_shard",
+     "spec": {"completions": 100, "parallelism": 10, "backoffLimitPerIndex": 2}},
+    {"name": "broken_image_per_index_2", "script": "broken_image",
+     "spec": {"completions": 100, "parallelism": 10, "backoffLimitPerIndex": 2}},
+    {"name": "broken_image_per_index_2_max_failed_5", "script": "broken_image",
+     "spec": {"completions": 100, "parallelism": 10, "backoffLimitPerIndex": 2, "maxFailedIndexes": 5}}
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "model": "qwen2.5:1.5b",
+    "server": "Ollama 0.40.18",
+    "by_size": {
+      "6": {
+        "correct": 22,
+        "requests": 24,
+        "median_prompt_tokens": 487.5,
+        "confusions": {
+          "track_shipment -> None": 1,
+          "track_shipment -> get_order_status": 1
+        }
+      },
+      "24": {
+        "correct": 22,
+        "requests": 24,
+        "median_prompt_tokens": 1428.5,
+        "confusions": {
+          "start_return -> request_exchange": 1,
+          "update_shipping_address -> update_customer_address": 1
+        }
+      },
+      "60": {
+        "correct": 23,
+        "requests": 24,
+        "median_prompt_tokens": 3107.5,
+        "confusions": {
+          "start_return -> request_exchange": 1
+        }
+      }
+    }
+  },
+  {
+    "model": "llama3.2:latest",
+    "server": "Ollama 0.40.18",
+    "by_size": {
+      "6": {
+        "correct": 23,
+        "requests": 24,
+        "median_prompt_tokens": 513.5,
+        "confusions": {
+          "track_shipment -> get_order_status": 1
+        }
+      },
+      "24": {
+        "correct": 23,
+        "requests": 24,
+        "median_prompt_tokens": 1497.5,
+        "confusions": {
+          "track_shipment -> get_carrier_contact": 1
+        }
+      },
+      "60": {
+        "correct": 17,
+        "requests": 24,
+        "median_prompt_tokens": 3249.5,
+        "confusions": {
+          "start_return -> None": 1,
+          "track_shipment -> get_carrier_contact": 1,
+          "track_shipment -> get_case_history": 1,
+          "update_shipping_address -> change_delivery_date": 3,
+          "update_shipping_address -> update_customer_address": 1
+        }
+      }
+    }
+  }
+]

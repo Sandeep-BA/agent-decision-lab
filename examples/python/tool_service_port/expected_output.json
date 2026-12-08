@@ -1,0 +1,55 @@
+{
+  "rows": [
+    {
+      "request": "own order, covered",
+      "web_status": 200,
+      "web": "ok",
+      "agent": "ok",
+      "direct_repository": "ok",
+      "agent_events": [
+        {
+          "type": "AddressChanged",
+          "order": "ORD-1042",
+          "by": "agent",
+          "case": "CASE-4410"
+        }
+      ]
+    },
+    {
+      "request": "own order, shipped",
+      "web_status": 409,
+      "web": "already_shipped",
+      "agent": "already_shipped",
+      "direct_repository": "ok",
+      "agent_events": []
+    },
+    {
+      "request": "other customer's order",
+      "web_status": 404,
+      "web": "order_not_found",
+      "agent": "order_not_found",
+      "direct_repository": "ok",
+      "agent_events": []
+    },
+    {
+      "request": "outside area",
+      "web_status": 422,
+      "web": "outside_delivery_area",
+      "agent": "outside_delivery_area",
+      "direct_repository": "ok",
+      "agent_events": []
+    },
+    {
+      "request": "unknown order",
+      "web_status": 404,
+      "web": "order_not_found",
+      "agent": "order_not_found",
+      "direct_repository": "KeyError",
+      "agent_events": []
+    }
+  ],
+  "inventory": [
+    "set_order_address_row: calls repository:OrderRepository.set_address, not an approved application service",
+    "refund_override: calls admin_endpoint:/admin/refunds/force, not an approved application service"
+  ]
+}

@@ -1,0 +1,7 @@
+# Author: Sandeep Belgavi. Recorded with CPython 3.13 on Windows x64 (packages released on or before 2026-12-05).
+fastapi==0.165.2
+pydantic==2.14.4
+pydantic_core==2.50.5
+starlette==1.10.0
+httpx==0.29.0
+python-multipart==0.0.34

@@ -1,0 +1,64 @@
+{
+  "reserved_5_only": {
+    "outcome": "good_messages_dead_lettered",
+    "processed": 1000,
+    "dead_lettered": 500,
+    "receives": 3250,
+    "throttled_ticks": 119,
+    "drained_at": 120,
+    "first_dead_letter_at": 102,
+    "warnings": []
+  },
+  "max_concurrency_5": {
+    "outcome": "no_throttling",
+    "processed": 1500,
+    "dead_lettered": 0,
+    "receives": 1500,
+    "throttled_ticks": 0,
+    "drained_at": 180,
+    "first_dead_letter_at": null,
+    "warnings": []
+  },
+  "max_receive_count_5": {
+    "outcome": "throttled_but_delivered",
+    "processed": 1500,
+    "dead_lettered": 0,
+    "receives": 4000,
+    "throttled_ticks": 173,
+    "drained_at": 180,
+    "first_dead_letter_at": null,
+    "warnings": []
+  },
+  "halve_backoff": {
+    "outcome": "throttled_but_delivered",
+    "processed": 1500,
+    "dead_lettered": 0,
+    "receives": 1500,
+    "throttled_ticks": 145,
+    "drained_at": 180,
+    "first_dead_letter_at": null,
+    "warnings": []
+  },
+  "reserved_10_max_10": {
+    "outcome": "no_throttling",
+    "processed": 1500,
+    "dead_lettered": 0,
+    "receives": 1500,
+    "throttled_ticks": 0,
+    "drained_at": 91,
+    "first_dead_letter_at": null,
+    "warnings": []
+  },
+  "max_above_reserved": {
+    "outcome": "throttled_but_delivered",
+    "processed": 1500,
+    "dead_lettered": 0,
+    "receives": 1500,
+    "throttled_ticks": 173,
+    "drained_at": 180,
+    "first_dead_letter_at": null,
+    "warnings": [
+      "maximum concurrency 10 is above reserved concurrency 5"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_note": "Synthetic Belgavi's Book Store catalog collections and roles.",
+  "aliases": {"Books": "Books_v3"},
+  "collections": {
+    "Books_v3": {"count": 47800, "answers": {"CASE-4410 book": "isbn-978-0-00-000441-0"}},
+    "Books_v4": {"count": 48000, "answers": {"CASE-4410 book": "isbn-978-0-00-000441-0"}},
+    "Books_v5_partial": {"count": 31000, "answers": {"CASE-4410 book": "isbn-978-0-00-000441-0"}},
+    "Scratch_tmp": {"count": 12, "answers": {}}
+  },
+  "roles": {
+    "tanishka-scratch-pre-fix": {"update_aliases": ["Scratch_*"], "server": "1.39.4"},
+    "tanishka-scratch-1-41-1": {"update_aliases": ["Scratch_*"], "server": "1.41.1"},
+    "catalog-release": {"update_aliases": ["Books_*"], "server": "1.41.1"},
+    "too-broad": {"update_aliases": ["*"], "server": "1.41.1"}
+  },
+  "expected_count": 48000,
+  "probes": {"CASE-4410 book": "isbn-978-0-00-000441-0"},
+  "attempts": [
+    {"role": "tanishka-scratch-pre-fix", "alias": "Books", "new": "Scratch_tmp"},
+    {"role": "tanishka-scratch-1-41-1", "alias": "Books", "new": "Scratch_tmp"},
+    {"role": "too-broad", "alias": "Books", "new": "Scratch_tmp"},
+    {"role": "catalog-release", "alias": "Books", "new": "Books_v5_partial"},
+    {"role": "catalog-release", "alias": "Books", "new": "Books_v4"}
+  ]
+}

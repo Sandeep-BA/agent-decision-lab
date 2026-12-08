@@ -1,0 +1,68 @@
+[
+  {
+    "role": "tanishka-scratch-pre-fix",
+    "server": "1.39.4",
+    "to": "Scratch_tmp",
+    "permission": "ok",
+    "cutover": null,
+    "audit": [],
+    "alias_now": "Books_v3"
+  },
+  {
+    "role": "tanishka-scratch-1-41-1",
+    "server": "1.41.1",
+    "to": "Scratch_tmp",
+    "permission": "403: no update_aliases on Scratch_tmp",
+    "cutover": null,
+    "audit": [],
+    "alias_now": "Books_v3"
+  },
+  {
+    "role": "too-broad",
+    "server": "1.41.1",
+    "to": "Scratch_tmp",
+    "permission": "ok",
+    "cutover": null,
+    "audit": [],
+    "alias_now": "Books_v3"
+  },
+  {
+    "role": "catalog-release",
+    "server": "1.41.1",
+    "to": "Books_v5_partial",
+    "permission": "ok",
+    "cutover": {
+      "moved": false,
+      "reason": "Books_v5_partial holds 31000 objects, expected 48000"
+    },
+    "audit": [
+      {
+        "alias": "Books",
+        "from": "Books_v3",
+        "to": "Books_v5_partial",
+        "result": "refused: Books_v5_partial holds 31000 objects, expected 48000"
+      }
+    ],
+    "alias_now": "Books_v3"
+  },
+  {
+    "role": "catalog-release",
+    "server": "1.41.1",
+    "to": "Books_v4",
+    "permission": "ok",
+    "cutover": {
+      "moved": true,
+      "reason": "ok",
+      "rollback_to": "Books_v3"
+    },
+    "audit": [
+      {
+        "alias": "Books",
+        "from": "Books_v3",
+        "to": "Books_v4",
+        "result": "moved"
+      }
+    ],
+    "alias_now": "Books_v4"
+  }
+]

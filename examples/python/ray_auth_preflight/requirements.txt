@@ -1,0 +1,3 @@
+# Author: Sandeep Belgavi. preflight.py and its tests use the Python standard library only.
+# The optional local probe (ray_probe.py) was recorded with this pin on CPython 3.13.5, Windows x64:
+#   ray==2.61.0
