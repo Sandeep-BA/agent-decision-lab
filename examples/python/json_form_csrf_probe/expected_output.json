@@ -1,0 +1,90 @@
+{
+ "versions": {
+  "fastapi": "0.165.2",
+  "pydantic": "2.14.4",
+  "starlette": "1.10.0"
+ },
+ "rows": [
+  {
+   "probe": "typed body, application/json",
+   "path": "/cases/note",
+   "status": 200
+  },
+  {
+   "probe": "typed body, text/plain",
+   "path": "/cases/note",
+   "status": 422
+  },
+  {
+   "probe": "typed body, no content type",
+   "path": "/cases/note",
+   "status": 422
+  },
+  {
+   "probe": "Json[Note] body, application/json object",
+   "path": "/cases/note-json",
+   "status": 422
+  },
+  {
+   "probe": "Json[Note] body, application/json string",
+   "path": "/cases/note-json",
+   "status": 200
+  },
+  {
+   "probe": "Json[Note] body, text/plain",
+   "path": "/cases/note-json",
+   "status": 200
+  },
+  {
+   "probe": "Json[Note] body, no content type",
+   "path": "/cases/note-json",
+   "status": 200
+  },
+  {
+   "probe": "Json[Note] form field, urlencoded",
+   "path": "/cases/note-form",
+   "status": 200
+  },
+  {
+   "probe": "Json[Note] form field, multipart",
+   "path": "/cases/note-form",
+   "status": 200
+  },
+  {
+   "probe": "guarded form, other origin",
+   "path": "/cases/note-form-guarded",
+   "status": 403
+  },
+  {
+   "probe": "guarded form, own origin",
+   "path": "/cases/note-form-guarded",
+   "status": 200
+  }
+ ],
+ "stored": [
+  "typed",
+  "json-body",
+  "json-body",
+  "json-body",
+  "json-form",
+  "json-form",
+  "json-form-guarded"
+ ],
+ "json_params": [
+  [
+   "/cases/note-json",
+   "note",
+   "Body"
+  ],
+  [
+   "/cases/note-form",
+   "note",
+   "Form"
+  ],
+  [
+   "/cases/note-form-guarded",
+   "note",
+   "Form"
+  ]
+ ]
+}

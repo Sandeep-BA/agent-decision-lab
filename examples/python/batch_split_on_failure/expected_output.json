@@ -1,0 +1,68 @@
+[
+  {
+    "design": "retry_whole_by_position",
+    "batch_size": 8,
+    "per_customer": false,
+    "calls": 3,
+    "tokens": 6240,
+    "correct": 6,
+    "misattributed": 1,
+    "healthy_lost": 8,
+    "review_queue": [],
+    "cross_customer_exposures": 150
+  },
+  {
+    "design": "bisect",
+    "batch_size": 8,
+    "per_customer": false,
+    "calls": 9,
+    "tokens": 12160,
+    "correct": 15,
+    "misattributed": 0,
+    "healthy_lost": 0,
+    "review_queue": [
+      "CASE-5111"
+    ],
+    "cross_customer_exposures": 128
+  },
+  {
+    "design": "per_item",
+    "batch_size": 8,
+    "per_customer": false,
+    "calls": 11,
+    "tokens": 12800,
+    "correct": 15,
+    "misattributed": 0,
+    "healthy_lost": 0,
+    "review_queue": [
+      "CASE-5111"
+    ],
+    "cross_customer_exposures": 100
+  },
+  {
+    "design": "retry_whole_by_position",
+    "batch_size": 1,
+    "per_customer": false,
+    "calls": 17,
+    "tokens": 16320,
+    "correct": 15,
+    "misattributed": 0,
+    "healthy_lost": 0,
+    "review_queue": [],
+    "cross_customer_exposures": 0
+  },
+  {
+    "design": "bisect",
+    "batch_size": 8,
+    "per_customer": true,
+    "calls": 10,
+    "tokens": 11680,
+    "correct": 15,
+    "misattributed": 0,
+    "healthy_lost": 0,
+    "review_queue": [
+      "CASE-5111"
+    ],
+    "cross_customer_exposures": 0
+  }
+]

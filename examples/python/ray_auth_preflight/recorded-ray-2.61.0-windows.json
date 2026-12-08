@@ -1,0 +1,45 @@
+{
+ "ray": "2.61.0",
+ "python": "3.13.5",
+ "platform": "win32",
+ "rows": [
+  {
+   "case": "default (no RAY_AUTH_MODE)",
+   "env": {},
+   "exit": 0,
+   "init": "ok",
+   "token_file": true,
+   "token_chars": 64
+  },
+  {
+   "case": "RAY_AUTH_MODE=disabled",
+   "env": {
+    "RAY_AUTH_MODE": "disabled"
+   },
+   "exit": 0,
+   "init": "ok",
+   "token_file": false,
+   "token_chars": 0
+  },
+  {
+   "case": "RAY_AUTH_MODE=off",
+   "env": {
+    "RAY_AUTH_MODE": "off"
+   },
+   "exit": 0,
+   "init": "ValueError: Invalid RAY_AUTH_MODE 'off': set it to 'token' or 'disabled'.",
+   "token_file": false,
+   "token_chars": 0
+  },
+  {
+   "case": "RAY_AUTH_MODE empty",
+   "env": {
+    "RAY_AUTH_MODE": ""
+   },
+   "exit": 0,
+   "init": "ValueError: Invalid RAY_AUTH_MODE '': set it to 'token' or 'disabled'.",
+   "token_file": false,
+   "token_chars": 0
+  }
+ ]
+}

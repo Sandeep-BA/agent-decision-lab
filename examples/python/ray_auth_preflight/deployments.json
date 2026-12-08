@@ -1,0 +1,22 @@
+{
+  "_note": "Synthetic descriptions of Belgavi's Book Store Ray deployments before upgrading to 2.61.0.",
+  "deployments": [
+    {"name": "recommendations-training", "ray_auth_mode": null,
+     "nodes": [{"name": "head", "has_token": true}, {"name": "gpu-worker-1", "has_token": false}],
+     "clients": [{"name": "notebook-geetha", "has_token": false}],
+     "scrape_jobs": [{"name": "prometheus-ray", "sends_token": false}]},
+    {"name": "search-embeddings-serve", "ray_auth_mode": "",
+     "nodes": [{"name": "head", "has_token": false}]},
+    {"name": "batch-inference-open", "ray_auth_mode": "disabled",
+     "nodes": [{"name": "head"}, {"name": "worker"}],
+     "proxies": [{"name": "dashboard-sso-proxy", "adds_authorization": true}]},
+    {"name": "kuberay-1-8-unchanged-manifest", "ray_auth_mode": null, "kuberay": "1.8",
+     "nodes": [{"name": "head", "has_token": true}]},
+    {"name": "kuberay-1-7-unchanged-manifest", "ray_auth_mode": null, "kuberay": "1.7",
+     "nodes": [{"name": "head", "has_token": true}]},
+    {"name": "ready", "ray_auth_mode": "token", "kuberay": "1.8", "auth_options_token": true,
+     "nodes": [{"name": "head", "has_token": true}, {"name": "worker", "has_token": true}],
+     "clients": [{"name": "ci-runner", "has_token": true}],
+     "scrape_jobs": [{"name": "prometheus-ray", "sends_token": true}]}
+  ]
+}

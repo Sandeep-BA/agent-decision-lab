@@ -1,0 +1,18 @@
+{
+  "_note": "Synthetic Belgavi's Book Store Traefik resources. Option values: null = unset.",
+  "options": {
+    "empty_list": [],
+    "unset": null,
+    "operator_only": ["traefik"]
+  },
+  "resources": [
+    {"namespace": "storefront", "kind": "IngressRoute", "name": "catalog",
+     "refs": ["catalog-web", "security-headers@file"]},
+    {"namespace": "helpdesk", "kind": "IngressRoute", "name": "cases",
+     "refs": ["cases-api", "security-headers@file"]},
+    {"namespace": "traefik", "kind": "IngressRoute", "name": "dashboard",
+     "refs": ["api@internal", "operator-auth"]},
+    {"namespace": "orders", "kind": "IngressRoute", "name": "orders",
+     "refs": ["orders-api", "orders-ratelimit"]}
+  ]
+}

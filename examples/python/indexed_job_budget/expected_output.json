@@ -1,0 +1,68 @@
+{
+  "transient_global_default": {
+    "status": "Failed",
+    "reason": "BackoffLimitExceeded",
+    "completed_indexes": 53,
+    "failed_indexes": "",
+    "unfinished_indexes": 47,
+    "never_started": 40,
+    "pods_created": 60,
+    "failed_pods": 7,
+    "rounds": 6
+  },
+  "transient_per_index_1": {
+    "status": "Complete",
+    "reason": null,
+    "completed_indexes": 100,
+    "failed_indexes": "",
+    "unfinished_indexes": 0,
+    "never_started": 0,
+    "pods_created": 110,
+    "failed_pods": 10,
+    "rounds": 11
+  },
+  "bad_shard_global_default": {
+    "status": "Failed",
+    "reason": "BackoffLimitExceeded",
+    "completed_indexes": 99,
+    "failed_indexes": "",
+    "unfinished_indexes": 1,
+    "never_started": 0,
+    "pods_created": 106,
+    "failed_pods": 7,
+    "rounds": 11
+  },
+  "bad_shard_per_index_2": {
+    "status": "Failed",
+    "reason": "FailedIndexes",
+    "completed_indexes": 99,
+    "failed_indexes": "42",
+    "unfinished_indexes": 0,
+    "never_started": 0,
+    "pods_created": 107,
+    "failed_pods": 8,
+    "rounds": 12
+  },
+  "broken_image_per_index_2": {
+    "status": "Failed",
+    "reason": "FailedIndexes",
+    "completed_indexes": 0,
+    "failed_indexes": "0-99",
+    "unfinished_indexes": 0,
+    "never_started": 0,
+    "pods_created": 300,
+    "failed_pods": 300,
+    "rounds": 30
+  },
+  "broken_image_per_index_2_max_failed_5": {
+    "status": "Failed",
+    "reason": "MaxFailedIndexesExceeded",
+    "completed_indexes": 0,
+    "failed_indexes": "0-9",
+    "unfinished_indexes": 90,
+    "never_started": 0,
+    "pods_created": 210,
+    "failed_pods": 210,
+    "rounds": 21
+  }
+}

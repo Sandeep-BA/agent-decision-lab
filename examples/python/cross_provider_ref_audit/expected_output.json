@@ -1,0 +1,48 @@
+{
+  "empty_list": {
+    "option": [],
+    "breaks_on_upgrade": [
+      {
+        "namespace": "storefront",
+        "name": "catalog",
+        "ref": "security-headers@file",
+        "allowed": true,
+        "kind": "IngressRoute"
+      },
+      {
+        "namespace": "helpdesk",
+        "name": "cases",
+        "ref": "security-headers@file",
+        "allowed": true,
+        "kind": "IngressRoute"
+      },
+      {
+        "namespace": "traefik",
+        "name": "dashboard",
+        "ref": "api@internal",
+        "allowed": true,
+        "kind": "IngressRoute"
+      }
+    ],
+    "rejected_after_fix": [
+      "storefront/catalog -> security-headers@file",
+      "helpdesk/cases -> security-headers@file",
+      "traefik/dashboard -> api@internal"
+    ]
+  },
+  "unset": {
+    "option": null,
+    "breaks_on_upgrade": [],
+    "rejected_after_fix": []
+  },
+  "operator_only": {
+    "option": [
+      "traefik"
+    ],
+    "breaks_on_upgrade": [],
+    "rejected_after_fix": [
+      "storefront/catalog -> security-headers@file",
+      "helpdesk/cases -> security-headers@file"
+    ]
+  }
+}

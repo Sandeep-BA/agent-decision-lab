@@ -1,0 +1,21 @@
+{
+  "recommendations-training": [
+    "node gpu-worker-1 has no token and will be rejected",
+    "client notebook-geetha has no token and will be rejected",
+    "scrape job prometheus-ray will get 401"
+  ],
+  "search-embeddings-serve": [
+    "RAY_AUTH_MODE='' fails at startup in 2.61",
+    "node head has no token and will be rejected"
+  ],
+  "batch-inference-open": [
+    "proxy dashboard-sso-proxy must strip Authorization headers"
+  ],
+  "kuberay-1-8-unchanged-manifest": [
+    "KubeRay 1.8 sets RAY_AUTH_MODE=disabled: authentication stays off"
+  ],
+  "kuberay-1-7-unchanged-manifest": [
+    "KubeRay 1.7 without authOptions: head fails with 'no authentication token was found'"
+  ],
+  "ready": []
+}

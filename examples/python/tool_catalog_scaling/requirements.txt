@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. No third-party packages; Python 3.13 standard library only.
+# The live probe needs a local Ollama server (recorded with Ollama 0.40.18); it is not a pip package.

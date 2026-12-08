@@ -1,0 +1,661 @@
+{
+ "server": "Ollama 0.40.18",
+ "model": "qwen2.5:1.5b",
+ "num_ctx": 16384,
+ "live": true,
+ "recorded_utc": "2026-12-08T05:50:11Z",
+ "options": {
+  "temperature": 0,
+  "seed": 7
+ },
+ "rows": [
+  {
+   "size": 6,
+   "request": "Has order ORD-1042 left the warehouse yet?",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 486,
+   "total_ms": 4516
+  },
+  {
+   "size": 6,
+   "request": "What stage is ORD-2210 at right now?",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 486,
+   "total_ms": 237
+  },
+  {
+   "size": 6,
+   "request": "Is my order ORD-3318 packed?",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 484,
+   "total_ms": 208
+  },
+  {
+   "size": 6,
+   "request": "Tell me whether ORD-4002 was delivered.",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 485,
+   "total_ms": 206
+  },
+  {
+   "size": 6,
+   "request": "Where exactly is the parcel for ORD-1042 at the moment?",
+   "gold": "track_shipment",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 489,
+   "total_ms": 210
+  },
+  {
+   "size": 6,
+   "request": "Show the carrier scans for ORD-2210.",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 485,
+   "total_ms": 204
+  },
+  {
+   "size": 6,
+   "request": "The courier says out for delivery for ORD-3318; what were the last events?",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 493,
+   "total_ms": 216
+  },
+  {
+   "size": 6,
+   "request": "Which depot did the ORD-4002 parcel pass through?",
+   "gold": "track_shipment",
+   "chosen": null,
+   "calls": 0,
+   "prompt_tokens": 487,
+   "total_ms": 275
+  },
+  {
+   "size": 6,
+   "request": "I want to send back two books from ORD-1042, they are the wrong edition.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 494,
+   "total_ms": 249
+  },
+  {
+   "size": 6,
+   "request": "Please open a return for ORD-2210, the novel was a duplicate gift.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 492,
+   "total_ms": 250
+  },
+  {
+   "size": 6,
+   "request": "ORD-3318 arrived but I no longer need it, how do I return it? Start it for me.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 498,
+   "total_ms": 253
+  },
+  {
+   "size": 6,
+   "request": "Begin a return on ORD-4002 because the atlas is too large.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 490,
+   "total_ms": 248
+  },
+  {
+   "size": 6,
+   "request": "Has the warehouse received my return RET-77?",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 484,
+   "total_ms": 195
+  },
+  {
+   "size": 6,
+   "request": "What is happening with return RET-81?",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 483,
+   "total_ms": 199
+  },
+  {
+   "size": 6,
+   "request": "Was RET-90 inspected already?",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 481,
+   "total_ms": 197
+  },
+  {
+   "size": 6,
+   "request": "Status of my return RET-102 please.",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 484,
+   "total_ms": 198
+  },
+  {
+   "size": 6,
+   "request": "I need the invoice for ORD-1042 for my expense claim.",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 489,
+   "total_ms": 207
+  },
+  {
+   "size": 6,
+   "request": "Send me the billing document for ORD-2210.",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 486,
+   "total_ms": 203
+  },
+  {
+   "size": 6,
+   "request": "Where can I download the tax invoice of ORD-3318?",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 488,
+   "total_ms": 211
+  },
+  {
+   "size": 6,
+   "request": "My company needs a PDF invoice for ORD-4002.",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 487,
+   "total_ms": 201
+  },
+  {
+   "size": 6,
+   "request": "Deliver ORD-1042 to 12 Lake Road instead, it has not shipped.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 494,
+   "total_ms": 264
+  },
+  {
+   "size": 6,
+   "request": "Change the address on ORD-2210 to 4 Hill Street.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 489,
+   "total_ms": 255
+  },
+  {
+   "size": 6,
+   "request": "ORD-3318 should go to my office at 9 Park Lane.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 490,
+   "total_ms": 257
+  },
+  {
+   "size": 6,
+   "request": "Please redirect ORD-4002 before it ships to 77 River View.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 491,
+   "total_ms": 258
+  },
+  {
+   "size": 24,
+   "request": "Has order ORD-1042 left the warehouse yet?",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 1427,
+   "total_ms": 355
+  },
+  {
+   "size": 24,
+   "request": "What stage is ORD-2210 at right now?",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 1427,
+   "total_ms": 222
+  },
+  {
+   "size": 24,
+   "request": "Is my order ORD-3318 packed?",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 1425,
+   "total_ms": 218
+  },
+  {
+   "size": 24,
+   "request": "Tell me whether ORD-4002 was delivered.",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 1426,
+   "total_ms": 219
+  },
+  {
+   "size": 24,
+   "request": "Where exactly is the parcel for ORD-1042 at the moment?",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 1430,
+   "total_ms": 218
+  },
+  {
+   "size": 24,
+   "request": "Show the carrier scans for ORD-2210.",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 1426,
+   "total_ms": 215
+  },
+  {
+   "size": 24,
+   "request": "The courier says out for delivery for ORD-3318; what were the last events?",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 1434,
+   "total_ms": 219
+  },
+  {
+   "size": 24,
+   "request": "Which depot did the ORD-4002 parcel pass through?",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 1428,
+   "total_ms": 220
+  },
+  {
+   "size": 24,
+   "request": "I want to send back two books from ORD-1042, they are the wrong edition.",
+   "gold": "start_return",
+   "chosen": "request_exchange",
+   "calls": 1,
+   "prompt_tokens": 1435,
+   "total_ms": 381
+  },
+  {
+   "size": 24,
+   "request": "Please open a return for ORD-2210, the novel was a duplicate gift.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 1433,
+   "total_ms": 260
+  },
+  {
+   "size": 24,
+   "request": "ORD-3318 arrived but I no longer need it, how do I return it? Start it for me.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 1439,
+   "total_ms": 258
+  },
+  {
+   "size": 24,
+   "request": "Begin a return on ORD-4002 because the atlas is too large.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 1431,
+   "total_ms": 273
+  },
+  {
+   "size": 24,
+   "request": "Has the warehouse received my return RET-77?",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 1425,
+   "total_ms": 206
+  },
+  {
+   "size": 24,
+   "request": "What is happening with return RET-81?",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 1424,
+   "total_ms": 202
+  },
+  {
+   "size": 24,
+   "request": "Was RET-90 inspected already?",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 1422,
+   "total_ms": 205
+  },
+  {
+   "size": 24,
+   "request": "Status of my return RET-102 please.",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 1425,
+   "total_ms": 206
+  },
+  {
+   "size": 24,
+   "request": "I need the invoice for ORD-1042 for my expense claim.",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 1430,
+   "total_ms": 206
+  },
+  {
+   "size": 24,
+   "request": "Send me the billing document for ORD-2210.",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 1427,
+   "total_ms": 212
+  },
+  {
+   "size": 24,
+   "request": "Where can I download the tax invoice of ORD-3318?",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 1429,
+   "total_ms": 215
+  },
+  {
+   "size": 24,
+   "request": "My company needs a PDF invoice for ORD-4002.",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 1428,
+   "total_ms": 207
+  },
+  {
+   "size": 24,
+   "request": "Deliver ORD-1042 to 12 Lake Road instead, it has not shipped.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 1435,
+   "total_ms": 271
+  },
+  {
+   "size": 24,
+   "request": "Change the address on ORD-2210 to 4 Hill Street.",
+   "gold": "update_shipping_address",
+   "chosen": "update_customer_address",
+   "calls": 1,
+   "prompt_tokens": 1430,
+   "total_ms": 264
+  },
+  {
+   "size": 24,
+   "request": "ORD-3318 should go to my office at 9 Park Lane.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 1431,
+   "total_ms": 262
+  },
+  {
+   "size": 24,
+   "request": "Please redirect ORD-4002 before it ships to 77 River View.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 1432,
+   "total_ms": 271
+  },
+  {
+   "size": 60,
+   "request": "Has order ORD-1042 left the warehouse yet?",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 3106,
+   "total_ms": 578
+  },
+  {
+   "size": 60,
+   "request": "What stage is ORD-2210 at right now?",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 3106,
+   "total_ms": 257
+  },
+  {
+   "size": 60,
+   "request": "Is my order ORD-3318 packed?",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 3104,
+   "total_ms": 257
+  },
+  {
+   "size": 60,
+   "request": "Tell me whether ORD-4002 was delivered.",
+   "gold": "get_order_status",
+   "chosen": "get_order_status",
+   "calls": 1,
+   "prompt_tokens": 3105,
+   "total_ms": 237
+  },
+  {
+   "size": 60,
+   "request": "Where exactly is the parcel for ORD-1042 at the moment?",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 3109,
+   "total_ms": 237
+  },
+  {
+   "size": 60,
+   "request": "Show the carrier scans for ORD-2210.",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 3105,
+   "total_ms": 256
+  },
+  {
+   "size": 60,
+   "request": "The courier says out for delivery for ORD-3318; what were the last events?",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 3113,
+   "total_ms": 237
+  },
+  {
+   "size": 60,
+   "request": "Which depot did the ORD-4002 parcel pass through?",
+   "gold": "track_shipment",
+   "chosen": "track_shipment",
+   "calls": 1,
+   "prompt_tokens": 3107,
+   "total_ms": 256
+  },
+  {
+   "size": 60,
+   "request": "I want to send back two books from ORD-1042, they are the wrong edition.",
+   "gold": "start_return",
+   "chosen": "request_exchange",
+   "calls": 1,
+   "prompt_tokens": 3114,
+   "total_ms": 335
+  },
+  {
+   "size": 60,
+   "request": "Please open a return for ORD-2210, the novel was a duplicate gift.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 3112,
+   "total_ms": 294
+  },
+  {
+   "size": 60,
+   "request": "ORD-3318 arrived but I no longer need it, how do I return it? Start it for me.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 3118,
+   "total_ms": 307
+  },
+  {
+   "size": 60,
+   "request": "Begin a return on ORD-4002 because the atlas is too large.",
+   "gold": "start_return",
+   "chosen": "start_return",
+   "calls": 1,
+   "prompt_tokens": 3110,
+   "total_ms": 299
+  },
+  {
+   "size": 60,
+   "request": "Has the warehouse received my return RET-77?",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 3104,
+   "total_ms": 227
+  },
+  {
+   "size": 60,
+   "request": "What is happening with return RET-81?",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 3103,
+   "total_ms": 226
+  },
+  {
+   "size": 60,
+   "request": "Was RET-90 inspected already?",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 3101,
+   "total_ms": 222
+  },
+  {
+   "size": 60,
+   "request": "Status of my return RET-102 please.",
+   "gold": "get_return_status",
+   "chosen": "get_return_status",
+   "calls": 1,
+   "prompt_tokens": 3104,
+   "total_ms": 237
+  },
+  {
+   "size": 60,
+   "request": "I need the invoice for ORD-1042 for my expense claim.",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 3109,
+   "total_ms": 225
+  },
+  {
+   "size": 60,
+   "request": "Send me the billing document for ORD-2210.",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 3106,
+   "total_ms": 224
+  },
+  {
+   "size": 60,
+   "request": "Where can I download the tax invoice of ORD-3318?",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 3108,
+   "total_ms": 247
+  },
+  {
+   "size": 60,
+   "request": "My company needs a PDF invoice for ORD-4002.",
+   "gold": "get_invoice",
+   "chosen": "get_invoice",
+   "calls": 1,
+   "prompt_tokens": 3107,
+   "total_ms": 223
+  },
+  {
+   "size": 60,
+   "request": "Deliver ORD-1042 to 12 Lake Road instead, it has not shipped.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 3114,
+   "total_ms": 288
+  },
+  {
+   "size": 60,
+   "request": "Change the address on ORD-2210 to 4 Hill Street.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 3109,
+   "total_ms": 283
+  },
+  {
+   "size": 60,
+   "request": "ORD-3318 should go to my office at 9 Park Lane.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 3110,
+   "total_ms": 282
+  },
+  {
+   "size": 60,
+   "request": "Please redirect ORD-4002 before it ships to 77 River View.",
+   "gold": "update_shipping_address",
+   "chosen": "update_shipping_address",
+   "calls": 1,
+   "prompt_tokens": 3111,
+   "total_ms": 289
+  }
+ ]
+}

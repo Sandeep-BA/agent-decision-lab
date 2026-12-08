@@ -1,0 +1,11 @@
+{
+  "_note": "Synthetic. A Belgavi's Book Store help-desk backlog of case messages arriving at once.",
+  "scenarios": [
+    {"name": "reserved_5_only", "params": {}},
+    {"name": "max_concurrency_5", "params": {"max_concurrency": 5}},
+    {"name": "max_receive_count_5", "params": {"max_receive_count": 5}},
+    {"name": "halve_backoff", "params": {"backoff": "halve"}},
+    {"name": "reserved_10_max_10", "params": {"reserved": 10, "max_concurrency": 10}},
+    {"name": "max_above_reserved", "params": {"max_concurrency": 10}}
+  ]
+}

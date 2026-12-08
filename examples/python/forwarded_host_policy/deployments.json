@@ -1,0 +1,18 @@
+{
+  "_note": "Synthetic Belgavi's Book Store services before upgrading to Micronaut 5.3.0.",
+  "deployments": [
+    {"name": "storefront-behind-lb", "bind": "0.0.0.0", "proxy_sets": "x-forwarded",
+     "config_keys": ["micronaut.server.host-resolution.allow-x-forwarded"]},
+    {"name": "storefront-fixed", "bind": "0.0.0.0", "proxy_sets": "x-forwarded",
+     "config_keys": ["micronaut.server.host-resolution.allow-xforwarded"]},
+    {"name": "helpdesk-local-jenya", "bind": "127.0.0.1",
+     "reached_as": ["localhost:8080", "helpdesk.test:8080"],
+     "browser_origins": ["http://localhost:5173"]},
+    {"name": "helpdesk-local-jenya-fixed", "bind": "127.0.0.1",
+     "reached_as": ["localhost:8080", "helpdesk.test:8080"], "allowed_hosts_on_loopback": ["helpdesk.test"],
+     "browser_origins": ["http://localhost:5173"], "cors_allowed_origins": ["http://localhost:5173"]},
+    {"name": "internal-reports", "bind": "0.0.0.0", "reached_as": ["reports.internal"]},
+    {"name": "admin-tooling", "bind": "0.0.0.0", "browser_origins": ["https://ops.example"],
+     "calls_management_endpoints": true}
+  ]
+}

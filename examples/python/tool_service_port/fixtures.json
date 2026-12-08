@@ -1,0 +1,22 @@
+{
+  "_note": "Synthetic Belgavi's Book Store orders. Postcodes are invented.",
+  "orders": {
+    "ORD-1042": {"customer": "C-JENYA", "status": "packing", "address": "4 Hill Street 560001"},
+    "ORD-1043": {"customer": "C-JENYA", "status": "shipped", "address": "4 Hill Street 560001"},
+    "ORD-2071": {"customer": "C-GEETHA", "status": "packing", "address": "9 Lake Road 560034"}
+  },
+  "area": ["560001", "560034", "560076"],
+  "requests": [
+    {"name": "own order, covered", "customer": "C-JENYA", "order_id": "ORD-1042", "address": "12 Lake Road 560034"},
+    {"name": "own order, shipped", "customer": "C-JENYA", "order_id": "ORD-1043", "address": "12 Lake Road 560034"},
+    {"name": "other customer's order", "customer": "C-JENYA", "order_id": "ORD-2071", "address": "12 Lake Road 560034"},
+    {"name": "outside area", "customer": "C-GEETHA", "order_id": "ORD-2071", "address": "1 Far Lane 999999"},
+    {"name": "unknown order", "customer": "C-GEETHA", "order_id": "ORD-9999", "address": "9 Lake Road 560034"}
+  ],
+  "registry": [
+    {"name": "update_shipping_address", "target": "service:ChangeDeliveryAddress"},
+    {"name": "get_order_status", "target": "service:GetOrderStatus"},
+    {"name": "set_order_address_row", "target": "repository:OrderRepository.set_address"},
+    {"name": "refund_override", "target": "admin_endpoint:/admin/refunds/force"}
+  ]
+}
