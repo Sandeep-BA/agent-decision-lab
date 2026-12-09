@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. No Python packages; Python 3.13 standard library only.
+# Java probes: org.postgresql:postgresql:42.7.15 (fetched by get_jar.py with SHA-1 check), JDK 17 or newer.

@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. No Python packages; Python 3.13 standard library only.
+# Node probe dependencies are pinned in probe/package.json and probe/package-lock.json.

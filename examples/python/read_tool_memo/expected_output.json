@@ -1,0 +1,30 @@
+[
+  {
+    "mode": "none",
+    "tool_calls": 14,
+    "backend_calls": 14,
+    "memo_hits": 0,
+    "stale_results": 0
+  },
+  {
+    "mode": "naive",
+    "tool_calls": 14,
+    "backend_calls": 7,
+    "memo_hits": 7,
+    "stale_results": 2
+  },
+  {
+    "mode": "canonical_no_invalidate",
+    "tool_calls": 14,
+    "backend_calls": 6,
+    "memo_hits": 8,
+    "stale_results": 2
+  },
+  {
+    "mode": "canonical",
+    "tool_calls": 14,
+    "backend_calls": 7,
+    "memo_hits": 7,
+    "stale_results": 0
+  }
+]

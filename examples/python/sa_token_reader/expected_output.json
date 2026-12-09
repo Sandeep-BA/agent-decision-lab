@@ -1,0 +1,57 @@
+{
+  "startup_cached_1h": {
+    "ttl": 3600,
+    "client": "startup",
+    "max_age": 300,
+    "start": 0,
+    "retry": false,
+    "requests": 1080,
+    "unauthorized": 720,
+    "first_unauthorized_at": 3600,
+    "tokens_issued": 4
+  },
+  "reread_5min_1h_worst": {
+    "ttl": 3600,
+    "client": "reread",
+    "max_age": 300,
+    "start": 0,
+    "retry": false,
+    "requests": 1110,
+    "unauthorized": 0,
+    "first_unauthorized_at": null,
+    "tokens_issued": 4
+  },
+  "reread_5min_10min_worst": {
+    "ttl": 600,
+    "client": "reread",
+    "max_age": 300,
+    "start": 30,
+    "retry": false,
+    "requests": 207,
+    "unauthorized": 24,
+    "first_unauthorized_at": 600,
+    "tokens_issued": 5
+  },
+  "reread_5min_10min_retry_worst": {
+    "ttl": 600,
+    "client": "reread",
+    "max_age": 300,
+    "start": 0,
+    "retry": true,
+    "requests": 210,
+    "unauthorized": 0,
+    "first_unauthorized_at": null,
+    "tokens_issued": 5
+  },
+  "reread_1min_10min_worst": {
+    "ttl": 600,
+    "client": "reread",
+    "max_age": 60,
+    "start": 0,
+    "retry": false,
+    "requests": 186,
+    "unauthorized": 0,
+    "first_unauthorized_at": null,
+    "tokens_issued": 4
+  }
+}

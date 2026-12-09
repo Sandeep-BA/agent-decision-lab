@@ -1,0 +1,56 @@
+{
+ "sdkVersion": "2.5.0",
+ "otel": true,
+ "structuredOnly_content": [
+  {
+   "type": "text",
+   "text": "{\"caseId\":\"CASE-4102\",\"status\":\"awaiting_return\",\"refundDue\":18.5}"
+  }
+ ],
+ "explicitEmpty_content": [],
+ "serverSawMeta": {
+  "traceparent": "00-33136fd275bb3f953872c2fdc20f6b1f-564e18ba8c10f676-01"
+ },
+ "spans": [
+  {
+   "name": "initialize",
+   "kind": 1,
+   "traceId": "75cf4c1b"
+  },
+  {
+   "name": "initialize",
+   "kind": 2,
+   "traceId": "75cf4c1b"
+  },
+  {
+   "name": "notifications/initialized",
+   "kind": 2,
+   "traceId": "711075d2"
+  },
+  {
+   "name": "notifications/initialized",
+   "kind": 1,
+   "traceId": "711075d2"
+  },
+  {
+   "name": "tools/call return_status",
+   "kind": 1,
+   "traceId": "33136fd2"
+  },
+  {
+   "name": "tools/call return_status",
+   "kind": 2,
+   "traceId": "33136fd2"
+  },
+  {
+   "name": "tools/call return_status_empty_content",
+   "kind": 1,
+   "traceId": "2da415b9"
+  },
+  {
+   "name": "tools/call return_status_empty_content",
+   "kind": 2,
+   "traceId": "2da415b9"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+netty=4.2.21.Final
+A 100-continue, CL over max(4), default aggregator: response=413 connClose=false inbound=GET /admin inboundCount=1 open=true
+B unsupported Expect value, default aggregator:     response=417 connClose=false inbound=GET /admin inboundCount=1 open=true
+C 100-continue, closeOnExpectationFailed=true:      response=413 connClose=false inbound=GET /admin inboundCount=1 open=false
+D :authority userinfo -> Host: returns.example@other.example

@@ -1,0 +1,31 @@
+[
+  {
+    "name": "returns-cache (synthetic, before the upgrade)",
+    "info_server": "# Server\nvalkey_version:9.2.1\nredis_mode:standalone\n",
+    "acl_list": "user default on nopass sanitize-payload ~* &* +@all\nuser orders_app on #<sha256-redacted> ~orders:* &* +@read +@write +@scripting\nuser sentinel_user on #<sha256-redacted> resetchannels &__sentinel__:hello +@all\nuser ops_admin on #<sha256-redacted> ~* &* +@all\n",
+    "admins": ["ops_admin"],
+    "sentinel_user": "sentinel_user",
+    "sentinel": {
+      "config_get": {"resolve-hostnames": "yes", "announce-hostnames": "yes"},
+      "conf": "port 26379\nsentinel monitor returns-primary 10.0.0.11 6379 2\nsentinel auth-user returns-primary sentinel_user\nsentinel resolve-hostnames yes\nsentinel announce-hostnames yes\nsentinel client-reconfig-script returns-primary /tmp/x.sh\n",
+      "baseline": ["port 26379", "sentinel monitor returns-primary 10.0.0.11 6379 2", "sentinel auth-user returns-primary sentinel_user", "sentinel resolve-hostnames yes", "sentinel announce-hostnames yes"]
+    }
+  },
+  {
+    "name": "returns-cache (synthetic, after upgrade and ACL changes)",
+    "info_server": "# Server\nvalkey_version:9.2.2\nredis_mode:standalone\n",
+    "acl_list": "user default off sanitize-payload resetchannels -@all\nuser orders_app on #<sha256-redacted> ~orders:* resetchannels &orders:events +@read +@write +@scripting -script|debug\nuser sentinel_user on #<sha256-redacted> resetchannels &__sentinel__:hello +@all -script|debug\nuser ops_admin on #<sha256-redacted> ~* &* +@all\n",
+    "admins": ["ops_admin"],
+    "sentinel_user": "sentinel_user",
+    "sentinel": {
+      "config_get": {"resolve-hostnames": "no", "announce-hostnames": "no"},
+      "conf": "port 26379\nsentinel monitor returns-primary 10.0.0.11 6379 2\nsentinel auth-user returns-primary sentinel_user\n",
+      "baseline": ["port 26379", "sentinel monitor returns-primary 10.0.0.11 6379 2", "sentinel auth-user returns-primary sentinel_user"]
+    }
+  },
+  {
+    "name": "catalog-cache (synthetic, Redis line without a listed patch)",
+    "info_server": "# Server\nredis_version:7.4.6\n",
+    "acl_list": "user default off resetchannels -@all\nuser catalog_app on #<sha256-redacted> ~catalog:* resetchannels &catalog:* +@read\n"
+  }
+]

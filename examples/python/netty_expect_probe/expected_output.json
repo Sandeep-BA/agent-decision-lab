@@ -1,0 +1,20 @@
+[
+  {
+    "netty": "4.2.21.Final",
+    "expect_scenarios_that_smuggle": [
+      "A",
+      "B",
+      "C"
+    ],
+    "close_on_failure_says_connection_close": false,
+    "authority_userinfo_forwarded_as_host": true,
+    "fixed": false
+  },
+  {
+    "netty": "4.2.22.Final",
+    "expect_scenarios_that_smuggle": [],
+    "close_on_failure_says_connection_close": true,
+    "authority_userinfo_forwarded_as_host": false,
+    "fixed": true
+  }
+]

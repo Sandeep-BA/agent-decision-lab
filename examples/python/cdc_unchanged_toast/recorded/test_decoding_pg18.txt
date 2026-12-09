@@ -1,0 +1,9 @@
+server 18.4
+== replica identity default; stored sizes notes=12000 (text length 12000), attachment=9016
+   table public.book_case: UPDATE: id[integer]:1 status[text]:'refund_review' notes[text]:unchanged-toast-datum attachment[jsonb]:unchanged-toast-datum
+   table public.book_case: UPDATE: id[integer]:1 status[text]:'refund_review' notes[text]:'d4bc6d5c...(12000 chars)' attachment[jsonb]:unchanged-toast-datum
+   table public.book_case: UPDATE: id[integer]:1 status[text]:'closed' notes[text]:unchanged-toast-datum attachment[jsonb]:unchanged-toast-datum
+== replica identity full; stored sizes notes=12000 (text length 12000), attachment=9016
+   table public.book_case: UPDATE: old-key: id[integer]:1 status[text]:'open' notes[text]:'4358b500...(12000 chars)' attachment[jsonb]:'{"scan": "53aefec0...(long)"}' new-tuple: id[integer]:1 status[text]:'refund_review' notes[text]:unchanged-toast-datum attachment[jsonb]:unchanged-toast-datum
+   table public.book_case: UPDATE: old-key: id[integer]:1 status[text]:'refund_review' notes[text]:'4358b500...(12000 chars)' attachment[jsonb]:'{"scan": "53aefec0...(long)"}' new-tuple: id[integer]:1 status[text]:'refund_review' notes[text]:'d4bc6d5c...(12000 chars)' attachment[jsonb]:unchanged-toast-datum
+   table public.book_case: UPDATE: old-key: id[integer]:1 status[text]:'refund_review' notes[text]:'d4bc6d5c...(12000 chars)' attachment[jsonb]:'{"scan": "53aefec0...(long)"}' new-tuple: id[integer]:1 status[text]:'closed' notes[text]:unchanged-toast-datum attachment[jsonb]:unchanged-toast-datum

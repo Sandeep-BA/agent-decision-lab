@@ -1,0 +1,23 @@
+{
+  "per_tool_with_edit": {
+    "refund": 18.5,
+    "approved_final": 18.5
+  },
+  "staged_with_edit": {
+    "attempts": 2,
+    "conflicts": 1,
+    "written": 5,
+    "refund": 12.0,
+    "approved_final": 12.0
+  },
+  "per_tool_crash_before_4": {
+    "received": 1,
+    "on_hand": 5,
+    "ledger_rows": 1,
+    "notes": 0,
+    "status": "open"
+  },
+  "staged_crash_before_4": {
+    "unchanged": true
+  }
+}

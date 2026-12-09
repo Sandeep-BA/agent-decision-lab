@@ -1,0 +1,8 @@
+{
+ "sdkVersion": "2.4.0",
+ "otel": false,
+ "structuredOnly_content": [],
+ "explicitEmpty_content": [],
+ "serverSawMeta": null,
+ "spans": null
+}

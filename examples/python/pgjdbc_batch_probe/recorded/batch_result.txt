@@ -1,0 +1,7 @@
+driver=PostgreSQL JDBC Driver 42.7.15 java=23.0.2
+rewrite=false clean 1000 rows autocommit=false: ok counts.length=1000 distinct=[1] rowsAfter=1000
+rewrite=false dup at 500 autocommit=false:    BatchUpdateException counts.length=1000 okOrNoInfo=0 EXECUTE_FAILED=1000 distinct=[-3] msg=Batch entry 499 ... rowsAfter=0
+rewrite=false dup at 500 autocommit=true:     BatchUpdateException counts.length=1000 okOrNoInfo=255 EXECUTE_FAILED=745 distinct=[-3, 1] msg=Batch entry 499 ... rowsAfter=255
+rewrite=true clean 1000 rows autocommit=false: ok counts.length=1000 distinct=[-2] rowsAfter=1000
+rewrite=true dup at 500 autocommit=false:    BatchUpdateException counts.length=1000 okOrNoInfo=0 EXECUTE_FAILED=1000 distinct=[-3] msg=Batch entry 0 ... rowsAfter=0
+rewrite=true dup at 500 autocommit=true:     BatchUpdateException counts.length=1000 okOrNoInfo=0 EXECUTE_FAILED=1000 distinct=[-3] msg=Batch entry 0 ... rowsAfter=0
