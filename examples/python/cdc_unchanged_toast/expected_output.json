@@ -1,0 +1,196 @@
+[
+  {
+    "identity": "default",
+    "rule": "overwrite_null",
+    "snapshot": true,
+    "unfilled_markers": 0,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "default",
+    "rule": "overwrite_null",
+    "snapshot": false,
+    "unfilled_markers": 0,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "default",
+    "rule": "placeholder",
+    "snapshot": true,
+    "unfilled_markers": 0,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "default",
+    "rule": "placeholder",
+    "snapshot": false,
+    "unfilled_markers": 0,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "default",
+    "rule": "keep_previous",
+    "snapshot": true,
+    "unfilled_markers": 0,
+    "wrong_columns": [],
+    "correct": true
+  },
+  {
+    "identity": "default",
+    "rule": "keep_previous",
+    "snapshot": false,
+    "unfilled_markers": 4,
+    "wrong_columns": [
+      "attachment"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "default",
+    "rule": "from_old_tuple",
+    "snapshot": true,
+    "unfilled_markers": 5,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "default",
+    "rule": "from_old_tuple",
+    "snapshot": false,
+    "unfilled_markers": 5,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "default",
+    "rule": "refetch",
+    "snapshot": true,
+    "unfilled_markers": 0,
+    "wrong_columns": [],
+    "correct": true
+  },
+  {
+    "identity": "default",
+    "rule": "refetch",
+    "snapshot": false,
+    "unfilled_markers": 0,
+    "wrong_columns": [],
+    "correct": true
+  },
+  {
+    "identity": "full",
+    "rule": "overwrite_null",
+    "snapshot": true,
+    "unfilled_markers": 0,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "full",
+    "rule": "overwrite_null",
+    "snapshot": false,
+    "unfilled_markers": 0,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "full",
+    "rule": "placeholder",
+    "snapshot": true,
+    "unfilled_markers": 0,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "full",
+    "rule": "placeholder",
+    "snapshot": false,
+    "unfilled_markers": 0,
+    "wrong_columns": [
+      "attachment",
+      "notes"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "full",
+    "rule": "keep_previous",
+    "snapshot": true,
+    "unfilled_markers": 0,
+    "wrong_columns": [],
+    "correct": true
+  },
+  {
+    "identity": "full",
+    "rule": "keep_previous",
+    "snapshot": false,
+    "unfilled_markers": 4,
+    "wrong_columns": [
+      "attachment"
+    ],
+    "correct": false
+  },
+  {
+    "identity": "full",
+    "rule": "from_old_tuple",
+    "snapshot": true,
+    "unfilled_markers": 0,
+    "wrong_columns": [],
+    "correct": true
+  },
+  {
+    "identity": "full",
+    "rule": "from_old_tuple",
+    "snapshot": false,
+    "unfilled_markers": 0,
+    "wrong_columns": [],
+    "correct": true
+  },
+  {
+    "identity": "full",
+    "rule": "refetch",
+    "snapshot": true,
+    "unfilled_markers": 0,
+    "wrong_columns": [],
+    "correct": true
+  },
+  {
+    "identity": "full",
+    "rule": "refetch",
+    "snapshot": false,
+    "unfilled_markers": 0,
+    "wrong_columns": [],
+    "correct": true
+  }
+]

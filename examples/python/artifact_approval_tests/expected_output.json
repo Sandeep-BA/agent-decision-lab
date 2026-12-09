@@ -1,0 +1,34 @@
+{
+  "same_inputs_no_scrubbers": {
+    "unchanged": 0,
+    "presentation_change": 5,
+    "decision_change": 0,
+    "decision_changes": []
+  },
+  "same_inputs_with_scrubbers": {
+    "unchanged": 5,
+    "presentation_change": 0,
+    "decision_change": 0,
+    "decision_changes": []
+  },
+  "new_template": {
+    "unchanged": 0,
+    "presentation_change": 5,
+    "decision_change": 0,
+    "decision_changes": []
+  },
+  "new_recording": {
+    "unchanged": 4,
+    "presentation_change": 0,
+    "decision_change": 1,
+    "decision_changes": [
+      {
+        "case_id": "CASE-6304",
+        "fields": [
+          "action",
+          "amount"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+driver=PostgreSQL JDBC Driver 42.7.15, rewrite=false, 1000 rows, PostgreSQL 18.4, recorded December 9, 2026
+dup at 256 autocommit=true: BatchUpdateException counts.length=1000 okOrNoInfo=255 EXECUTE_FAILED=745 distinct=[-3, 1] msg=Batch entry 255 ... rowsAfter=255
+dup at 600 autocommit=true: BatchUpdateException counts.length=1000 okOrNoInfo=510 EXECUTE_FAILED=490 distinct=[-3, 1] msg=Batch entry 599 ... rowsAfter=510
+dup at 900 autocommit=true: BatchUpdateException counts.length=1000 okOrNoInfo=765 EXECUTE_FAILED=235 distinct=[-3, 1] msg=Batch entry 899 ... rowsAfter=765

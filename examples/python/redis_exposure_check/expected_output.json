@@ -1,0 +1,69 @@
+[
+  {
+    "name": "returns-cache (synthetic, before the upgrade)",
+    "product": "valkey",
+    "version": "9.2.1",
+    "version_status": "upgrade_to_9.2.2",
+    "users_publish_hello": [
+      "default",
+      "orders_app"
+    ],
+    "users_publish_any_channel": [
+      "default",
+      "orders_app"
+    ],
+    "users_script_debug": [
+      "default",
+      "orders_app",
+      "sentinel_user"
+    ],
+    "default_user_open": true,
+    "sentinel": {
+      "hostname_mode_on": true,
+      "unexpected_lines": [
+        "sentinel client-reconfig-script returns-primary /tmp/x.sh"
+      ]
+    },
+    "actions": [
+      "upgrade: upgrade to 9.2.2",
+      "ACL SETUSER default resetchannels <only the channels it uses>",
+      "ACL SETUSER orders_app resetchannels <only the channels it uses>",
+      "ACL SETUSER default -script|debug",
+      "ACL SETUSER orders_app -script|debug",
+      "ACL SETUSER sentinel_user -script|debug",
+      "ACL SETUSER default off (test in staging first)",
+      "inspect sentinel.conf: lines not in the baseline"
+    ],
+    "exposed": true
+  },
+  {
+    "name": "returns-cache (synthetic, after upgrade and ACL changes)",
+    "product": "valkey",
+    "version": "9.2.2",
+    "version_status": "patched",
+    "users_publish_hello": [],
+    "users_publish_any_channel": [],
+    "users_script_debug": [],
+    "default_user_open": false,
+    "sentinel": {
+      "hostname_mode_on": false,
+      "unexpected_lines": []
+    },
+    "actions": [],
+    "exposed": false
+  },
+  {
+    "name": "catalog-cache (synthetic, Redis line without a listed patch)",
+    "product": "redis",
+    "version": "7.4.6",
+    "version_status": "no_patched_release_listed_for_this_line",
+    "users_publish_hello": [],
+    "users_publish_any_channel": [],
+    "users_script_debug": [],
+    "default_user_open": false,
+    "actions": [
+      "upgrade: no patched release listed for this line"
+    ],
+    "exposed": true
+  }
+]

@@ -1,0 +1,13 @@
+{
+ "sdkVersion": "2.5.0",
+ "otel": false,
+ "structuredOnly_content": [
+  {
+   "type": "text",
+   "text": "{\"caseId\":\"CASE-4102\",\"status\":\"awaiting_return\",\"refundDue\":18.5}"
+  }
+ ],
+ "explicitEmpty_content": [],
+ "serverSawMeta": null,
+ "spans": null
+}

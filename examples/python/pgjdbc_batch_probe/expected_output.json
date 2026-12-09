@@ -1,0 +1,69 @@
+[
+  {
+    "rewrite": false,
+    "autocommit": false,
+    "failing_row": null,
+    "rows_committed": 1000,
+    "counts": {
+      "1": 1000
+    },
+    "statements": 1000,
+    "error_names_entry": null
+  },
+  {
+    "rewrite": false,
+    "autocommit": false,
+    "failing_row": 499,
+    "rows_committed": 0,
+    "counts": {
+      "-3": 1000
+    },
+    "statements": 1000,
+    "error_names_entry": 499
+  },
+  {
+    "rewrite": false,
+    "autocommit": true,
+    "failing_row": 499,
+    "rows_committed": 255,
+    "counts": {
+      "1": 255,
+      "-3": 745
+    },
+    "statements": 1000,
+    "error_names_entry": 499
+  },
+  {
+    "rewrite": true,
+    "autocommit": false,
+    "failing_row": null,
+    "rows_committed": 1000,
+    "counts": {
+      "-2": 1000
+    },
+    "statements": 6,
+    "error_names_entry": null
+  },
+  {
+    "rewrite": true,
+    "autocommit": false,
+    "failing_row": 499,
+    "rows_committed": 0,
+    "counts": {
+      "-3": 1000
+    },
+    "statements": 6,
+    "error_names_entry": 0
+  },
+  {
+    "rewrite": true,
+    "autocommit": true,
+    "failing_row": 499,
+    "rows_committed": 0,
+    "counts": {
+      "-3": 1000
+    },
+    "statements": 6,
+    "error_names_entry": 0
+  }
+]

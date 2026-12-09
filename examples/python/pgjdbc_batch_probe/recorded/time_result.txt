@@ -1,0 +1,10 @@
+rewrite=false rows=20000 ms=208
+rewrite=true rows=20000 ms=147
+rewrite=false rows=20000 ms=172
+rewrite=true rows=20000 ms=153
+rewrite=false rows=20000 ms=225
+rewrite=true rows=20000 ms=151
+rewrite=false rows=20000 ms=227
+rewrite=true rows=20000 ms=154
+rewrite=false rows=20000 ms=237
+rewrite=true rows=20000 ms=186

@@ -1,0 +1,18 @@
+{
+  "naive": {
+    "order_id": "ORD-7731",
+    "city": "Pune",
+    "api_key": "<added by hook>"
+  },
+  "fixed": {
+    "order_id": "ORD-7731",
+    "city": "Pune"
+  },
+  "fixed_after_city_normalized": {
+    "order_id": "ORD-7731"
+  },
+  "fixed_call_not_found": {},
+  "fixed_duplicate_id": {},
+  "canary_leaks_naive": true,
+  "canary_leaks_fixed": false
+}

@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. No Python packages; Python 3.13 standard library only.
+# Java probe: io.netty 4.2.21.Final and 4.2.22.Final jars, fetched by get_jars.py with SHA-1 checks; JDK 17 or newer.

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "result-2.4.0.json",
+    "sdk": "2.4.0",
+    "structured_only_gets_text_block": false,
+    "text_block_equals_structured_content": false,
+    "explicit_empty_content_kept": true,
+    "server_saw_traceparent": false,
+    "traceparent_trace_matches_call_span": false,
+    "tool_calls_with_one_trace": [],
+    "tool_calls_with_split_trace": []
+  },
+  {
+    "file": "result-2.5.0.json",
+    "sdk": "2.5.0",
+    "structured_only_gets_text_block": true,
+    "text_block_equals_structured_content": true,
+    "explicit_empty_content_kept": true,
+    "server_saw_traceparent": false,
+    "traceparent_trace_matches_call_span": false,
+    "tool_calls_with_one_trace": [],
+    "tool_calls_with_split_trace": []
+  },
+  {
+    "file": "result-2.5.0-otel.json",
+    "sdk": "2.5.0",
+    "structured_only_gets_text_block": true,
+    "text_block_equals_structured_content": true,
+    "explicit_empty_content_kept": true,
+    "server_saw_traceparent": true,
+    "traceparent_trace_matches_call_span": true,
+    "tool_calls_with_one_trace": [
+      "tools/call return_status",
+      "tools/call return_status_empty_content"
+    ],
+    "tool_calls_with_split_trace": []
+  }
+]
