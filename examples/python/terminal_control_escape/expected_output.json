@@ -1,0 +1,30 @@
+{
+  "clear screen in an agent name": {
+    "escaped": "triage\\x1b[2J",
+    "found": [
+      "CSI (cursor, erase, colour)"
+    ]
+  },
+  "OSC 8 hyperlink in tool output": {
+    "escaped": "\\x1b]8;;https://example.invalid/pay\\x1b\\Track order\\x1b]8;;\\x1b\\",
+    "found": [
+      "OSC (title, hyperlink, clipboard)"
+    ]
+  },
+  "carriage return hides a prefix": {
+    "escaped": "refund approved: no\\x0drefund approved: yes",
+    "found": [
+      "bare carriage return (overwrite the line)"
+    ]
+  },
+  "tab and newline stay": {
+    "escaped": "line one\n\tline two",
+    "found": []
+  },
+  "C1 CSI byte": {
+    "escaped": "status \\x9b31mred",
+    "found": [
+      "C1 control"
+    ]
+  }
+}

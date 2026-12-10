@@ -1,0 +1,66 @@
+[
+  {
+    "policy": "skip_always",
+    "marker": false,
+    "cold_reconciles": 2,
+    "missed_reads": 20,
+    "skipped_writes": 48,
+    "memory_flushes": 0
+  },
+  {
+    "policy": "skip_always",
+    "marker": true,
+    "cold_reconciles": 1,
+    "missed_reads": 2,
+    "skipped_writes": 48,
+    "memory_flushes": 1
+  },
+  {
+    "policy": "skip_half_life",
+    "marker": false,
+    "cold_reconciles": 0,
+    "missed_reads": 20,
+    "skipped_writes": 45,
+    "memory_flushes": 0
+  },
+  {
+    "policy": "skip_half_life",
+    "marker": true,
+    "cold_reconciles": 0,
+    "missed_reads": 2,
+    "skipped_writes": 45,
+    "memory_flushes": 1
+  },
+  {
+    "policy": "always_write",
+    "marker": false,
+    "cold_reconciles": 0,
+    "missed_reads": 2,
+    "skipped_writes": 0,
+    "memory_flushes": 0
+  },
+  {
+    "policy": "always_write",
+    "marker": true,
+    "cold_reconciles": 0,
+    "missed_reads": 2,
+    "skipped_writes": 0,
+    "memory_flushes": 0
+  },
+  {
+    "policy": "skip_always",
+    "marker": false,
+    "cold_reconciles": 2,
+    "missed_reads": 0,
+    "skipped_writes": 48,
+    "memory_flushes": 0
+  },
+  {
+    "policy": "skip_half_life",
+    "marker": false,
+    "cold_reconciles": 0,
+    "missed_reads": 0,
+    "skipped_writes": 45,
+    "memory_flushes": 0
+  }
+]

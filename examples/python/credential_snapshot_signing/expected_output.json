@@ -1,0 +1,26 @@
+[
+  {
+    "lifetime_s": 3600,
+    "frozen": false,
+    "renewals_while_signing": 0,
+    "key_id": "example-access-key-1",
+    "token": "example-session-token-1",
+    "accepted": true
+  },
+  {
+    "lifetime_s": 840,
+    "frozen": false,
+    "renewals_while_signing": 3,
+    "key_id": "example-access-key-2",
+    "token": "example-session-token-4",
+    "accepted": false
+  },
+  {
+    "lifetime_s": 840,
+    "frozen": true,
+    "renewals_while_signing": 1,
+    "key_id": "example-access-key-2",
+    "token": "example-session-token-2",
+    "accepted": true
+  }
+]

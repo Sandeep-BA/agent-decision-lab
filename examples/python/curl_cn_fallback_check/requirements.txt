@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. find_cn_only_certs.py and its tests need:
+cryptography==51.0.1

@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. escape.py needs only the standard library.
+# The optional SDK probe used: openai-agents==0.26.2 and openai-agents==0.27.0 (separate virtual environments).
