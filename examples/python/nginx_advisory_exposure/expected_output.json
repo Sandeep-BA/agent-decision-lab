@@ -1,0 +1,38 @@
+[
+  {
+    "cve": "CVE-2026-137663",
+    "condition": "use-after-free if a subrequest is created while discarding the request body",
+    "config_meets_condition": true,
+    "evidence": "subrequest directives: auth_request"
+  },
+  {
+    "cve": "CVE-2026-141128",
+    "condition": "segfault with TLSv1.3 when a connection goes keepalive with a pending write",
+    "config_meets_condition": true,
+    "evidence": "TLS listener with TLSv1.3 allowed"
+  },
+  {
+    "cve": "CVE-2026-141132",
+    "condition": "buffer overflow with underscores_in_headers when proxying to FastCGI, SCGI or uwsgi",
+    "config_meets_condition": true,
+    "evidence": "underscores_in_headers on: True; backends: fastcgi_pass"
+  },
+  {
+    "cve": "CVE-2026-141133",
+    "condition": "memory disclosure via $document_root when root or alias use variables that may contain NUL",
+    "config_meets_condition": true,
+    "evidence": "root/alias with variables: 1; $document_root used: True"
+  },
+  {
+    "cve": "CVE-2026-141135",
+    "condition": "use-after-free in HTTP/3 with OCSP stapling or ssl_ocsp",
+    "config_meets_condition": true,
+    "evidence": "HTTP/3: True; OCSP stapling or ssl_ocsp: True"
+  },
+  {
+    "cve": "CVE-2026-141138",
+    "condition": "buffer overflow in ngx_http_mp4_module on a crafted mp4 file",
+    "config_meets_condition": false,
+    "evidence": "mp4 directive not found"
+  }
+]

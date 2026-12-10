@@ -1,0 +1,3 @@
+pinned only, right key: curl: (60) SSL: no alternative certificate subject name matches target hostname 'localhost'
+insecure+pin right key: ok
+insecure+pin wrong key: curl: (90) SSL: public key does not match pinned public key

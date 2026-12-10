@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. snapshot.py needs only the standard library.
+# botocore_probe.py used botocore==1.44.22 (resolved with uv --exclude-newer 2026-12-10).

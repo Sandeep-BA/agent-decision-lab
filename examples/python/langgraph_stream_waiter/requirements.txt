@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. waiter_pool.py needs only the standard library.
+# The optional LangGraph probe used langgraph==1.2.25 and langgraph==1.3.0 (resolved with uv --exclude-newer 2026-12-10).

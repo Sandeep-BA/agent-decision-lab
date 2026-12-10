@@ -1,0 +1,24 @@
+cert=cnonly curl=8.23.0_3 -> ok exit=0
+cert=cnonly curl=8.24.0_1 -> curl: (60) SSL: no alternative certificate subject name matches target hostname 'localhost'
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.
+ exit=60
+cert=san curl=8.23.0_3 -> ok exit=0
+cert=san curl=8.24.0_1 -> ok exit=0
+== 8.23.0_3
+curl: option --ntlm: the installed libcurl version does not support this
+curl: try 'curl --help' or 'curl --manual' for more information
+exit=0
+     --ntlm                        HTTP NTLM authentication
+     --ntlm-wb                     HTTP NTLM authentication with winbind
+     --proxy-ntlm                  NTLM authentication with the proxy
+== 8.24.0_1
+curl: option --ntlm: the installed libcurl version does not support this
+curl: try 'curl --help' or 'curl --manual' for more information
+exit=0
+     --ntlm                        HTTP NTLM authentication
+     --ntlm-wb                     HTTP NTLM authentication with winbind
+     --proxy-ntlm                  NTLM authentication with the proxy

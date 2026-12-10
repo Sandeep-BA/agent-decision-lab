@@ -1,0 +1,14 @@
+== OPA 1.23.1
+1 refunds.allow for roles [viewer]: {"result":false}
+2 orders.roles with breakglass=false: {"result":{"alice":{"granted":[]},"geetha":{"granted":[]}}}
+3 refunds.allow for roles [viewer]: {"result":false}
+4 orders.roles with breakglass=true: {"result":{"alice":{"granted":["admin"]},"geetha":{"granted":[]}}}
+5 refunds.allow for roles [viewer]: {"result":false}
+6 refunds.privileged for roles [viewer]: {"result":[]}
+== OPA 1.23.2
+1 refunds.allow for roles [viewer]: {"result":false}
+2 orders.roles with breakglass=false: {"result":{"alice":{"granted":[]},"geetha":{"granted":[]}}}
+3 refunds.allow for roles [viewer]: {"result":false}
+4 orders.roles with breakglass=true: {"result":{"alice":{"granted":["admin"]},"geetha":{"granted":[]}}}
+5 refunds.allow for roles [viewer]: {"result":false}
+6 refunds.privileged for roles [viewer]: {"result":[]}

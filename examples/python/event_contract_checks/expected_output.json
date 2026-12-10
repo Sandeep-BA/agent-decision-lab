@@ -1,0 +1,59 @@
+[
+  {
+    "change": "add_optional",
+    "BACKWARD": "accept",
+    "FORWARD": "accept",
+    "FULL": "accept",
+    "semantic_problems": []
+  },
+  {
+    "change": "add_required",
+    "BACKWARD": "reject",
+    "FORWARD": "accept",
+    "FULL": "reject",
+    "semantic_problems": []
+  },
+  {
+    "change": "remove_optional",
+    "BACKWARD": "accept",
+    "FORWARD": "accept",
+    "FULL": "accept",
+    "semantic_problems": []
+  },
+  {
+    "change": "remove_required",
+    "BACKWARD": "accept",
+    "FORWARD": "reject",
+    "FULL": "reject",
+    "semantic_problems": [
+      "required context field reason_code is missing"
+    ]
+  },
+  {
+    "change": "rename",
+    "BACKWARD": "reject",
+    "FORWARD": "reject",
+    "FULL": "reject",
+    "semantic_problems": [
+      "required context field amount is missing"
+    ]
+  },
+  {
+    "change": "unit_change",
+    "BACKWARD": "accept",
+    "FORWARD": "accept",
+    "FULL": "accept",
+    "semantic_problems": [
+      "amount 45000 is outside 1..600 INR (the order total)"
+    ]
+  },
+  {
+    "change": "enum_add",
+    "BACKWARD": "accept",
+    "FORWARD": "reject",
+    "FULL": "reject",
+    "semantic_problems": [
+      "reason_code damaged_in_transit is not in the agreed list"
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "case": "CASE-8101",
+    "approved": true,
+    "failed": [],
+    "explanation": [
+      "pass all of: 5 of 5 hold",
+      "  pass refund not above order total: refund 450.00, order total 450.00",
+      "  pass within return window: 8 days since delivery, limit 14",
+      "  pass any of: 1 of 2 hold",
+      "    pass book unopened: condition unopened",
+      "    FAIL arrived damaged: condition unopened",
+      "  pass fewer than 3 refunds this year: refunds this year: 0",
+      "  pass refund at most 2000: refund 450.00"
+    ]
+  },
+  {
+    "case": "CASE-8102",
+    "approved": false,
+    "failed": [
+      "within return window",
+      "book unopened",
+      "arrived damaged"
+    ],
+    "explanation": [
+      "FAIL all of: 3 of 5 hold",
+      "  pass refund not above order total: refund 450.00, order total 450.00",
+      "  FAIL within return window: 27 days since delivery, limit 14",
+      "  FAIL any of: 0 of 2 hold",
+      "    FAIL book unopened: condition opened",
+      "    FAIL arrived damaged: condition opened",
+      "  pass fewer than 3 refunds this year: refunds this year: 1",
+      "  pass refund at most 2000: refund 450.00"
+    ]
+  },
+  {
+    "case": "CASE-8103",
+    "approved": false,
+    "failed": [
+      "refund not above order total"
+    ],
+    "explanation": [
+      "FAIL all of: 4 of 5 hold",
+      "  FAIL refund not above order total: refund 500.00, order total 450.00",
+      "  pass within return window: 8 days since delivery, limit 30",
+      "  pass any of: 1 of 2 hold",
+      "    FAIL book unopened: condition damaged",
+      "    pass arrived damaged: condition damaged",
+      "  pass fewer than 3 refunds this year: refunds this year: 0",
+      "  pass refund at most 2000: refund 500.00"
+    ]
+  },
+  {
+    "case": "CASE-8104",
+    "approved": false,
+    "failed": [
+      "fewer than 3 refunds this year",
+      "refund at most 2000"
+    ],
+    "explanation": [
+      "FAIL all of: 3 of 5 hold",
+      "  pass refund not above order total: refund 2400.00, order total 3200.00",
+      "  pass within return window: 18 days since delivery, limit 30",
+      "  pass any of: 1 of 2 hold",
+      "    FAIL book unopened: condition damaged",
+      "    pass arrived damaged: condition damaged",
+      "  FAIL fewer than 3 refunds this year: refunds this year: 3",
+      "  FAIL refund at most 2000: refund 2400.00"
+    ]
+  },
+  {
+    "sql": "SELECT case_id FROM refund_proposals WHERE (refund <= order_total AND (decided_on - delivered_on) <= CASE WHEN customer_tier = 'member' THEN 30 ELSE 14 END AND (condition = 'unopened' OR condition = 'damaged') AND refunds_this_year < 3 AND refund <= 2000)"
+  }
+]

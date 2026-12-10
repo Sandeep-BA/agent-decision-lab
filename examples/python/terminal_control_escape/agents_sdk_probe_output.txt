@@ -1,0 +1,8 @@
+openai-agents 0.26.2
+raw ESC bytes in output: 2 | BEL bytes: 1 | tabs kept: True
+Last agent line (repr): '- Last agent: Agent(name="triage\x1b[2J\x1b]0;owned\x07\tok", ...)'
+agent.name unchanged: True
+openai-agents 0.27.0
+raw ESC bytes in output: 0 | BEL bytes: 0 | tabs kept: True
+Last agent line (repr): '- Last agent: Agent(name="triage\\x1b[2J\\x1b]0;owned\\x07\tok", ...)'
+agent.name unchanged: True

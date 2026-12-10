@@ -1,0 +1,7 @@
+botocore 1.44.22
+{'lifetime_min': 60, 'frozen': False, 'renewals_during_signing': 0, 'access_key_from_renewal': 1, 'token_from_renewal': 1, 'consistent': True}
+{'lifetime_min': 60, 'frozen': True, 'renewals_during_signing': 0, 'access_key_from_renewal': 1, 'token_from_renewal': 1, 'consistent': True}
+{'lifetime_min': 14, 'frozen': False, 'renewals_during_signing': 4, 'access_key_from_renewal': 5, 'token_from_renewal': 3, 'consistent': False}
+{'lifetime_min': 14, 'frozen': True, 'renewals_during_signing': 1, 'access_key_from_renewal': 2, 'token_from_renewal': 2, 'consistent': True}
+{'lifetime_min': 9, 'frozen': False, 'renewals_during_signing': 4, 'access_key_from_renewal': 5, 'token_from_renewal': 3, 'consistent': False}
+{'lifetime_min': 9, 'frozen': True, 'renewals_during_signing': 1, 'access_key_from_renewal': 2, 'token_from_renewal': 2, 'consistent': True}
