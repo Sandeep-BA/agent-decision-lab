@@ -1,0 +1,95 @@
+{
+ "calendar": {
+  "gate": "calendar",
+  "backfilled_rows": 3,
+  "old_shape_writes": [
+   [
+    "CASE-6205",
+    "expanded"
+   ],
+   [
+    "CASE-6210",
+    "contracted"
+   ],
+   [
+    "CASE-6211",
+    "contracted"
+   ]
+  ],
+  "rejected_after_contract": [
+   [
+    "CASE-6210",
+    "old argument after contract"
+   ],
+   [
+    "CASE-6211",
+    "old argument after contract"
+   ]
+  ],
+  "timeline": [
+   "contracted on the planned date",
+   "CASE-6210: {'ok': False, 'error': 'contact was split into contact_email and contact_phone; resubmit'}",
+   "CASE-6211: {'ok': False, 'error': 'contact was split into contact_email and contact_phone; resubmit'}"
+  ],
+  "reads": {
+   "CASE-6201": {
+    "contact_email": "geetha@example.com",
+    "contact_phone": null
+   },
+   "CASE-6202": {
+    "contact_email": null,
+    "contact_phone": "+919845000001"
+   },
+   "CASE-6205": {
+    "contact_email": "hansini@example.net",
+    "contact_phone": null
+   }
+  }
+ },
+ "drained": {
+  "gate": "drained",
+  "backfilled_rows": 3,
+  "old_shape_writes": [
+   [
+    "CASE-6205",
+    "expanded"
+   ],
+   [
+    "CASE-6210",
+    "reads_switched"
+   ],
+   [
+    "CASE-6211",
+    "reads_switched"
+   ]
+  ],
+  "rejected_after_contract": [],
+  "timeline": [
+   "CASE-6210: {'ok': True}",
+   "CASE-6211: {'ok': True}",
+   "contracted after a quiet window and an empty approval queue"
+  ],
+  "reads": {
+   "CASE-6201": {
+    "contact_email": "geetha@example.com",
+    "contact_phone": null
+   },
+   "CASE-6202": {
+    "contact_email": null,
+    "contact_phone": "+919845000001"
+   },
+   "CASE-6205": {
+    "contact_email": "hansini@example.net",
+    "contact_phone": null
+   },
+   "CASE-6210": {
+    "contact_email": "jenya@example.com",
+    "contact_phone": null
+   },
+   "CASE-6211": {
+    "contact_email": null,
+    "contact_phone": "+919845000002"
+   }
+  }
+ }
+}

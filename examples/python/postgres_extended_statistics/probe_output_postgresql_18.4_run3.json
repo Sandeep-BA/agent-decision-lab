@@ -1,0 +1,250 @@
+{
+ "no_extended_stats": {
+  "match": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 50,
+   "top_actual_rows": 1000.0,
+   "book_orders_est": 50,
+   "book_orders_actual": 1000.0,
+   "join_type": null,
+   "exec_ms": 25.44
+  },
+  "mismatch": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 50,
+   "top_actual_rows": 0.0,
+   "book_orders_est": 50,
+   "book_orders_actual": 0.0,
+   "join_type": null,
+   "exec_ms": 23.04
+  },
+  "groupby": {
+   "top_node": "Aggregate",
+   "top_est_rows": 4000,
+   "top_actual_rows": 200.0,
+   "book_orders_est": 200000,
+   "book_orders_actual": 200000.0,
+   "join_type": null,
+   "exec_ms": 56.84
+  },
+  "join": {
+   "top_node": "Aggregate",
+   "top_est_rows": 1,
+   "top_actual_rows": 1.0,
+   "book_orders_est": 50,
+   "book_orders_actual": 1000.0,
+   "join_type": "Nested Loop",
+   "exec_ms": 67.36,
+   "joins": [
+    "Nested Loop"
+   ]
+  }
+ },
+ "dependencies_values": "{\"3 => 2\": 1.000000}",
+ "dependencies": {
+  "match": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 998,
+   "top_actual_rows": 1000.0,
+   "book_orders_est": 998,
+   "book_orders_actual": 1000.0,
+   "join_type": null,
+   "exec_ms": 19.73
+  },
+  "mismatch": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 998,
+   "top_actual_rows": 0.0,
+   "book_orders_est": 998,
+   "book_orders_actual": 0.0,
+   "join_type": null,
+   "exec_ms": 19.3
+  },
+  "groupby": {
+   "top_node": "Aggregate",
+   "top_est_rows": 4000,
+   "top_actual_rows": 200.0,
+   "book_orders_est": 200000,
+   "book_orders_actual": 200000.0,
+   "join_type": null,
+   "exec_ms": 56.91
+  },
+  "join": {
+   "top_node": "Aggregate",
+   "top_est_rows": 1,
+   "top_actual_rows": 1.0,
+   "book_orders_est": 998,
+   "book_orders_actual": 1000.0,
+   "join_type": "Hash Join",
+   "exec_ms": 84.62,
+   "joins": [
+    "Hash Join"
+   ]
+  }
+ },
+ "ndistinct": {
+  "match": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 49,
+   "top_actual_rows": 1000.0,
+   "book_orders_est": 49,
+   "book_orders_actual": 1000.0,
+   "join_type": null,
+   "exec_ms": 17.99
+  },
+  "mismatch": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 49,
+   "top_actual_rows": 0.0,
+   "book_orders_est": 49,
+   "book_orders_actual": 0.0,
+   "join_type": null,
+   "exec_ms": 17.76
+  },
+  "groupby": {
+   "top_node": "Aggregate",
+   "top_est_rows": 200,
+   "top_actual_rows": 200.0,
+   "book_orders_est": 200000,
+   "book_orders_actual": 200000.0,
+   "join_type": null,
+   "exec_ms": 60.3
+  },
+  "join": {
+   "top_node": "Aggregate",
+   "top_est_rows": 1,
+   "top_actual_rows": 1.0,
+   "book_orders_est": 49,
+   "book_orders_actual": 1000.0,
+   "join_type": "Nested Loop",
+   "exec_ms": 132.85,
+   "joins": [
+    "Nested Loop"
+   ]
+  }
+ },
+ "mcv": {
+  "match": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 49,
+   "top_actual_rows": 1000.0,
+   "book_orders_est": 49,
+   "book_orders_actual": 1000.0,
+   "join_type": null,
+   "exec_ms": 28.63
+  },
+  "mismatch": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 49,
+   "top_actual_rows": 0.0,
+   "book_orders_est": 49,
+   "book_orders_actual": 0.0,
+   "join_type": null,
+   "exec_ms": 40.34
+  },
+  "groupby": {
+   "top_node": "Aggregate",
+   "top_est_rows": 4000,
+   "top_actual_rows": 200.0,
+   "book_orders_est": 200000,
+   "book_orders_actual": 200000.0,
+   "join_type": null,
+   "exec_ms": 161.53
+  },
+  "join": {
+   "top_node": "Aggregate",
+   "top_est_rows": 1,
+   "top_actual_rows": 1.0,
+   "book_orders_est": 49,
+   "book_orders_actual": 1000.0,
+   "join_type": "Nested Loop",
+   "exec_ms": 208.28,
+   "joins": [
+    "Nested Loop"
+   ]
+  }
+ },
+ "all_three": {
+  "match": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 1087,
+   "top_actual_rows": 1000.0,
+   "book_orders_est": 1087,
+   "book_orders_actual": 1000.0,
+   "join_type": null,
+   "exec_ms": 55.14
+  },
+  "mismatch": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 50,
+   "top_actual_rows": 0.0,
+   "book_orders_est": 50,
+   "book_orders_actual": 0.0,
+   "join_type": null,
+   "exec_ms": 62.37
+  },
+  "groupby": {
+   "top_node": "Aggregate",
+   "top_est_rows": 200,
+   "top_actual_rows": 200.0,
+   "book_orders_est": 200000,
+   "book_orders_actual": 200000.0,
+   "join_type": null,
+   "exec_ms": 170.06
+  },
+  "join": {
+   "top_node": "Aggregate",
+   "top_est_rows": 1,
+   "top_actual_rows": 1.0,
+   "book_orders_est": 1087,
+   "book_orders_actual": 1000.0,
+   "join_type": "Hash Join",
+   "exec_ms": 229.15,
+   "joins": [
+    "Hash Join"
+   ]
+  }
+ },
+ "mcv_target_200": {
+  "match": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 1023,
+   "top_actual_rows": 1000.0,
+   "book_orders_est": 1023,
+   "book_orders_actual": 1000.0,
+   "join_type": null,
+   "exec_ms": 43.95
+  },
+  "mismatch": {
+   "top_node": "Seq Scan",
+   "top_est_rows": 1,
+   "top_actual_rows": 0.0,
+   "book_orders_est": 1,
+   "book_orders_actual": 0.0,
+   "join_type": null,
+   "exec_ms": 48.05
+  },
+  "groupby": {
+   "top_node": "Aggregate",
+   "top_est_rows": 4000,
+   "top_actual_rows": 200.0,
+   "book_orders_est": 200000,
+   "book_orders_actual": 200000.0,
+   "join_type": null,
+   "exec_ms": 147.3
+  },
+  "join": {
+   "top_node": "Aggregate",
+   "top_est_rows": 1,
+   "top_actual_rows": 1.0,
+   "book_orders_est": 1023,
+   "book_orders_actual": 1000.0,
+   "join_type": "Hash Join",
+   "exec_ms": 262.57,
+   "joins": [
+    "Hash Join"
+   ]
+  }
+ },
+ "default_statistics_target": "100"
+}

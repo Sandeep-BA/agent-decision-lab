@@ -1,0 +1,8 @@
+v22.17.0
+array 1000 ok 0.1606 ms
+array 5000 ok 0.8154 ms
+array 10000 ok 2.6624 ms
+array 100000 ok 23.9085 ms
+array 1000000 ok 360.6147 ms
+array 5000000 ok 2068.853 ms
+stringify 100000 RangeError

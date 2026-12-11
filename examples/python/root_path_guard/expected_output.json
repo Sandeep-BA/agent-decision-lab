@@ -1,0 +1,69 @@
+{
+ "starlette": "1.10.0",
+ "rows": [
+  {
+   "root_path": "",
+   "path": "/v1/models",
+   "route_path": "/v1/models",
+   "removeprefix_view": "/v1/models",
+   "removeprefix": 401,
+   "segment": 401
+  },
+  {
+   "root_path": "/v",
+   "path": "/v1/models",
+   "route_path": "/v1/models",
+   "removeprefix_view": "1/models",
+   "removeprefix": 200,
+   "segment": 401
+  },
+  {
+   "root_path": "/v1",
+   "path": "/v1/models",
+   "route_path": "/models",
+   "removeprefix_view": "/models",
+   "removeprefix": 404,
+   "segment": 404
+  },
+  {
+   "root_path": "/api",
+   "path": "/api/v1/models",
+   "route_path": "/v1/models",
+   "removeprefix_view": "/v1/models",
+   "removeprefix": 401,
+   "segment": 401
+  },
+  {
+   "root_path": "/api",
+   "path": "/v1/models",
+   "route_path": "/v1/models",
+   "removeprefix_view": "/v1/models",
+   "removeprefix": 401,
+   "segment": 401
+  },
+  {
+   "root_path": "/inf",
+   "path": "/inference",
+   "route_path": "/inference",
+   "removeprefix_view": "erence",
+   "removeprefix": 404,
+   "segment": 401
+  },
+  {
+   "root_path": "/v",
+   "path": "/health",
+   "route_path": "/health",
+   "removeprefix_view": "/health",
+   "removeprefix": 200,
+   "segment": 200
+  },
+  {
+   "root_path": "/v1/",
+   "path": "/v1/models",
+   "route_path": "/v1/models",
+   "removeprefix_view": "models",
+   "removeprefix": 200,
+   "segment": 401
+  }
+ ]
+}

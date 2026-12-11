@@ -1,0 +1,62 @@
+{
+ "langchain": "1.5.3",
+ "langgraph": "1.3.2",
+ "runs": [
+  {
+   "middleware_order": "hitl_first",
+   "interrupted": false,
+   "tools_executed": [
+    [
+     "lookup_order",
+     "CASE-4471"
+    ],
+    [
+     "issue_refund",
+     "CASE-4471",
+     900
+    ]
+   ],
+   "rejected_refund_executed": true,
+   "tool_messages": [
+    [
+     "c1",
+     "order BK-2207, 2 books"
+    ],
+    [
+     "c2",
+     "refunded 900 on CASE-4471"
+    ]
+   ]
+  },
+  {
+   "middleware_order": "jumper_first",
+   "interrupted": true,
+   "tools_executed": [
+    [
+     "lookup_order",
+     "CASE-4471"
+    ],
+    [
+     "issue_refund",
+     "CASE-4471",
+     900
+    ]
+   ],
+   "rejected_refund_executed": true,
+   "tool_messages": [
+    [
+     "c2",
+     "User rejected the tool call for `issue_refund` with reason: "
+    ],
+    [
+     "c1",
+     "order BK-2207, 2 books"
+    ],
+    [
+     "c2",
+     "refunded 900 on CASE-4471"
+    ]
+   ]
+  }
+ ]
+}

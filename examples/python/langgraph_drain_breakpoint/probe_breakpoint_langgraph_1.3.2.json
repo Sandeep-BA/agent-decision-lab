@@ -1,0 +1,27 @@
+{
+ "langgraph": "1.3.2",
+ "first_call": "returned null",
+ "after_first": [
+  "check_case",
+  "reindex_a"
+ ],
+ "next": [
+  "refund",
+  "reindex"
+ ],
+ "interrupts": 0,
+ "supervisor": "left waiting for approval",
+ "after_supervisor": [
+  "check_case",
+  "reindex_a"
+ ],
+ "issue_refund_ran_without_approval": false,
+ "reindex_a_runs": 1,
+ "after_approval": [
+  "check_case",
+  "issue_refund",
+  "reindex_a",
+  "reindex_b"
+ ],
+ "reindex_a_runs_after_approval": 1
+}
