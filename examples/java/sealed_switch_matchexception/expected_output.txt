@@ -1,0 +1,11 @@
+== sealed interface, app compiled by javac 23.0.2
+withDefault: send to review queue
+exhaustive threw: java.lang.MatchException
+== enum, default target
+old-style statement: unrouted
+expression threw: java.lang.MatchException
+== enum, --release 17
+old-style statement: unrouted
+expression threw: java.lang.IncompatibleClassChangeError
+== recompiling the app against version 2:
+app\app\RefundPolicy.java:6: error: the switch expression does not cover all possible input values

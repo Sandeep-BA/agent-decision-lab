@@ -1,0 +1,43 @@
+{
+ "matching, drain=False": {
+  "status": "extracted",
+  "verified": null,
+  "bytes_read": 135168,
+  "layer_bytes": 1058924,
+  "files": {
+   "catalog/prices.json": "{\"BK-2207\": 450}\n"
+  }
+ },
+ "matching, drain=True": {
+  "status": "extracted and drained",
+  "verified": true,
+  "bytes_read": 1058924,
+  "layer_bytes": 1058924,
+  "files": {
+   "catalog/prices.json": "{\"BK-2207\": 450}\n"
+  }
+ },
+ "tampered, drain=False": {
+  "status": "extracted",
+  "verified": null,
+  "bytes_read": 135168,
+  "layer_bytes": 1058924,
+  "files": {
+   "catalog/prices.json": "{\"BK-2207\": 045}\n"
+  }
+ },
+ "tampered, drain=True": {
+  "status": "failed: digest mismatch at EOF",
+  "verified": false,
+  "bytes_read": 1058924,
+  "layer_bytes": 1058924,
+  "files": {
+   "catalog/prices.json": "{\"BK-2207\": 045}\n"
+  }
+ },
+ "_sizes": {
+  "tar_bytes": 10240,
+  "zero_padding_after_end_marker": 1048576,
+  "gzip_bytes": 1058924
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "rules_only": {
+  "rows": [
+   {
+    "case": "CASE-5101",
+    "handler": "small_refund",
+    "decision": "approve_refund",
+    "steps": 2
+   },
+   {
+    "case": "CASE-5102",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 4
+   },
+   {
+    "case": "CASE-5103",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 4
+   },
+   {
+    "case": "CASE-5104",
+    "handler": "damaged_book",
+    "decision": "send_replacement",
+    "steps": 3
+   },
+   {
+    "case": "CASE-5105",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 4
+   },
+   {
+    "case": "CASE-5106",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 4
+   },
+   {
+    "case": "CASE-5107",
+    "handler": "duplicate",
+    "decision": "merge",
+    "steps": 1
+   },
+   {
+    "case": "CASE-5108",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 4
+   },
+   {
+    "case": "CASE-5109",
+    "handler": "duplicate",
+    "decision": "merge",
+    "steps": 1
+   }
+  ],
+  "to_people": 5,
+  "agent_calls": 0,
+  "shadow_log": []
+ },
+ "agent_first": {
+  "rows": [
+   {
+    "case": "CASE-5101",
+    "handler": "small_refund",
+    "decision": "approve_refund",
+    "steps": 3
+   },
+   {
+    "case": "CASE-5102",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 5
+   },
+   {
+    "case": "CASE-5103",
+    "handler": "agent",
+    "decision": "ask_for_receipt",
+    "steps": 1
+   },
+   {
+    "case": "CASE-5104",
+    "handler": "damaged_book",
+    "decision": "send_replacement",
+    "steps": 4
+   },
+   {
+    "case": "CASE-5105",
+    "handler": "agent",
+    "decision": "ask_for_photo",
+    "steps": 1
+   },
+   {
+    "case": "CASE-5106",
+    "handler": "agent",
+    "decision": "update_address",
+    "steps": 1
+   },
+   {
+    "case": "CASE-5107",
+    "handler": "duplicate",
+    "decision": "merge",
+    "steps": 2
+   },
+   {
+    "case": "CASE-5108",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 5
+   },
+   {
+    "case": "CASE-5109",
+    "handler": "agent",
+    "decision": "ask_for_receipt",
+    "steps": 1
+   }
+  ],
+  "to_people": 2,
+  "agent_calls": 9,
+  "shadow_log": []
+ },
+ "agent_late_shadow": {
+  "rows": [
+   {
+    "case": "CASE-5101",
+    "handler": "small_refund",
+    "decision": "approve_refund",
+    "steps": 2
+   },
+   {
+    "case": "CASE-5102",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 5
+   },
+   {
+    "case": "CASE-5103",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 5
+   },
+   {
+    "case": "CASE-5104",
+    "handler": "damaged_book",
+    "decision": "send_replacement",
+    "steps": 3
+   },
+   {
+    "case": "CASE-5105",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 5
+   },
+   {
+    "case": "CASE-5106",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 5
+   },
+   {
+    "case": "CASE-5107",
+    "handler": "duplicate",
+    "decision": "merge",
+    "steps": 1
+   },
+   {
+    "case": "CASE-5108",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 5
+   },
+   {
+    "case": "CASE-5109",
+    "handler": "duplicate",
+    "decision": "merge",
+    "steps": 1
+   }
+  ],
+  "to_people": 5,
+  "agent_calls": 5,
+  "shadow_log": [
+   [
+    "CASE-5103",
+    "ask_for_receipt"
+   ],
+   [
+    "CASE-5105",
+    "ask_for_photo"
+   ],
+   [
+    "CASE-5106",
+    "update_address"
+   ]
+  ]
+ },
+ "agent_late_live": {
+  "rows": [
+   {
+    "case": "CASE-5101",
+    "handler": "small_refund",
+    "decision": "approve_refund",
+    "steps": 2
+   },
+   {
+    "case": "CASE-5102",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 5
+   },
+   {
+    "case": "CASE-5103",
+    "handler": "agent",
+    "decision": "ask_for_receipt",
+    "steps": 4
+   },
+   {
+    "case": "CASE-5104",
+    "handler": "damaged_book",
+    "decision": "send_replacement",
+    "steps": 3
+   },
+   {
+    "case": "CASE-5105",
+    "handler": "agent",
+    "decision": "ask_for_photo",
+    "steps": 4
+   },
+   {
+    "case": "CASE-5106",
+    "handler": "agent",
+    "decision": "update_address",
+    "steps": 4
+   },
+   {
+    "case": "CASE-5107",
+    "handler": "duplicate",
+    "decision": "merge",
+    "steps": 1
+   },
+   {
+    "case": "CASE-5108",
+    "handler": "human_queue",
+    "decision": "queue_for_person",
+    "steps": 5
+   },
+   {
+    "case": "CASE-5109",
+    "handler": "duplicate",
+    "decision": "merge",
+    "steps": 1
+   }
+  ],
+  "to_people": 2,
+  "agent_calls": 5,
+  "shadow_log": []
+ }
+}

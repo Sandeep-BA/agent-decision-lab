@@ -1,0 +1,22 @@
+3.13.5 recursionlimit 1000
+array 100 200 ok 0.03 ms
+array 500 1000 ok 0.45 ms
+array 900 1800 ok 0.19 ms
+array 990 1980 ok 0.16 ms
+array 1000 2000 ok 0.13 ms
+array 1500 3000 ok 0.28 ms
+array 5000 10000 RecursionError 0.45 ms
+array 100000 200000 RecursionError 0.25 ms
+array 1000000 2000000 RecursionError 0.28 ms
+object 100 601 ok 0.03 ms
+object 500 3001 ok 0.09 ms
+object 900 5401 ok 0.16 ms
+object 990 5941 ok 0.18 ms
+object 1000 6001 ok 0.19 ms
+object 1500 9001 ok 0.28 ms
+object 5000 30001 RecursionError 0.46 ms
+object 100000 600001 RecursionError 0.35 ms
+object 1000000 6000001 RecursionError 0.36 ms
+dumps 5000 RecursionError
+py scanner 500 RecursionError
+py scanner 1000 RecursionError

@@ -1,0 +1,7 @@
+version 2.23.0 default maxNestingDepth 1000
+default 999 ok
+default 1000 ok
+default 1001 StreamConstraintsException: Document nesting depth (1001) exceeds the maximum allowed (1000, from `StreamReadConstraints.getMaxNestingDepth()`)
+default 5000 StreamConstraintsException: Document nesting depth (1001) exceeds the maximum allowed (1000, from `StreamReadConstraints.getMaxNestingDepth()`)
+max64 64 ok
+max64 65 StreamConstraintsException: Document nesting depth (65) exceeds the maximum allowed (64, from `StreamReadConstraints.getMaxNestingDepth()`)

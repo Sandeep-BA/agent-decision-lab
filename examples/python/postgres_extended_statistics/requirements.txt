@@ -1,0 +1,2 @@
+# Only stats_probe.py needs a driver; the tests use the standard library.
+psycopg[binary]==3.3.9

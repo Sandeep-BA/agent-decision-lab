@@ -1,0 +1,94 @@
+{
+ "names": [
+  {
+   "resource": "configmaps",
+   "name": "catalog-sync",
+   "client_go_errors": [],
+   "admission_allows": true,
+   "built_path": "/api/v1/namespaces/bookstore/configmaps/catalog-sync",
+   "effective_path": "/api/v1/namespaces/bookstore/configmaps/catalog-sync",
+   "targets": "configmaps object catalog-sync"
+  },
+  {
+   "resource": "replicasets",
+   "name": "orders-7f9c",
+   "client_go_errors": [],
+   "admission_allows": true,
+   "built_path": "/api/v1/namespaces/bookstore/replicasets/orders-7f9c",
+   "effective_path": "/api/v1/namespaces/bookstore/replicasets/orders-7f9c",
+   "targets": "replicasets object orders-7f9c"
+  },
+  {
+   "resource": "configmaps",
+   "name": ".",
+   "client_go_errors": [
+    "may not be '.'"
+   ],
+   "admission_allows": false,
+   "built_path": "/api/v1/namespaces/bookstore/configmaps/.",
+   "effective_path": "/api/v1/namespaces/bookstore/configmaps",
+   "targets": "collection of configmaps"
+  },
+  {
+   "resource": "configmaps",
+   "name": "..",
+   "client_go_errors": [
+    "may not be '..'"
+   ],
+   "admission_allows": false,
+   "built_path": "/api/v1/namespaces/bookstore/configmaps/..",
+   "effective_path": "/api/v1/namespaces/bookstore",
+   "targets": "namespace bookstore itself"
+  },
+  {
+   "resource": "pods",
+   "name": "web-0/proxy/",
+   "client_go_errors": [
+    "may not contain '/'"
+   ],
+   "admission_allows": false,
+   "built_path": "/api/v1/namespaces/bookstore/pods/web-0/proxy/",
+   "effective_path": "/api/v1/namespaces/bookstore/pods/web-0/proxy/",
+   "targets": "proxy subresource of pods/web-0"
+  },
+  {
+   "resource": "configmaps",
+   "name": "..%2Fsecrets",
+   "client_go_errors": [
+    "may not contain '%'"
+   ],
+   "admission_allows": false,
+   "built_path": "/api/v1/namespaces/bookstore/configmaps/..%2Fsecrets",
+   "effective_path": "/api/v1/namespaces/bookstore/configmaps/..%2Fsecrets",
+   "targets": "configmaps object ..%2Fsecrets"
+  },
+  {
+   "resource": "services",
+   "name": "a%2Fb",
+   "client_go_errors": [
+    "may not contain '%'"
+   ],
+   "admission_allows": false,
+   "built_path": "/api/v1/namespaces/bookstore/services/a%2Fb",
+   "effective_path": "/api/v1/namespaces/bookstore/services/a%2Fb",
+   "targets": "services object a%2Fb"
+  },
+  {
+   "resource": "configmaps",
+   "name": "",
+   "client_go_errors": [],
+   "admission_allows": true,
+   "built_path": "/api/v1/namespaces/bookstore/configmaps/",
+   "effective_path": "/api/v1/namespaces/bookstore/configmaps/",
+   "targets": "collection of configmaps"
+  }
+ ],
+ "gc_proxy_requests": [
+  {
+   "ts": "2026-12-11T05:01:09Z",
+   "resource": "pods",
+   "ns": "bookstore",
+   "name": "web-0"
+  }
+ ]
+}
