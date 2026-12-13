@@ -1,0 +1,17 @@
+{
+  "series": 28400,
+  "shards": 16,
+  "max_samples_per_send": 2000,
+  "by_reference": {
+    "series_per_shard_min": 1775,
+    "series_per_shard_max": 1775,
+    "targets_per_shard_median": 40.0,
+    "shards_with_federate_series": 16
+  },
+  "shard_by_labels": {
+    "series_per_shard_min": 300,
+    "series_per_shard_max": 3200,
+    "targets_per_shard_median": 3.0,
+    "shards_with_federate_series": 6
+  }
+}

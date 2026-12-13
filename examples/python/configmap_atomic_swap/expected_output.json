@@ -1,0 +1,33 @@
+{
+  "steps": [
+    {
+      "version": "v2",
+      "volume_max_refund": "1800",
+      "identity_reloader_sees": "1500",
+      "pointer_reloader_max_refund": 1800,
+      "pointer_reloader_failures": 0
+    },
+    {
+      "version": "v3",
+      "volume_max_refund": "2500",
+      "identity_reloader_sees": "1500",
+      "pointer_reloader_max_refund": 1800,
+      "pointer_reloader_failures": 1
+    },
+    {
+      "version": "v4",
+      "volume_max_refund": "2500",
+      "identity_reloader_sees": "1500",
+      "pointer_reloader_max_refund": 2500,
+      "pointer_reloader_failures": 1
+    }
+  ],
+  "pointer_events": [
+    "loaded e3491093b77a",
+    "rejected 099bd6e13355: max_refund 2500 exceeds approval_cap 2000",
+    "loaded 3f5f83719094"
+  ],
+  "directories_left": [
+    "..2026_12_13_10_19_04"
+  ]
+}

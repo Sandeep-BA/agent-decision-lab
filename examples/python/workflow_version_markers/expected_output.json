@@ -1,0 +1,93 @@
+{
+  "v1": {
+    "v1_waiting": {
+      "ok": true,
+      "status": "waiting for approval",
+      "new_commands": []
+    },
+    "v1_done": {
+      "ok": true,
+      "status": "completed",
+      "new_commands": []
+    },
+    "v2_waiting": {
+      "ok": false,
+      "error": "command 2: code issued activity draft_decision, history has marker patch"
+    },
+    "v2_done": {
+      "ok": false,
+      "error": "command 2: code issued activity draft_decision, history has marker patch"
+    }
+  },
+  "v2_unguarded": {
+    "v1_waiting": {
+      "ok": false,
+      "error": "command 2: code issued activity fraud_check, history has activity draft_decision"
+    },
+    "v1_done": {
+      "ok": false,
+      "error": "command 2: code issued activity fraud_check, history has activity draft_decision"
+    },
+    "v2_waiting": {
+      "ok": false,
+      "error": "command 2: code issued activity fraud_check, history has marker patch"
+    },
+    "v2_done": {
+      "ok": false,
+      "error": "command 2: code issued activity fraud_check, history has marker patch"
+    }
+  },
+  "v2_marked": {
+    "v1_waiting": {
+      "ok": true,
+      "status": "waiting for approval",
+      "new_commands": []
+    },
+    "v1_done": {
+      "ok": true,
+      "status": "completed",
+      "new_commands": []
+    },
+    "v2_waiting": {
+      "ok": true,
+      "status": "waiting for approval",
+      "new_commands": []
+    },
+    "v2_done": {
+      "ok": true,
+      "status": "completed",
+      "new_commands": []
+    }
+  },
+  "v3_marker_removed": {
+    "v1_waiting": {
+      "ok": false,
+      "error": "command 2: code issued activity fraud_check, history has activity draft_decision"
+    },
+    "v1_done": {
+      "ok": false,
+      "error": "command 2: code issued activity fraud_check, history has activity draft_decision"
+    },
+    "v2_waiting": {
+      "ok": false,
+      "error": "command 2: code issued activity fraud_check, history has marker patch"
+    },
+    "v2_done": {
+      "ok": false,
+      "error": "command 2: code issued activity fraud_check, history has marker patch"
+    }
+  },
+  "resume_v1_waiting_on_v2_marked": [
+    "approval",
+    "issue_refund"
+  ],
+  "resume_v2_waiting_on_v2_marked": [
+    "approval",
+    "issue_refund"
+  ],
+  "prompt_version_recorded": [
+    "marker",
+    "prompt_version",
+    "prompt-v7"
+  ]
+}

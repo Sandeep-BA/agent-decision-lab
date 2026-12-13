@@ -1,0 +1,54 @@
+{
+  "unfixed": {
+    "seeds": 1000,
+    "failing_seeds": 93,
+    "first_failing_seed": 4
+  },
+  "fixed": {
+    "seeds": 1000,
+    "failing_seeds": 0,
+    "first_failing_seed": null
+  },
+  "replay_of_first_failing_seed": {
+    "seed": 4,
+    "refunds_per_case": {
+      "CASE-6101": 2,
+      "CASE-6102": 1,
+      "CASE-6103": 1
+    },
+    "violations": [
+      "CASE-6101"
+    ],
+    "trace": [
+      "t=  0s CASE-6103 model call attempt 1, answers in 5s",
+      "t=  0s CASE-6101 model call attempt 1, answers in 45s",
+      "t=  2s CASE-6102 model call attempt 1, answers in 5s",
+      "t=  5s CASE-6103 attempt 1: refund issued",
+      "t=  7s CASE-6102 attempt 1: refund issued",
+      "t= 30s CASE-6101 attempt 1 timed out, retrying",
+      "t= 30s CASE-6101 model call attempt 2, answers in 5s",
+      "t= 35s CASE-6101 attempt 2: refund issued",
+      "t= 45s CASE-6101 attempt 1: refund issued"
+    ]
+  },
+  "same_seed_after_fix": {
+    "seed": 4,
+    "refunds_per_case": {
+      "CASE-6101": 1,
+      "CASE-6102": 1,
+      "CASE-6103": 1
+    },
+    "violations": [],
+    "trace": [
+      "t=  0s CASE-6103 model call attempt 1, answers in 5s",
+      "t=  0s CASE-6101 model call attempt 1, answers in 45s",
+      "t=  2s CASE-6102 model call attempt 1, answers in 5s",
+      "t=  5s CASE-6103 attempt 1: refund issued",
+      "t=  7s CASE-6102 attempt 1: refund issued",
+      "t= 30s CASE-6101 attempt 1 timed out, retrying",
+      "t= 30s CASE-6101 model call attempt 2, answers in 5s",
+      "t= 35s CASE-6101 attempt 2: refund issued",
+      "t= 45s CASE-6101 late answer from attempt 1 discarded"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "prefix": "",
+      "query": "g0.expr=up",
+      "vulnerable": "/query?g0.expr=up",
+      "fixed": "/query?g0.expr=up",
+      "vulnerable_resolves_to": "http://127.0.0.1:9090/query?g0.expr=up",
+      "vulnerable_safe": true,
+      "fixed_safe": true
+    },
+    {
+      "prefix": "",
+      "query": "/../\\evil.example",
+      "vulnerable": "/\\evil.example",
+      "fixed": "/query?/../\\evil.example",
+      "vulnerable_resolves_to": "http://evil.example",
+      "vulnerable_safe": false,
+      "fixed_safe": true
+    },
+    {
+      "prefix": "",
+      "query": "/..//evil.example",
+      "vulnerable": "/evil.example",
+      "fixed": "/query?/..//evil.example",
+      "vulnerable_resolves_to": "http://127.0.0.1:9090/evil.example",
+      "vulnerable_safe": true,
+      "fixed_safe": true
+    },
+    {
+      "prefix": "",
+      "query": "g0.expr=a/../b",
+      "vulnerable": "/b",
+      "fixed": "/query?g0.expr=a/../b",
+      "vulnerable_resolves_to": "http://127.0.0.1:9090/b",
+      "vulnerable_safe": true,
+      "fixed_safe": true
+    },
+    {
+      "prefix": "",
+      "query": "/../../x",
+      "vulnerable": "/x",
+      "fixed": "/query?/../../x",
+      "vulnerable_resolves_to": "http://127.0.0.1:9090/x",
+      "vulnerable_safe": true,
+      "fixed_safe": true
+    },
+    {
+      "prefix": "/prom",
+      "query": "g0.expr=up",
+      "vulnerable": "/prom/query?g0.expr=up",
+      "fixed": "/prom/query?g0.expr=up",
+      "vulnerable_resolves_to": "http://127.0.0.1:9090/prom/query?g0.expr=up",
+      "vulnerable_safe": true,
+      "fixed_safe": true
+    },
+    {
+      "prefix": "/prom",
+      "query": "/../\\evil.example",
+      "vulnerable": "/prom/\\evil.example",
+      "fixed": "/prom/query?/../\\evil.example",
+      "vulnerable_resolves_to": "http://127.0.0.1:9090/prom//evil.example",
+      "vulnerable_safe": true,
+      "fixed_safe": true
+    },
+    {
+      "prefix": "/prom",
+      "query": "/..//evil.example",
+      "vulnerable": "/prom/evil.example",
+      "fixed": "/prom/query?/..//evil.example",
+      "vulnerable_resolves_to": "http://127.0.0.1:9090/prom/evil.example",
+      "vulnerable_safe": true,
+      "fixed_safe": true
+    },
+    {
+      "prefix": "/prom",
+      "query": "g0.expr=a/../b",
+      "vulnerable": "/prom/b",
+      "fixed": "/prom/query?g0.expr=a/../b",
+      "vulnerable_resolves_to": "http://127.0.0.1:9090/prom/b",
+      "vulnerable_safe": true,
+      "fixed_safe": true
+    },
+    {
+      "prefix": "/prom",
+      "query": "/../../x",
+      "vulnerable": "/x",
+      "fixed": "/prom/query?/../../x",
+      "vulnerable_resolves_to": "http://127.0.0.1:9090/x",
+      "vulnerable_safe": false,
+      "fixed_safe": true
+    }
+  ],
+  "posixpath_normpath_keeps_leading_double_slash": "//evil.example",
+  "go_path_clean_of_same": "/evil.example"
+}

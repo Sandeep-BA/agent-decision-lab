@@ -1,0 +1,4 @@
+version=1.68.0 mode=start requests_ok=0 requests_failed=5 enricher_throws=5 exporter_started=0 exporter_ended=0 warnings=0
+version=1.68.0 mode=end requests_ok=0 requests_failed=5 enricher_throws=5 exporter_started=5 exporter_ended=0 warnings=0
+version=1.69.0 mode=start requests_ok=5 requests_failed=0 enricher_throws=5 exporter_started=5 exporter_ended=5 warnings=5
+version=1.69.0 mode=end requests_ok=5 requests_failed=0 enricher_throws=5 exporter_started=5 exporter_ended=5 warnings=5
