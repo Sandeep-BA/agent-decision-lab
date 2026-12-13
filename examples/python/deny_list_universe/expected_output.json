@@ -1,0 +1,61 @@
+{
+  "scenarios": [
+    {
+      "policy": "prune_all",
+      "search_inside_window": true,
+      "doc_id": 1000,
+      "later_searches_found": [
+        false,
+        false,
+        false
+      ],
+      "found_by_equal_filter": true,
+      "found_after_reload": true
+    },
+    {
+      "policy": "prune_all",
+      "search_inside_window": false,
+      "doc_id": 1000,
+      "later_searches_found": [
+        true,
+        true,
+        true
+      ],
+      "found_by_equal_filter": true,
+      "found_after_reload": true
+    },
+    {
+      "policy": "watermark",
+      "search_inside_window": true,
+      "doc_id": 1000,
+      "later_searches_found": [
+        true,
+        true,
+        true
+      ],
+      "found_by_equal_filter": true,
+      "found_after_reload": true
+    },
+    {
+      "policy": "watermark",
+      "search_inside_window": false,
+      "doc_id": 1000,
+      "later_searches_found": [
+        true,
+        true,
+        true
+      ],
+      "found_by_equal_filter": true,
+      "found_after_reload": true
+    }
+  ],
+  "failed_write_under_watermark": {
+    "open_results_per_search": [
+      500,
+      500,
+      500
+    ],
+    "extra_lookups": 3,
+    "expected_open": 500
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "langgraph": "1.3.3",
+  "langgraph-checkpoint": "4.3.2",
+  "scenarios": {
+    "async, failure known before draft_refund ends": {
+      "durability": "async",
+      "fail_on_put": 2,
+      "wait_for_failure": true,
+      "nodes_ran": [
+        "lookup_order",
+        "draft_refund"
+      ],
+      "error": "ConnectionError: save 2 failed",
+      "aput_calls": 2,
+      "put_steps": [
+        -1,
+        0
+      ],
+      "saved_checkpoint_steps": [
+        -1
+      ]
+    },
+    "async, failure known after all nodes": {
+      "durability": "async",
+      "fail_on_put": 2,
+      "wait_for_failure": false,
+      "nodes_ran": [
+        "lookup_order",
+        "draft_refund",
+        "issue_refund",
+        "notify_customer"
+      ],
+      "error": "ConnectionError: save 2 failed",
+      "aput_calls": 2,
+      "put_steps": [
+        -1,
+        0
+      ],
+      "saved_checkpoint_steps": [
+        -1
+      ]
+    },
+    "sync, step-0 save fails": {
+      "durability": "sync",
+      "fail_on_put": 2,
+      "wait_for_failure": false,
+      "nodes_ran": [],
+      "error": "ConnectionError: save 2 failed",
+      "aput_calls": 2,
+      "put_steps": [
+        -1,
+        0
+      ],
+      "saved_checkpoint_steps": [
+        -1
+      ]
+    }
+  }
+}

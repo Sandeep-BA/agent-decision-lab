@@ -1,0 +1,39 @@
+{
+  "demo_seed": 7,
+  "naive": {
+    "stale_keys": [
+      7,
+      12
+    ],
+    "version_regressions": 2
+  },
+  "watermark": {
+    "stale_keys": [],
+    "version_regressions": 0
+  },
+  "watermark_without_eviction": {
+    "stale_keys": [
+      2,
+      8,
+      11
+    ],
+    "version_regressions": 3
+  },
+  "survey": {
+    "naive": {
+      "seeds": 500,
+      "seeds_with_stale_copy": 268,
+      "seeds_with_version_regressions": 314
+    },
+    "watermark": {
+      "seeds": 500,
+      "seeds_with_stale_copy": 0,
+      "seeds_with_version_regressions": 0
+    },
+    "watermark_without_eviction": {
+      "seeds": 500,
+      "seeds_with_stale_copy": 266,
+      "seeds_with_version_regressions": 333
+    }
+  }
+}
