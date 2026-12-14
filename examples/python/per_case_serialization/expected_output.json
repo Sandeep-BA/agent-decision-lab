@@ -1,0 +1,173 @@
+[
+ {
+  "scenario": "default",
+  "policy": "free",
+  "inputs": {
+   "cases": 4,
+   "hot_updates": 3,
+   "gap": 2,
+   "run_seconds": 6,
+   "workers": 3
+  },
+  "events": 6,
+  "runs": 6,
+  "overlapping_runs": 2,
+  "stale_decisions": 2,
+  "events_absorbed": 0,
+  "unfinished_events": 0,
+  "max_wait": 3,
+  "finished_at": 14
+ },
+ {
+  "scenario": "default",
+  "policy": "per_case",
+  "inputs": {
+   "cases": 4,
+   "hot_updates": 3,
+   "gap": 2,
+   "run_seconds": 6,
+   "workers": 3
+  },
+  "events": 6,
+  "runs": 6,
+  "overlapping_runs": 0,
+  "stale_decisions": 0,
+  "events_absorbed": 0,
+  "unfinished_events": 0,
+  "max_wait": 8,
+  "finished_at": 18
+ },
+ {
+  "scenario": "default",
+  "policy": "per_case_coalesce",
+  "inputs": {
+   "cases": 4,
+   "hot_updates": 3,
+   "gap": 2,
+   "run_seconds": 6,
+   "workers": 3
+  },
+  "events": 6,
+  "runs": 5,
+  "overlapping_runs": 0,
+  "stale_decisions": 0,
+  "events_absorbed": 1,
+  "unfinished_events": 0,
+  "max_wait": 4,
+  "finished_at": 13
+ },
+ {
+  "scenario": "hot",
+  "policy": "free",
+  "inputs": {
+   "cases": 4,
+   "hot_updates": 6,
+   "gap": 1,
+   "run_seconds": 10,
+   "workers": 3
+  },
+  "events": 9,
+  "runs": 9,
+  "overlapping_runs": 5,
+  "stale_decisions": 5,
+  "events_absorbed": 0,
+  "unfinished_events": 0,
+  "max_wait": 16,
+  "finished_at": 31
+ },
+ {
+  "scenario": "hot",
+  "policy": "per_case",
+  "inputs": {
+   "cases": 4,
+   "hot_updates": 6,
+   "gap": 1,
+   "run_seconds": 10,
+   "workers": 3
+  },
+  "events": 9,
+  "runs": 9,
+  "overlapping_runs": 0,
+  "stale_decisions": 0,
+  "events_absorbed": 0,
+  "unfinished_events": 0,
+  "max_wait": 45,
+  "finished_at": 60
+ },
+ {
+  "scenario": "hot",
+  "policy": "per_case_coalesce",
+  "inputs": {
+   "cases": 4,
+   "hot_updates": 6,
+   "gap": 1,
+   "run_seconds": 10,
+   "workers": 3
+  },
+  "events": 9,
+  "runs": 5,
+  "overlapping_runs": 0,
+  "stale_decisions": 0,
+  "events_absorbed": 4,
+  "unfinished_events": 0,
+  "max_wait": 9,
+  "finished_at": 21
+ },
+ {
+  "scenario": "one_worker",
+  "policy": "free",
+  "inputs": {
+   "cases": 4,
+   "hot_updates": 3,
+   "gap": 2,
+   "run_seconds": 6,
+   "workers": 1
+  },
+  "events": 6,
+  "runs": 6,
+  "overlapping_runs": 0,
+  "stale_decisions": 0,
+  "events_absorbed": 0,
+  "unfinished_events": 0,
+  "max_wait": 25,
+  "finished_at": 36
+ },
+ {
+  "scenario": "one_worker",
+  "policy": "per_case",
+  "inputs": {
+   "cases": 4,
+   "hot_updates": 3,
+   "gap": 2,
+   "run_seconds": 6,
+   "workers": 1
+  },
+  "events": 6,
+  "runs": 6,
+  "overlapping_runs": 0,
+  "stale_decisions": 0,
+  "events_absorbed": 0,
+  "unfinished_events": 0,
+  "max_wait": 25,
+  "finished_at": 36
+ },
+ {
+  "scenario": "one_worker",
+  "policy": "per_case_coalesce",
+  "inputs": {
+   "cases": 4,
+   "hot_updates": 3,
+   "gap": 2,
+   "run_seconds": 6,
+   "workers": 1
+  },
+  "events": 6,
+  "runs": 5,
+  "overlapping_runs": 0,
+  "stale_decisions": 0,
+  "events_absorbed": 1,
+  "unfinished_events": 0,
+  "max_wait": 19,
+  "finished_at": 30
+ }
+]

@@ -1,0 +1,22 @@
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 127.0.0.1:4317
+exporters:
+  otlp_grpc:
+    endpoint: traces-backend:4317
+    sending_queue:
+      enabled: true
+      sizer: items
+      queue_size: 100000
+      batch:
+        enabled: true
+        sizer: items
+        min_size: 8192
+        flush_timeout: 200ms
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      exporters: [otlp_grpc]

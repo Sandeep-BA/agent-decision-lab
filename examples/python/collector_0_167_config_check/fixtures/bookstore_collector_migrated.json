@@ -1,0 +1,8 @@
+{
+ "receivers": {
+  "otlp": {"protocols": {"grpc": {"endpoint": "127.0.0.1:4317", "tls": {"cert_file": "certs/server.pem", "key_file": "certs/server-key.pem", "client_ca_file": "certs/clients-ca.pem"}}}}
+ },
+ "exporters": {"otlp": {"endpoint": "127.0.0.1:14317", "tls": {"insecure": true},
+   "sending_queue": {"enabled": true, "sizer": "items", "queue_size": 100000, "batch": {"enabled": true, "sizer": "items", "min_size": 8192, "flush_timeout": "200ms"}}}},
+ "service": {"pipelines": {"traces": {"receivers": ["otlp"], "exporters": ["otlp"]}}}
+}

@@ -1,0 +1,8 @@
+BATCH_PROCESSOR_DEPRECATED         service.pipelines.traces
+    uses batch; remove it and set sending_queue.batch.enabled: true on otlp (or use queue_batch)
+QUEUE_HOLDS_LESS_AFTER_MIGRATION   exporters.otlp.sending_queue
+    queue_size 1000 requests holds up to about 8,192,000 items behind the batch processor (if batches reach send_batch_size) but about 100,000 items once batching moves behind the queue (100 items per incoming request); size it in items or bytes
+SERVER_CA_FILE_WITHOUT_CLIENT_CA   receivers.otlp.protocols.grpc.tls
+    ca_file never verified clients on a server; 0.167.0 rejects this block. Use client_ca_file to require client certificates, or drop ca_file
+3 finding(s)
+0 finding(s)

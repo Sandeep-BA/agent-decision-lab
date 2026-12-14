@@ -1,0 +1,50 @@
+{
+ "limit_bytes": 1048576,
+ "python": "3.13.5",
+ "rows": [
+  {
+   "fixture": "normal_trace_batch",
+   "compressed_bytes": 663,
+   "expansion_ratio": 244.3,
+   "bounded": "accepted 161,999 bytes",
+   "bounded_peak_mib": 0.5,
+   "per_member_cap": "accepted 161,999 bytes",
+   "per_member_peak_mib": 0.5,
+   "one_shot": "accepted 161,999 bytes",
+   "one_shot_peak_mib": 0.5
+  },
+  {
+   "fixture": "zero_bomb_64MiB",
+   "compressed_bytes": 65250,
+   "expansion_ratio": 1028.5,
+   "bounded": "rejected: too large (413)",
+   "bounded_peak_mib": 2.1,
+   "per_member_cap": "rejected: too large (413)",
+   "per_member_peak_mib": 2.1,
+   "one_shot": "accepted 67,108,864 bytes",
+   "one_shot_peak_mib": 141.4
+  },
+  {
+   "fixture": "forty_members_900KiB",
+   "compressed_bytes": 37120,
+   "expansion_ratio": 993.1,
+   "bounded": "rejected: too large (413)",
+   "bounded_peak_mib": 2.0,
+   "per_member_cap": "accepted 36,864,000 bytes",
+   "per_member_peak_mib": 70.3,
+   "one_shot": "accepted 36,864,000 bytes",
+   "one_shot_peak_mib": 70.4
+  },
+  {
+   "fixture": "truncated_gzip",
+   "compressed_bytes": 651,
+   "expansion_ratio": null,
+   "bounded": "rejected: bad body (400): BadBody",
+   "bounded_peak_mib": 0.5,
+   "per_member_cap": "rejected: bad body (400): BadBody",
+   "per_member_peak_mib": 0.5,
+   "one_shot": "rejected: bad body (400): EOFError",
+   "one_shot_peak_mib": 0.5
+  }
+ ]
+}
