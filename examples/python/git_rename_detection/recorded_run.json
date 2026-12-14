@@ -1,0 +1,91 @@
+{
+ "git": "git version 2.46.0.windows.1",
+ "one_commit": [
+  {
+   "lines_changed_of_20": 0,
+   "status_default": "R100 returns_policy.py policies/returns.py",
+   "status_M30": "R100 returns_policy.py policies/returns.py",
+   "follow_default_reaches_origin": true,
+   "follow_M30_reaches_origin": true
+  },
+  {
+   "lines_changed_of_20": 4,
+   "status_default": "R080 returns_policy.py policies/returns.py",
+   "status_M30": "R080 returns_policy.py policies/returns.py",
+   "follow_default_reaches_origin": true,
+   "follow_M30_reaches_origin": true
+  },
+  {
+   "lines_changed_of_20": 8,
+   "status_default": "R060 returns_policy.py policies/returns.py",
+   "status_M30": "R060 returns_policy.py policies/returns.py",
+   "follow_default_reaches_origin": true,
+   "follow_M30_reaches_origin": true
+  },
+  {
+   "lines_changed_of_20": 10,
+   "status_default": "R050 returns_policy.py policies/returns.py",
+   "status_M30": "R050 returns_policy.py policies/returns.py",
+   "follow_default_reaches_origin": true,
+   "follow_M30_reaches_origin": true
+  },
+  {
+   "lines_changed_of_20": 12,
+   "status_default": "A policies/returns.py D returns_policy.py",
+   "status_M30": "R040 returns_policy.py policies/returns.py",
+   "follow_default_reaches_origin": false,
+   "follow_M30_reaches_origin": true
+  },
+  {
+   "lines_changed_of_20": 16,
+   "status_default": "A policies/returns.py D returns_policy.py",
+   "status_M30": "A policies/returns.py D returns_policy.py",
+   "follow_default_reaches_origin": false,
+   "follow_M30_reaches_origin": false
+  }
+ ],
+ "two_commits": [
+  {
+   "lines_changed_of_20": 16,
+   "follow_default_reaches_origin": true,
+   "subjects": [
+    "rewrite returns policy",
+    "rename only",
+    "add returns policy"
+   ]
+  }
+ ],
+ "blame": {
+  "lines_in_new_file": 13,
+  "blamed_on_original_commit_plain": 0,
+  "blamed_on_original_commit_C": 12
+ },
+ "merge": [
+  {
+   "lines_changed_of_20_on_move_branch": 4,
+   "conflict": false,
+   "conflict_message": "",
+   "fix_landed_in_new_path": true
+  },
+  {
+   "lines_changed_of_20_on_move_branch": 12,
+   "conflict": true,
+   "conflict_message": "CONFLICT (modify/delete): returns_policy.py deleted in move and modified in HEAD.  Version HEAD of returns_policy.py left in tree.",
+   "fix_landed_in_new_path": false
+  }
+ ],
+ "rename_limit": [
+  {
+   "basename_kept": false,
+   "renames_found_default": 4,
+   "renames_found_l2": 0,
+   "warning_l2": "warning: exhaustive rename detection was skipped due to too many files."
+  },
+  {
+   "basename_kept": true,
+   "renames_found_default": 4,
+   "renames_found_l2": 4,
+   "warning_l2": ""
+  }
+ ]
+}

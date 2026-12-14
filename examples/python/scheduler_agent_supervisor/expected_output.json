@@ -1,0 +1,113 @@
+[
+ {
+  "variant": "blind",
+  "steps": 12,
+  "done": 8,
+  "escalated": 1,
+  "attempts": 13,
+  "duplicate_credits": 1,
+  "late_results_overwrote": 1,
+  "late_results_rejected": 0,
+  "reconciled_without_retry": 0,
+  "events": [
+   [
+    30,
+    "supervisor reset CASE-9102:classify_request for attempt 2"
+   ],
+   [
+    40,
+    "supervisor reset CASE-9100:check_return_window for attempt 2"
+   ],
+   [
+    50,
+    "supervisor reset CASE-9101:issue_store_credit for attempt 2"
+   ],
+   [
+    53,
+    "worker-1 overwrote the finished result of CASE-9100:check_return_window"
+   ],
+   [
+    60,
+    "supervisor reset CASE-9102:classify_request for attempt 3"
+   ],
+   [
+    90,
+    "supervisor escalated CASE-9102:classify_request after 3 attempts"
+   ]
+  ]
+ },
+ {
+  "variant": "versioned",
+  "steps": 12,
+  "done": 8,
+  "escalated": 1,
+  "attempts": 13,
+  "duplicate_credits": 1,
+  "late_results_overwrote": 0,
+  "late_results_rejected": 1,
+  "reconciled_without_retry": 0,
+  "events": [
+   [
+    30,
+    "supervisor reset CASE-9102:classify_request for attempt 2"
+   ],
+   [
+    40,
+    "supervisor reset CASE-9100:check_return_window for attempt 2"
+   ],
+   [
+    50,
+    "supervisor reset CASE-9101:issue_store_credit for attempt 2"
+   ],
+   [
+    53,
+    "worker-1 late result for CASE-9100:check_return_window rejected (version 1 != 4)"
+   ],
+   [
+    60,
+    "supervisor reset CASE-9102:classify_request for attempt 3"
+   ],
+   [
+    90,
+    "supervisor escalated CASE-9102:classify_request after 3 attempts"
+   ]
+  ]
+ },
+ {
+  "variant": "versioned_reconcile",
+  "steps": 12,
+  "done": 8,
+  "escalated": 1,
+  "attempts": 12,
+  "duplicate_credits": 0,
+  "late_results_overwrote": 0,
+  "late_results_rejected": 1,
+  "reconciled_without_retry": 1,
+  "events": [
+   [
+    30,
+    "supervisor reset CASE-9102:classify_request for attempt 2"
+   ],
+   [
+    40,
+    "supervisor reset CASE-9100:check_return_window for attempt 2"
+   ],
+   [
+    50,
+    "supervisor reconciled CASE-9101:issue_store_credit: effect found, marked done"
+   ],
+   [
+    53,
+    "worker-1 late result for CASE-9100:check_return_window rejected (version 1 != 4)"
+   ],
+   [
+    60,
+    "supervisor reset CASE-9102:classify_request for attempt 3"
+   ],
+   [
+    90,
+    "supervisor escalated CASE-9102:classify_request after 3 attempts"
+   ]
+  ]
+ }
+]

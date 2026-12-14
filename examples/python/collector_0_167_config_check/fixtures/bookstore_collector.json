@@ -1,0 +1,8 @@
+{
+ "receivers": {
+  "otlp": {"protocols": {"grpc": {"endpoint": "127.0.0.1:4317", "tls": {"cert_file": "certs/server.pem", "key_file": "certs/server-key.pem", "ca_file": "certs/clients-ca.pem"}}}}
+ },
+ "processors": {"batch": {}},
+ "exporters": {"otlp": {"endpoint": "127.0.0.1:14317", "tls": {"insecure": true}, "sending_queue": {"enabled": true}}},
+ "service": {"pipelines": {"traces": {"receivers": ["otlp"], "processors": ["batch"], "exporters": ["otlp"]}}}
+}

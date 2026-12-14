@@ -1,0 +1,100 @@
+{
+ "simulate": [
+  {
+   "policy": "none",
+   "rotate_at": 1000,
+   "calls": 104,
+   "failed": 33,
+   "recovered_by_retry": 0,
+   "first_failure_s": 1050,
+   "token_exchanges": 3,
+   "cert_loads": 21
+  },
+  {
+   "policy": "token_only",
+   "rotate_at": 1000,
+   "calls": 104,
+   "failed": 0,
+   "recovered_by_retry": 1,
+   "first_failure_s": null,
+   "token_exchanges": 3,
+   "cert_loads": 21
+  },
+  {
+   "policy": "token_and_cert",
+   "rotate_at": 1000,
+   "calls": 104,
+   "failed": 0,
+   "recovered_by_retry": 1,
+   "first_failure_s": null,
+   "token_exchanges": 3,
+   "cert_loads": 22
+  },
+  {
+   "policy": "none",
+   "rotate_at": 3200,
+   "calls": 104,
+   "failed": 2,
+   "recovered_by_retry": 0,
+   "first_failure_s": 3360,
+   "token_exchanges": 3,
+   "cert_loads": 21
+  },
+  {
+   "policy": "token_only",
+   "rotate_at": 3200,
+   "calls": 104,
+   "failed": 2,
+   "recovered_by_retry": 0,
+   "first_failure_s": 3360,
+   "token_exchanges": 5,
+   "cert_loads": 21
+  },
+  {
+   "policy": "token_and_cert",
+   "rotate_at": 3200,
+   "calls": 104,
+   "failed": 0,
+   "recovered_by_retry": 1,
+   "first_failure_s": null,
+   "token_exchanges": 4,
+   "cert_loads": 22
+  }
+ ],
+ "concurrent_401s": [
+  {
+   "callers": 5,
+   "claim": false,
+   "token_exchanges": 5,
+   "immediate_retries": 5,
+   "reported_retryable": 0
+  },
+  {
+   "callers": 5,
+   "claim": true,
+   "token_exchanges": 1,
+   "immediate_retries": 1,
+   "reported_retryable": 4
+  }
+ ],
+ "stale_writeback": [
+  {
+   "use_generation": false,
+   "cached": "token bound to cert-1",
+   "log": [
+    "evicted",
+    "stored token bound to cert-2",
+    "stored token bound to cert-1"
+   ]
+  },
+  {
+   "use_generation": true,
+   "cached": "token bound to cert-2",
+   "log": [
+    "evicted",
+    "stored token bound to cert-2",
+    "dropped stale write of token bound to cert-1"
+   ]
+  }
+ ]
+}

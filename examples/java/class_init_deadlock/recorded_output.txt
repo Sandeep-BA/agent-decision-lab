@@ -1,0 +1,21 @@
+java.version=23.0.2 mode=cycle
+both threads finished: false (waited >=3000 ms)
+ThreadMXBean.findDeadlockedThreads: null (none reported)
+case-intake: state=RUNNABLE lock=null at CaseFields$$Lambda/0x...get
+case-router: state=RUNNABLE lock=null at ClassInitProbe.lambda$main$1
+  dump| "case-intake" #N [tid] daemon prio=5 os_prio=0 cpu=0.00ms elapsed=Ns tid=0x.. nid=N in Object.wait()  [0x..]
+  dump| java.lang.Thread.State: RUNNABLE
+  dump| at ClassInitProbe$CaseFields$$Lambda/0x...get(Unknown Source)
+  dump| - waiting on the Class initialization monitor for ClassInitProbe$CaseFieldsMap
+  dump| "case-router" #N [tid] daemon prio=5 os_prio=0 cpu=0.00ms elapsed=Ns tid=0x.. nid=N in Object.wait()  [0x..]
+  dump| java.lang.Thread.State: RUNNABLE
+  dump| at ClassInitProbe.lambda$main$1(ClassInitProbe.java:87)
+  dump| - waiting on the Class initialization monitor for ClassInitProbe$CaseFields
+java.version=23.0.2 mode=holder
+case-intake read EMPTY: true
+case-router built a map: true
+both threads finished: true (waited <3000 ms)
+ThreadMXBean.findDeadlockedThreads: null (none reported)
+java.version=23.0.2 mode=single
+Defaults.FIRST initialized: true
+DefaultsImpl saw Defaults.SECOND as: null

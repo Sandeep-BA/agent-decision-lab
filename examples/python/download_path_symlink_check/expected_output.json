@@ -1,0 +1,37 @@
+[
+ {
+  "path": "/srv/bookstore/downloads/CASE-8812.csv",
+  "parent_only": "allow",
+  "parent_only_writes_to": "/srv/bookstore/downloads/CASE-8812.csv",
+  "full_path": "allow",
+  "resolved": "/srv/bookstore/downloads/CASE-8812.csv"
+ },
+ {
+  "path": "/srv/bookstore/downloads/report.csv",
+  "parent_only": "allow",
+  "parent_only_writes_to": "/etc/cron.d/report",
+  "full_path": "deny",
+  "resolved": "/etc/cron.d/report"
+ },
+ {
+  "path": "/srv/bookstore/downloads/archive/CASE-8812.csv",
+  "parent_only": "deny",
+  "parent_only_writes_to": null,
+  "full_path": "deny",
+  "resolved": "/var/lib/other-tenant/CASE-8812.csv"
+ },
+ {
+  "path": "/srv/bookstore/downloads/../secrets.txt",
+  "parent_only": "deny",
+  "parent_only_writes_to": null,
+  "full_path": "deny",
+  "resolved": "/srv/bookstore/secrets.txt"
+ },
+ {
+  "path": "/srv/bookstore/downloads",
+  "parent_only": "deny",
+  "parent_only_writes_to": null,
+  "full_path": "deny",
+  "resolved": "/srv/bookstore/downloads"
+ }
+]

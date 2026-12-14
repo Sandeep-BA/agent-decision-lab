@@ -1,0 +1,15 @@
+# Recorded 2026-12-14 on Windows 11 with the official otelcol (core) windows_amd64 builds,
+# each archive checked against its release .sha256 file:
+#   0.166.0 20462a8d1dc069c5e2727c71ba0fe03370a63edb16f66c4de405696241f6c37c
+#   0.167.0 c6fc1269c202c9a9135912fba44e97433adc634a627eeeb9717e4b6043588b40
+0.166.0 validate fixtures/bookstore_collector.json exit=0
+0.166.0 validate fixtures/bookstore_collector_migrated.json exit=0
+0.167.0 validate fixtures/bookstore_collector.json exit=1
+  Error: receivers::otlp::protocols::grpc: tls: since v0.167.0, ca_file/ca_pem are not used by server connections; set client_ca_file to verify client certificates. Previous behavior was unintended; temporarily revert to the old behavior by disabling the pkg.configtls.ValidateServerCAFile feature gate
+0.167.0 validate fixtures/bookstore_collector.json --feature-gates=-pkg.configtls.ValidateServerCAFile exit=0
+0.167.0 validate fixtures/bookstore_collector_migrated.json exit=0
+0.166.0 run fixtures/bookstore_collector_no_tls.json: no batch processor warning
+0.167.0 run fixtures/bookstore_collector_no_tls.json:
+  warn batchprocessor@v0.167.0/batch_processor.go:172 The batch processor is deprecated. Use exporter-level batching or the queue_batch processor. See https://opentelemetry.io/blog/2026/collector-batching-migration/
+both versions: warn "otlp" alias is deprecated; use "otlp_grpc" instead
+0.167.0 validate fixtures/article_migrated.yaml (otlp_grpc exporter, items-sized queue, exporter batching) exit=0
