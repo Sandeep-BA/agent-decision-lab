@@ -1,0 +1,119 @@
+{
+ "openai": "3.69.0",
+ "scenarios": {
+  "throttled_then_ok": {
+   "result": "HTTP 200",
+   "call_summary": {
+    "attempts_sent": 3,
+    "retries_sent": 2,
+    "total_wait": 1.284
+   },
+   "stub_hits": 3,
+   "on_retry": [
+    {
+     "attempt": 1,
+     "next_attempt": 2,
+     "max_attempts": 3,
+     "status": 429,
+     "reason": "http",
+     "server_delay": 0.3,
+     "planned_delay": 0.3,
+     "delay_source": "retry-after-ms"
+    },
+    {
+     "attempt": 2,
+     "next_attempt": 3,
+     "max_attempts": 3,
+     "status": 503,
+     "reason": "http",
+     "server_delay": null,
+     "planned_delay": 0.983,
+     "delay_source": "backoff"
+    }
+   ],
+   "on_call_finished": [
+    {
+     "outcome": "success",
+     "stop_reason": "success",
+     "status": 200,
+     "attempts_sent": 3,
+     "retries_sent": 2,
+     "total_wait": 1.284,
+     "request_id": "req-3"
+    }
+   ]
+  },
+  "long_retry_after": {
+   "result": "raised RateLimitError 429",
+   "exception_has_call_summary": false,
+   "stub_hits": 1,
+   "on_retry": [],
+   "on_call_finished": [
+    {
+     "outcome": "error",
+     "stop_reason": "retry_delay_exceeded",
+     "status": 429,
+     "attempts_sent": 1,
+     "retries_sent": 0,
+     "total_wait": 0.0,
+     "request_id": "req-1"
+    }
+   ]
+  },
+  "server_says_no_retry": {
+   "result": "raised InternalServerError 503",
+   "exception_has_call_summary": false,
+   "stub_hits": 1,
+   "on_retry": [],
+   "on_call_finished": [
+    {
+     "outcome": "error",
+     "stop_reason": "non_retryable",
+     "status": 503,
+     "attempts_sent": 1,
+     "retries_sent": 0,
+     "total_wait": 0.0,
+     "request_id": "req-1"
+    }
+   ]
+  },
+  "always_503": {
+   "result": "raised InternalServerError 503",
+   "exception_has_call_summary": false,
+   "stub_hits": 3,
+   "on_retry": [
+    {
+     "attempt": 1,
+     "next_attempt": 2,
+     "max_attempts": 3,
+     "status": 503,
+     "reason": "http",
+     "server_delay": null,
+     "planned_delay": 0.445,
+     "delay_source": "backoff"
+    },
+    {
+     "attempt": 2,
+     "next_attempt": 3,
+     "max_attempts": 3,
+     "status": 503,
+     "reason": "http",
+     "server_delay": null,
+     "planned_delay": 0.885,
+     "delay_source": "backoff"
+    }
+   ],
+   "on_call_finished": [
+    {
+     "outcome": "error",
+     "stop_reason": "retries_exhausted",
+     "status": 503,
+     "attempts_sent": 3,
+     "retries_sent": 2,
+     "total_wait": 1.332,
+     "request_id": "req-3"
+    }
+   ]
+  }
+ }
+}

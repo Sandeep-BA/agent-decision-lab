@@ -1,0 +1,125 @@
+{
+ "bash": "5.2.26(1)-release",
+ "cases": {
+  "pipeline_without_pipefail": {
+   "exit": 0,
+   "output": [
+    "reached"
+   ],
+   "continued": true
+  },
+  "pipeline_with_pipefail": {
+   "exit": 1,
+   "output": [],
+   "continued": false
+  },
+  "function_called_plainly": {
+   "exit": 1,
+   "output": [],
+   "continued": false
+  },
+  "function_called_in_if": {
+   "exit": 0,
+   "output": [
+    "after-false",
+    "f-ok",
+    "reached"
+   ],
+   "continued": true
+  },
+  "function_left_of_or_list": {
+   "exit": 0,
+   "output": [
+    "after-false",
+    "reached"
+   ],
+   "continued": true
+  },
+  "command_substitution": {
+   "exit": 0,
+   "output": [
+    "x=sub-continued",
+    "reached"
+   ],
+   "continued": true
+  },
+  "substitution_inherit_errexit": {
+   "exit": 1,
+   "output": [],
+   "continued": false
+  },
+  "local_with_assignment": {
+   "exit": 0,
+   "output": [
+    "after-local",
+    "reached"
+   ],
+   "continued": true
+  },
+  "local_then_assignment": {
+   "exit": 1,
+   "output": [],
+   "continued": false
+  },
+  "substitution_inside_echo": {
+   "exit": 0,
+   "output": [
+    "value=",
+    "reached"
+   ],
+   "continued": true
+  },
+  "post_increment_from_zero": {
+   "exit": 1,
+   "output": [],
+   "continued": false
+  },
+  "arithmetic_assignment": {
+   "exit": 0,
+   "output": [
+    "count=1",
+    "reached"
+   ],
+   "continued": true
+  },
+  "and_list_last_in_function": {
+   "exit": 1,
+   "output": [],
+   "continued": false
+  },
+  "and_list_at_top_level": {
+   "exit": 0,
+   "output": [
+    "reached"
+   ],
+   "continued": true
+  },
+  "negated_command": {
+   "exit": 0,
+   "output": [
+    "reached"
+   ],
+   "continued": true
+  },
+  "err_trap_in_function_without_E": {
+   "exit": 1,
+   "output": [],
+   "continued": false
+  },
+  "err_trap_in_function_with_E": {
+   "exit": 1,
+   "output": [
+    "trap-fired"
+   ],
+   "continued": false
+  },
+  "strict_header": {
+   "exit": 1,
+   "output": [
+    "n=1",
+    "failed at line 5: false"
+   ],
+   "continued": false
+  }
+ }
+}

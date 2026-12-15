@@ -1,0 +1,82 @@
+{
+ "server": "18.4",
+ "fixtures": {
+  "route_empty_checkpoint_empty": {
+   "json": [
+    "unchanged"
+   ],
+   "jsonb": [
+    "text changed",
+    "top-level key order changed"
+   ],
+   "jsonb_text": "{\"author\": \"approve\", \"output\": {\"refund\": 12.50, \"approved\": true}, \"actions\": {\"route\": [], \"agentState\": {}}, \"nodeInfo\": {\"path\": \"wf@1/approve@1\"}}"
+  },
+  "route_integer": {
+   "json": [
+    "unchanged"
+   ],
+   "jsonb": [
+    "text changed",
+    "top-level key order changed"
+   ],
+   "jsonb_text": "{\"author\": \"classify\", \"actions\": {\"route\": [3]}, \"nodeInfo\": {\"path\": \"wf@1/classify@1\", \"outputFor\": [\"wf@1\"]}}"
+  },
+  "route_string_scope": {
+   "json": [
+    "unchanged"
+   ],
+   "jsonb": [
+    "text changed",
+    "top-level key order changed"
+   ],
+   "jsonb_text": "{\"author\": \"refund_check\", \"actions\": {\"route\": [\"billing\"], \"endOfAgent\": true}, \"isolationScope\": \"call-7\"}"
+  },
+  "route_absent": {
+   "json": [
+    "unchanged"
+   ],
+   "jsonb": [
+    "unchanged"
+   ],
+   "jsonb_text": "{\"author\": \"desk\", \"output\": null, \"actions\": {}}"
+  },
+  "numbers_as_written": {
+   "json": [
+    "unchanged"
+   ],
+   "jsonb": [
+    "text changed",
+    "parsed value changed"
+   ],
+   "jsonb_text": "{\"author\": \"quote\", \"output\": {\"a\": 100, \"big\": 12345678901234567890, \"neg0\": 0.0, \"tiny\": 0.00000010}}"
+  },
+  "message_as_output": {
+   "json": [
+    "unchanged"
+   ],
+   "jsonb": [
+    "text changed",
+    "top-level key order changed"
+   ],
+   "jsonb_text": "{\"author\": \"summary\", \"output\": \"Refund approved for ORD-1001\", \"nodeInfo\": {\"path\": \"wf@1/sum@2\", \"messageAsOutput\": true}}"
+  }
+ },
+ "generated_index_copy": {
+  "found_by_jsonb_index": true,
+  "restored_text_unchanged": true
+ },
+ "distinctions": {
+  "{\"route\": []}": [
+   true,
+   "array"
+  ],
+  "{\"route\": null}": [
+   true,
+   "null"
+  ],
+  "{}": [
+   false,
+   null
+  ]
+ }
+}

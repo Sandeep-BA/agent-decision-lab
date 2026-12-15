@@ -1,0 +1,48 @@
+== 42.7.14
+driver 42.7.14
+ssl=on -> connected, tls=false
+ssl=1 -> connected, tls=false
+ssl=require -> connected, tls=false
+ssl=verify-full -> connected, tls=false
+ssl=true -> refused, SQLState 08004: The server does not support SSL.
+ssl=false -> connected, tls=false
+sslmode=require -> refused, SQLState 08004: The server does not support SSL.
+no ssl property -> connected, tls=false
+setSslMode(disable) then setUrl(sslmode=verify-full): getSslMode() = disable
+setUrl case -> connected, tls=false
+== 42.7.15
+driver 42.7.15
+ssl=on -> refused, SQLState 08001: Invalid ssl value: on
+ssl=1 -> refused, SQLState 08001: Invalid ssl value: 1
+ssl=require -> refused, SQLState 08001: Invalid ssl value: require
+ssl=verify-full -> refused, SQLState 08001: Invalid ssl value: verify-full
+ssl=true -> refused, SQLState 08004: The server does not support SSL.
+ssl=false -> connected, tls=false
+sslmode=require -> refused, SQLState 08004: The server does not support SSL.
+no ssl property -> connected, tls=false
+setSslMode(disable) then setUrl(sslmode=verify-full): getSslMode() = verify-full
+setUrl case -> refused, SQLState 08004: The server does not support SSL.
+== 42.5.6
+driver 42.5.6
+ssl=on -> connected, tls=false
+ssl=1 -> connected, tls=false
+ssl=require -> connected, tls=false
+ssl=verify-full -> connected, tls=false
+ssl=true -> refused, SQLState 08004: The server does not support SSL.
+ssl=false -> connected, tls=false
+sslmode=require -> refused, SQLState 08004: The server does not support SSL.
+no ssl property -> connected, tls=false
+setSslMode(disable) then setUrl(sslmode=verify-full): getSslMode() = disable
+setUrl case -> connected, tls=false
+== 42.5.7
+driver 42.5.7
+ssl=on -> refused, SQLState 08001: Invalid ssl value: on
+ssl=1 -> refused, SQLState 08001: Invalid ssl value: 1
+ssl=require -> refused, SQLState 08001: Invalid ssl value: require
+ssl=verify-full -> refused, SQLState 08001: Invalid ssl value: verify-full
+ssl=true -> refused, SQLState 08004: The server does not support SSL.
+ssl=false -> connected, tls=false
+sslmode=require -> refused, SQLState 08004: The server does not support SSL.
+no ssl property -> connected, tls=false
+setSslMode(disable) then setUrl(sslmode=verify-full): getSslMode() = verify-full
+setUrl case -> refused, SQLState 08004: The server does not support SSL.

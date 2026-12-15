@@ -1,0 +1,40 @@
+{
+ "steps": [
+  [
+   "signal, field name with a typo",
+   "returned without error"
+  ],
+  [
+   "update, same typo",
+   "rejected: ApplicationError: ValueError: unknown field refund_reson"
+  ],
+  [
+   "update, valid, id corr-geetha-1",
+   "returned revision 1"
+  ],
+  [
+   "same update id again",
+   "returned revision 1"
+  ],
+  [
+   "update based on revision 0 after revision 1",
+   "rejected: ApplicationError: ValueError: stale: based on revision 0, case is at 1"
+  ]
+ ],
+ "result": {
+  "fields": {
+   "order": "ORD-1001",
+   "refund_reason": "late"
+  },
+  "log": [
+   "signal ignored: refund_reson at rev 0",
+   "update applied: refund_reason=late"
+  ],
+  "revision": 1
+ },
+ "history_update_events": [
+  "workflow_execution_update_accepted",
+  "workflow_execution_update_completed"
+ ],
+ "history_signal_events": 2
+}
