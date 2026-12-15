@@ -1,0 +1,32 @@
+{
+ "scratch_over_size_limit": {
+  "check": "emptyDir",
+  "grace_seconds": 1,
+  "message": "Usage of EmptyDir volume \"scratch\" exceeds the limit \"1Gi\". "
+ },
+ "pod_total_over_no_container_over": {
+  "check": "pod_total",
+  "grace_seconds": 1,
+  "used": 2527068160,
+  "limit": 2415919104,
+  "message": "Pod ephemeral local storage usage exceeds the total limit of containers 2304Mi. "
+ },
+ "sidecar_logs_over": {
+  "check": "container",
+  "grace_seconds": 1,
+  "message": "Container sidecar exceeded its local ephemeral storage limit \"256Mi\". "
+ },
+ "deleted_open_file_hidden_from_scan": {
+  "check": null,
+  "message": "no eviction"
+ },
+ "writable_layer_on_dedicated_imagefs": {
+  "check": null,
+  "message": "no eviction"
+ },
+ "writable_layer_on_single_filesystem": {
+  "check": "container",
+  "grace_seconds": 1,
+  "message": "Container exporter exceeded its local ephemeral storage limit \"2Gi\". "
+ }
+}

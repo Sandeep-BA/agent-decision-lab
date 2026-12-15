@@ -1,0 +1,7 @@
+accepted jdbc:postgresql://db.internal/bookstore?sslmode=verify-full&sslrootcert=/etc/pg/root.crt
+accepted jdbc:postgresql://db.internal/bookstore?sslmode=verify-ca
+refused  jdbc:postgresql://db.internal/bookstore?ssl=on : database connection must set sslmode=verify-full or verify-ca, got null
+refused  jdbc:postgresql://db.internal/bookstore?ssl=true : database connection must set sslmode=verify-full or verify-ca, got null
+refused  jdbc:postgresql://db.internal/bookstore?sslmode=require : database connection must set sslmode=verify-full or verify-ca, got require
+refused  jdbc:postgresql://db.internal/bookstore : database connection must set sslmode=verify-full or verify-ca, got null
+refused  jdbc:mysql://db.internal/bookstore : not a PostgreSQL JDBC URL

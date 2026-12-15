@@ -1,0 +1,32 @@
+{
+ "events": 18,
+ "scoped_events": 13,
+ "threshold": 8000,
+ "retain": 2,
+ "rows": {
+  "one_history_old_rules": {
+   "count_used": 3100,
+   "compacted": 0,
+   "scoped_in_selection": 0
+  },
+  "unscoped_new_rules": {
+   "count_used": 3100,
+   "compacted": 0,
+   "scoped_in_selection": 0
+  },
+  "call7_refund_check_only": {
+   "count_used": 10000,
+   "compacted": 11,
+   "scoped_in_selection": 11
+  },
+  "call7_any_author": {
+   "count_used": 1200,
+   "compacted": 0,
+   "scoped_in_selection": 0
+  },
+  "sliding_window": {
+   "eligible_old_rules": 18,
+   "eligible_new_rules": 5
+  }
+ }
+}

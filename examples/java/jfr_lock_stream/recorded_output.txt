@@ -1,0 +1,7 @@
+monitor-enter thread=case-waiter-120 waited=119 ms delivered 303 ms after it ended, monitorClass=java.lang.Object, previousOwner=case-holder, top frame=lambda$main$4
+gc name=G1Full cause=System.gc() pause-sum=18321 us delivered 295 ms after it ended
+threshold=20 ms short holds=2 contended events=1 gc events=1 misspelled-name events=0 first event within 5 s=true
+monitor-enter thread=case-waiter-120 waited=119 ms delivered 350 ms after it ended, monitorClass=java.lang.Object, previousOwner=case-holder, top frame=lambda$main$4
+gc name=G1Full cause=System.gc() pause-sum=14942 us delivered 351 ms after it ended
+threshold=20 ms short holds=2 contended events=1 gc events=1 misspelled-name events=0 first event within 5 s=true
+threshold=1 ms short holds=0 contended events=2 gc events=1 misspelled-name events=0 first event within 5 s=true

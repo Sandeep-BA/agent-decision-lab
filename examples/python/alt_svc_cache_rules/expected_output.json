@@ -1,0 +1,595 @@
+{
+ "default": {
+  "outcome": "fallback_delays",
+  "h3": 4,
+  "tcp": 20,
+  "fallbacks": 6,
+  "added_delay_ms": 18000,
+  "marked_broken": 6,
+  "longest_broken_s": 9600,
+  "remembered": true,
+  "effective_timeout_ms": 3000,
+  "events": [
+   [
+    1,
+    "remember 86400 s"
+   ],
+   [
+    6,
+    "fallback, skip 300 s"
+   ],
+   [
+    7,
+    "fallback, skip 600 s"
+   ],
+   [
+    8,
+    "fallback, skip 1200 s"
+   ],
+   [
+    9,
+    "skip"
+   ],
+   [
+    10,
+    "fallback, skip 2400 s"
+   ],
+   [
+    11,
+    "skip"
+   ],
+   [
+    12,
+    "skip"
+   ],
+   [
+    13,
+    "skip"
+   ],
+   [
+    14,
+    "fallback, skip 4800 s"
+   ],
+   [
+    15,
+    "skip"
+   ],
+   [
+    16,
+    "skip"
+   ],
+   [
+    17,
+    "skip"
+   ],
+   [
+    18,
+    "skip"
+   ],
+   [
+    19,
+    "skip"
+   ],
+   [
+    20,
+    "skip"
+   ],
+   [
+    21,
+    "skip"
+   ],
+   [
+    22,
+    "fallback, skip 9600 s"
+   ],
+   [
+    23,
+    "skip"
+   ],
+   [
+    24,
+    "skip"
+   ]
+  ]
+ },
+ "udp_open": {
+  "outcome": "http3_used",
+  "h3": 23,
+  "tcp": 1,
+  "fallbacks": 0,
+  "added_delay_ms": 0,
+  "marked_broken": 0,
+  "longest_broken_s": 0,
+  "remembered": true,
+  "effective_timeout_ms": 3000,
+  "events": [
+   [
+    1,
+    "remember 86400 s"
+   ]
+  ]
+ },
+ "udp_blocked": {
+  "outcome": "fallback_delays",
+  "h3": 0,
+  "tcp": 24,
+  "fallbacks": 6,
+  "added_delay_ms": 18000,
+  "marked_broken": 6,
+  "longest_broken_s": 9600,
+  "remembered": true,
+  "effective_timeout_ms": 3000,
+  "events": [
+   [
+    1,
+    "remember 86400 s"
+   ],
+   [
+    2,
+    "fallback, skip 300 s"
+   ],
+   [
+    3,
+    "fallback, skip 600 s"
+   ],
+   [
+    4,
+    "fallback, skip 1200 s"
+   ],
+   [
+    5,
+    "skip"
+   ],
+   [
+    6,
+    "fallback, skip 2400 s"
+   ],
+   [
+    7,
+    "skip"
+   ],
+   [
+    8,
+    "skip"
+   ],
+   [
+    9,
+    "skip"
+   ],
+   [
+    10,
+    "fallback, skip 4800 s"
+   ],
+   [
+    11,
+    "skip"
+   ],
+   [
+    12,
+    "skip"
+   ],
+   [
+    13,
+    "skip"
+   ],
+   [
+    14,
+    "skip"
+   ],
+   [
+    15,
+    "skip"
+   ],
+   [
+    16,
+    "skip"
+   ],
+   [
+    17,
+    "skip"
+   ],
+   [
+    18,
+    "fallback, skip 9600 s"
+   ],
+   [
+    19,
+    "skip"
+   ],
+   [
+    20,
+    "skip"
+   ],
+   [
+    21,
+    "skip"
+   ],
+   [
+    22,
+    "skip"
+   ],
+   [
+    23,
+    "skip"
+   ],
+   [
+    24,
+    "skip"
+   ]
+  ]
+ },
+ "other_host": {
+  "outcome": "tcp_only",
+  "h3": 0,
+  "tcp": 24,
+  "fallbacks": 0,
+  "added_delay_ms": 0,
+  "marked_broken": 0,
+  "longest_broken_s": 0,
+  "remembered": false,
+  "effective_timeout_ms": 3000,
+  "events": [
+   [
+    1,
+    "ignore other host"
+   ],
+   [
+    2,
+    "ignore other host"
+   ],
+   [
+    3,
+    "ignore other host"
+   ],
+   [
+    4,
+    "ignore other host"
+   ],
+   [
+    5,
+    "ignore other host"
+   ],
+   [
+    6,
+    "ignore other host"
+   ],
+   [
+    7,
+    "ignore other host"
+   ],
+   [
+    8,
+    "ignore other host"
+   ],
+   [
+    9,
+    "ignore other host"
+   ],
+   [
+    10,
+    "ignore other host"
+   ],
+   [
+    11,
+    "ignore other host"
+   ],
+   [
+    12,
+    "ignore other host"
+   ],
+   [
+    13,
+    "ignore other host"
+   ],
+   [
+    14,
+    "ignore other host"
+   ],
+   [
+    15,
+    "ignore other host"
+   ],
+   [
+    16,
+    "ignore other host"
+   ],
+   [
+    17,
+    "ignore other host"
+   ],
+   [
+    18,
+    "ignore other host"
+   ],
+   [
+    19,
+    "ignore other host"
+   ],
+   [
+    20,
+    "ignore other host"
+   ],
+   [
+    21,
+    "ignore other host"
+   ],
+   [
+    22,
+    "ignore other host"
+   ],
+   [
+    23,
+    "ignore other host"
+   ],
+   [
+    24,
+    "ignore other host"
+   ]
+  ]
+ },
+ "other_host_allowed": {
+  "outcome": "http3_used",
+  "h3": 23,
+  "tcp": 1,
+  "fallbacks": 0,
+  "added_delay_ms": 0,
+  "marked_broken": 0,
+  "longest_broken_s": 0,
+  "remembered": true,
+  "effective_timeout_ms": 3000,
+  "events": [
+   [
+    1,
+    "remember 86400 s"
+   ]
+  ]
+ },
+ "ma_zero": {
+  "outcome": "tcp_only",
+  "h3": 0,
+  "tcp": 24,
+  "fallbacks": 0,
+  "added_delay_ms": 0,
+  "marked_broken": 0,
+  "longest_broken_s": 0,
+  "remembered": false,
+  "effective_timeout_ms": 3000,
+  "events": [
+   [
+    1,
+    "remove"
+   ],
+   [
+    2,
+    "remove"
+   ],
+   [
+    3,
+    "remove"
+   ],
+   [
+    4,
+    "remove"
+   ],
+   [
+    5,
+    "remove"
+   ],
+   [
+    6,
+    "remove"
+   ],
+   [
+    7,
+    "remove"
+   ],
+   [
+    8,
+    "remove"
+   ],
+   [
+    9,
+    "remove"
+   ],
+   [
+    10,
+    "remove"
+   ],
+   [
+    11,
+    "remove"
+   ],
+   [
+    12,
+    "remove"
+   ],
+   [
+    13,
+    "remove"
+   ],
+   [
+    14,
+    "remove"
+   ],
+   [
+    15,
+    "remove"
+   ],
+   [
+    16,
+    "remove"
+   ],
+   [
+    17,
+    "remove"
+   ],
+   [
+    18,
+    "remove"
+   ],
+   [
+    19,
+    "remove"
+   ],
+   [
+    20,
+    "remove"
+   ],
+   [
+    21,
+    "remove"
+   ],
+   [
+    22,
+    "remove"
+   ],
+   [
+    23,
+    "remove"
+   ],
+   [
+    24,
+    "remove"
+   ]
+  ]
+ },
+ "first_only_ma_3600_age_600": {
+  "outcome": "http3_used",
+  "h3": 4,
+  "tcp": 20,
+  "fallbacks": 0,
+  "added_delay_ms": 0,
+  "marked_broken": 0,
+  "longest_broken_s": 0,
+  "remembered": false,
+  "effective_timeout_ms": 3000,
+  "events": [
+   [
+    1,
+    "remember 3000 s"
+   ],
+   [
+    6,
+    "expire"
+   ]
+  ]
+ },
+ "clear_on_5": {
+  "outcome": "http3_used",
+  "h3": 22,
+  "tcp": 2,
+  "fallbacks": 0,
+  "added_delay_ms": 0,
+  "marked_broken": 0,
+  "longest_broken_s": 0,
+  "remembered": true,
+  "effective_timeout_ms": 3000,
+  "events": [
+   [
+    1,
+    "remember 86400 s"
+   ],
+   [
+    5,
+    "clear"
+   ],
+   [
+    6,
+    "remember 86400 s"
+   ]
+  ]
+ },
+ "long_connect_timeout": {
+  "outcome": "fallback_delays",
+  "h3": 4,
+  "tcp": 20,
+  "fallbacks": 6,
+  "added_delay_ms": 18000,
+  "marked_broken": 6,
+  "longest_broken_s": 9600,
+  "remembered": true,
+  "effective_timeout_ms": 3000,
+  "events": [
+   [
+    1,
+    "remember 86400 s"
+   ],
+   [
+    6,
+    "fallback, skip 300 s"
+   ],
+   [
+    7,
+    "fallback, skip 600 s"
+   ],
+   [
+    8,
+    "fallback, skip 1200 s"
+   ],
+   [
+    9,
+    "skip"
+   ],
+   [
+    10,
+    "fallback, skip 2400 s"
+   ],
+   [
+    11,
+    "skip"
+   ],
+   [
+    12,
+    "skip"
+   ],
+   [
+    13,
+    "skip"
+   ],
+   [
+    14,
+    "fallback, skip 4800 s"
+   ],
+   [
+    15,
+    "skip"
+   ],
+   [
+    16,
+    "skip"
+   ],
+   [
+    17,
+    "skip"
+   ],
+   [
+    18,
+    "skip"
+   ],
+   [
+    19,
+    "skip"
+   ],
+   [
+    20,
+    "skip"
+   ],
+   [
+    21,
+    "skip"
+   ],
+   [
+    22,
+    "fallback, skip 9600 s"
+   ],
+   [
+    23,
+    "skip"
+   ],
+   [
+    24,
+    "skip"
+   ]
+  ]
+ }
+}
