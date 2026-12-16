@@ -1,0 +1,172 @@
+{
+ "static": {
+  "outcome": "false_alerts",
+  "hoursFired": [
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48
+  ],
+  "falseAlerts": 22,
+  "detectedAt": 36,
+  "delay": 0,
+  "missed": false,
+  "staticBaseline": 10.0,
+  "beforeErrorSpans": 10,
+  "afterErrorSpans": 70
+ },
+ "rolling": {
+  "outcome": "false_alerts",
+  "hoursFired": [
+   24,
+   25,
+   26,
+   27,
+   36,
+   37
+  ],
+  "falseAlerts": 4,
+  "detectedAt": 36,
+  "delay": 0,
+  "missed": false,
+  "staticBaseline": 10.0,
+  "beforeErrorSpans": 10,
+  "afterErrorSpans": 70
+ },
+ "bytype": {
+  "outcome": "incident_caught",
+  "hoursFired": [
+   36,
+   37
+  ],
+  "falseAlerts": 0,
+  "detectedAt": 36,
+  "delay": 0,
+  "missed": false,
+  "staticBaseline": 10.0,
+  "beforeErrorSpans": 10,
+  "afterErrorSpans": 70
+ },
+ "static_no_incident": {
+  "outcome": "false_alerts",
+  "hoursFired": [
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48
+  ],
+  "falseAlerts": 25,
+  "detectedAt": 0,
+  "delay": -1,
+  "missed": false,
+  "staticBaseline": 10.0,
+  "beforeErrorSpans": 10,
+  "afterErrorSpans": 70
+ },
+ "bytype_no_incident": {
+  "outcome": "quiet",
+  "hoursFired": [],
+  "falseAlerts": 0,
+  "detectedAt": 0,
+  "delay": -1,
+  "missed": false,
+  "staticBaseline": 10.0,
+  "beforeErrorSpans": 10,
+  "afterErrorSpans": 70
+ },
+ "static_no_upgrade": {
+  "outcome": "incident_missed",
+  "hoursFired": [],
+  "falseAlerts": 0,
+  "detectedAt": 0,
+  "delay": -1,
+  "missed": true,
+  "staticBaseline": 10.0,
+  "beforeErrorSpans": 10,
+  "afterErrorSpans": null
+ },
+ "rolling_12h_incident": {
+  "outcome": "false_alerts",
+  "hoursFired": [
+   24,
+   25,
+   26,
+   27,
+   34,
+   35
+  ],
+  "falseAlerts": 4,
+  "detectedAt": 34,
+  "delay": 0,
+  "missed": false,
+  "staticBaseline": 10.0,
+  "beforeErrorSpans": 10,
+  "afterErrorSpans": 70
+ },
+ "bytype_incident_while_learning": {
+  "outcome": "incident_missed",
+  "hoursFired": [],
+  "falseAlerts": 0,
+  "detectedAt": 0,
+  "delay": -1,
+  "missed": true,
+  "staticBaseline": 10.0,
+  "beforeErrorSpans": 10,
+  "afterErrorSpans": 70
+ },
+ "bytype_learning_2h_window": {
+  "outcome": "incident_caught",
+  "hoursFired": [
+   26
+  ],
+  "falseAlerts": 0,
+  "detectedAt": 26,
+  "delay": 0,
+  "missed": false,
+  "staticBaseline": 10.0,
+  "beforeErrorSpans": 10,
+  "afterErrorSpans": 70
+ }
+}

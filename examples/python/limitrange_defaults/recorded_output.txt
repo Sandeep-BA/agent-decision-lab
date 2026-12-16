@@ -1,0 +1,23 @@
+ADMIT  nothing set                                      request=500m   limit=500m   LimitRanger plugin set: cpu request for container app; cpu limit for container app
+ADMIT  limit only                                       request=800m   limit=800m   
+ADMIT  request only, below default limit                request=300m   limit=500m   LimitRanger plugin set: cpu limit for container app
+REJECT request only, above default limit (doc example)  request=700m   limit=500m   Invalid value: "700m": must be less than or equal to cpu limit
+ADMIT  request and limit set                            request=700m   limit=700m   
+REJECT limit above max                                  request=2      limit=2      maximum cpu usage per Container is 1, but limit is 2
+REJECT request below min                                request=50m    limit=500m   minimum cpu usage per Container is 100m, but request is 50m
+ADMIT  only max in LimitRange, nothing set              request=1      limit=1      LimitRanger plugin set: cpu request for container app; cpu limit for container app
+ADMIT  only min in LimitRange, nothing set              request=250m   limit=unset  LimitRanger plugin set: cpu request for container app
+REJECT ratio 2, request only                            request=250m   limit=1      cpu max limit to request ratio per Container is 2, but provided ratio is 4.000000
+ADMIT  no LimitRange, nothing set                       request=unset  limit=unset  
+REJECT safer shape, ratio 4, request only 100m          request=100m   limit=1      cpu max limit to request ratio per Container is 4, but provided ratio is 10.000000
+REJECT safer shape, ratio 4, request only 200m          request=200m   limit=1      cpu max limit to request ratio per Container is 4, but provided ratio is 5.000000
+ADMIT  safer shape, ratio 4, request only 250m          request=250m   limit=1      LimitRanger plugin set: cpu limit for container app
+ADMIT  safer shape, ratio 4, request only 700m          request=700m   limit=1      LimitRanger plugin set: cpu limit for container app
+ADMIT  safer shape, ratio 4, request only 1             request=1      limit=1      LimitRanger plugin set: cpu limit for container app
+REJECT safer shape, ratio 4, request only 1200m         request=1200m  limit=1      Invalid value: "1200m": must be less than or equal to cpu limit
+ADMIT  safer shape, ratio 10, request only 100m         request=100m   limit=1      LimitRanger plugin set: cpu limit for container app
+ADMIT  safer shape, ratio 10, request only 200m         request=200m   limit=1      LimitRanger plugin set: cpu limit for container app
+ADMIT  safer shape, ratio 10, request only 250m         request=250m   limit=1      LimitRanger plugin set: cpu limit for container app
+ADMIT  safer shape, ratio 10, request only 700m         request=700m   limit=1      LimitRanger plugin set: cpu limit for container app
+ADMIT  safer shape, ratio 10, request only 1            request=1      limit=1      LimitRanger plugin set: cpu limit for container app
+REJECT safer shape, ratio 10, request only 1200m        request=1200m  limit=1      Invalid value: "1200m": must be less than or equal to cpu limit

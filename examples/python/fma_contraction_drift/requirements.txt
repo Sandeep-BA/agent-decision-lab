@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Standard library only; Python 3.13 or newer (math.fma).
+# Nothing to install. This file exists so every example has the same layout.

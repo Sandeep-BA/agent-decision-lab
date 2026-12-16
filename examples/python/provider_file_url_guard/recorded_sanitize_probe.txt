@@ -1,0 +1,14 @@
+pydantic-ai-slim 2.79.0
+public https document                kept
+Gemini Files API URL                 kept
+Gemini Files API, upload host form   kept
+bare files/ name                     kept
+Cloud Storage https URL              kept
+gs:// URL                            dropped
+pydantic-ai-slim 2.80.0
+public https document                kept
+Gemini Files API URL                 dropped
+Gemini Files API, upload host form   dropped
+bare files/ name                     dropped
+Cloud Storage https URL              dropped
+gs:// URL                            dropped

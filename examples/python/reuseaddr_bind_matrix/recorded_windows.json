@@ -1,0 +1,258 @@
+{
+ "platform": "Windows-11-10.0.26300-SP0",
+ "python": "3.13.5",
+ "rows": [
+  {
+   "first_opt": "default",
+   "first_addr": "wildcard",
+   "second_opt": "default",
+   "second_addr": "wildcard",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "wildcard",
+   "second_opt": "default",
+   "second_addr": "specific",
+   "result": "Success"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "wildcard",
+   "second_opt": "reuseaddr",
+   "second_addr": "wildcard",
+   "result": "ACCESS"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "wildcard",
+   "second_opt": "reuseaddr",
+   "second_addr": "specific",
+   "result": "Success"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "wildcard",
+   "second_opt": "exclusive",
+   "second_addr": "wildcard",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "wildcard",
+   "second_opt": "exclusive",
+   "second_addr": "specific",
+   "result": "Success"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "specific",
+   "second_opt": "default",
+   "second_addr": "wildcard",
+   "result": "Success"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "specific",
+   "second_opt": "default",
+   "second_addr": "specific",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "specific",
+   "second_opt": "reuseaddr",
+   "second_addr": "wildcard",
+   "result": "Success"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "specific",
+   "second_opt": "reuseaddr",
+   "second_addr": "specific",
+   "result": "ACCESS"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "specific",
+   "second_opt": "exclusive",
+   "second_addr": "wildcard",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "default",
+   "first_addr": "specific",
+   "second_opt": "exclusive",
+   "second_addr": "specific",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "wildcard",
+   "second_opt": "default",
+   "second_addr": "wildcard",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "wildcard",
+   "second_opt": "default",
+   "second_addr": "specific",
+   "result": "Success"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "wildcard",
+   "second_opt": "reuseaddr",
+   "second_addr": "wildcard",
+   "result": "Success"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "wildcard",
+   "second_opt": "reuseaddr",
+   "second_addr": "specific",
+   "result": "Success"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "wildcard",
+   "second_opt": "exclusive",
+   "second_addr": "wildcard",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "wildcard",
+   "second_opt": "exclusive",
+   "second_addr": "specific",
+   "result": "Success"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "specific",
+   "second_opt": "default",
+   "second_addr": "wildcard",
+   "result": "Success"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "specific",
+   "second_opt": "default",
+   "second_addr": "specific",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "specific",
+   "second_opt": "reuseaddr",
+   "second_addr": "wildcard",
+   "result": "Success"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "specific",
+   "second_opt": "reuseaddr",
+   "second_addr": "specific",
+   "result": "Success"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "specific",
+   "second_opt": "exclusive",
+   "second_addr": "wildcard",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "reuseaddr",
+   "first_addr": "specific",
+   "second_opt": "exclusive",
+   "second_addr": "specific",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "wildcard",
+   "second_opt": "default",
+   "second_addr": "wildcard",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "wildcard",
+   "second_opt": "default",
+   "second_addr": "specific",
+   "result": "ACCESS"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "wildcard",
+   "second_opt": "reuseaddr",
+   "second_addr": "wildcard",
+   "result": "ACCESS"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "wildcard",
+   "second_opt": "reuseaddr",
+   "second_addr": "specific",
+   "result": "ACCESS"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "wildcard",
+   "second_opt": "exclusive",
+   "second_addr": "wildcard",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "wildcard",
+   "second_opt": "exclusive",
+   "second_addr": "specific",
+   "result": "ACCESS"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "specific",
+   "second_opt": "default",
+   "second_addr": "wildcard",
+   "result": "Success"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "specific",
+   "second_opt": "default",
+   "second_addr": "specific",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "specific",
+   "second_opt": "reuseaddr",
+   "second_addr": "wildcard",
+   "result": "Success"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "specific",
+   "second_opt": "reuseaddr",
+   "second_addr": "specific",
+   "result": "ACCESS"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "specific",
+   "second_opt": "exclusive",
+   "second_addr": "wildcard",
+   "result": "INUSE"
+  },
+  {
+   "first_opt": "exclusive",
+   "first_addr": "specific",
+   "second_opt": "exclusive",
+   "second_addr": "specific",
+   "result": "INUSE"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "case": "nothing set",
+    "request": "500m",
+    "limit": "500m",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu request for container app; cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "limit only",
+    "request": "800m",
+    "limit": "800m",
+    "admitted": true,
+    "annotation": "",
+    "error": ""
+  },
+  {
+    "case": "request only, below default limit",
+    "request": "300m",
+    "limit": "500m",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "request only, above default limit (doc example)",
+    "request": "700m",
+    "limit": "500m",
+    "admitted": false,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": "Invalid value: \"700m\": must be less than or equal to cpu limit"
+  },
+  {
+    "case": "request and limit set",
+    "request": "700m",
+    "limit": "700m",
+    "admitted": true,
+    "annotation": "",
+    "error": ""
+  },
+  {
+    "case": "limit above max",
+    "request": "2",
+    "limit": "2",
+    "admitted": false,
+    "annotation": "",
+    "error": "maximum cpu usage per Container is 1, but limit is 2"
+  },
+  {
+    "case": "request below min",
+    "request": "50m",
+    "limit": "500m",
+    "admitted": false,
+    "annotation": "",
+    "error": "minimum cpu usage per Container is 100m, but request is 50m"
+  },
+  {
+    "case": "only max in LimitRange, nothing set",
+    "request": "1",
+    "limit": "1",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu request for container app; cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "only min in LimitRange, nothing set",
+    "request": "250m",
+    "limit": "unset",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu request for container app",
+    "error": ""
+  },
+  {
+    "case": "ratio 2, request only",
+    "request": "250m",
+    "limit": "1",
+    "admitted": false,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": "cpu max limit to request ratio per Container is 2, but provided ratio is 4.000000"
+  },
+  {
+    "case": "no LimitRange, nothing set",
+    "request": "unset",
+    "limit": "unset",
+    "admitted": true,
+    "annotation": "",
+    "error": ""
+  },
+  {
+    "case": "safer shape, ratio 4, request only 100m",
+    "request": "100m",
+    "limit": "1",
+    "admitted": false,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": "cpu max limit to request ratio per Container is 4, but provided ratio is 10.000000"
+  },
+  {
+    "case": "safer shape, ratio 4, request only 200m",
+    "request": "200m",
+    "limit": "1",
+    "admitted": false,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": "cpu max limit to request ratio per Container is 4, but provided ratio is 5.000000"
+  },
+  {
+    "case": "safer shape, ratio 4, request only 250m",
+    "request": "250m",
+    "limit": "1",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "safer shape, ratio 4, request only 700m",
+    "request": "700m",
+    "limit": "1",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "safer shape, ratio 4, request only 1",
+    "request": "1",
+    "limit": "1",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "safer shape, ratio 4, request only 1200m",
+    "request": "1200m",
+    "limit": "1",
+    "admitted": false,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": "Invalid value: \"1200m\": must be less than or equal to cpu limit"
+  },
+  {
+    "case": "safer shape, ratio 10, request only 100m",
+    "request": "100m",
+    "limit": "1",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "safer shape, ratio 10, request only 200m",
+    "request": "200m",
+    "limit": "1",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "safer shape, ratio 10, request only 250m",
+    "request": "250m",
+    "limit": "1",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "safer shape, ratio 10, request only 700m",
+    "request": "700m",
+    "limit": "1",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "safer shape, ratio 10, request only 1",
+    "request": "1",
+    "limit": "1",
+    "admitted": true,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": ""
+  },
+  {
+    "case": "safer shape, ratio 10, request only 1200m",
+    "request": "1200m",
+    "limit": "1",
+    "admitted": false,
+    "annotation": "LimitRanger plugin set: cpu limit for container app",
+    "error": "Invalid value: \"1200m\": must be less than or equal to cpu limit"
+  }
+]

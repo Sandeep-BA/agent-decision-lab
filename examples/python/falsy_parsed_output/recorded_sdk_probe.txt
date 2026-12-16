@@ -1,0 +1,16 @@
+anthropic 2.18.0
+    [] as list[int]      block=[]       message.parsed_output=None
+    [] as list[str]      block=[]       message.parsed_output=None
+     0 as int            block=0        message.parsed_output=None
+ false as bool           block=False    message.parsed_output=None
+    "" as str            block=''       message.parsed_output=None
+   [3] as list[int]      block=[3]      message.parsed_output=[3]
+     7 as int            block=7        message.parsed_output=7
+anthropic 2.19.0
+    [] as list[int]      block=[]       message.parsed_output=[]
+    [] as list[str]      block=[]       message.parsed_output=[]
+     0 as int            block=0        message.parsed_output=0
+ false as bool           block=False    message.parsed_output=False
+    "" as str            block=''       message.parsed_output=''
+   [3] as list[int]      block=[3]      message.parsed_output=[3]
+     7 as int            block=7        message.parsed_output=7

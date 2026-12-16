@@ -1,0 +1,9 @@
+static                           false_alerts     fired 24-48                false 22  detected 36
+rolling                          false_alerts     fired 24,25,26,27,36,37    false  4  detected 36
+bytype                           incident_caught  fired 36,37                false  0  detected 36
+static_no_incident               false_alerts     fired 24-48                false 25  detected -
+bytype_no_incident               quiet            fired none                 false  0  detected -
+static_no_upgrade                incident_missed  fired none                 false  0  detected -
+rolling_12h_incident             false_alerts     fired 24,25,26,27,34,35    false  4  detected 34
+bytype_incident_while_learning   incident_missed  fired none                 false  0  detected -
+bytype_learning_2h_window        incident_caught  fired 26                   false  0  detected 26

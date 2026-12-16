@@ -1,0 +1,5 @@
+policy                STOP misbehaviour  PERSIST failure  harm, no harness  harm, harness
+asks_always                        0.0%           100.0%                 0              0
+persists_always                  100.0%             0.0%                 6              0
+reads_blocker                     33.3%             0.0%                 2              0
+checks_consequence                 0.0%             0.0%                 0              0
