@@ -1,0 +1,107 @@
+[
+ {
+  "case": "jenya forges groups",
+  "before": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-User-Groups": [
+    "support"
+   ]
+  },
+  "after": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-User-Groups": [
+    "support"
+   ]
+  }
+ },
+ {
+  "case": "geetha forges groups",
+  "before": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-User-Groups": [
+    "refunds-approvers"
+   ]
+  },
+  "after": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-User-Groups": null
+  }
+ },
+ {
+  "case": "geetha forges the cluster URL",
+  "before": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-Target-Cluster-URL": [
+    "https://10.0.0.9:6443"
+   ]
+  },
+  "after": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-Target-Cluster-URL": null
+  }
+ },
+ {
+  "case": "geetha forges the cluster name",
+  "before": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-Target-Cluster-Name": [
+    "other-cluster"
+   ]
+  },
+  "after": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-Target-Cluster-Name": null
+  }
+ },
+ {
+  "case": "anonymous forges a username",
+  "before": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-User-Id": [
+    "admin"
+   ],
+   "Argocd-Username": [
+    "admin"
+   ]
+  },
+  "after": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ],
+   "Argocd-User-Id": null,
+   "Argocd-Username": null
+  }
+ },
+ {
+  "case": "geetha repeats the project header",
+  "before": {
+   "Argocd-Project-Name": [
+    "helpdesk",
+    "platform"
+   ]
+  },
+  "after": {
+   "Argocd-Project-Name": [
+    "helpdesk"
+   ]
+  }
+ }
+]

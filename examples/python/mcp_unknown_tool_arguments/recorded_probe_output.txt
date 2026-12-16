@@ -1,0 +1,112 @@
+Tool 'issue_refund' rejected arguments: ['args.notify_custmer']
+{
+ "close_case_input_schema": {
+  "type": "object",
+  "properties": {
+   "case_id": {
+    "title": "Case Id",
+    "type": "string"
+   },
+   "notify_customer": {
+    "default": true,
+    "title": "Notify Customer",
+    "type": "boolean"
+   }
+  },
+  "required": [
+   "case_id"
+  ],
+  "title": "close_caseArguments"
+ },
+ "issue_refund_input_schema": {
+  "type": "object",
+  "$defs": {
+   "RefundArgs": {
+    "additionalProperties": false,
+    "properties": {
+     "case_id": {
+      "title": "Case Id",
+      "type": "string"
+     },
+     "amount": {
+      "exclusiveMinimum": 0,
+      "title": "Amount",
+      "type": "number"
+     },
+     "notify_customer": {
+      "default": true,
+      "title": "Notify Customer",
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "case_id",
+     "amount"
+    ],
+    "title": "RefundArgs",
+    "type": "object"
+   }
+  },
+  "properties": {
+   "args": {
+    "$ref": "#/$defs/RefundArgs"
+   }
+  },
+  "required": [
+   "args"
+  ],
+  "title": "issue_refundArguments"
+ },
+ "correct": {
+  "is_error": false,
+  "text": "closed CASE-1042, notify_customer=False"
+ },
+ "misspelled notify_custmer": {
+  "is_error": false,
+  "text": "closed CASE-1042, notify_customer=True"
+ },
+ "camelCase notifyCustomer": {
+  "is_error": false,
+  "text": "closed CASE-1042, notify_customer=True"
+ },
+ "string \"false\"": {
+  "is_error": false,
+  "text": "closed CASE-1042, notify_customer=False"
+ },
+ "nested strict, misspelled": {
+  "is_error": true,
+  "text": "Error executing tool issue_refund: 1 validation error for issue_refundArguments\nargs.notify_custmer\n  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]\n    For "
+ },
+ "nested strict, top-level extra": {
+  "is_error": false,
+  "text": "refunded 12.5 on CASE-1043"
+ },
+ "calls_seen_by_tool_code": [
+  {
+   "tool": "close_case",
+   "case_id": "CASE-1042",
+   "notify_customer": false
+  },
+  {
+   "tool": "close_case",
+   "case_id": "CASE-1042",
+   "notify_customer": true
+  },
+  {
+   "tool": "close_case",
+   "case_id": "CASE-1042",
+   "notify_customer": true
+  },
+  {
+   "tool": "close_case",
+   "case_id": "CASE-1042",
+   "notify_customer": false
+  },
+  {
+   "tool": "issue_refund",
+   "case_id": "CASE-1043",
+   "amount": 12.5,
+   "notify_customer": true
+  }
+ ]
+}

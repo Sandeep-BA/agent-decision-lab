@@ -1,0 +1,84 @@
+{
+ "tls_mismatch_on_native_pool": [
+  {
+   "policy": "check_one",
+   "starts": true,
+   "readiness": "ready",
+   "master": {
+    "status": 200,
+    "wait_s": 0,
+    "note": "ok"
+   },
+   "virtual": {
+    "status": 503,
+    "wait_s": 0,
+    "note": "no_db_connection"
+   }
+  },
+  {
+   "policy": "check_all",
+   "starts": false,
+   "readiness": "not ready",
+   "master": {
+    "status": null,
+    "wait_s": 0,
+    "note": "none served"
+   },
+   "virtual": {
+    "status": null,
+    "wait_s": 0,
+    "note": "none served"
+   }
+  },
+  {
+   "policy": "check_all_allow_degraded",
+   "starts": false,
+   "readiness": "not ready",
+   "master": {
+    "status": null,
+    "wait_s": 0,
+    "note": "none served"
+   },
+   "virtual": {
+    "status": null,
+    "wait_s": 0,
+    "note": "none served"
+   }
+  }
+ ],
+ "blackholed_native_pool": [
+  {
+   "connect_timeout": "ignored (old)",
+   "pool_timeout_s": 60,
+   "starts": true,
+   "boot_wait_s": 60,
+   "first_virtual_key_request": {
+    "status": 503,
+    "wait_s": 60,
+    "note": "no_db_connection"
+   }
+  },
+  {
+   "connect_timeout": "5 s (new default)",
+   "pool_timeout_s": 60,
+   "starts": false,
+   "boot_wait_s": 5,
+   "first_virtual_key_request": {
+    "status": null,
+    "wait_s": 0,
+    "note": "none served"
+   }
+  },
+  {
+   "connect_timeout": "0 (opt out)",
+   "pool_timeout_s": 60,
+   "starts": false,
+   "boot_wait_s": 60,
+   "first_virtual_key_request": {
+    "status": null,
+    "wait_s": 0,
+    "note": "none served"
+   }
+  }
+ ]
+}

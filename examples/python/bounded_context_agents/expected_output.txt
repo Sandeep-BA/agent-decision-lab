@@ -1,0 +1,11 @@
+m01  returns       -> billing       ReturnAuthorized accepted
+m02  returns       -> billing       ReturnAuthorized REJECTED: unknown field parcel_value (a parcel term from another context)
+m03  returns       -> billing       ReturnAuthorized REJECTED: body is not a structured message
+m04  fulfilment    -> returns       ParcelReceived   accepted
+m05  fulfilment    -> returns       ParcelReceived   REJECTED: condition_code is not in the published list
+m06  billing       -> customer_care RefundIssued     accepted
+m07  customer_care -> billing       ReturnAuthorized REJECTED: no arrow customer_care -> billing for ReturnAuthorized
+m08  returns       -> billing       ReturnAuthorized REJECTED: authorized_amount has the wrong type
+m09  returns       -> customer_care CaseUpdate       accepted
+m10  returns       -> customer_care CaseUpdate       REJECTED: unknown field refund_amount (a refund_amount term from another context)
+6 of 10 messages rejected at a boundary

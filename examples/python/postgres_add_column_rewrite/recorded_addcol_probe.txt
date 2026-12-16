@@ -1,0 +1,23 @@
+server 18.4
+add column, no default                   rewrite=False ms=      6.8 size_mb=   42.2
+add column default 0                     rewrite=False ms=     21.5 size_mb=   42.2
+add column default 'pending'             rewrite=False ms=      2.1 size_mb=   42.2
+add column default now()                 rewrite=False ms=     10.6 size_mb=   42.2
+add column default clock_timestamp()     rewrite=True  ms=   6062.9 size_mb=   73.5
+add column default gen_random_uuid()     rewrite=True  ms=  11322.8 size_mb=   96.9
+add column default random()              rewrite=True  ms=   6152.3 size_mb=  104.5
+add column generated stored              rewrite=True  ms=   8960.9 size_mb=  111.7
+add column generated virtual             rewrite=False ms=      1.7 size_mb=  111.7
+alter type varchar(20) -> varchar(40)    rewrite=False ms=      1.4 size_mb=  111.7
+alter type int -> bigint                 rewrite=True  ms=   7603.8 size_mb=  120.3
+set not null (scan, no rewrite)          rewrite=False ms=    855.1 size_mb=  120.3
+distinct now() 1 | distinct clock_timestamp() 963792 | distinct uuid 1000000 | c_zero=0 rows 1000000 | pending rows 1000000
+pg_attribute ('c_plain', False, None)
+pg_attribute ('c_zero', False, None)
+pg_attribute ('c_status', False, None)
+pg_attribute ('c_now', False, None)
+pg_attribute ('c_clock', False, None)
+pg_attribute ('c_uuid', False, None)
+pg_attribute ('c_rand', False, None)
+pg_attribute ('c_gs', False, None)
+pg_attribute ('c_gv', False, None)
