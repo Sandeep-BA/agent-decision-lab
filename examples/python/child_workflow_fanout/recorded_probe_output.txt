@@ -1,0 +1,59 @@
+Temporal CLI 1.10.2 (Server 1.32.3, UI 2.56.4)
+Temporal Server:      localhost:57858
+Temporal Persistence: in-memory
+Temporal Metrics:     http://localhost:57860/metrics
+{
+ "n": 40,
+ "window": 8,
+ "batch": 10,
+ "activities": {
+  "items_done": 40,
+  "parent_events": 140,
+  "workflow_tasks_completed": 6,
+  "by_kind": {
+   "activity_task_completed": 40,
+   "activity_task_scheduled": 40,
+   "activity_task_started": 40,
+   "workflow_execution_completed": 1,
+   "workflow_execution_started": 1,
+   "workflow_task_completed": 6,
+   "workflow_task_scheduled": 6,
+   "workflow_task_started": 6
+  }
+ },
+ "child_per_item": {
+  "items_done": 40,
+  "parent_events": 164,
+  "workflow_tasks_completed": 14,
+  "by_kind": {
+   "child_workflow_execution_completed": 40,
+   "child_workflow_execution_started": 40,
+   "start_child_workflow_execution_initiated": 40,
+   "workflow_execution_completed": 1,
+   "workflow_execution_started": 1,
+   "workflow_task_completed": 14,
+   "workflow_task_scheduled": 14,
+   "workflow_task_started": 14
+  }
+ },
+ "children_of_10": {
+  "items_done": 40,
+  "parent_events": 26,
+  "workflow_tasks_completed": 4,
+  "by_kind": {
+   "child_workflow_execution_completed": 4,
+   "child_workflow_execution_started": 4,
+   "start_child_workflow_execution_initiated": 4,
+   "workflow_execution_completed": 1,
+   "workflow_execution_started": 1,
+   "workflow_task_completed": 4,
+   "workflow_task_scheduled": 4,
+   "workflow_task_started": 4
+  }
+ },
+ "after_parent_terminated": {
+  "terminate": "TERMINATED",
+  "request_cancel": "COMPLETED",
+  "abandon": "RUNNING"
+ }
+}

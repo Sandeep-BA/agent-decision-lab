@@ -1,0 +1,2 @@
+# Only probe_range_end.py needs this; range_model.py and its tests use the standard library.
+grpcio==1.80.0

@@ -1,0 +1,231 @@
+[
+ {
+  "version": "v3.5.36",
+  "setup_exit_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cases": {
+   "key foo, range_end absent": {
+    "ok": true,
+    "keys": [
+     "foo"
+    ]
+   },
+   "key foo, range_end present and empty": {
+    "ok": true,
+    "keys": [
+     "foo",
+     "goo",
+     "zoo"
+    ]
+   },
+   "key foo, range_end \"\\x00\"": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   },
+   "key foo, range_end \"fop\" (prefix foo)": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   }
+  },
+  "etcdctl_get_foo_as_reader": {
+   "exit_code": 0,
+   "last_line": "value-of-foo"
+  },
+  "etcdctl_get_goo_as_reader": {
+   "exit_code": 1,
+   "last_line": "Error: etcdserver: permission denied"
+  }
+ },
+ {
+  "version": "v3.6.17",
+  "setup_exit_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cases": {
+   "key foo, range_end absent": {
+    "ok": true,
+    "keys": [
+     "foo"
+    ]
+   },
+   "key foo, range_end present and empty": {
+    "ok": true,
+    "keys": [
+     "foo",
+     "goo",
+     "zoo"
+    ]
+   },
+   "key foo, range_end \"\\x00\"": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   },
+   "key foo, range_end \"fop\" (prefix foo)": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   }
+  },
+  "etcdctl_get_foo_as_reader": {
+   "exit_code": 0,
+   "last_line": "value-of-foo"
+  },
+  "etcdctl_get_goo_as_reader": {
+   "exit_code": 1,
+   "last_line": "Error: etcdserver: permission denied"
+  }
+ },
+ {
+  "version": "v3.7.4",
+  "setup_exit_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cases": {
+   "key foo, range_end absent": {
+    "ok": true,
+    "keys": [
+     "foo"
+    ]
+   },
+   "key foo, range_end present and empty": {
+    "ok": true,
+    "keys": [
+     "foo"
+    ]
+   },
+   "key foo, range_end \"\\x00\"": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   },
+   "key foo, range_end \"fop\" (prefix foo)": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   }
+  },
+  "etcdctl_get_foo_as_reader": {
+   "exit_code": 0,
+   "last_line": "value-of-foo"
+  },
+  "etcdctl_get_goo_as_reader": {
+   "exit_code": 1,
+   "last_line": "Error: etcdserver: permission denied"
+  }
+ },
+ {
+  "version": "v3.5.37",
+  "setup_exit_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cases": {
+   "key foo, range_end absent": {
+    "ok": true,
+    "keys": [
+     "foo"
+    ]
+   },
+   "key foo, range_end present and empty": {
+    "ok": true,
+    "keys": [
+     "foo"
+    ]
+   },
+   "key foo, range_end \"\\x00\"": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   },
+   "key foo, range_end \"fop\" (prefix foo)": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   }
+  },
+  "etcdctl_get_foo_as_reader": {
+   "exit_code": 0,
+   "last_line": "value-of-foo"
+  },
+  "etcdctl_get_goo_as_reader": {
+   "exit_code": 1,
+   "last_line": "Error: etcdserver: permission denied"
+  }
+ },
+ {
+  "version": "v3.6.18",
+  "setup_exit_codes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cases": {
+   "key foo, range_end absent": {
+    "ok": true,
+    "keys": [
+     "foo"
+    ]
+   },
+   "key foo, range_end present and empty": {
+    "ok": true,
+    "keys": [
+     "foo"
+    ]
+   },
+   "key foo, range_end \"\\x00\"": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   },
+   "key foo, range_end \"fop\" (prefix foo)": {
+    "ok": false,
+    "code": "PERMISSION_DENIED",
+    "detail": "etcdserver: permission denied"
+   }
+  },
+  "etcdctl_get_foo_as_reader": {
+   "exit_code": 0,
+   "last_line": "value-of-foo"
+  },
+  "etcdctl_get_goo_as_reader": {
+   "exit_code": 1,
+   "last_line": "Error: etcdserver: permission denied"
+  }
+ }
+]

@@ -1,0 +1,71 @@
+{
+ "run_8s": {
+  "python": "3.13.5",
+  "os": "Windows-11-10.0.26300-SP0",
+  "timeout_s": 1.0,
+  "grandchild_sleep_s": 8,
+  "cases": [
+   {
+    "case": "child only, capture_output",
+    "outcome": "TimeoutExpired",
+    "seconds": 1.07,
+    "captured": "child started",
+    "python_left_running": 0
+   },
+   {
+    "case": "grandchild inherits pipe, capture_output",
+    "outcome": "TimeoutExpired",
+    "seconds": 8.2,
+    "captured": "child started",
+    "python_left_running": 0
+   },
+   {
+    "case": "grandchild inherits pipe, output to DEVNULL",
+    "outcome": "TimeoutExpired",
+    "seconds": 1.08,
+    "captured": null,
+    "python_left_running": 1
+   },
+   {
+    "case": "grandchild stdout DEVNULL, capture_output",
+    "outcome": "TimeoutExpired",
+    "seconds": 1.11,
+    "captured": "child started",
+    "python_left_running": 1
+   },
+   {
+    "case": "grandchild inherits pipe, Popen + taskkill /T",
+    "outcome": "TimeoutExpired (tree killed)",
+    "seconds": 1.68,
+    "captured": "child started",
+    "python_left_running": 0
+   }
+  ]
+ },
+ "run_20s": {
+  "python": "3.13.5",
+  "os": "Windows-11-10.0.26300-SP0",
+  "timeout_s": 1.0,
+  "grandchild_sleep_s": 20,
+  "cases": [
+   {
+    "case": "grandchild 20s inherits pipe, capture_output",
+    "outcome": "TimeoutExpired",
+    "seconds": 20.19,
+    "captured": "child started",
+    "python_left_running": 0
+   },
+   {
+    "case": "grandchild 20s, Popen + taskkill /T",
+    "outcome": "TimeoutExpired (tree killed)",
+    "seconds": 1.73,
+    "captured": "child started",
+    "python_left_running": 0
+   }
+  ]
+ },
+ "timeout_expired_stdout_type": {
+  "text=True": "str 'hi\\n' str",
+  "text=False": "bytes b'hi\\r\\n'"
+ }
+}

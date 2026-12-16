@@ -1,0 +1,11 @@
+java version "23.0.2" 2025-01-21
+[heap-thread] [default] exit=0 :: Exception in thread "worker" java.lang.OutOfMemoryError: Java heap space|main: worker thread ended, alive=false|main: still running after OOM, exiting normally|
+[heap-thread] [-XX:+ExitOnOutOfMemoryError] exit=3 :: Terminating due to java.lang.OutOfMemoryError: Java heap space|
+[heap-executor] [default] exit=0 :: main: future failed with java.lang.OutOfMemoryError: Java heap space|main: pool still accepts work: ok|main: still running after OOM, exiting normally|
+[heap-executor] [-XX:+ExitOnOutOfMemoryError] exit=3 :: Terminating due to java.lang.OutOfMemoryError: Java heap space|
+[heap-caught] [default] exit=0 :: main: caught Java heap space|main: still running after OOM, exiting normally|
+[heap-caught] [-XX:+ExitOnOutOfMemoryError] exit=3 :: Terminating due to java.lang.OutOfMemoryError: Java heap space|
+[direct-thread] [default] exit=0 :: Exception in thread "worker" java.lang.OutOfMemoryError: Cannot reserve 4194304 bytes of direct buffer memory (allocated: 16777216, limit: 16777216)|main: worker thread ended, alive=false|main: still running after OOM, exiting normally|
+[direct-thread] [-XX:+ExitOnOutOfMemoryError] exit=0 :: Exception in thread "worker" java.lang.OutOfMemoryError: Cannot reserve 4194304 bytes of direct buffer memory (allocated: 16777216, limit: 16777216)|main: worker thread ended, alive=false|main: still running after OOM, exiting normally|
+[direct-thread-handler] exit=3 :: handler: uncaught in worker: java.lang.OutOfMemoryError: Cannot reserve 4194304 bytes of direct buffer memory (allocated: 16777216, limit: 16777216)|
+[heap-thread-handler] exit=3 :: handler: uncaught in worker: java.lang.OutOfMemoryError: Java heap space|

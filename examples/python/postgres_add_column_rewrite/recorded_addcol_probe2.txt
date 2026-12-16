@@ -1,0 +1,6 @@
+after add: (True, '{3}')
+rows: [(1, 3), (2, 3), (3, 3), (4, 3), (5, 3), (6, 5)]
+after set default: (True, '{3}')
+after vacuum full: (False, None)
+now() missing value is one timestamp: (True, '{"2026-12-16 11:06:47.27995+05:30"}')
+provolatile: [('clock_timestamp', 'v'), ('gen_random_uuid', 'v'), ('now', 's'), ('random', 'v'), ('random', 'v'), ('random', 'v'), ('random', 'v'), ('statement_timestamp', 's')]
