@@ -1,0 +1,1 @@
+Windows 11 Python 3.13.5: two HTTPServer on 0.0.0.0, same port: second bind ok

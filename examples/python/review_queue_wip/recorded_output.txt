@@ -1,0 +1,9 @@
+no_limit           stale_proposals   approved 336 expired  78 p50 wait  55 min  utilization  98.8%  held   0  dropped   0
+wip_12             fresh_reviews     approved 357 expired   0 p50 wait   7 min  utilization  99.2%  held 114  dropped   0
+wip_12_drop        cases_dropped     approved 357 expired   0 p50 wait   7 min  utilization  99.2%  held   0  dropped 114
+wip_8              fresh_reviews     approved 357 expired   0 p50 wait   2 min  utilization  99.2%  held 118  dropped   0
+wip_6              reviewers_starved approved 318 expired   0 p50 wait   0 min  utilization  88.3%  held 159  dropped   0
+wip_3              reviewers_starved approved 159 expired   0 p50 wait   0 min  utilization  44.2%  held 318  dropped   0
+agent_40_per_hour  fresh_reviews     approved 316 expired   0 p50 wait   0 min  utilization  87.8%  held   0  dropped   0
+valid_4_hours      queue_growing     approved 357 expired   0 p50 wait  59 min  utilization  99.2%  held   0  dropped   0
+free_discard       stale_proposals   approved 357 expired  58 p50 wait  59 min  utilization  99.2%  held   0  dropped   0

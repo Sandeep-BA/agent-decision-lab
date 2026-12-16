@@ -1,0 +1,29 @@
+{
+ "same_product": {
+  "a": 0.3333333333333333,
+  "b": 3.0,
+  "separate": 0.0,
+  "contracted": -5.551115123125783e-17
+ },
+ "sqrt_of_equal_squares": {
+  "samples": 10000,
+  "negative_after_contraction": 5030,
+  "example": {
+   "x": 1.7899567764583166,
+   "contracted": -1.3787467506079505e-16,
+   "sqrt": "nan"
+  }
+ },
+ "dot64": {
+  "trials": 2000,
+  "bitwise_different": 1486,
+  "max_relative_difference": 1.3049896513394828e-13,
+  "all_within_1e-12_relative": true,
+  "accepted_by_derived_tolerance": 2000
+ },
+ "safe_hypot_diff_equal_inputs": {
+  "samples": 10000,
+  "nan": 0,
+  "nonzero": 0
+ }
+}

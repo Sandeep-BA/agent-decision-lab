@@ -1,0 +1,5 @@
+fifo                                     backend sees  130.0/s  staff: sent 70.0 ok 53.8 rejected 23.1%  live_agent: sent 10.0 ok 7.7 rejected 23.1%  background_agent: sent 50.0 ok 38.5 rejected 23.1%
+criticality                              backend sees  130.0/s  staff: sent 70.0 ok 70.0 rejected 0.0%  live_agent: sent 10.0 ok 10.0 rejected 0.0%  background_agent: sent 50.0 ok 20.0 rejected 60.0%
+fifo + 3 agent retries                   backend sees  166.4/s  staff: sent 70.0 ok 42.1 rejected 39.8%  live_agent: sent 16.1 ok 9.6 rejected 40.0%  background_agent: sent 80.4 ok 48.2 rejected 40.0%
+criticality + 3 agent retries            backend sees  241.7/s  staff: sent 70.0 ok 70.0 rejected 0.0%  live_agent: sent 10.0 ok 10.0 rejected 0.0%  background_agent: sent 161.7 ok 20.0 rejected 87.6%
+criticality + retries + client throttle  backend sees  123.6/s  staff: sent 70.0 ok 70.0 rejected 0.0%  live_agent: sent 10.0 ok 10.0 rejected 0.0%  background_agent: sent 43.6 ok 20.0 rejected 54.1%

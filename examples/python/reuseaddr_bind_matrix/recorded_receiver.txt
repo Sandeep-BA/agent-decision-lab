@@ -1,0 +1,4 @@
+service on 0.0.0.0, intruder 127.0.0.1 with no option: second bind ok; 127.0.0.1:54270 accepted by intruder
+service on 0.0.0.0, intruder 127.0.0.1 with SO_REUSEADDR: second bind ok; 127.0.0.1:54273 accepted by intruder
+service on 0.0.0.0 with SO_EXCLUSIVEADDRUSE, intruder 127.0.0.1 with SO_REUSEADDR: second bind bind-failed 10013; 127.0.0.1:54277 accepted by service
+service on 127.0.0.1, intruder 0.0.0.0 with no option: second bind ok; 127.0.0.1:54279 accepted by service
