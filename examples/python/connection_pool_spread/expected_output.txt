@@ -1,0 +1,9 @@
+{'backends': 3, 'pool': 1, 'expected_reached': 1.0, 'all_reached': 0.0}
+{'backends': 3, 'pool': 2, 'expected_reached': 1.67, 'all_reached': 0.0}
+{'backends': 3, 'pool': 3, 'expected_reached': 2.11, 'all_reached': 0.22}
+{'backends': 3, 'pool': 4, 'expected_reached': 2.41, 'all_reached': 0.44}
+{'backends': 3, 'pool': 6, 'expected_reached': 2.74, 'all_reached': 0.74}
+{'backends': 5, 'pool': 5, 'expected_reached': 3.36, 'all_reached': 0.04}
+{'backends': 5, 'pool': 10, 'expected_reached': 4.46, 'all_reached': 0.52}
+pool=6 {"placement": [1, 2, 1, 1, 2, 2], "backends_reached": 2, "final_inflight_per_backend": [0, 11, 12], "busiest_share_pct": 52, "peak_busiest_share_pct": 61}
+pool=1 {"placement": [1], "backends_reached": 1, "final_inflight_per_backend": [0, 23, 0], "busiest_share_pct": 100, "peak_busiest_share_pct": 100}

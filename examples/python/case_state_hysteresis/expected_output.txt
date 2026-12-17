@@ -1,0 +1,5 @@
+naive        transitions=11 false_entries= 4 urgent_ticks_before_change= 6 delay_min=0 frozen=None
+hysteresis   transitions= 3 false_entries= 1 urgent_ticks_before_change= 2 delay_min=0 frozen=None
+confirmed    transitions= 1 false_entries= 0 urgent_ticks_before_change= 0 delay_min=25 frozen=None
+dwell_only   transitions= 7 false_entries= 2 urgent_ticks_before_change=12 delay_min=0 frozen=None
+budget_only  transitions= 4 false_entries= 2 urgent_ticks_before_change= 3 delay_min=None frozen=26

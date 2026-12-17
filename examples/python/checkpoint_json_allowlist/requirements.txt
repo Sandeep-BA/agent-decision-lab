@@ -1,0 +1,3 @@
+# Author: Sandeep Belgavi. Pinned versions used for the recorded results.
+langgraph-checkpoint==4.4.1
+langchain-core==1.9.5

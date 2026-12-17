@@ -1,0 +1,299 @@
+{
+ "duckdb": "2.0.1",
+ "a_default": {
+  "columns": [
+   [
+    "store",
+    "VARCHAR"
+   ],
+   [
+    "day",
+    "DATE"
+   ],
+   [
+    "n",
+    "BIGINT"
+   ]
+  ],
+  "rows": [
+   [
+    "007",
+    "2026-12-01",
+    "2"
+   ],
+   [
+    "010",
+    "2026-12-01",
+    "1"
+   ],
+   [
+    "7",
+    "2026-12-02",
+    "1"
+   ]
+  ]
+ },
+ "a_filter_string": {
+  "columns": [
+   [
+    "count_star()",
+    "BIGINT"
+   ]
+  ],
+  "rows": [
+   [
+    "2"
+   ]
+  ]
+ },
+ "a_filter_int": {
+  "columns": [
+   [
+    "count_star()",
+    "BIGINT"
+   ]
+  ],
+  "rows": [
+   [
+    "3"
+   ]
+  ]
+ },
+ "a_hive_types": {
+  "columns": [
+   [
+    "store",
+    "VARCHAR"
+   ],
+   [
+    "day",
+    "DATE"
+   ],
+   [
+    "n",
+    "BIGINT"
+   ]
+  ],
+  "rows": [
+   [
+    "007",
+    "2026-12-01",
+    "2"
+   ],
+   [
+    "010",
+    "2026-12-01",
+    "1"
+   ],
+   [
+    "7",
+    "2026-12-02",
+    "1"
+   ]
+  ]
+ },
+ "a_no_autocast": {
+  "columns": [
+   [
+    "store",
+    "VARCHAR"
+   ],
+   [
+    "day",
+    "VARCHAR"
+   ],
+   [
+    "n",
+    "BIGINT"
+   ]
+  ],
+  "rows": [
+   [
+    "007",
+    "2026-12-01",
+    "2"
+   ],
+   [
+    "010",
+    "2026-12-01",
+    "1"
+   ],
+   [
+    "7",
+    "2026-12-02",
+    "1"
+   ]
+  ]
+ },
+ "a_filename": {
+  "columns": [
+   [
+    "store",
+    "VARCHAR"
+   ],
+   [
+    "raw",
+    "VARCHAR"
+   ],
+   [
+    "n",
+    "BIGINT"
+   ]
+  ],
+  "rows": [
+   [
+    "007",
+    "007",
+    "2"
+   ],
+   [
+    "010",
+    "010",
+    "1"
+   ],
+   [
+    "7",
+    "7",
+    "1"
+   ]
+  ]
+ },
+ "b_before": {
+  "columns": [
+   [
+    "store",
+    "VARCHAR"
+   ],
+   [
+    "n",
+    "BIGINT"
+   ]
+  ],
+  "rows": [
+   [
+    "007",
+    "1"
+   ],
+   [
+    "010",
+    "1"
+   ]
+  ]
+ },
+ "b_after": {
+  "columns": [
+   [
+    "store",
+    "VARCHAR"
+   ],
+   [
+    "n",
+    "BIGINT"
+   ]
+  ],
+  "rows": [
+   [
+    "007",
+    "1"
+   ],
+   [
+    "010",
+    "1"
+   ],
+   [
+    "K12",
+    "1"
+   ]
+  ]
+ },
+ "b_after_filter_int": {
+  "error": "ConversionException: Conversion Error: Could not convert string 'K12' to INT32 when casting from source column store"
+ },
+ "c_both": {
+  "columns": [
+   [
+    "order_id",
+    "INTEGER"
+   ],
+   [
+    "store",
+    "VARCHAR"
+   ]
+  ],
+  "rows": [
+   [
+    "1",
+    "007"
+   ]
+  ]
+ },
+ "c_no_hive": {
+  "columns": [
+   [
+    "order_id",
+    "INTEGER"
+   ],
+   [
+    "store",
+    "VARCHAR"
+   ]
+  ],
+  "rows": [
+   [
+    "1",
+    "0007"
+   ]
+  ]
+ },
+ "d_default": {
+  "columns": [
+   [
+    "category",
+    "VARCHAR"
+   ],
+   [
+    "is_null",
+    "BOOLEAN"
+   ],
+   [
+    "n",
+    "BIGINT"
+   ]
+  ],
+  "rows": [
+   [
+    "history",
+    "False",
+    "1"
+   ],
+   [
+    "sci-fi",
+    "False",
+    "1"
+   ],
+   [
+    "None",
+    "True",
+    "1"
+   ]
+  ]
+ },
+ "e_default": {
+  "columns": [
+   [
+    "isbn",
+    "VARCHAR"
+   ],
+   [
+    "ym",
+    "VARCHAR"
+   ]
+  ],
+  "rows": [
+   [
+    "0451526538",
+    "2026-12"
+   ]
+  ]
+ }
+}

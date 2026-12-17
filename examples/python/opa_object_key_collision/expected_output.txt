@@ -1,0 +1,4 @@
+14 sequences checked
+key, decoy, key      buggy lost ['decoy'] (size still 2), fixed lost []
+decoy, key, decoy    buggy lost ['key'] (size still 2), fixed lost []
+fixed model lost keys in 0 sequences

@@ -1,0 +1,8 @@
+r=0.0 silent=0.25% escalated=9.50% fewer_silent=20.0x
+r=0.3 silent=1.68% escalated=6.65% fewer_silent=3.0x
+r=0.6 silent=3.10% escalated=3.80% fewer_silent=1.6x
+r=1.0 silent=5.00% escalated=0.00% fewer_silent=1.0x
+CASE-5203 {'action': 'execute'}
+CASE-5211 {'action': 'escalate', 'field': 'approve', 'values': [False, True]}
+CASE-5214 {'action': 'escalate', 'field': 'amount', 'values': [18.0, 180.0]}
+CASE-5220 {'action': 'refuse', 'field': 'amount', 'values': [260.0, 210.0]}

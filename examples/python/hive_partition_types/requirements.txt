@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Pinned version used for the recorded results.
+duckdb==2.0.1

@@ -1,0 +1,40 @@
+{
+  "opa_version": "1.23.2",
+  "policies": {
+    "glob.rego": {
+      "inputs": 7,
+      "disagreements": [
+        {
+          "value": "setup\\.exe",
+          "indexed": [],
+          "unindexed": [
+            "executables are not allowed"
+          ]
+        }
+      ]
+    },
+    "glob_multi.rego": {
+      "inputs": 6,
+      "disagreements": [
+        {
+          "value": "bin.tool\\.sh",
+          "indexed": [],
+          "unindexed": [
+            "scripts under bin are not allowed"
+          ]
+        },
+        {
+          "value": "etc:x\\:conf",
+          "indexed": [],
+          "unindexed": [
+            "configs are not allowed"
+          ]
+        }
+      ]
+    },
+    "glob_safe.rego": {
+      "inputs": 2,
+      "disagreements": []
+    }
+  }
+}

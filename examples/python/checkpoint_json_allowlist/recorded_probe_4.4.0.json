@@ -1,0 +1,16 @@
+{
+ "langgraph-checkpoint": "4.4.0",
+ "langchain-core": "1.9.5",
+ "no_allowlist": {
+  "message": "HumanMessage",
+  "agent_action": "AgentAction",
+  "prompt_template": "PromptTemplate",
+  "secret": "NoneType"
+ },
+ "allow_agent_action": {
+  "message": "HumanMessage",
+  "agent_action": "AgentAction",
+  "prompt_template": "PromptTemplate",
+  "secret": "NoneType"
+ }
+}

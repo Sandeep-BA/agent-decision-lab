@@ -1,0 +1,45 @@
+{
+ "langgraph-checkpoint": "4.4.1",
+ "allowed": [],
+ "rows": [
+  {
+   "thread": "CASE-6001",
+   "type": "json",
+   "revived_as": "HumanMessage",
+   "raw_envelope": false,
+   "needs": []
+  },
+  {
+   "thread": "CASE-6002",
+   "type": "json",
+   "revived_as": "dict",
+   "raw_envelope": true,
+   "needs": [
+    [
+     "langchain_core",
+     "agents",
+     "AgentAction"
+    ]
+   ]
+  },
+  {
+   "thread": "CASE-6003",
+   "type": "json",
+   "revived_as": "dict",
+   "raw_envelope": true,
+   "needs": [
+    [
+     "langchain_core",
+     "prompts",
+     "prompt",
+     "PromptTemplate"
+    ]
+   ]
+  },
+  {
+   "thread": "CASE-6004",
+   "type": "msgpack",
+   "result": "not a json row"
+  }
+ ]
+}
