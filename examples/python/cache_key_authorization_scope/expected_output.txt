@@ -1,0 +1,2 @@
+unpartitioned  geetha -> Open cases: CASE-4101, CASE-4107 | jenya -> Open cases: CASE-4101, CASE-4107 | [('miss', 'geetha'), ('hit', 'jenya')]
+partitioned    geetha -> Open cases: CASE-4101, CASE-4107 | jenya -> Open cases: CASE-4112, CASE-4120 | [('miss', 'geetha'), ('miss', 'jenya')]

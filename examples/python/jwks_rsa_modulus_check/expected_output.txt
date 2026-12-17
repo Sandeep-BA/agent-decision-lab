@@ -1,0 +1,7 @@
+{"kid": "bookstore-2025", "alg": "RS256", "bits": 2048, "over_limit": false}
+{"kid": "bookstore-2026", "alg": "RS256", "bits": 8192, "over_limit": true}
+{"kid": "bookstore-edge-4096", "alg": "RS256", "bits": 4096, "over_limit": false}
+{"kid": "bookstore-boundary-4097", "alg": "RS256", "bits": 4097, "over_limit": true}
+{"kid": "bookstore-padded-2048", "alg": "RS256", "bits": 2048, "over_limit": false}
+{"kid": "bookstore-ec", "kty": "EC", "over_limit": false}
+2 of 6 keys over the 4096-bit limit

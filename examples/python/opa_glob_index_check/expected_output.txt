@@ -1,0 +1,8 @@
+pattern     value          builtin  1.23.2   1.23.3
+*.exe       setup.exe      true     deny     deny
+*.exe       setup\.exe     true     BYPASS   deny
+*.exe       a\b.exe        true     deny     deny
+*.exe       setup.ex\e     false    allow    allow
+bin.*.sh    bin.tool\.sh   true     BYPASS   deny
+bin.*.sh    bin\.tool.sh   false    allow    allow
+etc:*:conf  etc:x\:conf    true     BYPASS   deny

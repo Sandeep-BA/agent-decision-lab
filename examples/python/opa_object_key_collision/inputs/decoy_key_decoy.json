@@ -1,0 +1,1 @@
+{"requests": [{"resource": "delete", "action": "db"},{"resource": "db", "action": "delete"},{"resource": "delete", "action": "db"}]}

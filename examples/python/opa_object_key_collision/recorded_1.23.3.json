@@ -1,0 +1,137 @@
+{
+  "opa_version": "1.23.3",
+  "rows": [
+    {
+      "order": "key",
+      "deny": [
+        "deleting the db is not allowed"
+      ],
+      "count": 1,
+      "keys_by_lookup": [
+        [
+          "db",
+          "delete"
+        ]
+      ],
+      "safe_deny": [
+        "deleting the db is not allowed"
+      ]
+    },
+    {
+      "order": "decoy, key, decoy",
+      "deny": [
+        "deleting the db is not allowed"
+      ],
+      "count": 2,
+      "keys_by_lookup": [
+        [
+          "db",
+          "delete"
+        ],
+        [
+          "delete",
+          "db"
+        ]
+      ],
+      "safe_deny": [
+        "deleting the db is not allowed"
+      ]
+    },
+    {
+      "order": "decoy, key",
+      "deny": [
+        "deleting the db is not allowed"
+      ],
+      "count": 2,
+      "keys_by_lookup": [
+        [
+          "db",
+          "delete"
+        ],
+        [
+          "delete",
+          "db"
+        ]
+      ],
+      "safe_deny": [
+        "deleting the db is not allowed"
+      ]
+    },
+    {
+      "order": "key, decoy, key",
+      "deny": [
+        "deleting the db is not allowed"
+      ],
+      "count": 2,
+      "keys_by_lookup": [
+        [
+          "db",
+          "delete"
+        ],
+        [
+          "delete",
+          "db"
+        ]
+      ],
+      "safe_deny": [
+        "deleting the db is not allowed"
+      ]
+    },
+    {
+      "order": "key, key",
+      "deny": [
+        "deleting the db is not allowed"
+      ],
+      "count": 1,
+      "keys_by_lookup": [
+        [
+          "db",
+          "delete"
+        ]
+      ],
+      "safe_deny": [
+        "deleting the db is not allowed"
+      ]
+    },
+    {
+      "order": "key, decoy, decoy",
+      "deny": [
+        "deleting the db is not allowed"
+      ],
+      "count": 2,
+      "keys_by_lookup": [
+        [
+          "db",
+          "delete"
+        ],
+        [
+          "delete",
+          "db"
+        ]
+      ],
+      "safe_deny": [
+        "deleting the db is not allowed"
+      ]
+    },
+    {
+      "order": "decoy, key, key",
+      "deny": [
+        "deleting the db is not allowed"
+      ],
+      "count": 2,
+      "keys_by_lookup": [
+        [
+          "db",
+          "delete"
+        ],
+        [
+          "delete",
+          "db"
+        ]
+      ],
+      "safe_deny": [
+        "deleting the db is not allowed"
+      ]
+    }
+  ]
+}

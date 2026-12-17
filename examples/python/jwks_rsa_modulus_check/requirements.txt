@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi. Needed only for x5c chains and the tests.
+cryptography==51.0.1
