@@ -1,0 +1,3 @@
+invoke_sync_node     await_raised=- caller_back=1.01s outcome=TimeoutError   node_finished=1.01 warnings=LangGraphDeprecatedSinceV13
+ainvoke_sync_node    await_raised=0.29 caller_back=1.03s outcome=TimeoutError   node_finished=1.03 warnings=-
+ainvoke_async_node   await_raised=0.27 caller_back=0.27s outcome=TimeoutError   node_finished=None warnings=-

@@ -1,0 +1,8 @@
+half_up/per_line/exact     items=$18.96  tax=$1.57  total=$20.53
+half_even/per_line/exact   items=$18.96  tax=$1.57  total=$20.53
+half_up/on_total/exact     items=$18.96  tax=$1.56  total=$20.52
+half_up/per_line/float     items=$18.95  tax=$1.56  total=$20.51
+draft grounded       -> send
+draft model_math     -> block_unknown_amount $20.54
+draft forgot_coupon  -> block_unknown_amount $22.30
+draft no_amount      -> block_missing_total

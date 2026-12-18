@@ -1,0 +1,5 @@
+git version 2.46.0.windows.1
+healthy_clone  all       git_dir=.git worktree_is_repo=False embedded_config_read=False error=None
+healthy_clone  explicit  git_dir=.git worktree_is_repo=False embedded_config_read=False error=None
+damaged_head   all       git_dir=clone worktree_is_repo=True embedded_config_read=True error=None
+damaged_head   explicit  git_dir=None worktree_is_repo=False embedded_config_read=False error=fatal: cannot use bare repository '<clone>' (safe.bareRepository is 'explicit')

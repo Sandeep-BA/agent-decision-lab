@@ -1,0 +1,5 @@
+numpy 2.4.4; 3-bit weights; seed 7; relative output error on held-out tokens (lower is better)
+all_tokens         tokens=768  bos=0.01411 prompt=0.01415 response=0.01303
+response_only      tokens=384  bos=0.05909 prompt=0.09479 response=0.00901
+response_plus_bos  tokens=408  bos=0.01411 prompt=0.09723 response=0.00877
+round_to_nearest   tokens=0    bos=0.05928 prompt=0.05892 response=0.05746

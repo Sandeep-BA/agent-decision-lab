@@ -1,0 +1,4 @@
+sqlite 3.49.1; backlog=40000 new_per_round=4000 budget=200x1000 VM ops batch=2000
+single   r1:44000* r2:48000* r3:52000* r4:56000* r5:60000* r6:64000* r7:68000* r8:72000*
+batched  r1:34000* r2:28000* r3:22000* r4:16000* r5:10000* r6:4000* r7:0 r8:0
+(* = attempt interrupted by the budget; numbers are rows still below the ack level)
