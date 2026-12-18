@@ -1,0 +1,6 @@
+spring-orm 7.1.1
+required  steps=[before=1, nested=committed, after=2] error=none
+supports  steps=[before=1, nested=committed, after=2] error=none
+spring-orm 7.1.0
+required  steps=[before=1, nested=committed, after=2] error=none
+supports  steps=[before=1, nested=committed] error=NullPointerException

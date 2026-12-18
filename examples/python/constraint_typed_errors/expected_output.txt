@@ -1,0 +1,9 @@
+sqlite 3.49.1
+valid return of 1 of 3                 -> CREATED                  retryable=-
+second open return on the same line    -> OPEN_RETURN_EXISTS       retryable=False
+more copies than ordered on L-2        -> RETURN_EXCEEDS_ORDERED   retryable=False
+refund above what was paid for L-2     -> REFUND_EXCEEDS_PAID      retryable=False
+zero copies                            -> RETURN_QTY_NOT_POSITIVE  retryable=False
+line that does not exist               -> UNKNOWN_ORDER_LINE       retryable=False
+valid return of 1 of 2 on L-2          -> CREATED                  retryable=-
+rows stored                            -> R-1,R-7                  retryable=-

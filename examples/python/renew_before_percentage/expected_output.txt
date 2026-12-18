@@ -1,0 +1,6 @@
+1h at 5%                       1.21 checks 57m0s     -> accepted 1.22 checks 3m0s      -> create rejected unchanged update accepted scheduler renews 3m0s before expiry
+1h at 95%                      1.21 checks 3m0s      -> rejected 1.22 checks 57m0s     -> create accepted unchanged update accepted scheduler renews 57m0s before expiry
+1h at 9%                       1.21 checks 54m36s    -> accepted 1.22 checks 5m24s     -> create accepted unchanged update accepted scheduler renews 5m24s before expiry
+90d at 10%                     1.21 checks 1944h0m0s -> accepted 1.22 checks 216h0m0s  -> create accepted unchanged update accepted scheduler renews 216h0m0s before expiry
+24h at 25%, issuer caps at 8h  1.21 checks 18h0m0s   -> accepted 1.22 checks 6h0m0s    -> create accepted unchanged update accepted scheduler renews 2h0m0s before expiry
+2h at 4%                       1.21 checks 1h55m12s  -> accepted 1.22 checks 4m48s     -> create rejected unchanged update accepted scheduler renews 4m48s before expiry

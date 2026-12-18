@@ -1,0 +1,10 @@
+ops+finance        ops-refunds > finance-guard                   2.7.3=allowed         2.7.4=approvals=1
+ops+finance        finance-guard > ops-refunds                   2.7.3=approvals=1     2.7.4=approvals=1
+finance+audit      finance-guard > audit-guard                   2.7.3=approvals=1     2.7.4=refused_conflict
+finance+audit      audit-guard > finance-guard                   2.7.3=approvals=2     2.7.4=refused_conflict
+ops+finance+audit  ops-refunds > finance-guard > audit-guard     2.7.3=allowed         2.7.4=refused_conflict
+ops+finance+audit  ops-refunds > audit-guard > finance-guard     2.7.3=allowed         2.7.4=refused_conflict
+ops+finance+audit  finance-guard > ops-refunds > audit-guard     2.7.3=approvals=1     2.7.4=refused_conflict
+ops+finance+audit  finance-guard > audit-guard > ops-refunds     2.7.3=approvals=1     2.7.4=refused_conflict
+ops+finance+audit  audit-guard > ops-refunds > finance-guard     2.7.3=approvals=2     2.7.4=refused_conflict
+ops+finance+audit  audit-guard > finance-guard > ops-refunds     2.7.3=approvals=2     2.7.4=refused_conflict
