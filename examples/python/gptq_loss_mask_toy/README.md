@@ -2,7 +2,7 @@
 
 **Author: Sandeep Belgavi**
 
-Companion to the guide *llm-compressor 0.16 Builds the GPTQ Hessian From Masked Tokens: Calibrate on Responses, Keep BOS* on aicassindra.com
+Companion to the guide *llm-compressor 0.16 Masks the GPTQ Hessian to Chosen Tokens: Keep BOS in the Mask* on aicassindra.com
 (https://aicassindra.com/blogs/quantization/llm_compressor_0_16_gptq_loss_mask_calibration.html).
 
 `masked_hessian.py` is a numpy toy, not llm-compressor: one linear layer quantized to 3 bits with a textbook GPTQ loop, calibrated on all tokens, on response tokens only, or on response tokens plus a BOS-like outlier token. Synthetic prompt and response activations lie near different random subspaces. It reports the relative output error on held-out tokens of each kind, and round-to-nearest as a baseline.
