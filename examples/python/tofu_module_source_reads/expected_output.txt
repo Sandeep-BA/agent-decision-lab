@@ -1,0 +1,24 @@
+OpenTofu v1.12.13
+  fetched module, file inside the package   selected part a
+  fetched module, file outside the package  selected part b
+  fetched module, fileexists outside        selected part b
+  fetched module, fileset inside            selected part a
+  local path module, file outside           selected part b
+OpenTofu v1.12.14
+  fetched module, file inside the package   selected part a
+  fetched module, file outside the package  refused: Invalid function argument
+  fetched module, fileexists outside        refused: Error in function call
+  fetched module, fileset inside            refused: Error in function call
+  local path module, file outside           selected part b
+OpenTofu v1.13.11
+  fetched module, file inside the package   selected part a
+  fetched module, file outside the package  selected part b
+  fetched module, fileexists outside        selected part b
+  fetched module, fileset inside            selected part a
+  local path module, file outside           selected part b
+OpenTofu v1.13.12
+  fetched module, file inside the package   selected part a
+  fetched module, file outside the package  refused: Invalid function argument
+  fetched module, fileexists outside        refused: Error in function call
+  fetched module, fileset inside            refused: Error in function call
+  local path module, file outside           selected part b

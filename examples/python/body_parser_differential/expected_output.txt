@@ -1,0 +1,10 @@
+request from key-desk (small only)  two parsers             one strict parser
+JSON, allowed model                 served small            served small
+JSON, refused model                 403 model_not_allowed   403 model_not_allowed
+JSON with charset parameter         403 model_not_allowed   403 model_not_allowed
+text/plain label                    served large            415 unsupported_media_type
+no Content-Type                     served large            415 unsupported_media_type
+form label on a JSON body           served large            415 unsupported_media_type
+vendor +json label                  served large            415 unsupported_media_type
+UTF-16 body, text/plain label       served large            415 unsupported_media_type
+duplicate model field               served small            400 duplicate_field

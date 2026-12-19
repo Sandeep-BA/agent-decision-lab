@@ -1,0 +1,22 @@
+wrote 5 files with torch 2.15.0+cpu
+$ python audit.py fixtures
+exported.pt2              torch_export   not a torch.load file   load with torch.export.load
+legacy_state.pt           torch_legacy   refused                 load once with weights_only=False if trusted, then torch.save again
+legacy_training.ckpt      torch_legacy   refused                 load once with weights_only=False if trusted, then torch.save again
+scripted.pt               torchscript    refused                 needs the model code: export with torch.export, or extract weights on PyTorch 2.15
+zip_state.pt              torch_zip      loads                   no change
+exit 1
+$ python load_probe.py fixtures   # torch 2.15
+torch 2.15.0+cpu
+exported.pt2            RuntimeError                RuntimeError
+legacy_state.pt         loads OrderedDict           loads OrderedDict
+legacy_training.ckpt    loads dict                  loads dict
+scripted.pt             RuntimeError                loads RecursiveScriptModule
+zip_state.pt            loads OrderedDict           loads OrderedDict
+$ python load_probe.py fixtures   # torch 2.16
+torch 2.16.0+cpu
+exported.pt2            RuntimeError                RuntimeError
+legacy_state.pt         UnpicklingError             loads OrderedDict
+legacy_training.ckpt    UnpicklingError             loads dict
+scripted.pt             RuntimeError                RuntimeError
+zip_state.pt            loads OrderedDict           loads OrderedDict

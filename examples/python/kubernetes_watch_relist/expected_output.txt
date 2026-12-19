@@ -1,0 +1,11 @@
+history keeps 5 events
+merge    events during outage=3   watch resumed     ghosts=[] deletes handled=['DELETED']
+merge    events during outage=5   watch resumed     ghosts=[] deletes handled=['DELETED']
+merge    events during outage=6   relist after 410  ghosts=['worker-b'] deletes handled=[]
+merge    events during outage=12  relist after 410  ghosts=['worker-b'] deletes handled=[]
+replace  events during outage=3   watch resumed     ghosts=[] deletes handled=['DELETED']
+replace  events during outage=5   watch resumed     ghosts=[] deletes handled=['DELETED']
+replace  events during outage=6   relist after 410  ghosts=[] deletes handled=['DELETED (from diff)']
+replace  events during outage=12  relist after 410  ghosts=[] deletes handled=['DELETED (from diff)']
+quiet selector, bookmarks=False reconnects=6 relists=3
+quiet selector, bookmarks=True  reconnects=6 relists=0
