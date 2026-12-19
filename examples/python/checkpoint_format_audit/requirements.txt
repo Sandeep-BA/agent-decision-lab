@@ -1,0 +1,3 @@
+# audit.py and its tests need the standard library only. Author: Sandeep Belgavi.
+# Needed for make_fixtures.py and load_probe.py:
+torch==2.15.0

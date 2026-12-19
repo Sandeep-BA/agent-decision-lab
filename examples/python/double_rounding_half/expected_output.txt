@@ -1,0 +1,10 @@
+input                                 target                    once     through float32        round to odd
+just above a float16 midpoint         float16           1.0009765625                 1.0        1.0009765625
+just below the next midpoint          float16           1.0009765625         1.001953125        1.0009765625
+exactly on the midpoint               float16                    1.0                 1.0                 1.0
+just above a bfloat16 midpoint        bfloat16             1.0078125                 1.0           1.0078125
+integer 2**24 + 2**16 + 1             bfloat16            16908288.0          16777216.0          16908288.0
+just below the float16 overflow edge  float16                65504.0                 inf             65504.0
+0.1                                   float16        0.0999755859375     0.0999755859375     0.0999755859375
+float16: 18 of 400000 uniform samples differ; estimate 2**-14 gives 24.4
+bfloat16: 3 of 400000 uniform samples differ; estimate 2**-17 gives 3.1

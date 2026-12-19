@@ -1,0 +1,14 @@
+18.4
+parent operation                      child insert waits   waits for child insert
+update status                                         no                       no
+update id to the same value                           no                       no
+update unique code to a new value                    yes                      yes
+update id to a new value                             yes                      yes
+delete                                               yes                      yes
+select for key share                                  no                       no
+select for share                                      no                       no
+select for no key update                              no                       no
+select for update                                    yes                      yes
+both insert a child, then SELECT FOR UPDATE the parent: ['committed', 'deadlock']
+both insert a child, then SELECT FOR NO KEY UPDATE:    ['committed', 'committed']
+both insert a child, then UPDATE a counter:            ['committed', 'committed']

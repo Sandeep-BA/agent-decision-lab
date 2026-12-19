@@ -1,0 +1,9 @@
+202 into 201          ok CASE-201
+204 into 201          refused DIFFERENT_CUSTOMER
+203 into 202, stale   refused STALE_READ
+203 into 202, re-read ok CASE-201
+201 into 203          refused WOULD_CYCLE
+view of 202           CASE-201 ['CASE-201', 'CASE-202', 'CASE-203'] 4 notes
+after undo, CASE-201  CASE-201 1 notes
+after undo, CASE-202  CASE-202 3 notes
+after undo, CASE-203  CASE-202 3 notes

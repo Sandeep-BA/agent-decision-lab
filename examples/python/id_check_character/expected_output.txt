@@ -1,0 +1,12 @@
+copied exactly                      case_4K5H23Y    OK
+lower case                          case_4k5h23y    OK
+two characters swapped              case_45KH23Y    BAD_CHECK
+one character changed               case_4K5H29Y    BAD_CHECK
+order id in a case argument         ord_4K5H234     WRONG_TYPE
+order body with a case prefix       case_4K5H234    BAD_CHECK
+plain number                        154321987       MALFORMED
+real case, never read in this run   case_4K5H24Z    NOT_IN_RUN
+
+none    substitution=74400/74400  adjacent_swap=1935/1935  type_swap=1200/1200  jump_swap=1555/1555  invented=1.0000
+luhn32  substitution=0/74400  adjacent_swap=4/1935  type_swap=0/1200  jump_swap=1555/1555  invented=0.0312
+mod37   substitution=0/74400  adjacent_swap=0/1935  type_swap=0/1200  jump_swap=0/1555  invented=0.0271
