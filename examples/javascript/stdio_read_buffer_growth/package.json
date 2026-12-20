@@ -1,0 +1,11 @@
+{
+  "name": "stdio-read-buffer-growth",
+  "version": "1.0.0",
+  "description": "Copy counts and timings for a stdio read buffer",
+  "author": "Sandeep Belgavi",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": { "check": "node --test growth.check.mjs", "measure": "node measure.mjs" },
+  "dependencies": { "@modelcontextprotocol/server": "2.6.0" }
+}

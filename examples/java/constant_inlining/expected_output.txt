@@ -1,0 +1,24 @@
+java 23
+compiled with v1, run with v1
+  constant   30
+  text       Return within 30 days
+  boxed      30
+  from call  30
+  method     30
+  20 days    accept
+compiled with v1, run with v2 (only the JAR was replaced)
+  constant   30
+  text       Return within 30 days
+  boxed      14
+  from call  14
+  method     14
+  20 days    accept
+compiled with v2, run with v2
+  constant   14
+  text       Return within 14 days
+  boxed      14
+  from call  14
+  method     14
+  20 days    refuse
+constants whose value differs between v1 and v2: [shop.ReturnRules.NOTICE, shop.ReturnRules.WINDOW_DAYS]
+5 checks passed

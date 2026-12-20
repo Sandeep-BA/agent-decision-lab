@@ -1,0 +1,11 @@
+PostgreSQL 18.4 psycopg 3.2.10
+naive           before  rows 1  ok
+naive           reply   rows 2  ok
+naive           slow    rows 1  ok
+with_request_id before  rows 1  ok, new row
+with_request_id reply   rows 1  ok, row was already there
+with_request_id slow    rows 1  ok, new row
+with_status     before  rows 1  ok after aborted
+with_status     reply   rows 1  ok, server says committed
+with_status     slow    rows 1  ok after in progress then aborted
+one status call, server slow to notice: first answer: in progress

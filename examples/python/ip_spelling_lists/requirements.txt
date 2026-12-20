@@ -1,0 +1,2 @@
+# Only for measure.py. Author: Sandeep Belgavi.
+pydantic-ai-slim==2.83.0
