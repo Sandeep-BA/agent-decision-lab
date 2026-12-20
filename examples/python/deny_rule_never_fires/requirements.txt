@@ -1,0 +1,2 @@
+pydantic-ai-slim==2.83.0
+pydantic-ai-harness==0.83.0

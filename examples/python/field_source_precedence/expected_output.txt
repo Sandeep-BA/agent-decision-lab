@@ -1,0 +1,16 @@
+agent fills category        applied
+person corrects it          applied
+agent runs again            suggested
+agent agrees                unchanged
+person clears language      applied
+agent wants to refill it    suggested
+person types parcel status  applied
+carrier import arrives      applied
+category                    ('damaged', 'person')
+language                    (None, 'person')
+parcel_status               ('delivered', 'import')
+release category, agent again: True applied
+
+nightly agent run over 1000 cases, 5 nights
+last_write   {'corrections': 152, 'kept': 0, 'cleared': 30, 'cleared_still_empty': 0, 'open_suggestions': 0}
+precedence   {'corrections': 152, 'kept': 152, 'cleared': 30, 'cleared_still_empty': 30, 'open_suggestions': 152}

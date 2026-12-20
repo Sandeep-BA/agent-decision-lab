@@ -1,0 +1,22 @@
+5 of 8 Certificates change
+2026-12-24T08:00:00Z  shop/catalog  issuer shop-ca
+    P-256 becomes P-384 at the next issuance
+    set the size annotation on the Ingress
+2026-12-28T08:00:00Z  shop/help-desk  issuer shop-ca
+    keeps its P-256 key; a ReusedLegacyKey event at each issuance
+    stops requesting key encipherment
+2027-01-05T08:00:00Z  shop/returns-api  issuer shop-ca
+    stops requesting key encipherment
+2027-01-20T08:00:00Z  shop/storefront  issuer shop-ca
+    P-256 becomes P-384 at the next issuance
+    stops requesting key encipherment
+2027-02-03T08:00:00Z  shop/search  issuer partner-ca
+    stops requesting key encipherment
+denied by a policy with ECDSA maxSize 256: ['storefront', 'catalog']
+
+OpenSSL 3.2.2 4 Jun 2024 (Library: OpenSSL 3.2.2 4 Jun 2024)
+P-256  request 228 bytes  self-signed certificate 439 bytes  signature 71 bytes
+P-384  request 292 bytes  self-signed certificate 500 bytes  signature 103 bytes
+                              sign    verify    sign/s verify/s
+ 256 bits ecdsa (nistp256)   0.0000s   0.0003s  28984.7   3049.0
+ 384 bits ecdsa (nistp384)   0.0027s   0.0025s    368.0    397.9

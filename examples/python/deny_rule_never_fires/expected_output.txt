@@ -1,0 +1,16 @@
+pydantic-ai-slim 2.82.0  pydantic-ai-harness 0.82.0
+right name              denied
+misspelled name         TOOL RAN
+integer argument        TOOL RAN
+misspelled, all tools   TOOL RAN
+two tools, one has it   TOOL RAN
+misspelled tool         TOOL RAN
+
+pydantic-ai-slim 2.83.0  pydantic-ai-harness 0.83.0
+right name              denied
+misspelled name         denied
+integer argument        UserError before any call
+misspelled, all tools   TOOL RAN
+two tools, one has it   TOOL RAN
+misspelled tool         TOOL RAN
+
