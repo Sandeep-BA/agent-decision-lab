@@ -1,0 +1,11 @@
+java 23.0.2
+version of ReturnRequest                           serialVersionUID  bytes written by A       bytes written by E
+A  original                                    -8831607901976449183  read ReturnRequest       InvalidClassException
+B  adds a method                                3112076674770805889  InvalidClassException    InvalidClassException
+C  adds a field                                 -738671243365259542  InvalidClassException    InvalidClassException
+D  pins the UID, then adds a method                               1  InvalidClassException    read ReturnRequest
+E  pins the UID, original shape                                   1  InvalidClassException    read ReturnRequest
+F  pins the old computed UID, adds a method    -8831607901976449183  read ReturnRequest       InvalidClassException
+G  only reorders the methods                   -5755983405019576027  InvalidClassException    InvalidClassException
+H  same as G, other order                      -5755983405019576027  InvalidClassException    InvalidClassException
+I  pins the old computed UID, adds a field     -8831607901976449183  read ReturnRequest, reason=null InvalidClassException

@@ -1,0 +1,2 @@
+# Only for adk_memory.py and its test. Author: Sandeep Belgavi.
+google-adk==2.17.0

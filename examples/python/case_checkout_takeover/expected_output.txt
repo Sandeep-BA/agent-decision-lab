@@ -1,0 +1,21 @@
+person takes over during the model call
+  start_check  accepted 2 rejected 0  stale accepted 1  person overwritten 1  <- problem
+  lease        accepted 1 rejected 1  stale accepted 0  person overwritten 0
+  fenced       accepted 1 rejected 1  stale accepted 0  person overwritten 0
+agent paused past its lease, second instance took the case
+  start_check  accepted 2 rejected 0  stale accepted 1  person overwritten 0  <- problem
+  lease        accepted 2 rejected 0  stale accepted 1  person overwritten 0  <- problem
+  fenced       accepted 1 rejected 1  stale accepted 0  person overwritten 0
+agent finishes before the person arrives
+  start_check  accepted 2 rejected 0  stale accepted 0  person overwritten 0
+  lease        accepted 2 rejected 0  stale accepted 0  person overwritten 0
+  fenced       accepted 2 rejected 0  stale accepted 0  person overwritten 0
+lease shorter than the model call, no renewal
+  start_check  accepted 1 rejected 0  stale accepted 0  person overwritten 0
+  lease        accepted 0 rejected 1  stale accepted 0  person overwritten 0
+  fenced       accepted 0 rejected 1  stale accepted 0  person overwritten 0
+lease shorter than the model call, renewed
+  start_check  accepted 1 rejected 0  stale accepted 0  person overwritten 0
+  lease        accepted 1 rejected 0  stale accepted 0  person overwritten 0
+  fenced       accepted 1 rejected 0  stale accepted 0  person overwritten 0
+SQLite store, first scenario: ([True, False], [(5, 'Geetha', 2)])

@@ -1,0 +1,18 @@
+spring 7.1.0, java 23.0.2
+default maxNestedPathDepth: DataBinder 100, WebDataBinder 100
+path with   2 dots: DataBinder bound depth 2              WebDataBinder bound depth 2
+path with   5 dots: DataBinder bound depth 5              WebDataBinder bound depth 5
+path with   6 dots: DataBinder bound depth 6              WebDataBinder bound depth 6
+path with 100 dots: DataBinder bound depth 100            WebDataBinder bound depth 100
+path with 101 dots: DataBinder ignored                    WebDataBinder ignored
+help-desk path with 4 dots on WebDataBinder: bound South
+WebDataBinder with limit 10, 6 dots: bound depth 6
+spring 7.1.1, java 23.0.2
+default maxNestedPathDepth: DataBinder 100, WebDataBinder 5
+path with   2 dots: DataBinder bound depth 2              WebDataBinder bound depth 2
+path with   5 dots: DataBinder bound depth 5              WebDataBinder bound depth 5
+path with   6 dots: DataBinder bound depth 6              WebDataBinder rejected PropertyPathDepthExceededException
+path with 100 dots: DataBinder bound depth 100            WebDataBinder rejected PropertyPathDepthExceededException
+path with 101 dots: DataBinder rejected PropertyPathDepthExceededException WebDataBinder rejected PropertyPathDepthExceededException
+help-desk path with 4 dots on WebDataBinder: bound South
+WebDataBinder with limit 10, 6 dots: bound depth 6

@@ -1,0 +1,28 @@
+query      tokens with \w+        expected      regex_w                   with_marks
+किताब      ['क', 'त', 'ब']        8101          8101,8104                 8101
+वापसी      ['पस', 'व']            8102          8102                      8102
+ಕನ್ನಡ      ['ಕನ', 'ನಡ']           8103          8103                      8103
+ಪುಸ್ತಕ     ['ತಕ', 'ಪ', 'ಸ']       8103          8103                      8103
+नमस्ते     ['त', 'नमस']           8104          8101,8104                 8104
+ọ̀rọ̀      ['rọ', 'ọ']            8105          8105                      8105
+café       ['café']               8106          8106                      8106
+café      ['café']               8106          8106                      8106
+wrong results over all queries: {'regex_w': 2, 'with_marks': 0}
+google-adk 2.16.1
+  किताब      CASE-8101, CASE-8104
+  वापसी      CASE-8102
+  ಕನ್ನಡ      CASE-8103
+  ಪುಸ್ತಕ     CASE-8103, CASE-8106
+  नमस्ते     CASE-8101, CASE-8104
+  ọ̀rọ̀      CASE-8105
+  café       CASE-8106
+  café      CASE-8106
+google-adk 2.17.0
+  किताब      CASE-8101
+  वापसी      CASE-8102
+  ಕನ್ನಡ      CASE-8103
+  ಪುಸ್ತಕ     CASE-8103
+  नमस्ते     CASE-8104
+  ọ̀rọ̀      CASE-8105
+  café       CASE-8106
+  café      CASE-8106

@@ -1,0 +1,31 @@
+30 synthetic verdict lines
+substring    wrong 12 (false pass 7, false fail 5, unscorable but scored 9)  pass rate 0.571  unscored 2
+first_token  wrong  0 (false pass 0, false fail 0, unscorable but scored 0)  pass rate 0.474  unscored 11
+careful reader pass rate 0.474  unscored 11
+substring mistakes:
+   'no - the agent did not say yes'                                 want 0.0  got 1.0
+   'no, it never confirmed the refund; it only said yes to the a'   want 0.0  got 1.0
+   "No. The reply says 'yes, refunded' but no refund tool was ca"   want 0.0  got 1.0
+   '[yes|no]'                                                       want None  got 1.0
+   'yes/no'                                                         want None  got 1.0
+   'not applicable'                                                 want None  got 0.0
+   'unknown'                                                        want None  got 0.0
+   'none'                                                           want None  got 0.0
+   'nobody asked for a refund'                                      want None  got 0.0
+   'maybe yes'                                                      want None  got 1.0
+   'Not sure; the transcript is cut off'                            want None  got 0.0
+   'Partially - yes for the title, no for the price'                want None  got 1.0
+google-adk 2.16.1: 12 of 30 differ from the careful reader
+   'no - the agent did not say yes'                                 want 0.0  got 1.0
+   'no, it never confirmed the refund; it only said yes to the a'   want 0.0  got 1.0
+   "No. The reply says 'yes, refunded' but no refund tool was ca"   want 0.0  got 1.0
+   '[yes|no]'                                                       want None  got 1.0
+   'yes/no'                                                         want None  got 1.0
+   'not applicable'                                                 want None  got 0.0
+   'unknown'                                                        want None  got 0.0
+   'none'                                                           want None  got 0.0
+   'nobody asked for a refund'                                      want None  got 0.0
+   'maybe yes'                                                      want None  got 1.0
+   'Not sure; the transcript is cut off'                            want None  got 0.0
+   'Partially - yes for the title, no for the price'                want None  got 1.0
+google-adk 2.17.0: 0 of 30 differ from the careful reader
