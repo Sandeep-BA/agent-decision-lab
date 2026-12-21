@@ -1,0 +1,11 @@
+node v22.17.0, reviver source text: yes
+sent                  naive JSON.parse      reviver with source
+9007199254740991      9007199254740991      9007199254740991
+9007199254740993      9007199254740992      9007199254740993   <- changed
+1328467534893056001   1328467534893056000   1328467534893056001   <- changed
+1328467534893056002   1328467534893056000   1328467534893056002   <- changed
+42                    42                    42
+strict parse: unsafe integer in field(s): id
+1000 consecutive ids from 2^53: 501 distinct doubles, 499 ids lost, spacing 2
+1000 consecutive ids from 2^60: 5 distinct doubles, 995 ids lost, spacing 256
+1000 consecutive ids from 2^63: 1 distinct doubles, 999 ids lost, spacing 2048

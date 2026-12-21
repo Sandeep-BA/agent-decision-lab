@@ -1,0 +1,12 @@
+PostgreSQL 18.4
+second spelling         login_exact   login_lower   login_ci      login_ci_ai   login_citext  
+case                    both kept     duplicate     duplicate     duplicate     duplicate     
+accent                  both kept     both kept     both kept     duplicate     both kept     
+composed vs decomposed  both kept     both kept     duplicate     duplicate     both kept     
+sharp s                 both kept     both kept     both kept     duplicate     both kept     
+trailing space          both kept     both kept     both kept     both kept     both kept     
+session 'sess-aB12' finds owner of 'sess-Ab12': Geetha
+DISTINCT over Returns/RETURNS/returns: ['Returns'] group size 3
+LIKE under the collation: True
+plan, equality: Index Only Scan using login_ci_pkey on login_ci   Index Cond: (email = 'READER77@EXAMPLE.ORG'::text)
+plan, LIKE prefix: Seq Scan on login_ci   Filter: (email ~~ 'READER77%'::text)

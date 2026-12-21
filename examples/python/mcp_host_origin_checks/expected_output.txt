@@ -1,0 +1,34 @@
+mcp 2.3.0
+  plain local                  accepted
+  no origin                    accepted
+  upper-case host              rejected 421
+  upper-case origin            rejected 403
+  non-numeric port             accepted
+  empty port                   accepted
+  foreign host                 rejected 421
+  foreign origin               rejected 403
+  two hosts, allowed first     accepted
+  two hosts, foreign first     rejected 421
+  two origins, allowed first   accepted
+  extension origin             rejected 403
+mcp 2.4.0
+  plain local                  accepted
+  no origin                    accepted
+  upper-case host              accepted
+  upper-case origin            accepted
+  non-numeric port             rejected 421
+  empty port                   rejected 421
+  foreign host                 rejected 421
+  foreign origin               rejected 403
+  two hosts, allowed first     rejected 421
+  two hosts, foreign first     rejected 421
+  two origins, allowed first   rejected 403
+  extension origin             accepted
+mcp 2.3.0, uvicorn 0.58.0, h11 0.16.0
+  one host                       HTTP/1.1 200 OK
+  host twice, allowed first      HTTP/1.1 400 Bad Request
+  origin twice, allowed first    HTTP/1.1 200 OK
+mcp 2.4.0, uvicorn 0.58.0, h11 0.16.0
+  one host                       HTTP/1.1 200 OK
+  host twice, allowed first      HTTP/1.1 400 Bad Request
+  origin twice, allowed first    HTTP/1.1 403 Forbidden
