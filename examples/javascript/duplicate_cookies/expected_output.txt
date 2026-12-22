@@ -1,0 +1,41 @@
+two paths: stored, stored
+  /               Cookie: lang=en | first wins en | last wins en
+  /account/cases  Cookie: lang=kn; lang=en | first wins kn | last wins en
+host first, then parent domain: stored, stored
+  /               Cookie: sid=own; sid=planted | first wins own | last wins planted
+  /account/cases  Cookie: sid=own; sid=planted | first wins own | last wins planted
+parent domain first, then host: stored, stored
+  /               Cookie: sid=planted; sid=own | first wins planted | last wins own
+  /account/cases  Cookie: sid=planted; sid=own | first wins planted | last wins own
+parent domain with a longer path: stored, stored
+  /               Cookie: sid=own | first wins own | last wins own
+  /account/cases  Cookie: sid=planted; sid=own | first wins planted | last wins own
+delete without the Domain attribute: stored, nothing deleted
+  /               Cookie: lang=en | first wins en | last wins en
+  /account/cases  Cookie: lang=en | first wins en | last wins en
+__Host- name: stored, rejected
+  /               Cookie: __Host-sid=own | first wins own | last wins own
+  /account/cases  Cookie: __Host-sid=own | first wins own | last wins own
+
+Chrome 159.0.8154.108
+same as model | two paths | / | lang=en
+same as model | two paths | /account/cases | lang=kn; lang=en
+same as model | host first, then parent domain | / | sid=own; sid=planted
+same as model | host first, then parent domain | /account/cases | sid=own; sid=planted
+same as model | parent domain first, then host | / | sid=planted; sid=own
+same as model | parent domain first, then host | /account/cases | sid=planted; sid=own
+same as model | parent domain with a longer path | / | sid=own
+same as model | parent domain with a longer path | /account/cases | sid=planted; sid=own
+same as model | delete without the Domain attribute | / | lang=en
+same as model | delete without the Domain attribute | /account/cases | lang=en
+same as model | __Host- name | / | __Host-sid=own
+same as model | __Host- name | /account/cases | __Host-sid=own
+
+cookie 2.0.2: first
+cookie 0.7.2: first
+Cookie: sid=first; lang=en; sid=second
+  http.cookies (standard library)            second
+  Starlette 1.11.2 request.cookies           second
+  Django 6.1.4 request.COOKIES               second
+  Werkzeug 3.1.9 request.cookies.get         first
+  Werkzeug 3.1.9 request.cookies.getlist     ['first', 'second']

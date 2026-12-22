@@ -1,0 +1,35 @@
+openai-agents 0.28.0
+convert_schemas_to_strict = False
+  strict    false
+  required  ["case_id"]
+  first     {"type": "integer", "minimum": 1}
+  sort      {"enum": ["oldest", "newest"]}
+  sent      {"case_id": "CASE-9402"}
+  received  {"case_id": "CASE-9402"}
+  answer    "ok"
+convert_schemas_to_strict = True
+  strict    true
+  required  ["case_id", "first", "last", "assignee", "sort", "filter"]
+  first     {"type": "integer", "minimum": 1}
+  sort      {"enum": ["oldest", "newest"]}
+  sent      {"case_id": "CASE-9402", "first": 1, "last": 1, "assignee": null, "sort": "oldest", "filter": {"author": "CASE-9402"}}
+  received  {"case_id": "CASE-9402", "first": 1, "last": 1, "assignee": null, "sort": "oldest", "filter": {"author": "CASE-9402"}}
+  answer    "error: first and last cannot be used together"
+
+openai-agents 0.29.0
+convert_schemas_to_strict = False
+  strict    false
+  required  ["case_id"]
+  first     {"type": "integer", "minimum": 1}
+  sort      {"enum": ["oldest", "newest"]}
+  sent      {"case_id": "CASE-9402"}
+  received  {"case_id": "CASE-9402"}
+  answer    "ok"
+convert_schemas_to_strict = True
+  strict    true
+  required  ["case_id", "first", "last", "assignee", "sort", "filter"]
+  first     {"anyOf": [{"type": "integer", "minimum": 1}, {"type": "null"}]}
+  sort      {"enum": ["oldest", "newest"]}
+  sent      {"case_id": "CASE-9402", "first": null, "last": null, "assignee": null, "sort": "oldest", "filter": null}
+  received  {"case_id": "CASE-9402", "assignee": null, "sort": "oldest"}
+  answer    "ok"

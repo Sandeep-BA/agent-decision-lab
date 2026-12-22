@@ -1,0 +1,17 @@
+Java 23
+month      chained     anchored    stored day 31  month end
+JANUARY    2027-01-31  2027-01-31  2027-01-31     2027-01-31
+FEBRUARY   2027-02-28  2027-02-28  2027-02-28     2027-02-28
+MARCH      2027-03-28  2027-03-31  2027-03-31     2027-03-31
+APRIL      2027-04-28  2027-04-30  2027-04-30     2027-04-30
+MAY        2027-05-28  2027-05-31  2027-05-31     2027-05-31
+JUNE       2027-06-28  2027-06-30  2027-06-30     2027-06-30
+JULY       2027-07-28  2027-07-31  2027-07-31     2027-07-31
+start days in 2027 where plusMonths(1).plusMonths(1) differs from plusMonths(2): 7
+start days in 2027 where plusMonths(1).minusMonths(1) does not return: 7
+start days in 2027 whose chained schedule is on another day after 12 steps: 19
+MONTHS.between(2027-01-31, 2027-02-28) = 0
+Period.between(2027-01-31, 2027-03-01) = P1M1D
+2027-01-31 + P1M1D = 2027-03-01, + 1 day + 1 month = 2027-03-01
+2028-02-29 + 1 year = 2029-02-28, + 4 years = 2032-02-29, + 1 year four times = 2032-02-28
+68 checks passed

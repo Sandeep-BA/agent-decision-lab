@@ -1,0 +1,12 @@
+on conflict: stop
+  reply lost, retry at once: set=37/37 correct; add=44/37 applied_twice; add_once=37/37 correct; set_if=37/37 correct (unclear: agent); set_if_once=37/37 correct
+  request lost, retry: set=37/37 correct; add=37/37 correct; add_once=37/37 correct; set_if=37/37 correct; set_if_once=37/37 correct
+  retry after a newer write: set=37/51 update_lost; add=58/51 applied_twice; add_once=51/51 correct; set_if=51/51 correct (unclear: agent); set_if_once=51/51 correct
+  both read, then both write: set=44/51 update_lost; add=51/51 correct; add_once=51/51 correct; set_if=37/51 refused_and_reported; set_if_once=37/51 refused_and_reported
+  both read, both write, retry: set=37/51 update_lost; add=58/51 applied_twice; add_once=51/51 correct; set_if=37/51 refused_and_reported (unclear: agent); set_if_once=37/51 refused_and_reported
+on conflict: reread
+  reply lost, retry at once: set=37/37 correct; add=44/37 applied_twice; add_once=37/37 correct; set_if=44/37 applied_twice; set_if_once=37/37 correct
+  request lost, retry: set=37/37 correct; add=37/37 correct; add_once=37/37 correct; set_if=37/37 correct; set_if_once=37/37 correct
+  retry after a newer write: set=37/51 update_lost; add=58/51 applied_twice; add_once=51/51 correct; set_if=58/51 applied_twice; set_if_once=51/51 correct
+  both read, then both write: set=44/51 update_lost; add=51/51 correct; add_once=51/51 correct; set_if=51/51 correct; set_if_once=51/51 correct
+  both read, both write, retry: set=37/51 update_lost; add=58/51 applied_twice; add_once=51/51 correct; set_if=58/51 applied_twice; set_if_once=51/51 correct
