@@ -67,4 +67,4 @@ Six tests: the random stream against the JavaScript version, the measured recall
 
 - Synthetic vectors with chosen weight curves; measure recall on your own queries.
 - Posting reads are counted, not latency.
-- One segment and no filters in the Qdrant check.
+- No filters in the Qdrant check, and the default collection settings.
