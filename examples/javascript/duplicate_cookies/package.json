@@ -1,0 +1,11 @@
+{
+  "name": "duplicate-cookies",
+  "private": true,
+  "type": "module",
+  "author": "Sandeep Belgavi",
+  "dependencies": {
+    "cookie": "2.0.2",
+    "cookie-old": "npm:cookie@0.7.2",
+    "playwright-core": "1.65.2"
+  }
+}

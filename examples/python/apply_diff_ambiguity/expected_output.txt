@@ -1,0 +1,11 @@
+openai-agents 0.28.0
+line 7: 'note = "none"' -> 'note = "checked"' inside 'def audit():'
+line 12: 'status = "open"' -> 'status = "approved"' inside 'def reject():'
+misplaced [(12, 'def reject():')]
+def line only {'unique': {'patches': 345, 'right': 344, 'wrong': 1, 'wrong_found_by_check': 1, 'refused': 0}, 'repeated': {'patches': 506, 'right': 413, 'wrong': 93, 'wrong_found_by_check': 24, 'refused': 0}}
+class line added {'unique': {'patches': 345, 'right': 345, 'wrong': 0, 'wrong_found_by_check': 0, 'refused': 0}, 'repeated': {'patches': 506, 'right': 502, 'wrong': 4, 'wrong_found_by_check': 0, 'refused': 0}}
+
+openai-agents 0.29.0
+ValueError: Ambiguous anchor. Include enough context to identify a single match.
+def line only {'unique': {'patches': 345, 'right': 344, 'wrong': 0, 'wrong_found_by_check': 0, 'refused': 1}, 'repeated': {'patches': 506, 'right': 413, 'wrong': 89, 'wrong_found_by_check': 20, 'refused': 4}}
+class line added {'unique': {'patches': 345, 'right': 345, 'wrong': 0, 'wrong_found_by_check': 0, 'refused': 0}, 'repeated': {'patches': 506, 'right': 502, 'wrong': 4, 'wrong_found_by_check': 0, 'refused': 0}}

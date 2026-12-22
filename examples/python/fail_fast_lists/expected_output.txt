@@ -1,0 +1,43 @@
+pydantic 2.14.4 mcp 1.30.0
+10 bad items, request 65 bytes
+  AllErrors  {'errors': 10, 'message_bytes': 2204, 'ms': 0.1}
+  FirstError {'errors': 1, 'message_bytes': 250, 'ms': 0.0}
+  LengthOnly {'errors': 10, 'message_bytes': 2205, 'ms': 0.0}
+  Bounded    {'errors': 1, 'message_bytes': 247, 'ms': 0.0}
+1000 bad items, request 5015 bytes
+  AllErrors  {'errors': 1000, 'message_bytes': 218926, 'ms': 2.3}
+  FirstError {'errors': 1, 'message_bytes': 250, 'ms': 0.0}
+  LengthOnly {'errors': 1000, 'message_bytes': 218927, 'ms': 2.4}
+  Bounded    {'errors': 1, 'message_bytes': 247, 'ms': 0.1}
+100000 bad items, request 500015 bytes
+  AllErrors  {'errors': 100000, 'message_bytes': 22088928, 'ms': 271.6}
+  FirstError {'errors': 1, 'message_bytes': 250, 'ms': 10.4}
+  LengthOnly {'errors': 1, 'message_bytes': 287, 'ms': 61.5}
+  Bounded    {'errors': 1, 'message_bytes': 247, 'ms': 11.6}
+100000 items, only the last is bad: {'AllErrors': {'errors': 1, 'message_bytes': 253, 'ms': 21.4}, 'FirstError': {'errors': 1, 'message_bytes': 254, 'ms': 18.9}, 'Bounded': {'errors': 1, 'message_bytes': 284, 'ms': 76.9}}
+100000 good items: {'AllErrors': {'errors': 0, 'message_bytes': 0, 'ms': 36.5}, 'FirstError': {'errors': 0, 'message_bytes': 0, 'ms': 22.6}, 'Bounded': {'errors': 1, 'message_bytes': 284, 'ms': 53.7}}
+FastMCP tool 10 {'chars': 2251, 'ms': 355.9, 'start': 'Error executing tool label_orders: 10 validation errors for label_ordersArguments / order_ids.0 /   Input should be a valid integer, unable to parse string as an in'}
+FastMCP tool 1000 {'chars': 218973, 'ms': 8.0, 'start': 'Error executing tool label_orders: 1000 validation errors for label_ordersArguments / order_ids.0 /   Input should be a valid integer, unable to parse string as an '}
+FastMCP tool 100000 {'chars': 22088975, 'ms': 724.2, 'start': 'Error executing tool label_orders: 100000 validation errors for label_ordersArguments / order_ids.0 /   Input should be a valid integer, unable to parse string as a'}
+
+pydantic 2.14.4 mcp 1.30.1
+10 bad items, request 65 bytes
+  AllErrors  {'errors': 10, 'message_bytes': 2204, 'ms': 0.2}
+  FirstError {'errors': 1, 'message_bytes': 250, 'ms': 0.0}
+  LengthOnly {'errors': 10, 'message_bytes': 2205, 'ms': 0.1}
+  Bounded    {'errors': 1, 'message_bytes': 247, 'ms': 0.0}
+1000 bad items, request 5015 bytes
+  AllErrors  {'errors': 1000, 'message_bytes': 218926, 'ms': 7.0}
+  FirstError {'errors': 1, 'message_bytes': 250, 'ms': 0.1}
+  LengthOnly {'errors': 1000, 'message_bytes': 218927, 'ms': 6.4}
+  Bounded    {'errors': 1, 'message_bytes': 247, 'ms': 0.3}
+100000 bad items, request 500015 bytes
+  AllErrors  {'errors': 100000, 'message_bytes': 22088928, 'ms': 736.0}
+  FirstError {'errors': 1, 'message_bytes': 250, 'ms': 13.2}
+  LengthOnly {'errors': 1, 'message_bytes': 287, 'ms': 64.1}
+  Bounded    {'errors': 1, 'message_bytes': 247, 'ms': 12.2}
+100000 items, only the last is bad: {'AllErrors': {'errors': 1, 'message_bytes': 253, 'ms': 19.2}, 'FirstError': {'errors': 1, 'message_bytes': 254, 'ms': 20.7}, 'Bounded': {'errors': 1, 'message_bytes': 284, 'ms': 49.1}}
+100000 good items: {'AllErrors': {'errors': 0, 'message_bytes': 0, 'ms': 23.1}, 'FirstError': {'errors': 0, 'message_bytes': 0, 'ms': 24.0}, 'Bounded': {'errors': 1, 'message_bytes': 284, 'ms': 51.7}}
+FastMCP tool 10 {'chars': 296, 'ms': 1.2, 'start': 'Error executing tool label_orders: 1 validation error for label_ordersArguments / order_ids.0 /   Input should be a valid integer, unable to parse string as an inte'}
+FastMCP tool 1000 {'chars': 296, 'ms': 0.2, 'start': 'Error executing tool label_orders: 1 validation error for label_ordersArguments / order_ids.0 /   Input should be a valid integer, unable to parse string as an inte'}
+FastMCP tool 100000 {'chars': 296, 'ms': 1.5, 'start': 'Error executing tool label_orders: 1 validation error for label_ordersArguments / order_ids.0 /   Input should be a valid integer, unable to parse string as an inte'}

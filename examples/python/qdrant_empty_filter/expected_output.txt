@@ -1,0 +1,20 @@
+Qdrant 1.20.4 - 10 points before every delete
+  filter                               query  delete  left  batch  left  guard says
+  min_should, no conditions, count 0   422    200      0    200     0    matches all
+  min_should, one condition, count 0   422    200      0    200     0    matches all
+  same, nested in must                 422    200      0    200     0    matches all
+  empty filter object                  200    200      0    200     0    matches all
+  must with an empty list              200    200      0    200     0    matches all
+  must_not any of an empty list        200    200      0    200     0    matches all
+  must any of an empty list            200    200     10    200    10    selective
+  one real condition                   200    200      8    200     8    selective
+Qdrant 1.21.0 - 10 points before every delete
+  filter                               query  delete  left  batch  left  guard says
+  min_should, no conditions, count 0   422    422     10    422    10    matches all
+  min_should, one condition, count 0   422    422     10    422    10    matches all
+  same, nested in must                 422    422     10    422    10    matches all
+  empty filter object                  200    200      0    200     0    matches all
+  must with an empty list              200    200      0    200     0    matches all
+  must_not any of an empty list        200    200      0    200     0    matches all
+  must any of an empty list            200    200     10    200    10    selective
+  one real condition                   200    200      8    200     8    selective
