@@ -2,7 +2,7 @@
 
 **Author: Sandeep Belgavi**
 
-Companion to the guide *Qdrant 1.21 Rejects an Empty Filter That Deleted Every Point* on aicassindra.com
+Companion to the guide *An Empty Filter Still Deletes Every Point in Qdrant 1.21* on aicassindra.com
 (https://aicassindra.com/blogs/databases/qdrant_1_21_empty_filter_deletes_all_points.html).
 
 `filter_guard.py` sends eight filters to the delete, batch and query endpoints of every server in `QDRANT_URLS` and prints how many of ten points are left. `matches_all` finds filters that are true for every point before a request is sent, and `guarded_delete` also counts first and refuses a delete that is larger than expected.
