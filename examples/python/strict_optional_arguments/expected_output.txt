@@ -33,3 +33,20 @@ convert_schemas_to_strict = True
   sent      {"case_id": "CASE-9402", "first": null, "last": null, "assignee": null, "sort": "oldest", "filter": null}
   received  {"case_id": "CASE-9402", "assignee": null, "sort": "oldest"}
   answer    "ok"
+
+openai-agents 0.29.0 mcp 2.4.0
+literal
+  published        {"default": "oldest", "enum": ["oldest", "newest"], "type": "string"}
+  strict           true
+  can_be_left_out  true
+  still_mandatory  []
+enum_class
+  published        {"$ref": "#/$defs/Sort", "default": "oldest"}
+  strict           true
+  can_be_left_out  false
+  still_mandatory  ["sort"]
+optional_enum
+  published        {"anyOf": [{"$ref": "#/$defs/Sort"}, {"type": "null"}], "default": null}
+  strict           false
+  can_be_left_out  true
+  still_mandatory  []
