@@ -1,0 +1,7 @@
+no middleware       {'requests': 1, 'stop_reason': 'max_tokens', 'text_chars': 68, 'complete': False, 'output_tokens': 25, 'input_tokens': 40}
+max_resumes=1       {'requests': 2, 'stop_reason': 'max_tokens', 'text_chars': 150, 'complete': False, 'output_tokens': 50, 'input_tokens': 105}
+max_resumes=3       {'requests': 3, 'stop_reason': 'end_turn', 'text_chars': 234, 'complete': True, 'output_tokens': 75, 'input_tokens': 195}
+  request 1 {'beta': 'resumption-2026-10-08', 'resumption': {'type': 'enabled'}, 'roles': ['user'], 'max_tokens': 25, 'assistant_blocks': 0}
+  request 2 {'beta': 'resumption-2026-10-08', 'resumption': {'type': 'enabled', 'token': 'tok-1'}, 'roles': ['user', 'assistant'], 'max_tokens': 25, 'assistant_blocks': 1}
+  request 3 {'beta': 'resumption-2026-10-08', 'resumption': {'type': 'enabled', 'token': 'tok-2'}, 'roles': ['user', 'assistant'], 'max_tokens': 25, 'assistant_blocks': 2}
+no token available  {'requests': 1, 'stop_reason': 'max_tokens', 'text_chars': 68, 'complete': False, 'output_tokens': 25, 'input_tokens': 40}

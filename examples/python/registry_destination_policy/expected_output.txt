@@ -1,0 +1,31 @@
+public registry, private blob store
+    manifest https://registry.belgavi.example 34.120.10.5 public -> allowed (permitted)
+    token realm https://auth.belgavi.example 34.120.10.9 public -> allowed (permitted)
+    blob redirect https://blobs.belgavi.example 10.20.0.7 private -> denied (class private not permitted)
+public registry, realm on the metadata address
+    manifest https://registry.belgavi.example 34.120.10.5 public -> allowed (permitted)
+    token realm http://169.254.169.254 169.254.169.254 metadata -> denied (scheme not permitted; class metadata not permitted)
+private registry, other private and carrier NAT
+    manifest https://registry.internal.example 10.0.0.5 private -> allowed (permitted)
+    blob redirect https://store.internal.example 192.168.1.20 private -> allowed (permitted)
+    blob redirect https://cache.internal.example 100.64.0.10 carrier-nat -> denied (class carrier-nat not permitted)
+https registry, http realm
+    manifest https://registry.belgavi.example 34.120.10.5 public -> allowed (permitted)
+    token realm http://auth.belgavi.example 34.120.10.9 public -> denied (scheme not permitted)
+local registry 127.0.0.1:5000
+    manifest http://127.0.0.1 127.0.0.1 loopback -> allowed (permitted)
+    blob http://127.0.0.1 127.0.0.1 loopback -> allowed (permitted)
+registry through HTTPS_PROXY, NO_PROXY private blobs
+    manifest https://registry.belgavi.example 34.120.10.5 public -> allowed (permitted)
+    blob redirect (NO_PROXY) https://blobs.internal.example 10.20.0.7 private -> denied (class private not permitted)
+first request fails before a response
+    ping, TLS fails https://registry.internal.example 10.0.0.5 private -> allowed (permitted)
+    token realm https://auth.internal.example 192.168.1.30 private -> denied (class private not permitted)
+    manifest https://registry.internal.example 10.0.0.5 private -> allowed (permitted)
+    token realm, again https://auth.internal.example 192.168.1.30 private -> allowed (permitted)
+report-only mode
+    manifest https://registry.belgavi.example 34.120.10.5 public -> allowed (permitted)
+    blob redirect https://blobs.belgavi.example 10.20.0.7 private -> allowed (report-only) (class private not permitted)
+layer URL https 151.101.1.1 -> fetched
+layer URL http 151.101.1.1 -> denied, falls back to /blobs/ on the registry
+layer URL https 10.1.2.3 -> denied, falls back to /blobs/ on the registry

@@ -1,0 +1,13 @@
+{
+ "pydantic_ai": "2.84.0",
+ "reached_model": {
+  "none": true,
+  "assistant": true,
+  "both": true,
+  "user": false,
+  "empty": false
+ },
+ "user_content_in_metadata": [
+  "For Geetha in the help-desk app: customer phone 555-0142."
+ ]
+}

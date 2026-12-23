@@ -1,0 +1,2 @@
+# Author: Sandeep Belgavi.
+duckdb==2.0.1

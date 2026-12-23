@@ -1,0 +1,47 @@
+{
+ "runtime": "deno 2.9.9",
+ "results": [
+  {
+   "case": "generator (valid)",
+   "checkPoint": "ok",
+   "raw": "accepted, deriveBits 32 bytes",
+   "jwk": "accepted, deriveBits 32 bytes"
+  },
+  {
+   "case": "y + 1 (off the curve)",
+   "checkPoint": "not on the curve",
+   "raw": "accepted, deriveBits TypeError",
+   "jwk": "accepted, deriveBits TypeError"
+  },
+  {
+   "case": "x = 0, y = 0",
+   "checkPoint": "not on the curve",
+   "raw": "accepted, deriveBits TypeError",
+   "jwk": "accepted, deriveBits TypeError"
+  },
+  {
+   "case": "x = 1, y = 1",
+   "checkPoint": "not on the curve",
+   "raw": "accepted, deriveBits TypeError",
+   "jwk": "accepted, deriveBits TypeError"
+  },
+  {
+   "case": "x + p (unreduced copy of a valid point)",
+   "checkPoint": "coordinate not reduced modulo p",
+   "raw": "accepted, deriveBits TypeError",
+   "jwk": "accepted, deriveBits TypeError"
+  },
+  {
+   "case": "identity byte 00",
+   "checkPoint": "n/a",
+   "raw": "rejected (DataError)",
+   "jwk": "n/a"
+  },
+  {
+   "case": "compressed generator",
+   "checkPoint": "n/a",
+   "raw": "accepted, deriveBits 32 bytes",
+   "jwk": "n/a"
+  }
+ ]
+}
