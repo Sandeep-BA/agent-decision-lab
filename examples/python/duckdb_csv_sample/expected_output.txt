@@ -1,0 +1,11 @@
+duckdb 2.0.1
+text at row 50000, defaults                                {'error': 'ConversionException', 'message': 'Conversion Error: CSV Error on Line: 50001'}
+text at row 1000, defaults                                 {'type': 'VARCHAR', 'rows': 50000, 'rows_30000_50000': ['70000', '90000']}
+text at row 50000, sample_size = -1                        {'type': 'VARCHAR', 'rows': 50000, 'rows_30000_50000': ['70000', 'B-1007']}
+text at row 50000, ignore_errors = true                    {'type': 'BIGINT', 'rows': 50000, 'rows_30000_50000': [70000]}
+text at row 50000, types = {'store_ref': 'VARCHAR'}        {'type': 'VARCHAR', 'rows': 50000, 'rows_30000_50000': ['70000', 'B-1007']}
+leading zeros at row 30000, defaults                       {'type': 'BIGINT', 'rows': 50000, 'rows_30000_50000': [70031, 90000]}
+leading zeros at row 30000, types = {'store_ref': 'VARCHAR'} {'type': 'VARCHAR', 'rows': 50000, 'rows_30000_50000': ['0070031', '90000']}
+ignore_errors, rows seen by query shape: {'count(*)': 50000, 'count(store_ref)': 49999, 'order 50000, reading order_id': 1, 'order 50000, reading order_id and store_ref': 0}
+store_rejects, by query shape: {'count(*)': {'rows': 50000, 'rejects': []}, 'count(store_ref)': {'rows': 49999, 'rejects': [(50001, 'store_ref', 'CAST')]}}
+table load, detected types: {'rows': 49999, 'rejected': 1} declared columns: {'rows': 50000, 'rejected': 0}

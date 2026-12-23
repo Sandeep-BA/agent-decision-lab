@@ -1,0 +1,50 @@
+{
+ "chrome": "159.0.8154.108",
+ "results": [
+  {
+   "case": "no integrity, no crossorigin",
+   "ran": true,
+   "console": ""
+  },
+  {
+   "case": "matching sha384, crossorigin, CORS header",
+   "ran": true,
+   "console": ""
+  },
+  {
+   "case": "matching sha384, crossorigin, no CORS header",
+   "ran": false,
+   "console": "Access to script at 'http://127.0.0.1:53534/lib.js?c=2' from origin 'http://127.0.0.1:5353"
+  },
+  {
+   "case": "matching sha384, no crossorigin attribute",
+   "ran": false,
+   "console": "Subresource Integrity: The resource 'http://127.0.0.1:53534/lib.js?c=3' has an integrity a"
+  },
+  {
+   "case": "file changed on the CDN",
+   "ran": false,
+   "console": "Failed to find a valid digest in the 'integrity' attribute for resource 'http://127.0.0.1:"
+  },
+  {
+   "case": "two hashes, both match",
+   "ran": true,
+   "console": ""
+  },
+  {
+   "case": "wrong sha256, matching sha384",
+   "ran": true,
+   "console": ""
+  },
+  {
+   "case": "matching sha256, wrong sha384",
+   "ran": false,
+   "console": "Failed to find a valid digest in the 'integrity' attribute for resource 'http://127.0.0.1:"
+  },
+  {
+   "case": "unknown algorithm only",
+   "ran": true,
+   "console": "Error parsing 'integrity' attribute ('md5-AAAA'). The specified hash algorithm must be one"
+  }
+ ]
+}

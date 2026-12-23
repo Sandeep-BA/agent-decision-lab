@@ -1,0 +1,33 @@
+{
+ "runtime": "deno 2.9.9",
+ "results": [
+  {
+   "curve": "P-256",
+   "key": "valid",
+   "raw": "import ok; verify true; export 65 bytes",
+   "jwk": "import ok; verify true; export 65 bytes",
+   "spki": "import ok; verify true; export 65 bytes"
+  },
+  {
+   "curve": "P-256",
+   "key": "y bit flipped",
+   "raw": "import ok; verify TypeError; export OperationError",
+   "jwk": "import ok; verify TypeError; export OperationError",
+   "spki": "import ok; verify TypeError; export OperationError"
+  },
+  {
+   "curve": "P-384",
+   "key": "valid",
+   "raw": "import ok; verify true; export 97 bytes",
+   "jwk": "import ok; verify true; export 97 bytes",
+   "spki": "import ok; verify true; export 97 bytes"
+  },
+  {
+   "curve": "P-384",
+   "key": "y bit flipped",
+   "raw": "import ok; verify TypeError; export OperationError",
+   "jwk": "import ok; verify TypeError; export OperationError",
+   "spki": "import ok; verify TypeError; export OperationError"
+  }
+ ]
+}

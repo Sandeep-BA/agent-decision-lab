@@ -1,0 +1,8 @@
+short              {'chars': 50, 'utf8_bytes': 50, 'tool schema': 'accepted', 'sqlite': 'stored 50 chars', 'postgres bound parameter': 'stored 50 chars', 'postgres explicit cast': 'stored 50 chars'}
+long               {'chars': 107, 'utf8_bytes': 107, 'tool schema': 'rejected: maxLength 60', 'sqlite': 'stored 107 chars', 'postgres bound parameter': 'error 22001', 'postgres explicit cast': 'stored 60 chars, cut'}
+trailing spaces    {'chars': 78, 'utf8_bytes': 78, 'tool schema': 'rejected: maxLength 60', 'sqlite': 'stored 78 chars', 'postgres bound parameter': 'stored 60 chars, cut', 'postgres explicit cast': 'stored 60 chars, cut'}
+accented           {'chars': 58, 'utf8_bytes': 61, 'tool schema': 'accepted', 'sqlite': 'stored 58 chars', 'postgres bound parameter': 'stored 58 chars', 'postgres explicit cast': 'stored 58 chars'}
+kannada script     {'chars': 48, 'utf8_bytes': 116, 'tool schema': 'accepted', 'sqlite': 'stored 48 chars', 'postgres bound parameter': 'stored 48 chars', 'postgres explicit cast': 'stored 48 chars'}
+typed tool, long            {'ok': False, 'error': 'too_long', 'field': 'summary', 'limit': 60, 'length': 107, 'unit': 'characters'}
+typed tool, trailing spaces {'ok': False, 'error': 'too_long', 'field': 'summary', 'limit': 60, 'length': 78, 'unit': 'characters'}
+typed tool, kannada script  {'ok': True, 'stored': 48}

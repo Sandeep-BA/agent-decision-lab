@@ -1,0 +1,3 @@
+# Author: Sandeep Belgavi.
+jsonschema==4.25.1
+psycopg[binary]==3.2.10

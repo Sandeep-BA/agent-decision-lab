@@ -1,0 +1,11 @@
+{
+ "pydantic_ai": "2.83.0",
+ "reached_model": {
+  "none": true,
+  "assistant": true,
+  "both": true,
+  "user": true,
+  "empty": true
+ },
+ "user_content_in_metadata": null
+}
