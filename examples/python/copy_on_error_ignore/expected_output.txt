@@ -1,0 +1,12 @@
+line  1  load   
+line  2  skip   not an integer in column "quantity"
+line  3  skip   invalid date in column "ordered"
+line  4  skip   too long for varchar(12) in column "title"
+line  5  abort  extra data after last expected column
+line  6  abort  missing data for column "title"
+line  7  abort  null value in column "customer" violates not-null constraint
+line  8  abort  violates check constraint orders_in_quantity_check
+line  9  abort  duplicate key value violates unique constraint orders_in_pkey
+line 10  abort  unterminated CSV quoted field
+line 11  load   
+5 lines go to COPY, 6 quarantined

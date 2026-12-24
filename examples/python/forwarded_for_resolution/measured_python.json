@@ -1,0 +1,60 @@
+{
+ "versions": {
+  "werkzeug": "3.1.9",
+  "uvicorn": "0.58.0"
+ },
+ "rows": [
+  {
+   "scenario": "honest, two proxies",
+   "header": "203.0.113.50, 198.51.100.7",
+   "peer": "10.0.0.5",
+   "werkzeug x_for=0": "10.0.0.5",
+   "werkzeug x_for=1": "198.51.100.7",
+   "werkzeug x_for=2": "203.0.113.50",
+   "werkzeug x_for=3": "10.0.0.5",
+   "uvicorn trusted=127.0.0.1": "10.0.0.5",
+   "uvicorn trusted=LB only": "198.51.100.7",
+   "uvicorn trusted=LB and CDN": "203.0.113.50",
+   "uvicorn trusted=*": "203.0.113.50"
+  },
+  {
+   "scenario": "spoofed first entry, two proxies",
+   "header": "192.0.2.66, 203.0.113.50, 198.51.100.7",
+   "peer": "10.0.0.5",
+   "werkzeug x_for=0": "10.0.0.5",
+   "werkzeug x_for=1": "198.51.100.7",
+   "werkzeug x_for=2": "203.0.113.50",
+   "werkzeug x_for=3": "192.0.2.66",
+   "uvicorn trusted=127.0.0.1": "10.0.0.5",
+   "uvicorn trusted=LB only": "198.51.100.7",
+   "uvicorn trusted=LB and CDN": "203.0.113.50",
+   "uvicorn trusted=*": "192.0.2.66"
+  },
+  {
+   "scenario": "direct to app, spoofed header",
+   "header": "192.0.2.66",
+   "peer": "203.0.113.50",
+   "werkzeug x_for=0": "203.0.113.50",
+   "werkzeug x_for=1": "192.0.2.66",
+   "werkzeug x_for=2": "203.0.113.50",
+   "werkzeug x_for=3": "203.0.113.50",
+   "uvicorn trusted=127.0.0.1": "203.0.113.50",
+   "uvicorn trusted=LB only": "203.0.113.50",
+   "uvicorn trusted=LB and CDN": "203.0.113.50",
+   "uvicorn trusted=*": "192.0.2.66"
+  },
+  {
+   "scenario": "one proxy only (CDN bypassed to LB)",
+   "header": "192.0.2.66, 203.0.113.50",
+   "peer": "10.0.0.5",
+   "werkzeug x_for=0": "10.0.0.5",
+   "werkzeug x_for=1": "203.0.113.50",
+   "werkzeug x_for=2": "192.0.2.66",
+   "werkzeug x_for=3": "10.0.0.5",
+   "uvicorn trusted=127.0.0.1": "10.0.0.5",
+   "uvicorn trusted=LB only": "203.0.113.50",
+   "uvicorn trusted=LB and CDN": "203.0.113.50",
+   "uvicorn trusted=*": "192.0.2.66"
+  }
+ ]
+}

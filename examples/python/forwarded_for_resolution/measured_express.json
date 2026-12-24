@@ -1,0 +1,41 @@
+{
+ "express": "5.3.0",
+ "rows": [
+  {
+   "scenario": "honest, two proxies",
+   "trust proxy=1": "198.51.100.7",
+   "trust proxy=2": "203.0.113.50",
+   "trust proxy=false": "10.0.0.5",
+   "trust proxy=true": "203.0.113.50",
+   "trust proxy=loopback,10.0.0.5,198.51.100.7": "203.0.113.50",
+   "trust proxy=10.0.0.0/8": "198.51.100.7"
+  },
+  {
+   "scenario": "spoofed first entry, two proxies",
+   "trust proxy=1": "198.51.100.7",
+   "trust proxy=2": "203.0.113.50",
+   "trust proxy=false": "10.0.0.5",
+   "trust proxy=true": "192.0.2.66",
+   "trust proxy=loopback,10.0.0.5,198.51.100.7": "203.0.113.50",
+   "trust proxy=10.0.0.0/8": "198.51.100.7"
+  },
+  {
+   "scenario": "direct to app, spoofed header",
+   "trust proxy=1": "192.0.2.66",
+   "trust proxy=2": "192.0.2.66",
+   "trust proxy=false": "203.0.113.50",
+   "trust proxy=true": "192.0.2.66",
+   "trust proxy=loopback,10.0.0.5,198.51.100.7": "203.0.113.50",
+   "trust proxy=10.0.0.0/8": "203.0.113.50"
+  },
+  {
+   "scenario": "one proxy only (CDN bypassed to LB)",
+   "trust proxy=1": "203.0.113.50",
+   "trust proxy=2": "192.0.2.66",
+   "trust proxy=false": "10.0.0.5",
+   "trust proxy=true": "192.0.2.66",
+   "trust proxy=loopback,10.0.0.5,198.51.100.7": "203.0.113.50",
+   "trust proxy=10.0.0.0/8": "203.0.113.50"
+  }
+ ]
+}

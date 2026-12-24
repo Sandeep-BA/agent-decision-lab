@@ -1,0 +1,42 @@
+{
+ "google-adk": "2.17.0",
+ "mcp": "2.4.1",
+ "google-genai": "3.12.0",
+ "rows": [
+  {
+   "schema": "1,000 chars",
+   "serialized_chars": 1000,
+   "default": "sent",
+   "include=True": "sent",
+   "include=False": "dropped"
+  },
+  {
+   "schema": "16,384 chars",
+   "serialized_chars": 16384,
+   "default": "sent",
+   "include=True": "sent",
+   "include=False": "dropped"
+  },
+  {
+   "schema": "16,385 chars",
+   "serialized_chars": 16385,
+   "default": "dropped",
+   "include=True": "sent",
+   "include=False": "dropped"
+  },
+  {
+   "schema": "order schema, 40 lines",
+   "serialized_chars": 17522,
+   "default": "dropped",
+   "include=True": "sent",
+   "include=False": "dropped"
+  },
+  {
+   "schema": "order schema, 60 lines",
+   "serialized_chars": 26282,
+   "default": "dropped",
+   "include=True": "sent",
+   "include=False": "dropped"
+  }
+ ]
+}

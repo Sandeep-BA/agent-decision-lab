@@ -1,0 +1,67 @@
+{
+ "cosign": "v3.1.7",
+ "image": "ghcr.io/berriai/litellm:v1.108.35",
+ "runs": {
+  "default": {
+   "rc": 0,
+   "messages": [
+    "- Existence of the claims in the transparency log was verified offline",
+    "- The code-signing certificate was verified using trusted certificate authority certificates"
+   ]
+  },
+  "--timestamp-threshold=1": {
+   "rc": 12,
+   "messages": [
+    "Error: no matching signatures: signed timestamp threshold not met: 0 < 1",
+    "error during command execution: no matching signatures: signed timestamp threshold not met: 0 < 1"
+   ]
+  },
+  "--rekor-threshold=0": {
+   "rc": 12,
+   "messages": [
+    "WARNING: Skipping tlog verification is an insecure practice that lacks transparency and auditability verification for the signature.",
+    "Error: no matching signatures: expected a signed timestamp to verify an expired certificate",
+    "error during command execution: no matching signatures: expected a signed timestamp to verify an expired certificate"
+   ]
+  },
+  "--rekor-threshold=2": {
+   "rc": 12,
+   "messages": [
+    "Error: no matching signatures: a transparency log threshold of 2 is unsupported for signatures not in the Sigstore bundle format",
+    "error during command execution: no matching signatures: a transparency log threshold of 2 is unsupported for signatures not in the Sigstore bundle format"
+   ]
+  },
+  "--insecure-ignore-tlog=true": {
+   "rc": 12,
+   "messages": [
+    "Flag --insecure-ignore-tlog has been deprecated, replace --insecure-ignore-tlog=true with --rekor-threshold=0, or remove --insecure-ignore-tlog=false",
+    "WARNING: Skipping tlog verification is an insecure practice that lacks transparency and auditability verification for the signature.",
+    "Error: no matching signatures: expected a signed timestamp to verify an expired certificate",
+    "error during command execution: no matching signatures: expected a signed timestamp to verify an expired certificate"
+   ]
+  },
+  "--use-signed-timestamps=true": {
+   "rc": 0,
+   "messages": [
+    "Flag --use-signed-timestamps has been deprecated, replace --use-signed-timestamps=true with --timestamp-threshold=1, or remove --use-signed-timestamps=false",
+    "- Existence of the claims in the transparency log was verified offline",
+    "- The code-signing certificate was verified using trusted certificate authority certificates"
+   ]
+  },
+  "both thresholds 0": {
+   "rc": 12,
+   "messages": [
+    "WARNING: Skipping tlog verification is an insecure practice that lacks transparency and auditability verification for the signature.",
+    "Error: no matching signatures: expected a signed timestamp to verify an expired certificate",
+    "error during command execution: no matching signatures: expected a signed timestamp to verify an expired certificate"
+   ]
+  },
+  "COSIGN_USE_SIGNED_TIMESTAMPS=true": {
+   "rc": 0,
+   "messages": [
+    "- Existence of the claims in the transparency log was verified offline",
+    "- The code-signing certificate was verified using trusted certificate authority certificates"
+   ]
+  }
+ }
+}

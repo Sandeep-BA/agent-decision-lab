@@ -1,0 +1,140 @@
+{
+ "sdk": "2.6.0",
+ "node": "v22.17.0",
+ "steps": [
+  {
+   "step": "legacy negotiation: events/list",
+   "result": "CAPABILITY_NOT_SUPPORTED: Server does not support the io.modelcontextprotocol/events extension (required for events/list)"
+  },
+  {
+   "step": "auto negotiation: events/list",
+   "result": [
+    {
+     "name": "case.created",
+     "delivery": [
+      "poll"
+     ]
+    },
+    {
+     "name": "case.escalated",
+     "delivery": [
+      "poll",
+      "push"
+     ]
+    }
+   ]
+  },
+  {
+   "step": "case.created (poll only): emits evt-1, evt-2, evt-2 again",
+   "result": {
+    "mode": "poll",
+    "received": [
+     {
+      "eventId": "evt-1",
+      "caseId": "CASE-6101",
+      "afterMs": 1018
+     },
+     {
+      "eventId": "evt-2",
+      "caseId": "CASE-6102",
+      "afterMs": 1019
+     }
+    ],
+    "cursorIsString": true
+   }
+  },
+  {
+   "step": "case.escalated (all modes offered, no webhook configured)",
+   "result": {
+    "mode": "push",
+    "received": [
+     {
+      "eventId": "esc-1",
+      "caseId": "CASE-6103",
+      "afterMs": 322
+     },
+     {
+      "eventId": "esc-2",
+      "caseId": "CASE-6104",
+      "afterMs": 322
+     }
+    ],
+    "cursorIsString": true
+   }
+  },
+  {
+   "step": "raw events/poll, cursor null",
+   "result": {
+    "events": 0,
+    "cursorType": "string",
+    "nextPollMs": 1000,
+    "truncated": false,
+    "hasMore": false
+   }
+  },
+  {
+   "step": "raw events/poll from that cursor, maxEvents 1",
+   "result": {
+    "events": [
+     "evt-3"
+    ],
+    "hasMore": true,
+    "nextPollMs": 1000
+   }
+  },
+  {
+   "step": "raw events/poll, next page",
+   "result": {
+    "events": [
+     "evt-4"
+    ],
+    "hasMore": false
+   }
+  },
+  {
+   "step": "verifyWebhookRequest: valid",
+   "result": {
+    "kind": "event",
+    "status": null,
+    "eventId": "evt-1",
+    "webhookId": "msg_1"
+   }
+  },
+  {
+   "step": "verifyWebhookRequest: body changed after signing",
+   "result": {
+    "kind": "rejected",
+    "status": 401,
+    "eventId": null,
+    "webhookId": null
+   }
+  },
+  {
+   "step": "verifyWebhookRequest: timestamp 10 minutes old",
+   "result": {
+    "kind": "rejected",
+    "status": 400,
+    "eventId": null,
+    "webhookId": null
+   }
+  },
+  {
+   "step": "verifyWebhookRequest: timestamp 4 minutes old",
+   "result": {
+    "kind": "event",
+    "status": null,
+    "eventId": "evt-1",
+    "webhookId": "msg_1"
+   }
+  },
+  {
+   "step": "verifyWebhookRequest: timestamp 2 minutes ahead",
+   "result": {
+    "kind": "event",
+    "status": null,
+    "eventId": "evt-1",
+    "webhookId": "msg_1"
+   }
+  }
+ ]
+}

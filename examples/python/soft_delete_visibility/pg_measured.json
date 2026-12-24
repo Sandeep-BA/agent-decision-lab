@@ -1,0 +1,115 @@
+{
+ "server": "18.4",
+ "steps": [
+  {
+   "step": "tool reads the table, no filter",
+   "sql": "select id from bs.cases where status='open' order by id",
+   "result": [
+    [
+     "CASE-5101"
+    ],
+    [
+     "CASE-5102"
+    ],
+    [
+     "CASE-5104"
+    ]
+   ]
+  },
+  {
+   "step": "tool reads the view",
+   "sql": "select id from bs.active_cases where status='open' order by id",
+   "result": [
+    [
+     "CASE-5101"
+    ]
+   ]
+  },
+  {
+   "step": "count on table vs view",
+   "sql": "select (select count(*) from bs.cases), (select count(*) from bs.active_cases)",
+   "result": [
+    [
+     5,
+     3
+    ]
+   ]
+  },
+  {
+   "step": "note attached to a deleted case",
+   "sql": "insert into bs.case_notes(case_id, body) values ('CASE-5102','agent follow-up')",
+   "result": "ok, rowcount=1"
+  },
+  {
+   "step": "re-create a case for ORD-702 with the full unique index",
+   "sql": "insert into bs.cases values ('CASE-5106','ORD-702','Jenya','open',null)",
+   "result": "error: duplicate key value violates unique constraint \"cases_order_full\""
+  },
+  {
+   "step": "re-create a case for ORD-702 with a partial unique index",
+   "sql": "insert into bs.cases values ('CASE-5106','ORD-702','Jenya','open',null)",
+   "result": "ok, rowcount=1"
+  },
+  {
+   "step": "restore CASE-5102 while CASE-5106 is live",
+   "sql": "update bs.cases set deleted_at=null where id='CASE-5102'",
+   "result": "error: duplicate key value violates unique constraint \"cases_order_live\""
+  },
+  {
+   "step": "agent role, RLS: select open cases",
+   "sql": "select id from bs.cases where status='open' order by id",
+   "result": [
+    [
+     "CASE-5101"
+    ],
+    [
+     "CASE-5106"
+    ]
+   ]
+  },
+  {
+   "step": "agent role, RLS: update a deleted case",
+   "sql": "update bs.cases set status='closed' where id='CASE-5104'",
+   "result": "ok, rowcount=0"
+  },
+  {
+   "step": "agent role, RLS: soft-delete a live case",
+   "sql": "update bs.cases set deleted_at=now() where id='CASE-5103'",
+   "result": "error: new row violates row-level security policy for table \"cases\""
+  },
+  {
+   "step": "agent role, RLS: note on a deleted case",
+   "sql": "insert into bs.case_notes(case_id, body) values ('CASE-5104','agent note')",
+   "result": "ok, rowcount=1"
+  },
+  {
+   "step": "agent role, separate WITH CHECK: soft-delete a live case",
+   "sql": "update bs.cases set deleted_at=now() where id='CASE-5103'",
+   "result": "error: new row violates row-level security policy for table \"cases\""
+  },
+  {
+   "step": "agent role: soft-delete through the security definer function",
+   "sql": "select bs.soft_delete_case('CASE-5103')",
+   "result": [
+    [
+     null
+    ]
+   ]
+  },
+  {
+   "step": "agent role: CASE-5103 is no longer visible",
+   "sql": "select id from bs.cases where id='CASE-5103'",
+   "result": []
+  },
+  {
+   "step": "agent role, trigger: note on a deleted case",
+   "sql": "insert into bs.case_notes(case_id, body) values ('CASE-5104','agent note')",
+   "result": "error: case CASE-5104 is deleted"
+  },
+  {
+   "step": "agent role, trigger: note on a live case",
+   "sql": "insert into bs.case_notes(case_id, body) values ('CASE-5101','agent note')",
+   "result": "ok, rowcount=1"
+  }
+ ]
+}

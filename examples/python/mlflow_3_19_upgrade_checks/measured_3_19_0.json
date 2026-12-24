@@ -1,0 +1,28 @@
+{
+ "mlflow": "3.19.0",
+ "python": "3.13.5",
+ "invocations": {
+  "status": 400,
+  "keys": [
+   "error_class",
+   "error_code",
+   "message",
+   "sqlstate"
+  ],
+  "has_stack_trace": false,
+  "stack_trace_mentions_site_packages": false
+ },
+ "set_tag_unpaired_surrogate": {
+  "status": 400,
+  "body": "{\"error_code\": \"INVALID_PARAMETER_VALUE\", \"message\": \"Invalid request: Failed to parse key field: Unpaired surrogate at SetTag.key.\", \"sqlstate\": \"KAM00\", \"error_class\": \"INVALID_PARAMETER_VALUE\"}"
+ },
+ "set_tag_surrogate_in_value": {
+  "status": 400,
+  "body": "{\"error_code\": \"INVALID_PARAMETER_VALUE\", \"message\": \"Invalid request: Failed to parse value field: Unpaired surrogate at SetTag.value.\", \"sqlstate\": \"KAM00\", \"",
+  "stored_channel_tag": []
+ },
+ "runs_search_string_for_int": {
+  "status": 400,
+  "body": "{\"error_code\": \"INVALID_PARAMETER_VALUE\", \"message\": \"Invalid value \\\"ten\\\" for parameter 'max_results' supplied:  Hint: Value was of type 'str'. See the API docs for more information about request parameters.\", \"sqlstat"
+ }
+}
