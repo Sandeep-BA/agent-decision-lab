@@ -1,0 +1,9 @@
+list open cases                CASE-5101                                                  ok
+count open cases               3                                                          wrong count
+search customer Dinky          none                                                       ok
+order ORD-702 with its case    order without a live case                                  ok
+add note to CASE-5104          inserted                                                   write to deleted case
+open new case for ORD-702      duplicate key on order_ref                                 legit change blocked
+soft-delete CASE-5103          deleted_at set                                             ok
+restore CASE-5102              restored                                                   ok
+outcome writes_to_deleted_case {'leaks': 0, 'wrongCounts': 1, 'writesToDeleted': 1, 'failedLegit': 1, 'conflicts': 0}

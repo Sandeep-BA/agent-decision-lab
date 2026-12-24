@@ -1,0 +1,133 @@
+{
+ "server": "18.4",
+ "single": {
+  "not an integer": {
+   "stop": {
+    "error": "invalid input syntax for type integer: \"two\"",
+    "notices": []
+   },
+   "ignore": {
+    "loaded": 1,
+    "notices": [
+     "skipping row due to data type incompatibility at line 2 for column \"quantity\": \"two\"",
+     "1 row was skipped due to data type incompatibility"
+    ]
+   }
+  },
+  "invalid date": {
+   "stop": {
+    "error": "date/time field value out of range: \"2026-13-40\"",
+    "notices": []
+   },
+   "ignore": {
+    "loaded": 1,
+    "notices": [
+     "skipping row due to data type incompatibility at line 2 for column \"ordered\": \"2026-13-40\"",
+     "1 row was skipped due to data type incompatibility"
+    ]
+   }
+  },
+  "too long for varchar(12)": {
+   "stop": {
+    "error": "value too long for type character varying(12)",
+    "notices": []
+   },
+   "ignore": {
+    "loaded": 1,
+    "notices": [
+     "skipping row due to data type incompatibility at line 2 for column \"title\": \"An extremely long title\"",
+     "1 row was skipped due to data type incompatibility"
+    ]
+   }
+  },
+  "extra column": {
+   "stop": {
+    "error": "extra data after last expected column",
+    "notices": []
+   },
+   "ignore": {
+    "error": "extra data after last expected column",
+    "notices": []
+   }
+  },
+  "missing column": {
+   "stop": {
+    "error": "missing data for column \"title\"",
+    "notices": []
+   },
+   "ignore": {
+    "error": "missing data for column \"title\"",
+    "notices": []
+   }
+  },
+  "NOT NULL violation (empty customer)": {
+   "stop": {
+    "error": "null value in column \"customer\" of relation \"orders_in\" violates not-null constraint",
+    "notices": []
+   },
+   "ignore": {
+    "error": "null value in column \"customer\" of relation \"orders_in\" violates not-null constraint",
+    "notices": []
+   }
+  },
+  "CHECK violation (quantity 0)": {
+   "stop": {
+    "error": "new row for relation \"orders_in\" violates check constraint \"orders_in_quantity_check\"",
+    "notices": []
+   },
+   "ignore": {
+    "error": "new row for relation \"orders_in\" violates check constraint \"orders_in_quantity_check\"",
+    "notices": []
+   }
+  },
+  "duplicate primary key": {
+   "stop": {
+    "error": "duplicate key value violates unique constraint \"orders_in_pkey\"",
+    "notices": []
+   },
+   "ignore": {
+    "error": "duplicate key value violates unique constraint \"orders_in_pkey\"",
+    "notices": []
+   }
+  },
+  "unterminated quote": {
+   "stop": {
+    "error": "unterminated CSV quoted field",
+    "notices": []
+   },
+   "ignore": {
+    "error": "unterminated CSV quoted field",
+    "notices": []
+   }
+  }
+ },
+ "limits": {
+  "on_error ignore": {
+   "loaded": 2,
+   "notices": [
+    "3 rows were skipped due to data type incompatibility"
+   ]
+  },
+  "on_error ignore, reject_limit 2": {
+   "error": "skipped more than REJECT_LIMIT (2) rows due to data type incompatibility",
+   "notices": []
+  },
+  "on_error ignore, reject_limit 3": {
+   "loaded": 2,
+   "notices": [
+    "3 rows were skipped due to data type incompatibility"
+   ]
+  },
+  "on_error ignore, log_verbosity silent": {
+   "loaded": 2,
+   "notices": []
+  }
+ },
+ "precheck_then_copy": {
+  "quarantined": 6,
+  "loaded": 2,
+  "notices": [
+   "3 rows were skipped due to data type incompatibility"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "mcp-events-delivery",
+  "private": true,
+  "type": "module",
+  "description": "Measure poll, push and webhook delivery of the MCP Events extension. Author: Sandeep Belgavi.",
+  "engines": { "node": ">=20" },
+  "scripts": { "measure": "node measure.mjs", "test": "node events.check.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@modelcontextprotocol/core": "2.6.0",
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  }
+}
