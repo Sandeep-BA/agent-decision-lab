@@ -1,0 +1,5 @@
+before: cosign verify registry.belgavi.example/desk:1.4 --certificate-identity-regexp .* --certificate-oidc-issuer https://issuer.example --insecure-ignore-tlog=true --use-signed-timestamps
+after:  cosign verify registry.belgavi.example/desk:1.4 --certificate-identity-regexp '.*' --certificate-oidc-issuer https://issuer.example --rekor-threshold=0 --timestamp-threshold=1
+ - insecure-ignore-tlog=true became --rekor-threshold=0 (same meaning, still insecure)
+ - CHECK use-signed-timestamps=true became --timestamp-threshold=1, which is stricter: it requires a signed timestamp, while the old flag only verified one if present. Run verify on real images before switching; drop the flag instead if no timestamp is expected.
+ - requires cosign 3.1.7 or newer: 3.1.6 fails with unknown flag

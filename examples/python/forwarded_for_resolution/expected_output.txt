@@ -1,0 +1,4 @@
+honest               203.0.113.50, 198.51.100.7                   peer 10.0.0.5      peer=proxy address (load balancer); count_clamp=true client; count_strict=true client; trusted_list=true client; trust_all=true client
+spoofed first entry  192.0.2.66, 203.0.113.50, 198.51.100.7       peer 10.0.0.5      peer=proxy address (load balancer); count_clamp=true client; count_strict=true client; trusted_list=true client; trust_all=spoofed
+direct to the app    192.0.2.66                                   peer 203.0.113.50  peer=true client; count_clamp=spoofed; count_strict=true client; trusted_list=true client; trust_all=spoofed
+CDN bypassed         192.0.2.66, 203.0.113.50                     peer 10.0.0.5      peer=proxy address (load balancer); count_clamp=spoofed; count_strict=spoofed; trusted_list=true client; trust_all=spoofed

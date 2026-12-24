@@ -1,0 +1,5 @@
+get_case                  115 chars  2.16.1: sent      2.17.0: sent      without descriptions:    115 (fits)
+add_note                    0 chars  2.16.1: no schema 2.17.0: no schema without descriptions:      0 (-)
+list_order_lines        17522 chars  2.16.1: sent      2.17.0: dropped   without descriptions:  13452 (fits)
+export_catalog          26282 chars  2.16.1: sent      2.17.0: dropped   without descriptions:  20172 (still over)
+localized_blurb         12074 chars  2.16.1: sent      2.17.0: sent      without descriptions:     57 (fits)

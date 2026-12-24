@@ -1,0 +1,34 @@
+{
+ "mlflow": "3.18.2",
+ "python": "3.13.5",
+ "invocations": {
+  "status": 400,
+  "keys": [
+   "error_class",
+   "error_code",
+   "message",
+   "sqlstate",
+   "stack_trace"
+  ],
+  "has_stack_trace": true,
+  "stack_trace_mentions_site_packages": true
+ },
+ "set_tag_unpaired_surrogate": {
+  "status": 400,
+  "body": "{\"error_code\": \"INVALID_PARAMETER_VALUE\", \"message\": \"Invalid value \\\"\\\" for parameter 'key' supplied: Names may be treated as files in certain cases, and must not resolve to other names when treated as such. This name w"
+ },
+ "set_tag_surrogate_in_value": {
+  "status": 200,
+  "body": "{}",
+  "stored_channel_tag": [
+   {
+    "key": "channel",
+    "value": ""
+   }
+  ]
+ },
+ "runs_search_string_for_int": {
+  "status": 400,
+  "body": "{\"error_code\": \"INVALID_PARAMETER_VALUE\", \"message\": \"Invalid value \\\"ten\\\" for parameter 'max_results' supplied:  Hint: Value was of type 'str'. See the API docs for more information about request parameters.\", \"sqlstat"
+ }
+}

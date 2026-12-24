@@ -1,0 +1,6 @@
+{
+  "name": "forwarded-for-express-probe",
+  "private": true,
+  "description": "Express trust proxy measurement for the forwarded_for_resolution example. Author: Sandeep Belgavi.",
+  "dependencies": { "express": "5.3.0" }
+}

@@ -1,0 +1,5 @@
+{"run_id": "r1", "key": "channel", "value": "help-desk"}       lone surrogates at: none
+{"run_id": "r1", "key": "channel", "value": "bad\ud800value"   lone surrogates at: ['value']
+{"run_id": "r1", "key": "bad\udc00key", "value": "v"}          lone surrogates at: ['key']
+{"run_id": "r1", "tags": [{"key": "customer", "value": "Geet   lone surrogates at: none
+client lines reading stack_trace: [3, 4]

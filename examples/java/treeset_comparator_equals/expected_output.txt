@@ -1,0 +1,16 @@
+hashSetSize = 5
+treeSetByPages = [978-0-0002, 978-0-0001, 978-0-0005, 978-0-0004]
+containsUnrelatedBookAt320 = true
+removeKitchenScience = true
+afterRemove = [978-0-0002, 978-0-0005, 978-0-0004]
+treeMapStock = [978-0-0002=1, 978-0-0001=2, 978-0-0005=1, 978-0-0004=1]
+groupingByKeys = 4
+toCollectionSize = 4
+hashEqualsTree = false
+treeEqualsHash = true
+treeSetFixed = [978-0-0002, 978-0-0001, 978-0-0003, 978-0-0005, 978-0-0004]
+fixedContainsUnrelated = false
+inconsistentPairsByPages = [[978-0-0001, 978-0-0003]]
+inconsistentPairsFixed = 0
+caseInsensitiveNames = [Geetha, Jenya]
+javaVersion = 23.0.2
