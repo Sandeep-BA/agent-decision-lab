@@ -1,0 +1,2 @@
+naive substring check: True False
+text_of check:         True True True

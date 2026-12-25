@@ -1,0 +1,9 @@
+/files/report.pdf                            allow   ok
+/files/a%2Fb                                 refuse  ok
+/files/a%2fb                                 refuse  ok
+/files/a%5Cb                                 refuse  ok
+/files/a%25b                                 allow   ok
+/files/%2e%2e                                refuse  ok
+/files/..%2F..%2Fadmin                       refuse  ok
+/stores/geetha/cases/CASE-1601?next=a%2Fb    allow   ok
+all checks passed

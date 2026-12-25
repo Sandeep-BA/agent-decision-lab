@@ -1,0 +1,1 @@
+# probe.py and the tests use the standard library only. Run the probe against Qdrant 1.21.0.

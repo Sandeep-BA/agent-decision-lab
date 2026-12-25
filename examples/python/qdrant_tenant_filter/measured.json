@@ -1,0 +1,58 @@
+{
+ "query, no filter": [
+  400,
+  "Bad request: Request is not restricted to tenants, tenant keys: [\"store_id\"]. Help: Add a `match` condition on a tenant key to the top-level `must` of the filte"
+ ],
+ "query, must match value": [
+  200,
+  "3 points"
+ ],
+ "query, must match any": [
+  200,
+  "3 points"
+ ],
+ "query, should only": [
+  400,
+  "Bad request: Request is not restricted to tenants, tenant keys: [\"store_id\"]. Help: Add a `match` condition on a tenant key to the top-level `must` of the filte"
+ ],
+ "query, must nested filter": [
+  400,
+  "Bad request: Request is not restricted to tenants, tenant keys: [\"store_id\"]. Help: Add a `match` condition on a tenant key to the top-level `must` of the filte"
+ ],
+ "query, must_not other tenant": [
+  400,
+  "Bad request: Request is not restricted to tenants, tenant keys: [\"store_id\"]. Help: Add a `match` condition on a tenant key to the top-level `must` of the filte"
+ ],
+ "query, must on non-tenant key": [
+  400,
+  "Bad request: Request is not restricted to tenants, tenant keys: [\"store_id\"]. Help: Add a `match` condition on a tenant key to the top-level `must` of the filte"
+ ],
+ "query, tenant only in prefetch": [
+  400,
+  "Bad request: Request is not restricted to tenants, tenant keys: [\"store_id\"]. Help: Add a `match` condition on a tenant key to the top-level `must` of the filte"
+ ],
+ "scroll, no filter": [
+  400,
+  "Bad request: Request is not restricted to tenants, tenant keys: [\"store_id\"]. Help: Add a `match` condition on a tenant key to the top-level `must` of the filte"
+ ],
+ "scroll, tenant": [
+  200,
+  "4 points"
+ ],
+ "count, no filter": [
+  400,
+  "Bad request: Request is not restricted to tenants, tenant keys: [\"store_id\"]. Help: Add a `match` condition on a tenant key to the top-level `must` of the filte"
+ ],
+ "retrieve by id": [
+  200,
+  "2 items"
+ ],
+ "facet, no filter": [
+  400,
+  "Bad request: Request is not restricted to tenants, tenant keys: [\"store_id\"]. Help: Add a `match` condition on a tenant key to the top-level `must` of the filte"
+ ],
+ "delete by filter (non-tenant)": [
+  200,
+  "{'operation_id': 4, 'status': 'completed'}"
+ ]
+}

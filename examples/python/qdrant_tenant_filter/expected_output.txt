@@ -1,0 +1,4 @@
+no filter        server accepts=False caller scoped=False
+must value       server accepts=True  caller scoped=True
+should only      server accepts=False caller scoped=False
+must any of two  server accepts=True  caller scoped=False

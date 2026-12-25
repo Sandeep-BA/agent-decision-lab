@@ -1,0 +1,2 @@
+no is_tenant index, no filter -> 200 1
+cases, strict enabled=false, no filter -> 200 3

@@ -1,0 +1,3 @@
+SELECT setval(pg_get_serial_sequence('public.book_order', 'id'), COALESCE((SELECT max(id) FROM public.book_order), 0) + 1, false);
+SELECT pg_get_serial_sequence('public.book_order', 'id');
+SELECT last_value, is_called, (SELECT max(id) FROM public.book_order) AS max_id FROM public.book_order_id_seq;

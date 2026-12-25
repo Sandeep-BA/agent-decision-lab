@@ -1,0 +1,7 @@
+{}                                 all bytes accounted for  ok=3 corrupted=0 delivered=25 zeros=0
+{"prep": "clear"}                  records corrupted        ok=0 corrupted=3 delivered=25 zeros=0
+{"prep": "none"}                   reader stalled           ok=0 corrupted=14 delivered=25 zeros=0
+{"flip": "no"}                     records corrupted        ok=0 corrupted=4 delivered=0 zeros=7
+{"writeMode": "single"}            message truncated        ok=3 corrupted=0 delivered=10 zeros=0
+{"capacity": 8}                    reader stalled           ok=0 corrupted=0 delivered=25 zeros=0
+{"capacity": 32, "flip": "no"}     records corrupted        ok=0 corrupted=4 delivered=0 zeros=7
