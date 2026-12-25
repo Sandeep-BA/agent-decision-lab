@@ -34,5 +34,5 @@ Six tests: the schema refuses YAML 1.1 booleans such as `no`, floats for an inte
 ## Limitations
 
 - Two loaders, one version each. Other parsers (Go, Java, Rust) have their own resolution rules and were not run.
-- The schema is a small hand-written validator, not JSON Schema or a typed config library.
+- The schema is a small validator written for this example, not JSON Schema or a typed config library.
 - Comments and key order are not preserved by the rendered patch.
