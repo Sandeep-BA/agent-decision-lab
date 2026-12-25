@@ -44,7 +44,12 @@ class TransitionModelTest(unittest.TestCase):
         self.assertTrue(m['trigger: forged prev open, refund_pending->closed'].startswith('ERROR 23503'))
         self.assertEqual(m['stale expected open (actual refund_pending)'], 'UPDATE 0')
         self.assertEqual(m['null prev_status bypasses the foreign key'], 'UPDATE 1')
-        self.assertEqual(m['race guarded (status+version)']['final'][0][0], 'waiting_customer')
+        self.assertTrue(m['trigger: null prev, refund_pending->closed'].startswith('ERROR 23503'))
+        self.assertTrue(m['trigger: same status again refunded->refunded'].startswith('ERROR 23503'))
+        self.assertEqual(m['trigger: update without status column'], 'UPDATE 1')
+        # which writer wins the race is not controlled; the guarded run must have one winner and one UPDATE 0
+        guarded = m['race guarded (status+version)']
+        self.assertEqual(sorted(v for k, v in guarded.items() if k != 'final'), ['rows=0', 'rows=1'])
 
     def test_vectors_match_the_model(self):
         for v in json.loads((HERE / 'vectors.json').read_text(encoding='utf-8')):

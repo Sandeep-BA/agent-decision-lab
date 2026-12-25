@@ -42,16 +42,19 @@ with psycopg.connect(DSN, autocommit=True) as c:
     a1['forged prev_status (claims open->closed)'] = q(cur, "update help_case set prev_status='open', status='closed', version=version+1 where id='CASE-1301'")
     a1['after forged'] = q(cur, "select status, prev_status, version from help_case where id='CASE-1301'")
     # trigger that derives prev_status from OLD so callers cannot forge it
+    # fires whenever an UPDATE names the status column, even with the same value, so a self-move is a pair too
     q(cur, """create or replace function case_prev() returns trigger language plpgsql as $$
-              begin
-                if new.status is distinct from old.status then new.prev_status := old.status; new.version := old.version + 1;
-                else new.prev_status := old.prev_status; end if;
-                return new; end $$""")
-    q(cur, "create trigger case_prev before update on help_case for each row execute function case_prev()")
+              begin new.prev_status := old.status; new.version := old.version + 1; return new; end $$""")
+    q(cur, "create trigger case_prev before update of status on help_case for each row execute function case_prev()")
     q(cur, "update help_case set status='open', prev_status=null where id='CASE-1302'")
     a1['trigger: legal open->refund_pending'] = q(cur, "update help_case set status='refund_pending' where id='CASE-1302'")
     a1['trigger: forged prev open, refund_pending->closed'] = q(cur, "update help_case set prev_status='open', status='closed' where id='CASE-1302'")
     a1['trigger: final'] = q(cur, "select status, prev_status, version from help_case where id='CASE-1302'")
+    a1['trigger: null prev, refund_pending->closed'] = q(cur, "update help_case set prev_status=null, status='closed' where id='CASE-1302'")
+    a1['trigger: legal refund_pending->refunded'] = q(cur, "update help_case set status='refunded' where id='CASE-1302'")
+    a1['trigger: same status again refunded->refunded'] = q(cur, "update help_case set status='refunded' where id='CASE-1302'")
+    a1['trigger: update without status column'] = q(cur, "update help_case set version=version where id='CASE-1302'")
+    a1['trigger: final 2'] = q(cur, "select status, prev_status, version from help_case where id='CASE-1302'")
     out['article1'] = a1
 
     # race: two agent writers read 'open' and both move it, with and without the expected-from guard

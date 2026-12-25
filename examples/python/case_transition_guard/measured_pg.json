@@ -21,12 +21,23 @@
     2
    ]
   ],
+  "trigger: null prev, refund_pending->closed": "ERROR 23503: insert or update on table \"help_case\" violates foreign key constraint \"help_case_prev_status_status_fkey\"",
+  "trigger: legal refund_pending->refunded": "UPDATE 1",
+  "trigger: same status again refunded->refunded": "ERROR 23503: insert or update on table \"help_case\" violates foreign key constraint \"help_case_prev_status_status_fkey\"",
+  "trigger: update without status column": "UPDATE 1",
+  "trigger: final 2": [
+   [
+    "refunded",
+    "refund_pending",
+    3
+   ]
+  ],
   "race unguarded": {
-   "agent_b->waiting_customer": "rows=1",
-   "agent_a->refund_pending": "ERROR 23503",
+   "agent_a->refund_pending": "rows=1",
+   "agent_b->waiting_customer": "ERROR 23503",
    "final": [
     [
-     "waiting_customer",
+     "refund_pending",
      "open",
      2
     ]

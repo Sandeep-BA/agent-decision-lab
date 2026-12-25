@@ -5,7 +5,7 @@
 Companion to the guide *Micronaut 5.3.3 Refuses an Encoded Slash in a Single-Segment Route Variable* on aicassindra.com
 (https://aicassindra.com/blogs/java/micronaut_5_3_3_encoded_slash_route_variables.html).
 
-`MatcherProbe.java` runs Micronaut's URI template matcher from micronaut-http 5.3.2 and 5.3.3 against paths such as `/files/a%2Fb` and `/stores/geetha%2Fcases%2FCASE-1601/cases/CASE-1602`. In 5.3.2 a single-segment variable matched a value containing an encoded slash; 5.3.3 refuses it, while `{path:.+}` still matches. `measured_matcher.txt` is the recorded output. `SegmentGuard.java` is a JDK-only check you can run before routing on any version: it refuses `%2F`, `%5C` and dot segments in the path.
+`MatcherProbe.java` runs Micronaut's URI template matcher from micronaut-http 5.3.2 and 5.3.3 against paths such as `/files/a%2Fb` and `/stores/geetha%2Fcases%2FCASE-1601/cases/x`. In 5.3.2 a single-segment variable matched a value containing an encoded slash; 5.3.3 refuses it, while `{path:.+}` still matches. `measured_matcher.txt` is the recorded output. `SegmentGuard.java` is a JDK-only check you can run before routing on any version: it refuses `%2F`, `%5C` and dot segments in the path.
 
 All data is synthetic. No secrets are needed; `.env.example` holds no credentials.
 
