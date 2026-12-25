@@ -1,0 +1,10 @@
+lambda=1.0  picks=['refund-days-b', 'refund-days-a', 'refund-days-c'] topics=[0]
+lambda=0.9  picks=['refund-days-b', 'refund-days-a', 'refund-days-c'] topics=[0]
+lambda=0.7  picks=['refund-days-b', 'refund-method', 'refund-days-a'] topics=[0, 1]
+lambda=0.5  picks=['refund-days-b', 'damaged-return', 'refund-giftcard'] topics=[0, 2, 3]
+lambda=0.3  picks=['refund-days-b', 'shipping-hours', 'damaged-return'] topics=[0, 2, 4]
+lambda=0.0  picks=['refund-days-b', 'shipping-hours', 'damaged-return'] topics=[0, 2, 4]
+lambda=0.5 fetch_k=3 picks=['refund-days-b', 'refund-days-a', 'refund-days-c'] topics=[0]
+  {'pick': 'refund-days-b', 'relevance': 0.938, 'redundancy': 0.0, 'score': 0.469}
+  {'pick': 'damaged-return', 'relevance': 0.5526, 'redundancy': 0.3923, 'score': 0.0801}
+  {'pick': 'refund-giftcard', 'relevance': 0.6783, 'redundancy': 0.5446, 'score': 0.0668}

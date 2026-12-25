@@ -1,0 +1,48 @@
+{
+ "version": "PostgreSQL 18.4 on x86_64-windows, compiled by msvc-19.44.35226, 64-bit",
+ "article1": {
+  "legal open->refund_pending": "UPDATE 1",
+  "illegal refund_pending->closed": "ERROR 23503: insert or update on table \"help_case\" violates foreign key constraint \"help_case_prev_status_status_fkey\"",
+  "stale expected open (actual refund_pending)": "UPDATE 0",
+  "forged prev_status (claims open->closed)": "UPDATE 1",
+  "after forged": [
+   [
+    "closed",
+    "open",
+    3
+   ]
+  ],
+  "trigger: legal open->refund_pending": "UPDATE 1",
+  "trigger: forged prev open, refund_pending->closed": "ERROR 23503: insert or update on table \"help_case\" violates foreign key constraint \"help_case_prev_status_status_fkey\"",
+  "trigger: final": [
+   [
+    "refund_pending",
+    "open",
+    2
+   ]
+  ],
+  "race unguarded": {
+   "agent_b->waiting_customer": "rows=1",
+   "agent_a->refund_pending": "ERROR 23503",
+   "final": [
+    [
+     "waiting_customer",
+     "open",
+     2
+    ]
+   ]
+  },
+  "race guarded (status+version)": {
+   "agent_b->waiting_customer": "rows=1",
+   "agent_a->refund_pending": "rows=0",
+   "final": [
+    [
+     "waiting_customer",
+     "open",
+     2
+    ]
+   ]
+  },
+  "null prev_status bypasses the foreign key": "UPDATE 1"
+ }
+}

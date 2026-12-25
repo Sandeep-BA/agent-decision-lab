@@ -1,0 +1,10 @@
+code at t: 430628 step 59940000
+window=0 replay_guard=False -> accepted accepted accepted refused_no_match refused_no_match refused_no_match refused_no_match refused_no_match
+window=0 replay_guard=True  -> accepted refused_replay refused_replay refused_no_match refused_no_match refused_no_match refused_no_match refused_no_match
+window=1 replay_guard=False -> accepted accepted accepted accepted accepted refused_no_match refused_no_match refused_no_match
+window=1 replay_guard=True  -> accepted refused_replay refused_replay refused_replay refused_replay refused_no_match refused_no_match refused_no_match
+window=2 replay_guard=False -> accepted accepted accepted accepted accepted accepted accepted refused_no_match
+window=2 replay_guard=True  -> accepted refused_replay refused_replay refused_replay refused_replay refused_replay refused_replay refused_no_match
+clock skew +40s, window 1: ('accepted', 1)
+clock skew +70s, window 1: ('refused_no_match', None)
+max acceptance with no guard: window 0 -> 30 s; window 1 -> 90 s; window 2 -> 150 s

@@ -1,0 +1,13 @@
+bookstore-api                        -> Always
+bookstore-api:latest                 -> Always
+bookstore-api:2.4                    -> IfNotPresent
+bookstore-api@sha256:bbbb            -> IfNotPresent
+bookstore-api:2.4@sha256:bbbb        -> IfNotPresent
+bookstore-api:latest@sha256:bbbb     -> Always
+localhost:5000/bookstore-api         -> Always
+Tag 2.4 was re-pushed: registry now serves sha256:bbbb for it.
+shop.example/bookstore-api:2.4 policy=IfNotPresent: {"node-a": "sha256:aaaa", "node-b": "sha256:aaaa", "node-c": "sha256:bbbb"}
+shop.example/bookstore-api:2.4 policy=Always: {"node-a": "sha256:bbbb", "node-b": "sha256:bbbb", "node-c": "sha256:bbbb"}
+shop.example/bookstore-api:2.4 policy=Never: {"node-a": "sha256:aaaa", "node-b": "sha256:aaaa", "node-c": "ErrImageNeverPull"}
+shop.example/bookstore-api@sha256:bbbb policy=IfNotPresent: {"node-a": "sha256:bbbb", "node-b": "sha256:bbbb", "node-c": "sha256:bbbb"}
+Created with :2.4 then edited to :latest -> stored policy stays IfNotPresent

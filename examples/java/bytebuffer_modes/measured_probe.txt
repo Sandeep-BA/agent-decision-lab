@@ -1,0 +1,19 @@
+java 23.0.2
+allocate(32):        pos=0 lim=32 cap=32 rem=32
+put 25 bytes:        pos=25 lim=32 cap=32 rem=7
+write without flip sends 7 bytes: [0, 0, 0, 0, 0, 0, 0]
+flip:                pos=0 lim=25 cap=32 rem=25
+  after write 1: pos=10 lim=25 cap=32 rem=15
+  after write 2: pos=20 lim=25 cap=32 rem=5
+  after write 3: pos=25 lim=25 cap=32 rem=0
+loop sent 25 bytes in 3 calls: CASE-1501 refund approved
+single write then clear: sent 10, unsent 15 discarded by clear()
+flip twice:          pos=0 lim=0 cap=32 rem=0
+after partial parse: pos=5 lim=7 cap=16 rem=2 consumed=CASE-
+compact:             pos=2 lim=16 cap=16 rem=14 (kept '15', ready to append)
+after next read+flip reads: 1502 ok
+clear instead:       pos=0 lim=16 cap=16 rem=16 (the unread '15' will be overwritten)
+rewind after full read: pos=0 lim=25 cap=25 rem=25
+put 25 into 8: BufferOverflowException, pos=0 lim=8 cap=8 rem=8
+getInt with 3 remaining: BufferUnderflowException, pos=0 lim=3 cap=8 rem=3
+slice: pos=0 lim=15 cap=15 rem=15 base[10] now R

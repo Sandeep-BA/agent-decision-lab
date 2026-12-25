@@ -1,0 +1,26 @@
+== micronaut-http 5.3.2
+java 25.0.5.1
+/files/{name}                /files/report.pdf                            -> MATCH {name=report.pdf}
+/files/{name}                /files/a%2Fb                                 -> MATCH {name=a%2Fb}
+/files/{name}                /files/a%2fb                                 -> MATCH {name=a%2fb}
+/files/{name}                /files/a%25b                                 -> MATCH {name=a%25b}
+/files/{name}/meta           /files/a%2Fb/meta                            -> MATCH {name=a%2Fb}
+/files/{name:[^/]+}          /files/a%2Fb                                 -> MATCH {name=a%2Fb}
+/files/{path:.+}             /files/a%2Fb                                 -> MATCH {path=a%2Fb}
+/files/{path:.+}             /files/a/b                                   -> MATCH {path=a/b}
+/files/{name}                /files/..%2F..%2Fadmin                       -> no match
+/files/{name}                /files/%2e%2e                                -> MATCH {name=%2e%2e}
+/stores/{store}/cases/{id}   /stores/geetha%2Fcases%2FCASE-1601/cases/x   -> MATCH {store=geetha%2Fcases%2FCASE-1601, id=x}
+== micronaut-http 5.3.3
+java 25.0.5.1
+/files/{name}                /files/report.pdf                            -> MATCH {name=report.pdf}
+/files/{name}                /files/a%2Fb                                 -> no match
+/files/{name}                /files/a%2fb                                 -> no match
+/files/{name}                /files/a%25b                                 -> MATCH {name=a%25b}
+/files/{name}/meta           /files/a%2Fb/meta                            -> no match
+/files/{name:[^/]+}          /files/a%2Fb                                 -> no match
+/files/{path:.+}             /files/a%2Fb                                 -> MATCH {path=a%2Fb}
+/files/{path:.+}             /files/a/b                                   -> MATCH {path=a/b}
+/files/{name}                /files/..%2F..%2Fadmin                       -> no match
+/files/{name}                /files/%2e%2e                                -> MATCH {name=%2e%2e}
+/stores/{store}/cases/{id}   /stores/geetha%2Fcases%2FCASE-1601/cases/x   -> no match

@@ -1,0 +1,2342 @@
+[
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 3,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 5,
+  "illegal_applied": 3,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "refunded",
+  "version": 6,
+  "illegal_applied": 4,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 7,
+  "illegal_applied": 4,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 3,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 5,
+  "illegal_applied": 3,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "refunded",
+  "version": 6,
+  "illegal_applied": 4,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 7,
+  "illegal_applied": 4,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 3,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 5,
+  "illegal_applied": 3,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "refunded",
+  "version": 6,
+  "illegal_applied": 4,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 7,
+  "illegal_applied": 4,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 3,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 5,
+  "illegal_applied": 3,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "refunded",
+  "version": 6,
+  "illegal_applied": 4,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "prompt_only",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 7,
+  "illegal_applied": 4,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "illegal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "refunded",
+  "version": 4,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 5,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "refunded",
+  "version": 4,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 5,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "app_check",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 4,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "stale decision applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 1,
+  "refused": 4,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "applied on a stale read"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 3,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal applied",
+   "illegal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal applied",
+   "illegal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 3,
+  "illegal_applied": 1,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal applied",
+   "illegal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal applied",
+   "illegal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "illegal transition applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 2,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal applied",
+   "illegal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 4,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "stale decision applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 1,
+  "refused": 4,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "applied on a stale read"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 4,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "stale decision applied",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 1,
+  "refused": 4,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "applied on a stale read"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 4,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 5,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "stale refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 4,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "yes",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 5,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "stale refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "derived",
+   "steps": 6
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 1
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 0,
+  "verdicts": [
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 2
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 1,
+  "verdicts": [
+   "legal applied",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 3
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 2,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 4
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refund_pending",
+  "version": 2,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 5
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "refunded",
+  "version": 3,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied"
+  ]
+ },
+ {
+  "input": {
+   "layer": "db_fk_trigger_guard",
+   "concurrent": "no",
+   "prev": "model_supplied",
+   "steps": 6
+  },
+  "outcome": "every illegal or stale move refused",
+  "final_status": "closed",
+  "version": 4,
+  "illegal_applied": 0,
+  "stale_applied": 0,
+  "refused": 3,
+  "verdicts": [
+   "legal applied",
+   "illegal refused",
+   "illegal refused",
+   "illegal refused",
+   "legal applied",
+   "legal applied"
+  ]
+ }
+]

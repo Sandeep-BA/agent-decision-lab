@@ -1,0 +1,10 @@
+derived         prompt_only          illegal transition applied            1=legal applied; 2=illegal applied; 3=illegal applied; 4=illegal applied; 5=illegal applied; 6=legal applied
+derived         app_check            illegal transition applied            1=legal applied; 2=illegal refused; 3=illegal refused; 4=illegal refused; 5=illegal applied; 6=legal applied
+derived         db_fk                stale decision applied                1=legal applied; 2=illegal refused; 3=illegal refused; 4=illegal refused; 5=illegal refused; 6=applied on a stale read
+derived         db_fk_trigger        stale decision applied                1=legal applied; 2=illegal refused; 3=illegal refused; 4=illegal refused; 5=illegal refused; 6=applied on a stale read
+derived         db_fk_trigger_guard  every illegal or stale move refused   1=legal applied; 2=illegal refused; 3=illegal refused; 4=illegal refused; 5=illegal refused; 6=stale refused
+model_supplied  prompt_only          illegal transition applied            1=legal applied; 2=illegal applied; 3=illegal applied; 4=illegal applied; 5=illegal applied; 6=legal applied
+model_supplied  app_check            illegal transition applied            1=legal applied; 2=illegal refused; 3=illegal refused; 4=illegal refused; 5=illegal applied; 6=legal applied
+model_supplied  db_fk                illegal transition applied            1=legal applied; 2=illegal refused; 3=illegal applied; 4=illegal applied; 5=illegal refused; 6=illegal refused
+model_supplied  db_fk_trigger        stale decision applied                1=legal applied; 2=illegal refused; 3=illegal refused; 4=illegal refused; 5=illegal refused; 6=applied on a stale read
+model_supplied  db_fk_trigger_guard  every illegal or stale move refused   1=legal applied; 2=illegal refused; 3=illegal refused; 4=illegal refused; 5=illegal refused; 6=stale refused

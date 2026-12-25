@@ -1,0 +1,6 @@
+sequence public.book_order_id_seq
+before [(1, False, 7)]
+setval [(8,)]
+after [(8, False, 7)]
+next id [(8,)]
+empty table, next id [(1,)]

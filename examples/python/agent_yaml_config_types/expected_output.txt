@@ -1,0 +1,27 @@
+PyYAML 6.0.5, ruamel.yaml 0.19.1
+auto_close_enabled                no  PyYAML -> False                        ruamel -> 'no'
+escalation_channel                on  PyYAML -> True                         ruamel -> 'on'
+region_code                       NO  PyYAML -> False                        ruamel -> 'NO'
+export_file_mode                0755  PyYAML -> 493                          ruamel -> 755
+max_refund                       1e3  PyYAML -> '1e3'                        ruamel -> 1000.0
+quiet_hours_start              22:30  PyYAML -> 1350                         ruamel -> '22:30'
+catalogue_version               1.10  PyYAML -> 1.1                          ruamel -> 1.1
+holiday                   2026-12-25  PyYAML -> datetime.date(2026, 12, 25)  ruamel -> datetime.date(2026, 12, 25)
+store_id                       00412  PyYAML -> 266                          ruamel -> 412
+empty_note                         ~  PyYAML -> None                         ruamel -> None
+greeting              Hello: welcome  PyYAML -> error: mapping values are not allowed here ruamel -> error: mapping values are not allowed here
+whole templated file, PyYAML: error: mapping values are not allowed here
+schema patch rendered:
+escalation_channel: "on"
+region_code: "NO"
+export_file_mode: "0755"
+quiet_hours_start: "22:30"
+catalogue_version: "1.10"
+holiday: "2026-12-25"
+store_id: "00412"
+empty_note: "~"
+greeting: "Hello: welcome"
+auto_close_enabled: false
+max_refund: 1000
+round trip equal (PyYAML, ruamel): True True
+rejected by the schema: ["auto_close_enabled must be true or false, got 'no'", "max_refund must be a whole number, got '1e3'", 'refund_limit is not a known setting']

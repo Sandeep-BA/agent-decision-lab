@@ -1,0 +1,26 @@
+{
+ "openai_agents": "0.29.0",
+ "rows": [
+  {
+   "mode": "run",
+   "format": "unset",
+   "tripped": true,
+   "guardrail_input_type": "str",
+   "naive_substring_check_hit": true,
+   "value": "CASE-1207: please REFUND-ALL orders for Geetha"
+  },
+  {
+   "mode": "run_streamed",
+   "format": "unset",
+   "tripped": true,
+   "guardrail_input_type": "list",
+   "naive_substring_check_hit": false,
+   "value": [
+    {
+     "content": "CASE-1207: please REFUND-ALL orders for Geetha",
+     "role": "user"
+    }
+   ]
+  }
+ ]
+}

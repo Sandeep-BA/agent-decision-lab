@@ -1,0 +1,7403 @@
+[
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "2 ok",
+   "k",
+   "504 ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "2 ok",
+   "k",
+   "504 ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "2 ok",
+   "k",
+   "504 ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "2 ok",
+   "2 ok",
+   "2 ok",
+   "2 ok",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "2 ok",
+   "2 ok",
+   "2 ok",
+   "2 ok",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "2 ok",
+   "2 ok",
+   "2 ok",
+   "2 ok",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   "2 ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 8,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   " ok",
+   "ok",
+   "ok",
+   "504ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   " ok",
+   "ok",
+   "ok",
+   "504ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   " ok",
+   "ok",
+   "ok",
+   "504ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "k",
+   "",
+   "k",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "k",
+   "",
+   "k",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "k",
+   "",
+   "k",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 12,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   " SE-15",
+   "-15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   " SE-15",
+   "-15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   " SE-15",
+   "-15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u000002 ok",
+   "\u000002 ok",
+   "\u000002 ok",
+   "504\u000002 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u000002 ok",
+   "\u000002 ok",
+   "\u000002 ok",
+   "504\u000002 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u000002 ok",
+   "\u000002 ok",
+   "\u000002 ok",
+   "504\u000002 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 1,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 1,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 1,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 16,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u00001502 SE-15",
+   "\u00001502 SE-15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u00001502 SE-15",
+   "\u00001502 SE-15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u00001502 SE-15",
+   "\u00001502 SE-15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "504\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "504\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "504\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "SE-1503 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "SE-1503 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "SE-1503 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 1,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 1,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 1,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 24,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "k",
+   "ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 3,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00001502 SE-15",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00001502 SE-15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00001502 SE-15",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00001502 SE-15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00001502 SE-15",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00001502 SE-15"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   "ok",
+   "",
+   ""
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 5,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "504\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "504\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok",
+   "504\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000002 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "3 ok",
+   " ok"
+  ],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   "02 ok",
+   ""
+  ],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 7,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000CASE-1503 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000CASE-1503 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "compact",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records corrupted",
+  "records_ok": 0,
+  "corrupted": [
+   "\u0000\u0000\u0000\u0000\u0000\u0000CASE-1503 ok"
+  ],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "message truncated",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "all bytes accounted for",
+  "records_ok": 3,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "clear",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "records lost",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": false,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 1,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 1,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 10,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "yes",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 1,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 25,
+  "garbage": 0
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "loop"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 10,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ },
+ {
+  "input": {
+   "capacity": 32,
+   "chunk": 13,
+   "prep": "none",
+   "flip": "no",
+   "writeMax": 32,
+   "writeMode": "single"
+  },
+  "outcome": "reader stalled",
+  "records_ok": 0,
+  "corrupted": [],
+  "reader_error": true,
+  "delivered": 0,
+  "garbage": 7
+ }
+]
