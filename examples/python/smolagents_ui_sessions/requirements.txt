@@ -1,0 +1,2 @@
+smolagents[gradio]==1.26.2
+gradio==6.34.0

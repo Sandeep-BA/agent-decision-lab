@@ -1,0 +1,14 @@
+Case {0} is open, owner {1}  ->  []
+Case {0} isn't closed, owner {1}  ->  [single apostrophe at 12, uses 1 argument positions, expected 2]
+Case {0} isn''t closed, owner {1}  ->  []
+Case {0} isn~t closed, owner {1}  ->  []
+Body '{'"id": "{0}"'}'  ->  []
+Body {"id": {0}}  ->  [does not parse: can't parse argument number: "id": {0}]
+ok a clean pattern passes
+ok an apostrophe that hides an argument is reported twice
+ok an apostrophe after the last argument is reported once
+ok doubled and typographic apostrophes pass
+ok quoted braces pass
+ok unquoted JSON does not parse
+ok a number is grouped and a string is not
+7 checks passed

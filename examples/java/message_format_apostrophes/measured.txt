@@ -1,0 +1,36 @@
+23.0.2+7-58
+It's case {0}  =>  Its case {0}
+It''s case {0}  =>  It's case CASE-2801
+Case {0} isn't closed, owner {1}  =>  Case CASE-2801 isnt closed, owner {1}
+Can't open {0}, won't retry {1}  =>  Cant open {0}, wont retry Tanishka
+Order {0}  =>  Order 12,345,678
+Order {0,number,#}  =>  Order 12345678
+Order {0}  =>  Order 12345678
+Year {0}  =>  Year 2,026
+Rate {0}  =>  Rate 0.123
+Weight {0}  =>  Weight 1,234.568
+Total {0,number,0.00}  =>  Total 1234.56
+Total {0,number,0.00}  =>  Total 1234.58
+{0} and {1}  =>  a and {1}
+{0}  =>  null
+JSON {"id": {0}}  =>  IllegalArgumentException: can't parse argument number: "id": {0}
+JSON '{'"id": {0,number,#}'}'  =>  JSON {"id": 7}
+Trailing quote ' {0}  =>  Trailing quote  {0}
+{0,number,#.##} '{0}' {0}  =>  1234.5 {0} 1,234.5
+{0,choice,0#no cases|1#one case|1<{0} cases}  =>  no cases
+{0,choice,0#no cases|1#one case|1<{0} cases}  =>  one case
+{0,choice,0#no cases|1#one case|1<{0} cases}  =>  1,200 cases
+en_US => 12,345,678 1,234.5  []
+de_DE => 12.345.678 1.234,5  []
+fr_FR => 12 345 678 1 234,5  [U+202F]
+en_IN => 12,345,678 1,234.5  []
+hi_IN => 12,345,678 1,234.5  []
+ar_EG => ١٢٬٣٤٥٬٦٧٨ ١٬٢٣٤٫٥  [U+0661, U+0662, U+066C, U+0663, U+0664, U+0665, U+0666, U+0667, U+0668, U+066B]
+static: Its {0} | String.format: It's 1, order 12345678
+args by index 1 toPattern Case {0} isnt closed, owner '{'1}
+args by index 2 by order 1
+At {0}  =>  At 1/1/70, 12:00 AM
+At {0,date,yyyy-MM-dd}  =>  At 1970-01-01
+At {0}  =>  At 2026-12-27
+At {0,date}  =>  IllegalArgumentException: Cannot format given Object as a Date
+Curly ’ quote: it’s {0}  =>  Curly ’ quote: it’s 5

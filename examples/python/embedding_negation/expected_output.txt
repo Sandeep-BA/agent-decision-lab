@@ -1,0 +1,23 @@
+nomic-embed-text
+   topics 8
+   opposite [0.975, 0.992]
+   paraphrase [0.849, 0.966]
+   closest other topic 0.696
+   opposite closer than paraphrase 8
+   can-query puts the right one first 5
+   cannot-query puts the right one first 8
+   both in the top two [8, 8]
+   score gap inside a pair [0.002, 0.057]
+all-minilm
+   topics 8
+   opposite [0.738, 0.936]
+   paraphrase [0.736, 0.932]
+   closest other topic 0.388
+   opposite closer than paraphrase 3
+   can-query puts the right one first 7
+   cannot-query puts the right one first 7
+   both in the top two [7, 7]
+   score gap inside a pair [0.009, 0.145]
+signed copies, refund: no ['Signed copies cannot be refunded.']
+atlases, refund: unknown []
+cannot be refunded: ['magazines', 'signed copies']

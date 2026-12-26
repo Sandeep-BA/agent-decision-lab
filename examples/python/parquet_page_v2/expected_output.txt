@@ -1,0 +1,20 @@
+pyarrow 26.0.0
+snappy default   13,145,792 DATA_PAGE format 2.6 equal True
+snappy v1        13,145,792 DATA_PAGE format 2.6 equal True
+snappy v2        13,151,270 DATA_PAGE_V2 format 2.6 equal True
+zstd default     10,823,364 DATA_PAGE format 2.6 equal True
+zstd v1          10,823,364 DATA_PAGE format 2.6 equal True
+zstd v2          10,851,035 DATA_PAGE_V2 format 2.6 equal True
+none default     24,510,564 DATA_PAGE format 2.6 equal True
+none v1          24,510,564 DATA_PAGE format 2.6 equal True
+none v2          24,510,810 DATA_PAGE_V2 format 2.6 equal True
+pyarrow 27.0.0
+snappy default   13,151,270 DATA_PAGE_V2 format 2.6 equal True
+snappy v1        13,145,792 DATA_PAGE format 2.6 equal True
+snappy v2        13,151,270 DATA_PAGE_V2 format 2.6 equal True
+zstd default     10,851,035 DATA_PAGE_V2 format 2.6 equal True
+zstd v1          10,823,364 DATA_PAGE format 2.6 equal True
+zstd v2          10,851,035 DATA_PAGE_V2 format 2.6 equal True
+none default     24,510,810 DATA_PAGE_V2 format 2.6 equal True
+none v1          24,510,564 DATA_PAGE format 2.6 equal True
+none v2          24,510,810 DATA_PAGE_V2 format 2.6 equal True

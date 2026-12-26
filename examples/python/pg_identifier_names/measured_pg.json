@@ -1,0 +1,200 @@
+{
+ "server_version": "18.4",
+ "steps": [
+  {
+   "step": "limit",
+   "result": [
+    [
+     "63"
+    ]
+   ],
+   "notices": []
+  },
+  {
+   "step": "first index",
+   "result": "CREATE INDEX",
+   "notices": [
+    [
+     "42622",
+     "NOTICE"
+    ]
+   ]
+  },
+  {
+   "step": "second index, if not exists",
+   "result": "CREATE INDEX",
+   "notices": [
+    [
+     "42622",
+     "NOTICE"
+    ],
+    [
+     "42P07",
+     "NOTICE"
+    ]
+   ]
+  },
+  {
+   "step": "second index, plain create",
+   "result": "error 42P07",
+   "notices": [
+    [
+     "42622",
+     "NOTICE"
+    ]
+   ]
+  },
+  {
+   "step": "indexes that exist",
+   "result": [
+    [
+     "history_pkey"
+    ],
+    [
+     "ix_customer_support_case_history_customer_id_opened_at_status_p"
+    ]
+   ],
+   "notices": []
+  },
+  {
+   "step": "lookup with an untyped parameter",
+   "result": [
+    [
+     1
+    ]
+   ],
+   "notices": []
+  },
+  {
+   "step": "lookup with a text parameter",
+   "result": [
+    [
+     0
+    ]
+   ],
+   "notices": []
+  },
+  {
+   "step": "partition 2026_11",
+   "result": "CREATE TABLE",
+   "notices": [
+    [
+     "42622",
+     "NOTICE"
+    ]
+   ]
+  },
+  {
+   "step": "partition 2026_12",
+   "result": "CREATE TABLE",
+   "notices": [
+    [
+     "42622",
+     "NOTICE"
+    ],
+    [
+     "42P07",
+     "NOTICE"
+    ]
+   ]
+  },
+  {
+   "step": "row for November",
+   "result": "INSERT 0 1",
+   "notices": []
+  },
+  {
+   "step": "row for December",
+   "result": "error 23514",
+   "notices": []
+  },
+  {
+   "step": "row for December, default partition present",
+   "result": "INSERT 0 1",
+   "notices": []
+  },
+  {
+   "step": "rows per partition",
+   "result": [
+    [
+     "customer_support_case_history_archive_partition_for_events_of_m",
+     1
+    ],
+    [
+     "ev_default",
+     1
+    ]
+   ],
+   "notices": []
+  },
+  {
+   "step": "constraint v1",
+   "result": "ALTER TABLE",
+   "notices": [
+    [
+     "42622",
+     "NOTICE"
+    ]
+   ]
+  },
+  {
+   "step": "drop constraint v2 if exists",
+   "result": "ALTER TABLE",
+   "notices": [
+    [
+     "42622",
+     "NOTICE"
+    ]
+   ]
+  },
+  {
+   "step": "constraints left",
+   "result": [
+    [
+     0
+    ]
+   ],
+   "notices": []
+  },
+  {
+   "step": "two long column aliases as a dict",
+   "result": [
+    22
+   ],
+   "notices": []
+  },
+  {
+   "step": "second index, notices off",
+   "result": "CREATE INDEX",
+   "notices": []
+  },
+  {
+   "step": "shortened priority",
+   "result": "CREATE INDEX",
+   "notices": []
+  },
+  {
+   "step": "shortened _channel",
+   "result": "CREATE INDEX",
+   "notices": []
+  },
+  {
+   "step": "indexes after shortening",
+   "result": [
+    [
+     "history_pkey"
+    ],
+    [
+     "ix_customer_support_case_history_customer_id_opened_at_58643c91"
+    ],
+    [
+     "ix_customer_support_case_history_customer_id_opened_at_8e3e7110"
+    ],
+    [
+     "ix_customer_support_case_history_customer_id_opened_at_status_p"
+    ]
+   ],
+   "notices": []
+  }
+ ]
+}

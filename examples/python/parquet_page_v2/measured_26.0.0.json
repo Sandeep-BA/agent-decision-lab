@@ -1,0 +1,159 @@
+{
+ "pyarrow": "26.0.0",
+ "rows": 200000,
+ "files": {
+  "snappy default": {
+   "size": 13145792,
+   "pages": [
+    "DATA_PAGE"
+   ],
+   "format_version": "2.6",
+   "reads_back_equal": true,
+   "columns": {
+    "case_id": 1118473,
+    "status": 51044,
+    "approved_by": 32827,
+    "amount": 1571278,
+    "digest": 6465713,
+    "note": 3629996,
+    "tags.list.element": 274631
+   }
+  },
+  "snappy v1": {
+   "size": 13145792,
+   "pages": [
+    "DATA_PAGE"
+   ],
+   "format_version": "2.6",
+   "reads_back_equal": true,
+   "columns": {
+    "case_id": 1118473,
+    "status": 51044,
+    "approved_by": 32827,
+    "amount": 1571278,
+    "digest": 6465713,
+    "note": 3629996,
+    "tags.list.element": 274631
+   }
+  },
+  "snappy v2": {
+   "size": 13151270,
+   "pages": [
+    "DATA_PAGE_V2"
+   ],
+   "format_version": "2.6",
+   "reads_back_equal": true,
+   "columns": {
+    "case_id": 1118289,
+    "status": 51024,
+    "approved_by": 35573,
+    "amount": 1571268,
+    "digest": 6465454,
+    "note": 3629981,
+    "tags.list.element": 277851
+   }
+  },
+  "zstd default": {
+   "size": 10823364,
+   "pages": [
+    "DATA_PAGE"
+   ],
+   "format_version": "2.6",
+   "reads_back_equal": true,
+   "columns": {
+    "case_id": 211116,
+    "status": 41568,
+    "approved_by": 25016,
+    "amount": 1518007,
+    "digest": 6463130,
+    "note": 2323760,
+    "tags.list.element": 238943
+   }
+  },
+  "zstd v1": {
+   "size": 10823364,
+   "pages": [
+    "DATA_PAGE"
+   ],
+   "format_version": "2.6",
+   "reads_back_equal": true,
+   "columns": {
+    "case_id": 211116,
+    "status": 41568,
+    "approved_by": 25016,
+    "amount": 1518007,
+    "digest": 6463130,
+    "note": 2323760,
+    "tags.list.element": 238943
+   }
+  },
+  "zstd v2": {
+   "size": 10851035,
+   "pages": [
+    "DATA_PAGE_V2"
+   ],
+   "format_version": "2.6",
+   "reads_back_equal": true,
+   "columns": {
+    "case_id": 211016,
+    "status": 41558,
+    "approved_by": 35146,
+    "amount": 1520779,
+    "digest": 6462946,
+    "note": 2323720,
+    "tags.list.element": 254046
+   }
+  },
+  "none default": {
+   "size": 24510564,
+   "pages": [
+    "DATA_PAGE"
+   ],
+   "format_version": "2.6",
+   "reads_back_equal": true,
+   "columns": {
+    "case_id": 3331428,
+    "status": 50992,
+    "approved_by": 35511,
+    "amount": 1871443,
+    "digest": 6465368,
+    "note": 12476158,
+    "tags.list.element": 277833
+   }
+  },
+  "none v1": {
+   "size": 24510564,
+   "pages": [
+    "DATA_PAGE"
+   ],
+   "format_version": "2.6",
+   "reads_back_equal": true,
+   "columns": {
+    "case_id": 3331428,
+    "status": 50992,
+    "approved_by": 35511,
+    "amount": 1871443,
+    "digest": 6465368,
+    "note": 12476158,
+    "tags.list.element": 277833
+   }
+  },
+  "none v2": {
+   "size": 24510810,
+   "pages": [
+    "DATA_PAGE_V2"
+   ],
+   "format_version": "2.6",
+   "reads_back_equal": true,
+   "columns": {
+    "case_id": 3331460,
+    "status": 51022,
+    "approved_by": 35571,
+    "amount": 1871476,
+    "digest": 6465400,
+    "note": 12476194,
+    "tags.list.element": 277856
+   }
+  }
+ }
+}

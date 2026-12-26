@@ -1,0 +1,23 @@
+{
+ "version": "1.26.2",
+ "share_default": false,
+ "tasks_shown_to_the_model_in_the_second_session": [
+  "Which case did we discuss?"
+ ],
+ "second_session_reads_the_variable": false,
+ "first_session_reads_the_variable": true,
+ "state_set_before_the_ui_is_visible": false,
+ "uploads": [
+  [
+   "<session>/invoice.txt",
+   "A"
+  ],
+  [
+   "<session>/invoice.txt",
+   "B"
+  ]
+ ],
+ "steps_in_the_memory_of_the_original_agent": 0,
+ "custom_executor": "ValueError",
+ "factory": "accepted"
+}

@@ -1,0 +1,134 @@
+{
+ "chrome": "159.0.8154.113",
+ "immediate": {
+  "lm100": {
+   "served": [
+    1,
+    1,
+    1
+   ],
+   "hits": 1,
+   "conditional": 0
+  },
+  "lm100day": {
+   "served": [
+    1,
+    1,
+    1
+   ],
+   "hits": 1,
+   "conditional": 0
+  },
+  "none": {
+   "served": [
+    1,
+    2,
+    3
+   ],
+   "hits": 3,
+   "conditional": 0
+  },
+  "etagonly": {
+   "served": [
+    1,
+    2,
+    3
+   ],
+   "hits": 3,
+   "conditional": 2
+  },
+  "lm_nocache": {
+   "served": [
+    1,
+    2,
+    3
+   ],
+   "hits": 3,
+   "conditional": 2
+  },
+  "lm_nostore": {
+   "served": [
+    1,
+    2,
+    3
+   ],
+   "hits": 3,
+   "conditional": 0
+  },
+  "lm_maxage0": {
+   "served": [
+    1,
+    2,
+    3
+   ],
+   "hits": 3,
+   "conditional": 2
+  },
+  "lm_private": {
+   "served": [
+    1,
+    1,
+    1
+   ],
+   "hits": 1,
+   "conditional": 0
+  },
+  "lm_mustrev": {
+   "served": [
+    1,
+    2,
+    3
+   ],
+   "hits": 3,
+   "conditional": 2
+  },
+  "maxage2": {
+   "served": [
+    1,
+    1,
+    1
+   ],
+   "hits": 1,
+   "conditional": 0
+  },
+  "lm_future": {
+   "served": [
+    1,
+    2,
+    3
+   ],
+   "hits": 3,
+   "conditional": 2
+  },
+  "s404": {
+   "served": [
+    1,
+    2,
+    3
+   ],
+   "hits": 3,
+   "conditional": 0
+  },
+  "s500": {
+   "served": [
+    1,
+    2,
+    3
+   ],
+   "hits": 3,
+   "conditional": 0
+  }
+ },
+ "window": {
+  "w50": "4.3",
+  "w100": "9.2",
+  "w200": "19.2"
+ },
+ "modes": {
+  "default": 0,
+  "no-cache": 1,
+  "reload": 1,
+  "no-store": 1,
+  "force-cache": 0
+ }
+}
