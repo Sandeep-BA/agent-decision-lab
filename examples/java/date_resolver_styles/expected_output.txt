@@ -1,0 +1,6 @@
+ok a valid date parses
+ok impossible days are refused
+ok 29 February in a leap year parses
+ok the round-trip check finds an adjusted date
+ok every day of 2026 to 2028: 1096 valid dates kept, 20 impossible dates caught
+5 checks passed

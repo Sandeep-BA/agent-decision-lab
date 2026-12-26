@@ -1,0 +1,639 @@
+{
+ "ollama": "0.40.26",
+ "options": {
+  "temperature": 0,
+  "seed": 7
+ },
+ "counts": {
+  "qwen2.5:1.5b": {
+   "bare first page": {
+    "missing": {
+     "NO": 5
+    },
+    "listed": {
+     "YES": 5
+    }
+   },
+   "next_cursor field": {
+    "missing": {
+     "NO": 5
+    },
+    "listed": {
+     "YES": 5
+    }
+   },
+   "explicit sentence": {
+    "missing": {
+     "NO": 5
+    },
+    "listed": {
+     "YES": 5
+    }
+   },
+   "complete result": {
+    "missing": {
+     "NO": 5
+    },
+    "listed": {
+     "YES": 5
+    }
+   }
+  },
+  "llama3.2:latest": {
+   "bare first page": {
+    "missing": {
+     "NO": 5
+    },
+    "listed": {
+     "YES": 5
+    }
+   },
+   "next_cursor field": {
+    "missing": {
+     "NO": 5
+    },
+    "listed": {
+     "YES": 5
+    }
+   },
+   "explicit sentence": {
+    "missing": {
+     "NO": 5
+    },
+    "listed": {
+     "YES": 5
+    }
+   },
+   "complete result": {
+    "missing": {
+     "NO": 5
+    },
+    "listed": {
+     "YES": 5
+    }
+   }
+  }
+ },
+ "raw": [
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "missing",
+   2608,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "listed",
+   2602,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "missing",
+   2608,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "listed",
+   2602,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "missing",
+   2608,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "listed",
+   2602,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "missing",
+   2608,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "listed",
+   2602,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "missing",
+   2618,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "listed",
+   2612,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "missing",
+   2618,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "listed",
+   2612,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "missing",
+   2618,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "listed",
+   2612,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "missing",
+   2618,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "listed",
+   2612,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "missing",
+   2628,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "listed",
+   2622,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "missing",
+   2628,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "listed",
+   2622,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "missing",
+   2628,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "listed",
+   2622,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "missing",
+   2628,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "listed",
+   2622,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "missing",
+   2638,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "listed",
+   2632,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "missing",
+   2638,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "listed",
+   2632,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "missing",
+   2638,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "listed",
+   2632,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "missing",
+   2638,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "listed",
+   2632,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "missing",
+   2648,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "bare first page",
+   "listed",
+   2642,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "missing",
+   2648,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "next_cursor field",
+   "listed",
+   2642,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "missing",
+   2648,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "explicit sentence",
+   "listed",
+   2642,
+   "YES"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "missing",
+   2648,
+   "NO"
+  ],
+  [
+   "qwen2.5:1.5b",
+   "complete result",
+   "listed",
+   2642,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "missing",
+   2608,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "listed",
+   2602,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "missing",
+   2608,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "listed",
+   2602,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "missing",
+   2608,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "listed",
+   2602,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "missing",
+   2608,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "listed",
+   2602,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "missing",
+   2618,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "listed",
+   2612,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "missing",
+   2618,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "listed",
+   2612,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "missing",
+   2618,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "listed",
+   2612,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "missing",
+   2618,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "listed",
+   2612,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "missing",
+   2628,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "listed",
+   2622,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "missing",
+   2628,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "listed",
+   2622,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "missing",
+   2628,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "listed",
+   2622,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "missing",
+   2628,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "listed",
+   2622,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "missing",
+   2638,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "listed",
+   2632,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "missing",
+   2638,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "listed",
+   2632,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "missing",
+   2638,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "listed",
+   2632,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "missing",
+   2638,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "listed",
+   2632,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "missing",
+   2648,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "bare first page",
+   "listed",
+   2642,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "missing",
+   2648,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "next_cursor field",
+   "listed",
+   2642,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "missing",
+   2648,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "explicit sentence",
+   "listed",
+   2642,
+   "YES"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "missing",
+   2648,
+   "NO"
+  ],
+  [
+   "llama3.2:latest",
+   "complete result",
+   "listed",
+   2642,
+   "YES"
+  ]
+ ]
+}

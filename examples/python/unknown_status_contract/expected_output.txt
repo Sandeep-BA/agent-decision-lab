@@ -1,0 +1,8 @@
+strict_list     full_object     visible 0/6  wrong notes 0  overwritten 0  escalated 0  -> list rejected, no case visible
+strict_list     changed_fields  visible 0/6  wrong notes 0  overwritten 0  escalated 0  -> list rejected, no case visible
+drop_row        full_object     visible 4/6  wrong notes 0  overwritten 0  escalated 0  -> cases missing from the list
+drop_row        changed_fields  visible 4/6  wrong notes 0  overwritten 0  escalated 0  -> cases missing from the list
+coerce_default  full_object     visible 6/6  wrong notes 2  overwritten 2  escalated 0  -> new status overwritten in the store
+coerce_default  changed_fields  visible 6/6  wrong notes 2  overwritten 0  escalated 0  -> agent acted on a wrong status
+preserve_raw    full_object     visible 6/6  wrong notes 0  overwritten 0  escalated 2  -> unknown cases sent to a person
+preserve_raw    changed_fields  visible 6/6  wrong notes 0  overwritten 0  escalated 2  -> unknown cases sent to a person

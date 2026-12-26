@@ -1,0 +1,10 @@
+java 23.0.2+7-58, lateness in ms by delay
+wheel tick=100 slots=8 run 1 {210=94, 250=51, 290=11, 310=89, 350=49, 1010=86, 1690=17}
+wheel tick=100 slots=8 run 2 {210=94, 250=54, 290=14, 310=91, 350=51, 1010=101, 1690=10}
+wheel tick=100 slots=8 run 3 {210=90, 250=50, 290=10, 310=94, 350=54, 1010=90, 1690=12}
+wheel tick=20 slots=8 {210=15, 250=14, 290=22, 310=10, 350=11, 1010=13, 1690=12}
+wheel tick=100 slots=8, the 210 ms callback sleeps 400 ms {210=93, 250=458, 290=418, 310=398, 350=358, 1010=92, 1690=13}
+scheduled pool, one thread {210=17, 250=15, 290=7, 310=3, 350=10, 1010=14, 1690=11}
+scheduled pool, removeOnCancel=false: still queued after cancelling 100000: 100000
+scheduled pool, removeOnCancel=true: still queued after cancelling 100000: 0
+wheel: pending right after cancelling 100000: 93512, after 350 ms: 0

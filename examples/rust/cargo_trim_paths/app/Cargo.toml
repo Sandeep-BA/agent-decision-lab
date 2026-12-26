@@ -1,0 +1,23 @@
+[package]
+name = "case-lookup"
+version = "0.1.0"
+edition = "2024"
+authors = ["Sandeep Belgavi"]
+publish = false
+
+[dependencies]
+semver = "=1.0.27"
+
+[profile.release]
+debug = "line-tables-only"
+
+[profile.trimmed]
+inherits = "release"
+trim-paths = "object"
+
+[profile.trimmed-all]
+inherits = "release"
+trim-paths = "all"
+
+[features]
+manifest-dir = []

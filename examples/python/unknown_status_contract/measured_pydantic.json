@@ -1,0 +1,37 @@
+{
+ "pydantic": "2.14.4",
+ "strict_list": {
+  "rows_returned": 0,
+  "errors": 1,
+  "loc": [
+   1,
+   "status"
+  ],
+  "msg": "Input should be 'open' or 'refunded'"
+ },
+ "tolerant_list": [
+  {
+   "id": "CASE-2601",
+   "status": "open"
+  },
+  {
+   "id": "CASE-2602",
+   "status": {
+    "kind": "unknown",
+    "raw": "awaiting_supplier"
+   }
+  },
+  {
+   "id": "CASE-2603",
+   "status": "refunded"
+  },
+  {
+   "id": "CASE-2604",
+   "status": "open"
+  }
+ ],
+ "json_schema_enum": [
+  "open",
+  "refunded"
+ ]
+}

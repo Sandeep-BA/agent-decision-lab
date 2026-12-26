@@ -1,0 +1,7 @@
+CASE-2602, first page: found (the case is in the result); may say no: False
+CASE-2618, first page: unsettled (there are more pages); may say no: False
+CASE-2618, bare list without a completeness field: unsettled (the tool did not declare the result complete); may say no: False
+CASE-2618, budget of two pages: unsettled (there are more pages); may say no: False
+CASE-2618, all pages: found (the case is in the result); may say no: False
+CASE-2690, all pages: absent (a complete result over the needed scope does not contain the case); may say no: True
+CASE-2690, all pages of another year: unsettled (the search covered year=2025, the question needs 2026); may say no: False

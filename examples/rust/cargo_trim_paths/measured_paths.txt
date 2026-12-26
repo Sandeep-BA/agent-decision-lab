@@ -1,0 +1,16 @@
+cargo 1.101.0 and rustc 1.101.0, x86_64-pc-windows-gnu, semver 1.0.27, debug = "line-tables-only"
+Build directory D:\trimdemo\work\app, CARGO_HOME D:\trimdemo\cargo. Needle: D:\trimdemo
+
+profile                                   bytes      occurrences of the build directory
+release (trim-paths unset)                5198927    9
+trimmed (trim-paths = "object")           5198434    0
+trimmed-all (trim-paths = "all")          5198434    0
+release, feature manifest-dir                        10
+trimmed, feature manifest-dir                        1    D:\trimdemo\work\app from env!("CARGO_MANIFEST_DIR")
+trimmed-all, feature manifest-dir                    1    D:\trimdemo\work\app from env!("CARGO_MANIFEST_DIR")
+
+The same source built in two directories (D:\trimdemo\work\app and D:\trimdemo\other\place\app)
+release                                              1812576 bytes differ
+trimmed                                              3 bytes differ, all in the PE TimeDateStamp and CheckSum fields
+trimmed, RUSTFLAGS=-Clink-arg=-Wl,--no-insert-timestamp   0 bytes differ
+sha256 of both: b08f200a2d412a63e49bd6e80158301a460b38c4e6372fc1695faff10332a841
