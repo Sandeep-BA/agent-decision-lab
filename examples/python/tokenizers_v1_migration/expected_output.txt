@@ -1,0 +1,17 @@
+0.23.3 vs 1.0.1: 623 documents, 1216149 characters
+openai-community_gpt2: tokens 351407, documents identical True, short strings differing none, first pass 684.3 -> 25.4 ms, second pass 866.6 -> 19.7 ms
+Qwen_Qwen3-0.6B: tokens 313438, documents identical True, short strings differing none, first pass 1214.2 -> 25.2 ms, second pass 1150.4 -> 16.6 ms
+google-bert_bert-base-uncased: tokens 332247, documents identical True, short strings differing none, first pass 1111.2 -> 123.5 ms, second pass 1105.7 -> 120.6 ms
+google-t5_t5-small: tokens 378964, documents identical True, short strings differing none, first pass 1451.1 -> 341.9 ms, second pass 1373.2 -> 141.4 ms
+FacebookAI_xlm-roberta-base: tokens 358399, documents identical True, short strings differing none, first pass 1572.7 -> 375.4 ms, second pass 1457.9 -> 144.2 ms
+tokenizer.encode(text): ok [5303] | AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode'
+encoding.offsets: ok [(0, 2), (2, 8)] | AttributeError: 'tokenizers.Encoding' object has no attribute 'offsets'
+encoding.tokens: ok ['hi', 'Ġthere'] | AttributeError: 'tokenizers.Encoding' object has no attribute 'tokens'
+encoding.word_ids: ok [0, 1] | AttributeError: 'tokenizers.Encoding' object has no attribute 'word_ids'
+encode(a, b): ok [64, 65] | TypeError: CompiledTokenizer.encode() takes 1 positional arguments but 2 were given
+encode((a, b)): TypeError: TextInputSequence must be str | ok [64, 65]
+decode_batch: ok ['i'] | AttributeError: 'tokenizers.CompiledTokenizer' object has no attribute 'decode_batch'
+enable_truncation: ok None | AttributeError: 'tokenizers.Tokenizer' object has no attribute 'enable_truncation'
+enable_padding: ok None | AttributeError: 'tokenizers.Tokenizer' object has no attribute 'enable_padding'
+import tokenizers.trainers: ok 'imported' | ModuleNotFoundError: No module named 'tokenizers.trainers'
+saved format 1.0 -> 2.0

@@ -1,0 +1,89 @@
+{
+ "postgresql": "18.4",
+ "steps": [
+  {
+   "step": "execute granted to PUBLIC by default",
+   "result": "True"
+  },
+  {
+   "step": "table agent: pay an unapproved case",
+   "result": "UPDATE 1"
+  },
+  {
+   "step": "table agent: raise the amount",
+   "result": "UPDATE 1"
+  },
+  {
+   "step": "function agent: update the table directly",
+   "result": "ERROR 42501: permission denied for table refund_case"
+  },
+  {
+   "step": "function agent: read the table directly",
+   "result": "ERROR 42501: permission denied for table refund_case"
+  },
+  {
+   "step": "function agent: pay the unapproved case",
+   "result": "refused: case is open"
+  },
+  {
+   "step": "function agent: pay the approved case",
+   "result": "refunded"
+  },
+  {
+   "step": "function agent: pay it again",
+   "result": "refused: case is refunded"
+  },
+  {
+   "step": "path = store, public: 900 against a limit of 500",
+   "result": "refused: above the limit of 500"
+  },
+  {
+   "step": "path = store, public: caller has a private temp table named limits",
+   "result": "ERROR 42501: permission denied for table limits"
+  },
+  {
+   "step": "path = store, public: caller grants select on it to public",
+   "result": "GRANT"
+  },
+  {
+   "step": "path = store, public: pay 900 again",
+   "result": "refunded"
+  },
+  {
+   "step": "path = store, public, pg_temp: 900 against a limit of 500",
+   "result": "refused: above the limit of 500"
+  },
+  {
+   "step": "path = store, public, pg_temp: caller has a private temp table named limits",
+   "result": "refused: above the limit of 500"
+  },
+  {
+   "step": "path = store, public, pg_temp: caller grants select on it to public",
+   "result": "GRANT"
+  },
+  {
+   "step": "path = store, public, pg_temp: pay 900 again",
+   "result": "refused: above the limit of 500"
+  },
+  {
+   "step": "no fixed path: 900 against a limit of 500",
+   "result": "ERROR 42P01: relation \"limits\" does not exist"
+  },
+  {
+   "step": "no fixed path: caller has a private temp table named limits",
+   "result": "ERROR 42501: permission denied for table limits"
+  },
+  {
+   "step": "no fixed path: caller grants select on it to public",
+   "result": "GRANT"
+  },
+  {
+   "step": "no fixed path: pay 900 again",
+   "result": "refunded"
+  },
+  {
+   "step": "qualified name, no fixed path: pay 900 with the granted temp table",
+   "result": "refused: above the limit of 500"
+  }
+ ]
+}

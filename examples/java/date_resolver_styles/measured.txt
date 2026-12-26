@@ -1,0 +1,65 @@
+STRICT | uuuu-MM-dd | 2026-02-28 | 2026-02-28
+STRICT | uuuu-MM-dd | 2026-02-29 | refused: Invalid date 'February 29' as '2026' is not a leap year
+STRICT | uuuu-MM-dd | 2026-02-31 | refused: Invalid date 'FEBRUARY 31'
+STRICT | uuuu-MM-dd | 2026-04-31 | refused: Invalid date 'APRIL 31'
+STRICT | uuuu-MM-dd | 2026-02-32 | refused: Invalid value for DayOfMonth (valid values 1 - 28/31): 32
+STRICT | uuuu-MM-dd | 2026-13-01 | refused: Invalid value for MonthOfYear (valid values 1 - 12): 13
+STRICT | uuuu-MM-dd | 2028-02-29 | 2028-02-29
+STRICT | yyyy-MM-dd | 2026-02-28 | refused: Unable to obtain LocalDate from TemporalAccessor: {MonthOfYear=2, DayOfMonth=28, YearOfEra=2026},ISO of type java.time.format.Parsed
+STRICT | yyyy-MM-dd | 2026-02-29 | refused: Unable to obtain LocalDate from TemporalAccessor: {MonthOfYear=2, DayOfMonth=29, YearOfEra=2026},ISO of type java.time.format.Parsed
+STRICT | yyyy-MM-dd | 2026-02-31 | refused: Unable to obtain LocalDate from TemporalAccessor: {MonthOfYear=2, DayOfMonth=31, YearOfEra=2026},ISO of type java.time.format.Parsed
+STRICT | yyyy-MM-dd | 2026-04-31 | refused: Unable to obtain LocalDate from TemporalAccessor: {MonthOfYear=4, DayOfMonth=31, YearOfEra=2026},ISO of type java.time.format.Parsed
+STRICT | yyyy-MM-dd | 2026-02-32 | refused: Unable to obtain LocalDate from TemporalAccessor: {MonthOfYear=2, DayOfMonth=32, YearOfEra=2026},ISO of type java.time.format.Parsed
+STRICT | yyyy-MM-dd | 2026-13-01 | refused: Unable to obtain LocalDate from TemporalAccessor: {MonthOfYear=13, DayOfMonth=1, YearOfEra=2026},ISO of type java.time.format.Parsed
+STRICT | yyyy-MM-dd | 2028-02-29 | refused: Unable to obtain LocalDate from TemporalAccessor: {MonthOfYear=2, DayOfMonth=29, YearOfEra=2028},ISO of type java.time.format.Parsed
+SMART | uuuu-MM-dd | 2026-02-28 | 2026-02-28
+SMART | uuuu-MM-dd | 2026-02-29 | 2026-02-28
+SMART | uuuu-MM-dd | 2026-02-31 | 2026-02-28
+SMART | uuuu-MM-dd | 2026-04-31 | 2026-04-30
+SMART | uuuu-MM-dd | 2026-02-32 | refused: Invalid value for DayOfMonth (valid values 1 - 28/31): 32
+SMART | uuuu-MM-dd | 2026-13-01 | refused: Invalid value for MonthOfYear (valid values 1 - 12): 13
+SMART | uuuu-MM-dd | 2028-02-29 | 2028-02-29
+SMART | yyyy-MM-dd | 2026-02-28 | 2026-02-28
+SMART | yyyy-MM-dd | 2026-02-29 | 2026-02-28
+SMART | yyyy-MM-dd | 2026-02-31 | 2026-02-28
+SMART | yyyy-MM-dd | 2026-04-31 | 2026-04-30
+SMART | yyyy-MM-dd | 2026-02-32 | refused: Invalid value for DayOfMonth (valid values 1 - 28/31): 32
+SMART | yyyy-MM-dd | 2026-13-01 | refused: Invalid value for MonthOfYear (valid values 1 - 12): 13
+SMART | yyyy-MM-dd | 2028-02-29 | 2028-02-29
+LENIENT | uuuu-MM-dd | 2026-02-28 | 2026-02-28
+LENIENT | uuuu-MM-dd | 2026-02-29 | 2026-03-01
+LENIENT | uuuu-MM-dd | 2026-02-31 | 2026-03-03
+LENIENT | uuuu-MM-dd | 2026-04-31 | 2026-05-01
+LENIENT | uuuu-MM-dd | 2026-02-32 | 2026-03-04
+LENIENT | uuuu-MM-dd | 2026-13-01 | 2027-01-01
+LENIENT | uuuu-MM-dd | 2028-02-29 | 2028-02-29
+LENIENT | yyyy-MM-dd | 2026-02-28 | 2026-02-28
+LENIENT | yyyy-MM-dd | 2026-02-29 | 2026-03-01
+LENIENT | yyyy-MM-dd | 2026-02-31 | 2026-03-03
+LENIENT | yyyy-MM-dd | 2026-04-31 | 2026-05-01
+LENIENT | yyyy-MM-dd | 2026-02-32 | 2026-03-04
+LENIENT | yyyy-MM-dd | 2026-13-01 | 2027-01-01
+LENIENT | yyyy-MM-dd | 2028-02-29 | 2028-02-29
+ISO_LOCAL_DATE | built in | 2026-02-28 | 2026-02-28
+ISO_LOCAL_DATE | built in | 2026-02-29 | refused: Invalid date 'February 29' as '2026' is not a leap year
+ISO_LOCAL_DATE | built in | 2026-02-31 | refused: Invalid date 'FEBRUARY 31'
+ISO_LOCAL_DATE | built in | 2026-04-31 | refused: Invalid date 'APRIL 31'
+ISO_LOCAL_DATE | built in | 2026-02-32 | refused: Invalid value for DayOfMonth (valid values 1 - 28/31): 32
+ISO_LOCAL_DATE | built in | 2026-13-01 | refused: Invalid value for MonthOfYear (valid values 1 - 12): 13
+ISO_LOCAL_DATE | built in | 2028-02-29 | 2028-02-29
+default style of ofPattern | SMART
+ofPattern default | dd/MM/uuuu | 31/04/2026 | 2026-04-30
+ofPattern default | dd/MM/uuuu | 04/31/2026 | refused: Invalid value for MonthOfYear (valid values 1 - 12): 31
+ofPattern default | dd/MM/uuuu | 05/04/2026 | 2026-04-05
+STRICT | time | 2026-12-31 24:00 | refused
+STRICT | time | 2026-12-31 24:01 | refused
+SMART | time | 2026-12-31 24:00 | 2027-01-01T00:00
+SMART | time | 2026-12-31 24:01 | refused
+LENIENT | time | 2026-12-31 24:00 | 2027-01-01T00:00
+LENIENT | time | 2026-12-31 24:01 | 2027-01-01T00:01
+SimpleDateFormat lenient | 2026-02-31 | 2026-03-03
+SimpleDateFormat strict | 2026-02-31 | refused
+SimpleDateFormat strict | 2026-02-28 and more | 2026-02-28
+invalid dates accepted | STRICT | 0 of 13
+invalid dates accepted | SMART | 13 of 13
+invalid dates accepted | LENIENT | 13 of 13

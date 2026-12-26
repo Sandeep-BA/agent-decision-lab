@@ -1,0 +1,9 @@
+defaults | worst 100 | over one tick 0 | ticks 17 | examined 12 | skipped 3 | late {30: 70, 210: 90, 250: 50, 290: 10, 310: 90, 350: 50, 400: 100, 1010: 90, 1690: 10}
+{'tick': 20} | worst 20 | over one tick 0 | ticks 85 | examined 33 | skipped 24 | late {30: 10, 210: 10, 250: 10, 290: 10, 310: 10, 350: 10, 400: 20, 1010: 10, 1690: 10}
+{'tick': 10} | worst 10 | over one tick 0 | ticks 170 | examined 62 | skipped 53 | late {30: 10, 210: 10, 250: 10, 290: 10, 310: 10, 350: 10, 400: 10, 1010: 10, 1690: 10}
+{'tick': 500} | worst 490 | over one tick 0 | ticks 4 | examined 9 | skipped 0 | late {30: 470, 210: 290, 250: 250, 290: 210, 310: 190, 350: 150, 400: 100, 1010: 490, 1690: 310}
+{'slots': 2} | worst 100 | over one tick 0 | ticks 17 | examined 29 | skipped 20 | late {30: 70, 210: 90, 250: 50, 290: 10, 310: 90, 350: 50, 400: 100, 1010: 90, 1690: 10}
+{'slots': 64} | worst 100 | over one tick 0 | ticks 17 | examined 9 | skipped 0 | late {30: 70, 210: 90, 250: 50, 290: 10, 310: 90, 350: 50, 400: 100, 1010: 90, 1690: 10}
+{'block': 400} | worst 450 | over one tick 5 | ticks 17 | examined 12 | skipped 3 | late {30: 70, 210: 90, 250: 450, 290: 410, 310: 390, 350: 350, 400: 300, 1010: 90, 1690: 10}
+{'block': 90} | worst 140 | over one tick 1 | ticks 17 | examined 12 | skipped 3 | late {30: 70, 210: 90, 250: 140, 290: 100, 310: 90, 350: 50, 400: 100, 1010: 90, 1690: 10}
+{'cancelled': 3} | worst 90 | over one tick 0 | ticks 4 | examined 6 | skipped 0 | late {30: 70, 210: 90, 250: 50, 290: 10, 310: 90, 350: 50}

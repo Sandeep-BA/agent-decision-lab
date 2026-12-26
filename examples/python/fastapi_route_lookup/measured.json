@@ -1,0 +1,606 @@
+{
+ "answers_identical": true,
+ "answers_compared": 56,
+ "versions": {
+  "0.168.4": {
+   "starlette": "1.11.2",
+   "python": "3.13.5",
+   "routes": 600,
+   "timing": {
+    "flat": {
+     "first_request_ms": 1.2,
+     "early": {
+      "median_us": 80.2,
+      "min_us": 79.3,
+      "max_us": 81.8
+     },
+     "late": {
+      "median_us": 652.8,
+      "min_us": 651.7,
+      "max_us": 667.7
+     },
+     "missing": {
+      "median_us": 1182.4,
+      "min_us": 1170.7,
+      "max_us": 1192.5
+     },
+     "missing_in_group": {
+      "median_us": 1176.5,
+      "min_us": 1168.8,
+      "max_us": 1181.1
+     }
+    },
+    "grouped": {
+     "first_request_ms": 33.7,
+     "early": {
+      "median_us": 96.7,
+      "min_us": 96.2,
+      "max_us": 98.3
+     },
+     "late": {
+      "median_us": 1276.0,
+      "min_us": 1246.5,
+      "max_us": 1302.9
+     },
+     "missing": {
+      "median_us": 2367.7,
+      "min_us": 2339.1,
+      "max_us": 2401.6
+     },
+     "missing_in_group": {
+      "median_us": 2360.2,
+      "min_us": 2346.1,
+      "max_us": 2407.6
+     }
+    },
+    "unprefixed": {
+     "first_request_ms": 33.5,
+     "early": {
+      "median_us": 97.0,
+      "min_us": 94.6,
+      "max_us": 97.8
+     },
+     "late": {
+      "median_us": 1276.7,
+      "min_us": 1253.5,
+      "max_us": 1297.9
+     },
+     "missing": {
+      "median_us": 2339.5,
+      "min_us": 2335.9,
+      "max_us": 2415.8
+     },
+     "missing_in_group": {
+      "median_us": 2510.4,
+      "min_us": 2344.4,
+      "max_us": 2896.4
+     }
+    },
+    "dynamic": {
+     "first_request_ms": 67.9,
+     "early": {
+      "median_us": 154.8,
+      "min_us": 153.4,
+      "max_us": 155.7
+     },
+     "late": {
+      "median_us": 2047.5,
+      "min_us": 2027.4,
+      "max_us": 2117.8
+     },
+     "missing": {
+      "median_us": 3849.2,
+      "min_us": 3796.8,
+      "max_us": 3918.0
+     },
+     "missing_in_group": {
+      "median_us": 3866.7,
+      "min_us": 3829.6,
+      "max_us": 3907.6
+     }
+    }
+   }
+  },
+  "0.168.5": {
+   "starlette": "1.11.2",
+   "python": "3.13.5",
+   "routes": 600,
+   "timing": {
+    "flat": {
+     "first_request_ms": 1.0,
+     "early": {
+      "median_us": 78.9,
+      "min_us": 78.7,
+      "max_us": 79.1
+     },
+     "late": {
+      "median_us": 233.5,
+      "min_us": 232.6,
+      "max_us": 234.0
+     },
+     "missing": {
+      "median_us": 360.7,
+      "min_us": 358.3,
+      "max_us": 361.0
+     },
+     "missing_in_group": {
+      "median_us": 361.4,
+      "min_us": 360.0,
+      "max_us": 361.5
+     }
+    },
+    "grouped": {
+     "first_request_ms": 0.8,
+     "early": {
+      "median_us": 89.8,
+      "min_us": 89.6,
+      "max_us": 90.5
+     },
+     "late": {
+      "median_us": 162.1,
+      "min_us": 160.7,
+      "max_us": 162.2
+     },
+     "missing": {
+      "median_us": 186.5,
+      "min_us": 185.2,
+      "max_us": 187.8
+     },
+     "missing_in_group": {
+      "median_us": 199.0,
+      "min_us": 198.1,
+      "max_us": 200.7
+     }
+    },
+    "unprefixed": {
+     "first_request_ms": 0.8,
+     "early": {
+      "median_us": 89.6,
+      "min_us": 88.8,
+      "max_us": 89.9
+     },
+     "late": {
+      "median_us": 174.8,
+      "min_us": 173.3,
+      "max_us": 175.5
+     },
+     "missing": {
+      "median_us": 214.9,
+      "min_us": 213.5,
+      "max_us": 216.2
+     },
+     "missing_in_group": {
+      "median_us": 225.7,
+      "min_us": 224.7,
+      "max_us": 227.9
+     }
+    },
+    "dynamic": {
+     "first_request_ms": 5.2,
+     "early": {
+      "median_us": 90.7,
+      "min_us": 90.0,
+      "max_us": 91.8
+     },
+     "late": {
+      "median_us": 201.0,
+      "min_us": 198.3,
+      "max_us": 201.0
+     },
+     "missing": {
+      "median_us": 264.2,
+      "min_us": 262.7,
+      "max_us": 265.1
+     },
+     "missing_in_group": {
+      "median_us": 273.7,
+      "min_us": 271.3,
+      "max_us": 275.5
+     }
+    }
+   }
+  }
+ },
+ "answers": {
+  "flat": [
+   [
+    "GET",
+    "/g00/r0",
+    200,
+    "",
+    "{\"route\":\"g00r0\"}"
+   ],
+   [
+    "GET",
+    "/g59/r9",
+    200,
+    "",
+    "{\"route\":\"g59r9\"}"
+   ],
+   [
+    "GET",
+    "/g59/r9/",
+    307,
+    "",
+    ""
+   ],
+   [
+    "GET",
+    "/g30/r99",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "/G59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "/",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "//g59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/g00/r0",
+    405,
+    "GET",
+    "{\"detail\":\"Method Not Allowed\"}"
+   ],
+   [
+    "POST",
+    "/g59/r9",
+    405,
+    "GET",
+    "{\"detail\":\"Method Not Allowed\"}"
+   ],
+   [
+    "POST",
+    "/g59/r9/",
+    307,
+    "",
+    ""
+   ],
+   [
+    "POST",
+    "/g30/r99",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/G59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "//g59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ]
+  ],
+  "grouped": [
+   [
+    "GET",
+    "/g00/r0",
+    200,
+    "",
+    "{\"route\":\"g00r0\"}"
+   ],
+   [
+    "GET",
+    "/g59/r9",
+    200,
+    "",
+    "{\"route\":\"g59r9\"}"
+   ],
+   [
+    "GET",
+    "/g59/r9/",
+    307,
+    "",
+    ""
+   ],
+   [
+    "GET",
+    "/g30/r99",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "/G59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "/",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "//g59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/g00/r0",
+    405,
+    "GET",
+    "{\"detail\":\"Method Not Allowed\"}"
+   ],
+   [
+    "POST",
+    "/g59/r9",
+    405,
+    "GET",
+    "{\"detail\":\"Method Not Allowed\"}"
+   ],
+   [
+    "POST",
+    "/g59/r9/",
+    307,
+    "",
+    ""
+   ],
+   [
+    "POST",
+    "/g30/r99",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/G59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "//g59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ]
+  ],
+  "unprefixed": [
+   [
+    "GET",
+    "/g00/r0",
+    200,
+    "",
+    "{\"route\":\"g00r0\"}"
+   ],
+   [
+    "GET",
+    "/g59/r9",
+    200,
+    "",
+    "{\"route\":\"g59r9\"}"
+   ],
+   [
+    "GET",
+    "/g59/r9/",
+    307,
+    "",
+    ""
+   ],
+   [
+    "GET",
+    "/g30/r99",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "/G59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "/",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "//g59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/g00/r0",
+    405,
+    "GET",
+    "{\"detail\":\"Method Not Allowed\"}"
+   ],
+   [
+    "POST",
+    "/g59/r9",
+    405,
+    "GET",
+    "{\"detail\":\"Method Not Allowed\"}"
+   ],
+   [
+    "POST",
+    "/g59/r9/",
+    307,
+    "",
+    ""
+   ],
+   [
+    "POST",
+    "/g30/r99",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/G59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "//g59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ]
+  ],
+  "dynamic": [
+   [
+    "GET",
+    "/acme/g00/r0",
+    200,
+    "",
+    "{\"route\":\"g00r0\"}"
+   ],
+   [
+    "GET",
+    "/acme/g59/r9",
+    200,
+    "",
+    "{\"route\":\"g59r9\"}"
+   ],
+   [
+    "GET",
+    "/acme/g59/r9/",
+    307,
+    "",
+    ""
+   ],
+   [
+    "GET",
+    "/acme/g30/r99",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "/acme/G59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "/",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "GET",
+    "/acme//g59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/acme/g00/r0",
+    405,
+    "GET",
+    "{\"detail\":\"Method Not Allowed\"}"
+   ],
+   [
+    "POST",
+    "/acme/g59/r9",
+    405,
+    "GET",
+    "{\"detail\":\"Method Not Allowed\"}"
+   ],
+   [
+    "POST",
+    "/acme/g59/r9/",
+    307,
+    "",
+    ""
+   ],
+   [
+    "POST",
+    "/acme/g30/r99",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/acme/G59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ],
+   [
+    "POST",
+    "/acme//g59/r9",
+    404,
+    "",
+    "{\"detail\":\"Not Found\"}"
+   ]
+  ]
+ }
+}

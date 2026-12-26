@@ -1,0 +1,60 @@
+{
+ "postgresql": "18.4",
+ "results": {
+  "filter first, cast second": "ok 588",
+  "cast first, filter second": "ok 588",
+  "subquery filters, outer casts": "ok 588",
+  "filter comes from a join": "ERROR 22P02: invalid input syntax for type integer: \"Volume 1\"",
+  "expensive filter, cheap cast": "ERROR 22P02: invalid input syntax for type integer: \"Volume 1\"",
+  "CTE, inlined": "ok 588",
+  "CTE, materialized": "ok 588",
+  "CASE around the cast": "ok 588",
+  "expensive filter, CASE": "ok 588",
+  "pg_input_is_valid in CASE": "ok 588",
+  "CASE around an aggregate": "ERROR 22P02: invalid input syntax for type integer: \"Volume 1\"",
+  "aggregate with FILTER": "ok [('pages', 1477700), ('title', None)]",
+  "CASE with a constant bad branch": "ERROR 22012: division by zero",
+  "cast first, with an index on kind": "ok 588"
+ },
+ "plans": {
+  "cast first, filter second": [
+   "Aggregate",
+   "  ->  Seq Scan on attr",
+   "        Filter: ((kind = 'pages'::text) AND ((val)::integer > 450))"
+  ],
+  "subquery filters, outer casts": [
+   "Aggregate",
+   "  ->  Seq Scan on attr",
+   "        Filter: ((kind = 'pages'::text) AND ((val)::integer > 450))"
+  ],
+  "filter comes from a join": [
+   "Aggregate",
+   "  ->  Hash Join",
+   "        Hash Cond: (attr.kind = kinds.kind)",
+   "        ->  Seq Scan on attr",
+   "              Filter: ((val)::integer > 450)",
+   "        ->  Hash",
+   "              ->  Seq Scan on kinds",
+   "                    Filter: numeric_kind"
+  ],
+  "expensive filter, cheap cast": [
+   "Aggregate",
+   "  ->  Seq Scan on attr",
+   "        Filter: (((val)::integer > 450) AND pg_temp.slow_is_pages(kind))"
+  ],
+  "CTE, materialized": [
+   "Aggregate",
+   "  CTE p",
+   "    ->  Seq Scan on attr",
+   "          Filter: (kind = 'pages'::text)",
+   "  ->  CTE Scan on p",
+   "        Filter: ((val)::integer > 450)"
+  ],
+  "cast first, with an index on kind": [
+   "Aggregate",
+   "  ->  Index Scan using attr_kind on attr",
+   "        Index Cond: (kind = 'pages'::text)",
+   "        Filter: ((val)::integer > 450)"
+  ]
+ }
+}
