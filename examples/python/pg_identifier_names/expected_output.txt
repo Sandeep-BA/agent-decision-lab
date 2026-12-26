@@ -1,0 +1,5 @@
+70 False ix_customer_support_case_history_customer_id_opened_at_58643c91
+78 False ix_customer_support_case_history_customer_id_opened_at_8e3e7110
+13 True ix_case_owner
+collision: ix_customer_support_case_history_customer_id_opened_at_status_p <- 2 names
+after shortening: no collision

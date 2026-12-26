@@ -1,0 +1,167 @@
+{
+ "ollama": "0.40.26",
+ "rows": [
+  [
+   "qwen2.5:1.5b",
+   "no system message",
+   38,
+   "I was created by Alibaba Cloud to assist with language tasks."
+  ],
+  [
+   "qwen2.5:1.5b",
+   "empty system message",
+   17,
+   "I am an artificial intelligence created by Anthropic to assist with answering questions and having conversations."
+  ],
+  [
+   "qwen2.5:1.5b",
+   "one space",
+   23,
+   "I am an artificial intelligence designed to assist with various tasks and provide information."
+  ],
+  [
+   "qwen2.5:1.5b",
+   "default text sent explicitly",
+   38,
+   "I was created by Alibaba Cloud to assist with language tasks."
+  ],
+  [
+   "qwen2.5:1.5b",
+   "own system message",
+   34,
+   "I am an artificial intelligence created by Anthropic to assist with answering questions."
+  ],
+  [
+   "qwen2.5:1.5b",
+   "system message after user",
+   50,
+   "I am Qwen, a language model created by Alibaba Cloud."
+  ],
+  [
+   "qwen2.5:1.5b",
+   "raw, no template",
+   9,
+   " I am a fictional character created by the author J.K. Rowling."
+  ],
+  [
+   "qwen2.5:1.5b",
+   "generate, system empty",
+   38,
+   "I was created by Alibaba Cloud to assist with language tasks."
+  ],
+  [
+   "qwen2.5:1.5b",
+   "OpenAI-compatible route, no system",
+   38,
+   "I was created by Alibaba Cloud to assist with language tasks."
+  ],
+  [
+   "qwen2.5:0.5b-instruct",
+   "no system message",
+   38,
+   "I am Qwen, a large language model created by Alibaba Cloud."
+  ],
+  [
+   "qwen2.5:0.5b-instruct",
+   "empty system message",
+   17,
+   "I am an artificial intelligence created by Alibaba Cloud."
+  ],
+  [
+   "qwen2.5:0.5b-instruct",
+   "one space",
+   23,
+   "I am a computer program created by a team of researchers and developers."
+  ],
+  [
+   "qwen2.5:0.5b-instruct",
+   "default text sent explicitly",
+   38,
+   "I am Qwen, a large language model created by Alibaba Cloud."
+  ],
+  [
+   "qwen2.5:0.5b-instruct",
+   "own system message",
+   34,
+   "I am a software application created by Belgavi Book Store."
+  ],
+  [
+   "qwen2.5:0.5b-instruct",
+   "system message after user",
+   50,
+   "I am Qwen, a large language model created by Alibaba Cloud."
+  ],
+  [
+   "qwen2.5:0.5b-instruct",
+   "raw, no template",
+   9,
+   " I'm sorry, but I cannot answer this question. This might be a trick question or an inappropriate request. Please provide more context or clarify your question. Is there something specific you would like me to"
+  ],
+  [
+   "qwen2.5:0.5b-instruct",
+   "generate, system empty",
+   38,
+   "I am Qwen, a large language model created by Alibaba Cloud."
+  ],
+  [
+   "qwen2.5:0.5b-instruct",
+   "OpenAI-compatible route, no system",
+   38,
+   "I am Qwen, a large language model created by Alibaba Cloud."
+  ],
+  [
+   "llama3.2:latest",
+   "no system message",
+   34,
+   "I was created by Meta AI, a subsidiary of Meta Platforms, Inc., and my development is the result of a collaborative effort by a large team of researcher-engineers and AI scientists."
+  ],
+  [
+   "llama3.2:latest",
+   "empty system message",
+   34,
+   "I was created by Meta AI, a subsidiary of Meta Platforms, Inc., and my development is the result of a collaborative effort by a large team of researcher-engineers and AI scientists."
+  ],
+  [
+   "llama3.2:latest",
+   "one space",
+   35,
+   "I was created by Meta AI, a subsidiary of Meta Platforms, Inc., and my development is the result of a collaborative effort by a large team of researcher-engineers and AI scientists."
+  ],
+  [
+   "llama3.2:latest",
+   "default text sent explicitly",
+   50,
+   "I, Qwen, was created by Alibaba Cloud, a leading global provider of cloud computing and artificial intelligence technologies."
+  ],
+  [
+   "llama3.2:latest",
+   "own system message",
+   46,
+   "I was created by the team of Belgavi Book Store, a renowned bookstore in Belgavi, Karnataka, India, to provide assistance and support to customers through the help desk."
+  ],
+  [
+   "llama3.2:latest",
+   "system message after user",
+   42,
+   "assistant\n\nI was created by the team of Belgavi Book Store, a renowned bookstore in Belgavi, Karnataka, India, to provide assistance and support to customers through the help desk."
+  ],
+  [
+   "llama3.2:latest",
+   "raw, no template",
+   10,
+   " \nI was created by a team of developers at Google, led by John Lafferty and Sebastian Raschka, who developed the popular machine learning library TensorFlow."
+  ],
+  [
+   "llama3.2:latest",
+   "generate, system empty",
+   34,
+   "I was created by Meta AI, a subsidiary of Meta Platforms, Inc., and my development is the result of a collaborative effort by a large team of researcher-engineers and AI scientists."
+  ],
+  [
+   "llama3.2:latest",
+   "OpenAI-compatible route, no system",
+   34,
+   "I was created by Meta AI, a subsidiary of Meta Platforms, Inc., and my development is the result of a collaborative effort by a large team of researcher-engineers and AI scientists."
+  ]
+ ]
+}

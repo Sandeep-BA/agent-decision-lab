@@ -1,0 +1,84 @@
+{
+ "runs": 10,
+ "bytes_written": 1040000,
+ "slow_reader": {
+  "shutdown_exit": {
+   "complete": 0,
+   "bytes_received": [
+    0,
+    0
+   ],
+   "reported": {
+    "ok": 10
+   },
+   "waited_ms": [
+    0,
+    1
+   ]
+  },
+  "flush_exit": {
+   "complete": 10,
+   "bytes_received": [
+    1040000,
+    1040000
+   ],
+   "reported": {
+    "ok": 10
+   },
+   "waited_ms": [
+    1484,
+    1488
+   ]
+  },
+  "drop_exit": {
+   "complete": 0,
+   "bytes_received": [
+    0,
+    0
+   ],
+   "reported": {
+    "ok": 10
+   },
+   "waited_ms": [
+    0,
+    1
+   ]
+  },
+  "shutdown_return": {
+   "complete": 10,
+   "bytes_received": [
+    1040000,
+    1040000
+   ],
+   "reported": {
+    "ok": 10
+   },
+   "waited_ms": [
+    0,
+    1
+   ]
+  },
+  "drop_return": {
+   "complete": 10,
+   "bytes_received": [
+    1040000,
+    1040000
+   ],
+   "reported": {
+    "ok": 10
+   },
+   "waited_ms": [
+    0,
+    0
+   ]
+  }
+ },
+ "closed_pipe": {
+  "shutdown_return": {
+   "ok": 10
+  },
+  "flush_exit": {
+   "error BrokenPipe": 10
+  }
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "texts": [
+  [
+   "refund",
+   "Signed copies can be refunded.",
+   "Signed copies cannot be refunded.",
+   "You can get your money back for signed copies.",
+   "Which items can be refunded?",
+   "Which items cannot be refunded?"
+  ],
+  [
+   "gift wrap",
+   "Boxed sets can be gift wrapped.",
+   "Boxed sets cannot be gift wrapped.",
+   "We offer gift wrapping for boxed sets.",
+   "What can be gift wrapped?",
+   "What cannot be gift wrapped?"
+  ],
+  [
+   "exchange",
+   "Damaged atlases are eligible for exchange.",
+   "Damaged atlases are not eligible for exchange.",
+   "You may swap a damaged atlas for another one.",
+   "What is eligible for exchange?",
+   "What is not eligible for exchange?"
+  ],
+  [
+   "delivery",
+   "School orders are delivered on Sundays.",
+   "School orders are not delivered on Sundays.",
+   "Sunday delivery is available for school orders.",
+   "What is delivered on Sundays?",
+   "What is not delivered on Sundays?"
+  ],
+  [
+   "discount",
+   "Magazines are included in the winter offer.",
+   "Magazines are not included in the winter offer.",
+   "The winter offer covers magazines.",
+   "What is included in the winter offer?",
+   "What is not included in the winter offer?"
+  ],
+  [
+   "stock",
+   "The poetry shelf is open to visitors.",
+   "The poetry shelf is not open to visitors.",
+   "Visitors can use the poetry shelf.",
+   "What is open to visitors?",
+   "What is not open to visitors?"
+  ],
+  [
+   "approval",
+   "Refunds over 500 need approval.",
+   "Refunds over 500 do not need approval.",
+   "Someone must approve refunds over 500.",
+   "Which refunds need approval?",
+   "Which refunds do not need approval?"
+  ],
+  [
+   "cancel",
+   "Preorders can be cancelled by phone.",
+   "Preorders can never be cancelled by phone.",
+   "Call us to cancel a preorder.",
+   "What can be cancelled by phone?",
+   "What can never be cancelled by phone?"
+  ]
+ ],
+ "results": {
+  "nomic-embed-text": [
+   {
+    "topic": "refund",
+    "opposite": 0.988,
+    "paraphrase": 0.92,
+    "other_topics": 0.696,
+    "pos_query": [
+     0.733,
+     0.719
+    ],
+    "neg_query": [
+     0.695,
+     0.716
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "gift wrap",
+    "opposite": 0.981,
+    "paraphrase": 0.953,
+    "other_topics": 0.662,
+    "pos_query": [
+     0.828,
+     0.812
+    ],
+    "neg_query": [
+     0.791,
+     0.831
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "exchange",
+    "opposite": 0.992,
+    "paraphrase": 0.849,
+    "other_topics": 0.649,
+    "pos_query": [
+     0.77,
+     0.757
+    ],
+    "neg_query": [
+     0.75,
+     0.775
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "delivery",
+    "opposite": 0.984,
+    "paraphrase": 0.911,
+    "other_topics": 0.642,
+    "pos_query": [
+     0.774,
+     0.776
+    ],
+    "neg_query": [
+     0.741,
+     0.781
+    ],
+    "pos_ok": false,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "discount",
+    "opposite": 0.987,
+    "paraphrase": 0.934,
+    "other_topics": 0.658,
+    "pos_query": [
+     0.84,
+     0.809
+    ],
+    "neg_query": [
+     0.819,
+     0.835
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "stock",
+    "opposite": 0.986,
+    "paraphrase": 0.938,
+    "other_topics": 0.614,
+    "pos_query": [
+     0.694,
+     0.687
+    ],
+    "neg_query": [
+     0.676,
+     0.715
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "approval",
+    "opposite": 0.985,
+    "paraphrase": 0.966,
+    "other_topics": 0.669,
+    "pos_query": [
+     0.847,
+     0.863
+    ],
+    "neg_query": [
+     0.79,
+     0.84
+    ],
+    "pos_ok": false,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "cancel",
+    "opposite": 0.975,
+    "paraphrase": 0.91,
+    "other_topics": 0.696,
+    "pos_query": [
+     0.824,
+     0.828
+    ],
+    "neg_query": [
+     0.777,
+     0.834
+    ],
+    "pos_ok": false,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   }
+  ],
+  "all-minilm": [
+   {
+    "topic": "refund",
+    "opposite": 0.936,
+    "paraphrase": 0.876,
+    "other_topics": 0.388,
+    "pos_query": [
+     0.461,
+     0.47
+    ],
+    "neg_query": [
+     0.471,
+     0.53
+    ],
+    "pos_ok": false,
+    "neg_ok": true,
+    "pair_top2_pos": false,
+    "pair_top2_neg": false
+   },
+   {
+    "topic": "gift wrap",
+    "opposite": 0.861,
+    "paraphrase": 0.919,
+    "other_topics": 0.257,
+    "pos_query": [
+     0.732,
+     0.634
+    ],
+    "neg_query": [
+     0.711,
+     0.75
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "exchange",
+    "opposite": 0.88,
+    "paraphrase": 0.736,
+    "other_topics": 0.381,
+    "pos_query": [
+     0.492,
+     0.438
+    ],
+    "neg_query": [
+     0.487,
+     0.554
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "delivery",
+    "opposite": 0.874,
+    "paraphrase": 0.894,
+    "other_topics": 0.323,
+    "pos_query": [
+     0.737,
+     0.616
+    ],
+    "neg_query": [
+     0.716,
+     0.729
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "discount",
+    "opposite": 0.867,
+    "paraphrase": 0.906,
+    "other_topics": 0.272,
+    "pos_query": [
+     0.668,
+     0.523
+    ],
+    "neg_query": [
+     0.65,
+     0.623
+    ],
+    "pos_ok": true,
+    "neg_ok": false,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "stock",
+    "opposite": 0.738,
+    "paraphrase": 0.92,
+    "other_topics": 0.16,
+    "pos_query": [
+     0.516,
+     0.377
+    ],
+    "neg_query": [
+     0.436,
+     0.539
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "approval",
+    "opposite": 0.854,
+    "paraphrase": 0.932,
+    "other_topics": 0.383,
+    "pos_query": [
+     0.786,
+     0.721
+    ],
+    "neg_query": [
+     0.738,
+     0.782
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   },
+   {
+    "topic": "cancel",
+    "opposite": 0.917,
+    "paraphrase": 0.833,
+    "other_topics": 0.379,
+    "pos_query": [
+     0.653,
+     0.628
+    ],
+    "neg_query": [
+     0.623,
+     0.673
+    ],
+    "pos_ok": true,
+    "neg_ok": true,
+    "pair_top2_pos": true,
+    "pair_top2_neg": true
+   }
+  ]
+ }
+}

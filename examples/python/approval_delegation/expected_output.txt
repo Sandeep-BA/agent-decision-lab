@@ -1,0 +1,19 @@
+day 8, depth 2
+none           600 naive    may approve        Geetha    limit 1000  path Geetha | - | no violation
+none           600 checked  may approve        Geetha    limit 1000  path Geetha | - | no violation
+single         600 naive    may approve        Jenya     limit 800   path Geetha > Jenya | - | no violation
+single         600 checked  may approve        Jenya     limit 800   path Geetha > Jenya | - | no violation
+chain          600 naive    may approve        Dinky     limit 900   path Geetha > Jenya > Dinky | - | no violation
+chain          600 checked  may approve        Dinky     limit 800   path Geetha > Jenya > Dinky | - | no violation
+chain          850 naive    may approve        Dinky     limit 900   path Geetha > Jenya > Dinky | - | the amount is above a limit in the chain
+chain          850 checked  sent to the queue  None      limit 800   path Geetha > Jenya > Dinky | the amount is above the limit | no violation
+cycle          600 naive    not resolved       None      limit None  path Geetha > Jenya > Geetha > Jenya ... | ten hops without an end | no answer
+cycle          600 checked  sent to the queue  None      limit 800   path Geetha > Jenya | the next delegation returns to Geetha | no violation
+to_requester   600 naive    may approve        Tanishka  limit 900   path Geetha > Jenya > Tanishka | - | the requester approves
+to_requester   600 checked  sent to the queue  None      limit 800   path Geetha > Jenya | the next delegate made the request | no violation
+chain, 600, day by day
+4 [('naive', 'may approve', 'Geetha'), ('checked', 'may approve', 'Geetha')]
+6 [('naive', 'may approve', 'Jenya'), ('checked', 'may approve', 'Jenya')]
+8 [('naive', 'may approve', 'Dinky'), ('checked', 'may approve', 'Dinky')]
+12 [('naive', 'may approve', 'Geetha'), ('checked', 'may approve', 'Geetha')]
+settings with a violation: {'naive': 24, 'checked': 0} of 180 each

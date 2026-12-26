@@ -1,0 +1,13 @@
+all guards allow            any_allow: run | no_deny: run | all_allow: run | typed: run | required guards allowed or did not apply
+limit guard denies          any_allow: run | no_deny: block | all_allow: block | typed: block | denied by limit
+fraud guard times out       any_allow: run | no_deny: run | all_allow: block | typed: retry_later | no answer: fraud timeout
+language guard fails        any_allow: run | no_deny: run | all_allow: block | typed: run | required guards allowed or did not apply
+fraud guard abstains        any_allow: run | no_deny: run | all_allow: block | typed: ask_person | fraud abstained
+limit guard does not apply  any_allow: run | no_deny: run | all_allow: block | typed: run | required guards allowed or did not apply
+no guard applies            any_allow: block | no_deny: run | all_allow: block | typed: ask_person | no required guard covered this action
+every guard times out       any_allow: block | no_deny: run | all_allow: block | typed: retry_later | no answer: policy timeout, limit timeout, fraud timeout
+all 1296 combinations
+any_allow  {'run': 671, 'run with a deny': 302, 'run with a silent required guard': 422, 'run with no allow from a required guard': 125}
+no_deny    {'run': 625, 'run with a deny': 0, 'run with a silent required guard': 490, 'run with no allow from a required guard': 320}
+all_allow  {'run': 1, 'run with a deny': 0, 'run with a silent required guard': 0, 'run with no allow from a required guard': 0}
+typed      {'run': 28, 'run with a deny': 0, 'run with a silent required guard': 0, 'run with no allow from a required guard': 0}

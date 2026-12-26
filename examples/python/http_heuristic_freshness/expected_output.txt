@@ -1,0 +1,9 @@
+none      last_modified    600 lifetime    60 full 2 304 4 reused 2 stale 1 | heuristic from Last-Modified
+none      last_modified  86400 lifetime  8640 full 1 304 0 reused 7 stale 6 | heuristic from Last-Modified
+none      etag             600 lifetime     0 full 2 304 6 reused 0 stale 0 | no lifetime can be computed
+none      none             600 lifetime     0 full 8 304 0 reused 0 stale 0 | no lifetime can be computed
+private   last_modified  86400 lifetime  8640 full 1 304 0 reused 7 stale 6 | heuristic from Last-Modified
+no_cache  last_modified  86400 lifetime     0 full 2 304 6 reused 0 stale 0 | no-cache asks every time
+no_store  last_modified  86400 lifetime     0 full 8 304 0 reused 0 stale 0 | not stored
+max_age   last_modified  86400 lifetime    60 full 2 304 1 reused 5 stale 1 | explicit max-age
+max_age_0 etag           86400 lifetime     0 full 2 304 6 reused 0 stale 0 | explicit max-age=0

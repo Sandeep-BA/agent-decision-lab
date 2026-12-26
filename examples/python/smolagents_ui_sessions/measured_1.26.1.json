@@ -1,0 +1,20 @@
+{
+ "version": "1.26.1",
+ "share_default": true,
+ "tasks_shown_to_the_model_in_the_second_session": [
+  "Refund CASE-2801 for Jenya",
+  "Which case did we discuss?"
+ ],
+ "second_session_reads_the_variable": true,
+ "first_session_reads_the_variable": true,
+ "state_set_before_the_ui_is_visible": true,
+ "uploads": [
+  [
+   "invoice.txt",
+   "B"
+  ]
+ ],
+ "steps_in_the_memory_of_the_original_agent": 16,
+ "custom_executor": "accepted",
+ "factory": "AttributeError"
+}

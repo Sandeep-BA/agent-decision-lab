@@ -1,0 +1,31 @@
+Ollama 0.40.26
+qwen2.5:1.5b | a default prompt of about 21 tokens is added when the system message is missing
+   38 no system message
+   17 empty system message
+   23 one space
+   38 default text sent explicitly
+   34 own system message
+   50 system message after user
+   9 raw, no template
+   38 generate, system empty
+   38 OpenAI-compatible route, no system
+qwen2.5:0.5b-instruct | a default prompt of about 21 tokens is added when the system message is missing
+   38 no system message
+   17 empty system message
+   23 one space
+   38 default text sent explicitly
+   34 own system message
+   50 system message after user
+   9 raw, no template
+   38 generate, system empty
+   38 OpenAI-compatible route, no system
+llama3.2:latest | a missing and an empty system message give the same count
+   34 no system message
+   34 empty system message
+   35 one space
+   50 default text sent explicitly
+   46 own system message
+   42 system message after user
+   10 raw, no template
+   34 generate, system empty
+   34 OpenAI-compatible route, no system
