@@ -1,0 +1,202 @@
+{
+ "server": "18.4",
+ "inventory": [
+  [
+   "a_skip_held",
+   "before",
+   false,
+   "skip_held"
+  ],
+  [
+   "b_cap_refund",
+   "before",
+   false,
+   "cap_refund"
+  ],
+  [
+   "c_on_closed",
+   "after",
+   false,
+   "on_closed"
+  ],
+  [
+   "d_need_note",
+   "after",
+   true,
+   "need_note"
+  ]
+ ],
+ "held": {
+  "sql": "UPDATE cases SET status = 'closed' WHERE id = 'CASE-2'",
+  "reported": "UPDATE 0",
+  "returned": null,
+  "receipt": {},
+  "unflushed counts at the start": 11,
+  "commit": "ok"
+ },
+ "missing": {
+  "sql": "UPDATE cases SET status = 'closed' WHERE id = 'CASE-9'",
+  "reported": "UPDATE 0",
+  "returned": null,
+  "receipt": {},
+  "unflushed counts at the start": 11,
+  "commit": "ok"
+ },
+ "capped": {
+  "sql": "UPDATE cases SET refund = 900 WHERE id = 'CASE-1' RETURNING id, refund",
+  "reported": "UPDATE 1",
+  "returned": [
+   [
+    "CASE-1",
+    500
+   ]
+  ],
+  "receipt": {
+   "cases": {
+    "ins": 0,
+    "upd": 1,
+    "del": 0
+   }
+  },
+  "unflushed counts at the start": 11,
+  "commit": "ok"
+ },
+ "preview": {
+  "sql": "UPDATE cases SET status = 'closed' WHERE id = 'CASE-1' RETURNING id, status",
+  "reported": "UPDATE 1",
+  "returned": [
+   [
+    "CASE-1",
+    "closed"
+   ]
+  ],
+  "receipt": {
+   "cases": {
+    "ins": 0,
+    "upd": 1,
+    "del": 0
+   },
+   "mail_queue": {
+    "ins": 1,
+    "upd": 0,
+    "del": 0
+   },
+   "orders": {
+    "ins": 0,
+    "upd": 1,
+    "del": 0
+   }
+  },
+  "unflushed counts at the start": 12,
+  "commit": "rolled back"
+ },
+ "closed": {
+  "sql": "UPDATE cases SET status = 'closed' WHERE id = 'CASE-1' RETURNING id, status",
+  "reported": "UPDATE 1",
+  "returned": [
+   [
+    "CASE-1",
+    "closed"
+   ]
+  ],
+  "receipt": {
+   "cases": {
+    "ins": 0,
+    "upd": 1,
+    "del": 0
+   },
+   "mail_queue": {
+    "ins": 1,
+    "upd": 0,
+    "del": 0
+   },
+   "orders": {
+    "ins": 0,
+    "upd": 1,
+    "del": 0
+   }
+  },
+  "unflushed counts at the start": 15,
+  "commit": "ok"
+ },
+ "closed again": {
+  "sql": "UPDATE cases SET status = 'closed' WHERE id = 'CASE-1' RETURNING id, status",
+  "reported": "UPDATE 1",
+  "returned": [
+   [
+    "CASE-1",
+    "closed"
+   ]
+  ],
+  "receipt": {
+   "cases": {
+    "ins": 0,
+    "upd": 1,
+    "del": 0
+   },
+   "mail_queue": {
+    "ins": 1,
+    "upd": 0,
+    "del": 0
+   },
+   "orders": {
+    "ins": 0,
+    "upd": 1,
+    "del": 0
+   }
+  },
+  "unflushed counts at the start": 18,
+  "commit": "ok"
+ },
+ "rejected": {
+  "sql": "UPDATE cases SET status = 'rejected' WHERE id = 'CASE-4' RETURNING id, status",
+  "reported": "UPDATE 1",
+  "returned": [
+   [
+    "CASE-4",
+    "rejected"
+   ]
+  ],
+  "receipt": {
+   "cases": {
+    "ins": 0,
+    "upd": 1,
+    "del": 0
+   }
+  },
+  "unflushed counts at the start": 21,
+  "commit": "P0001 a rejected case needs a note"
+ },
+ "deleted": {
+  "sql": "DELETE FROM cases WHERE id = 'CASE-3'",
+  "reported": "DELETE 1",
+  "returned": null,
+  "receipt": {
+   "cases": {
+    "ins": 0,
+    "upd": 0,
+    "del": 1
+   },
+   "notes": {
+    "ins": 0,
+    "upd": 0,
+    "del": 3
+   }
+  },
+  "unflushed counts at the start": 22,
+  "commit": "ok"
+ },
+ "mail rows": [
+  [
+   2,
+   "CASE-1",
+   "case_closed"
+  ],
+  [
+   3,
+   "CASE-1",
+   "case_closed"
+  ]
+ ],
+ "case 4 afterwards": "open"
+}

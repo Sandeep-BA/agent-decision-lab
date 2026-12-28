@@ -1,0 +1,122 @@
+{
+ "fastapi": "0.169.1",
+ "pydantic": "2.14.4",
+ "python": "3.13.5",
+ "query": {
+  "int": {
+   "5": "int 5",
+   " 5 ": "int 5",
+   "5.0": "int 5",
+   "1_000": "int 1000"
+  },
+  "int strict": {
+   "5": "int 5"
+  },
+  "float strict": {
+   "2.5": "float 2.5"
+  },
+  "bool": {
+   "1": "bool True",
+   "yes": "bool True"
+  },
+  "bool strict": {
+   "true": "bool True",
+   "1": "bool True"
+  },
+  "Decimal strict": {
+   "19.90": "Decimal Decimal('19.90')"
+  },
+  "date": {
+   "2026-12-28": "date datetime.date(2026, 12, 28)"
+  },
+  "date strict": {
+   "2026-12-28": "date datetime.date(2026, 12, 28)"
+  },
+  "datetime strict": {
+   "2026-12-28T10:00:00": "datetime datetime.datetime(2026, 12, 28, 10, 0)",
+   "2026-12-28": "422 datetime_parsing"
+  },
+  "UUID strict": {
+   "12345678-1234-5678-1234-567812345678": "UUID UUID('12345678-1234-5678-1234-567812345678')"
+  },
+  "timedelta": {
+   "PT5M": "timedelta datetime.timedelta(seconds=300)",
+   "300": "422 time_delta_parsing"
+  },
+  "IntEnum": {
+   "1": "Shelf <Shelf.front: 1>"
+  },
+  "str Enum strict": {
+   "open": "Status <Status.open: 'open'>"
+  },
+  "int | str": {
+   "42": "int 42",
+   "0042": "int 42",
+   "CASE-42": "str 'CASE-42'",
+   "4e2": "str '4e2'"
+  },
+  "str | int": {
+   "42": "str '42'"
+  },
+  "UUID | str": {
+   "12345678-1234-5678-1234-567812345678": "UUID UUID('12345678-1234-5678-1234-567812345678')",
+   "11111111111111111111111111111111": "UUID UUID('11111111-1111-1111-1111-111111111111')"
+  },
+  "date | str": {
+   "2026-12-28": "date datetime.date(2026, 12, 28)",
+   "1735344000": "date datetime.date(2024, 12, 28)"
+  },
+  "bool | str": {
+   "true": "bool True",
+   "no": "bool False",
+   "1": "bool True"
+  },
+  "int | None": {
+   "5": "int 5",
+   "": "422 int_parsing",
+   "null": "422 int_parsing"
+  },
+  "bool | int": {
+   "1": "bool True",
+   "0": "bool False",
+   "7": "int 7"
+  },
+  "int | float": {
+   "1": "int 1",
+   "1.0": "int 1"
+  },
+  "Decimal | str": {
+   "19.90": "Decimal Decimal('19.90')"
+  },
+  "Literal[1, 2]": {
+   "1": "422 literal_error"
+  },
+  "Literal['1'] | int": {
+   "1": "str '1'"
+  },
+  "bytes": {
+   "ab": "bytes b'ab'"
+  },
+  "str": {
+   "42": "str '42'"
+  }
+ },
+ "places for int | str = 42": {
+  "query": "int 42",
+  "path": "int 42",
+  "header": "int 42",
+  "cookie": "int 42",
+  "form": "int 42",
+  "json body": "str '42'"
+ },
+ "containers": {
+  "list and single": [
+   [
+    "1",
+    "2"
+   ],
+   3
+  ],
+  "model field": "3"
+ }
+}

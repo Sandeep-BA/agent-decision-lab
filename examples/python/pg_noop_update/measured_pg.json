@@ -1,0 +1,131 @@
+{
+ "server": "18.4",
+ "rows": 100000,
+ "really changed": 1000,
+ "update": {
+  "reported": "UPDATE 100000",
+  "wal_mb": 32.64,
+  "table_mb": [
+   6.07,
+   12.09
+  ],
+  "index_mb": [
+   2.26,
+   4.51
+  ],
+  "updated": 100000,
+  "hot": 0,
+  "unchanged row rewritten": true
+ },
+ "update, index on shelf": {
+  "reported": "UPDATE 100000",
+  "wal_mb": 39.79,
+  "table_mb": [
+   6.07,
+   12.09
+  ],
+  "index_mb": [
+   3.1,
+   6.18
+  ],
+  "updated": 100000,
+  "hot": 0,
+  "unchanged row rewritten": true
+ },
+ "update, fillfactor 50": {
+  "reported": "UPDATE 100000",
+  "wal_mb": 13.39,
+  "table_mb": [
+   12.27,
+   12.27
+  ],
+  "index_mb": [
+   2.26,
+   2.26
+  ],
+  "updated": 100000,
+  "hot": 100000,
+  "unchanged row rewritten": true
+ },
+ "update with guard": {
+  "reported": "UPDATE 1000",
+  "wal_mb": 0.39,
+  "table_mb": [
+   6.07,
+   6.13
+  ],
+  "index_mb": [
+   2.26,
+   2.29
+  ],
+  "updated": 1000,
+  "hot": 0,
+  "unchanged row rewritten": false
+ },
+ "update, skip trigger": {
+  "reported": "UPDATE 1000",
+  "wal_mb": 11.98,
+  "table_mb": [
+   6.07,
+   6.13
+  ],
+  "index_mb": [
+   2.26,
+   2.29
+  ],
+  "updated": 1000,
+  "hot": 0,
+  "unchanged row rewritten": false
+ },
+ "update sets synced_at, skip trigger": {
+  "reported": "UPDATE 100000",
+  "wal_mb": 38.26,
+  "table_mb": [
+   6.07,
+   12.09
+  ],
+  "index_mb": [
+   2.26,
+   4.51
+  ],
+  "updated": 100000,
+  "hot": 0,
+  "unchanged row rewritten": true
+ },
+ "upsert": {
+  "reported": "INSERT 0 100000",
+  "wal_mb": 38.25,
+  "table_mb": [
+   6.07,
+   12.09
+  ],
+  "index_mb": [
+   2.26,
+   4.51
+  ],
+  "updated": 100000,
+  "hot": 0,
+  "unchanged row rewritten": true
+ },
+ "upsert with guard": {
+  "reported": "INSERT 0 1000",
+  "wal_mb": 11.98,
+  "table_mb": [
+   6.07,
+   6.13
+  ],
+  "index_mb": [
+   2.26,
+   2.29
+  ],
+  "updated": 1000,
+  "hot": 0,
+  "unchanged row rewritten": false
+ },
+ "guarded upsert returning, unchanged": [],
+ "guarded upsert returning, changed": [
+  [
+   5000
+  ]
+ ]
+}

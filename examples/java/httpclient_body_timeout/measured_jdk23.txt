@@ -1,0 +1,9 @@
+java 23.0.2+7-58, request timeout 1000 ms, body takes about 3000 ms
+headers late, ofString              1100 ms  HttpTimeoutException                         
+ofString                            3500 ms  1966080 chars                                server sent the whole body
+ofByteArray                         3300 ms  1966080 bytes                                server sent the whole body
+ofFile                              3200 ms  1966080 bytes                                server sent the whole body
+discarding                          3100 ms  200                                          server sent the whole body
+ofInputStream                       3100 ms  headers after 0 ms, then 1966080 bytes       server sent the whole body
+sendAsync + orTimeout               1000 ms  TimeoutException                             server sent the whole body
+sendAsync, get(timeout), cancel     1000 ms  cancel returned true                         server write failed after 1100 ms
