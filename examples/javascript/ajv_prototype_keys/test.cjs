@@ -10,8 +10,9 @@ for (const s of ['unevaluatedProperties, oneOf', 'unevaluatedProperties, pattern
 }
 for (const s of ['additionalProperties, flat', 'unevaluatedProperties, flat', 'unevaluatedProperties, allOf'])
   for (const k of names) assert.equal(old.extra[s][k], 'rejected');
+for (const k of names) { assert.equal(old.standalone[k], 'accepted'); assert.equal(now.standalone[k], 'rejected'); }
 assert.equal(old.unique['["__proto__","__proto__"]'], 'accepted');
 assert.equal(now.unique['["__proto__","__proto__"]'], 'rejected');
 assert.match(older.unique['two equal objects with a toString key'], /^TypeError/);
 assert.match(old.after['template string'], /^TypeError/);
-console.log('ok: 4 groups of recorded results');
+console.log('ok: 5 groups of recorded results');

@@ -29,10 +29,10 @@ The recorded files: with 8.20.0 two of the five schemas accept the names of buil
 
 ## Tests
 
-`test.cjs` reads the recorded runs and checks the schemas, the unique arrays and the error in the template string.
+`test.cjs` reads the recorded runs and checks the schemas, the standalone code, the unique arrays and the error in the template string.
 
 ## Limitations
 
-- Draft 2020-12 build with strict mode off; other drafts and generated standalone code were not tested.
+- Draft 2020-12 build with strict mode off; other drafts were not tested.
 - The schemas are small examples; the names are a selection.
 - A rejected key says nothing about values in accepted keys.

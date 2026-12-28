@@ -50,6 +50,14 @@
   "[\"toString\"]": "accepted",
   "two equal objects with a toString key": "rejected"
  },
+ "standalone": {
+  "approved": "rejected",
+  "toString": "rejected",
+  "constructor": "rejected",
+  "hasOwnProperty": "rejected",
+  "valueOf": "rejected",
+  "__proto__": "rejected"
+ },
  "after": {
   "template string": "TypeError: Cannot convert object to primitive value",
   "JSON.stringify": "{\"case\":\"CASE-1\",\"toString\":\"x\"}"

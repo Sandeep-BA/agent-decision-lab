@@ -34,6 +34,13 @@ out.unique['["a","a"]'] = check(() => strings(['a', 'a']));
 out.unique['["__proto__","__proto__"]'] = check(() => strings(['__proto__', '__proto__']));
 out.unique['["toString"]'] = check(() => strings(['toString']));
 out.unique['two equal objects with a toString key'] = check(() => any(JSON.parse('[{"toString":"x"},{"toString":"x"}]')));
+// The same oneOf schema as standalone code, which projects generate at build time and commit.
+const standalone = req('ajv/dist/standalone').default;
+const source = new Ajv2020({ strict: false, code: { source: true } });
+const mod = { exports: {} };
+new Function('module', 'exports', 'require', standalone(source, source.compile(schemas['unevaluatedProperties, oneOf'])))(mod, mod.exports, req);
+const generated = mod.exports.default || mod.exports;
+out.standalone = Object.fromEntries(extras.map(k => [k, check(() => generated(JSON.parse(`{"case":"CASE-1","refund":1,${JSON.stringify(k)}:"x"}`)))]));
 const args = JSON.parse('{"case":"CASE-1","toString":"x"}');
 out.after = { 'template string': check(() => `${args}`), 'JSON.stringify': JSON.stringify(args) };
 console.log(JSON.stringify(out, null, 1));

@@ -50,6 +50,14 @@
   "[\"toString\"]": "accepted",
   "two equal objects with a toString key": "TypeError: a.toString is not a function"
  },
+ "standalone": {
+  "approved": "rejected",
+  "toString": "accepted",
+  "constructor": "accepted",
+  "hasOwnProperty": "accepted",
+  "valueOf": "accepted",
+  "__proto__": "accepted"
+ },
  "after": {
   "template string": "TypeError: Cannot convert object to primitive value",
   "JSON.stringify": "{\"case\":\"CASE-1\",\"toString\":\"x\"}"
