@@ -1,0 +1,115 @@
+{
+ "openai-agents": "0.30.0",
+ "python": "3.13.5",
+ "direct call, store keeps 4": {
+  "compact requests": 1,
+  "store before": [
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "sent items": [
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "previous_response_id": null,
+  "evicted items sent": [],
+  "store after": [
+   "compaction"
+  ]
+ },
+ "direct call, store keeps all": {
+  "compact requests": 1,
+  "store before": [
+   "question 1",
+   "answer 1",
+   "question 2",
+   "answer 2",
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "sent items": [
+   "question 1",
+   "answer 1",
+   "question 2",
+   "answer 2",
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "previous_response_id": null,
+  "evicted items sent": [],
+  "store after": [
+   "compaction"
+  ]
+ },
+ "direct call with previous_response_id, store keeps 4": {
+  "compact requests": 1,
+  "store before": [
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "sent items": null,
+  "previous_response_id": "resp_4",
+  "evicted items sent": [],
+  "store after": [
+   "compaction"
+  ]
+ },
+ "automatic after Runner.run, store keeps 4": {
+  "compact requests": 1,
+  "store before": [
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "sent items": [
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "previous_response_id": null,
+  "evicted items sent": [],
+  "store after": [
+   "compaction"
+  ]
+ },
+ "automatic after Runner.run, store keeps all": {
+  "compact requests": 1,
+  "store before": [
+   "question 1",
+   "answer 1",
+   "question 2",
+   "answer 2",
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "sent items": [
+   "question 1",
+   "answer 1",
+   "question 2",
+   "answer 2",
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "previous_response_id": null,
+  "evicted items sent": [],
+  "store after": [
+   "compaction"
+  ]
+ }
+}

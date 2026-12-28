@@ -1,0 +1,103 @@
+{
+ "fastapi": "0.169.1",
+ "fastmcp": "4.2.11",
+ "python": "3.13.5",
+ "client, no auth configured": {
+  "tools": {
+   "get_stock": [
+    "book"
+   ],
+   "close_case_fastapi_depends": [
+    "case",
+    "user"
+   ],
+   "close_case_mcp_depends": [
+    "case"
+   ],
+   "broken": [
+    "book"
+   ]
+  },
+  "get_stock without a key": 5,
+  "fastapi depends, user omitted": {
+   "error": false,
+   "text": "CASE-7 closed by nobody"
+  },
+  "fastapi depends, user sent": {
+   "error": false,
+   "text": "CASE-7 closed by Hansini"
+  },
+  "both depends, user omitted": {
+   "error": false,
+   "text": "CASE-7 closed by Geetha"
+  },
+  "both depends, user sent": {
+   "error": true,
+   "text": "1 validation error for call[close_case_mcp_depends]\nuser\n  Unexpected keyword argument [type=unexpected_keyword_argument, input_value='Hansini', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/unexpected_keyword_argument"
+  },
+  "broken": {
+   "error": true,
+   "text": "Error calling tool 'broken'"
+  }
+ },
+ "http, no auth configured": {
+  "GET /stock without key": 401,
+  "GET /stock with key": 200,
+  "openapi paths": [
+   "/stock/{book}"
+  ],
+  "POST /mcp localhost": 200,
+  "POST /mcp other host": 421,
+  "POST /mcp other origin": 403,
+  "GET /mcp": 405
+ },
+ "middleware saw": [
+  [
+   "GET",
+   "/stock/BOOK-1",
+   401
+  ],
+  [
+   "GET",
+   "/stock/BOOK-1",
+   200
+  ],
+  [
+   "GET",
+   "/openapi.json",
+   200
+  ],
+  [
+   "POST",
+   "/mcp",
+   200
+  ],
+  [
+   "POST",
+   "/mcp",
+   421
+  ],
+  [
+   "POST",
+   "/mcp",
+   403
+  ],
+  [
+   "GET",
+   "/mcp",
+   405
+  ]
+ ],
+ "http, auth configured": {
+  "GET /stock without key": 401,
+  "GET /stock with key": 200,
+  "openapi paths": [
+   "/stock/{book}"
+  ],
+  "POST /mcp localhost": 401,
+  "POST /mcp other host": 421,
+  "POST /mcp other origin": 403,
+  "GET /mcp": 405
+ },
+ "client with token": 5
+}

@@ -1,0 +1,122 @@
+{
+ "fastapi": "0.168.5",
+ "pydantic": "2.14.4",
+ "python": "3.13.5",
+ "query": {
+  "int": {
+   "5": "int 5",
+   " 5 ": "int 5",
+   "5.0": "int 5",
+   "1_000": "int 1000"
+  },
+  "int strict": {
+   "5": "422 int_type"
+  },
+  "float strict": {
+   "2.5": "422 float_type"
+  },
+  "bool": {
+   "1": "bool True",
+   "yes": "bool True"
+  },
+  "bool strict": {
+   "true": "422 bool_type",
+   "1": "422 bool_type"
+  },
+  "Decimal strict": {
+   "19.90": "422 is_instance_of"
+  },
+  "date": {
+   "2026-12-28": "date datetime.date(2026, 12, 28)"
+  },
+  "date strict": {
+   "2026-12-28": "422 date_type"
+  },
+  "datetime strict": {
+   "2026-12-28T10:00:00": "422 datetime_type",
+   "2026-12-28": "422 datetime_type"
+  },
+  "UUID strict": {
+   "12345678-1234-5678-1234-567812345678": "422 is_instance_of"
+  },
+  "timedelta": {
+   "PT5M": "timedelta datetime.timedelta(seconds=300)",
+   "300": "422 time_delta_parsing"
+  },
+  "IntEnum": {
+   "1": "Shelf <Shelf.front: 1>"
+  },
+  "str Enum strict": {
+   "open": "422 is_instance_of"
+  },
+  "int | str": {
+   "42": "str '42'",
+   "0042": "str '0042'",
+   "CASE-42": "str 'CASE-42'",
+   "4e2": "str '4e2'"
+  },
+  "str | int": {
+   "42": "str '42'"
+  },
+  "UUID | str": {
+   "12345678-1234-5678-1234-567812345678": "str '12345678-1234-5678-1234-567812345678'",
+   "11111111111111111111111111111111": "str '11111111111111111111111111111111'"
+  },
+  "date | str": {
+   "2026-12-28": "str '2026-12-28'",
+   "1735344000": "str '1735344000'"
+  },
+  "bool | str": {
+   "true": "str 'true'",
+   "no": "str 'no'",
+   "1": "str '1'"
+  },
+  "int | None": {
+   "5": "int 5",
+   "": "422 int_parsing",
+   "null": "422 int_parsing"
+  },
+  "bool | int": {
+   "1": "bool True",
+   "0": "bool False",
+   "7": "int 7"
+  },
+  "int | float": {
+   "1": "int 1",
+   "1.0": "int 1"
+  },
+  "Decimal | str": {
+   "19.90": "str '19.90'"
+  },
+  "Literal[1, 2]": {
+   "1": "422 literal_error"
+  },
+  "Literal['1'] | int": {
+   "1": "str '1'"
+  },
+  "bytes": {
+   "ab": "bytes b'ab'"
+  },
+  "str": {
+   "42": "str '42'"
+  }
+ },
+ "places for int | str = 42": {
+  "query": "str '42'",
+  "path": "str '42'",
+  "header": "str '42'",
+  "cookie": "str '42'",
+  "form": "str '42'",
+  "json body": "str '42'"
+ },
+ "containers": {
+  "list and single": [
+   [
+    "1",
+    "2"
+   ],
+   "3"
+  ],
+  "model field": "3"
+ }
+}

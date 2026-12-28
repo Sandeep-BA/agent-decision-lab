@@ -1,0 +1,57 @@
+{
+ "ajv": "8.20.0",
+ "fast-deep-equal": "3.1.3",
+ "node": "v22.17.0",
+ "extra": {
+  "additionalProperties, flat": {
+   "approved": "rejected",
+   "toString": "rejected",
+   "constructor": "rejected",
+   "hasOwnProperty": "rejected",
+   "valueOf": "rejected",
+   "__proto__": "rejected"
+  },
+  "unevaluatedProperties, flat": {
+   "approved": "rejected",
+   "toString": "rejected",
+   "constructor": "rejected",
+   "hasOwnProperty": "rejected",
+   "valueOf": "rejected",
+   "__proto__": "rejected"
+  },
+  "unevaluatedProperties, allOf": {
+   "approved": "rejected",
+   "toString": "rejected",
+   "constructor": "rejected",
+   "hasOwnProperty": "rejected",
+   "valueOf": "rejected",
+   "__proto__": "rejected"
+  },
+  "unevaluatedProperties, oneOf": {
+   "approved": "rejected",
+   "toString": "accepted",
+   "constructor": "accepted",
+   "hasOwnProperty": "accepted",
+   "valueOf": "accepted",
+   "__proto__": "accepted"
+  },
+  "unevaluatedProperties, patternProperties": {
+   "approved": "rejected",
+   "toString": "accepted",
+   "constructor": "accepted",
+   "hasOwnProperty": "accepted",
+   "valueOf": "accepted",
+   "__proto__": "accepted"
+  }
+ },
+ "unique": {
+  "[\"a\",\"a\"]": "rejected",
+  "[\"__proto__\",\"__proto__\"]": "accepted",
+  "[\"toString\"]": "accepted",
+  "two equal objects with a toString key": "TypeError: a.toString is not a function"
+ },
+ "after": {
+  "template string": "TypeError: Cannot convert object to primitive value",
+  "JSON.stringify": "{\"case\":\"CASE-1\",\"toString\":\"x\"}"
+ }
+}

@@ -1,0 +1,21 @@
+encodeURIComponent	C++ basics	C%2B%2B%20basics
+encodeURI	C++ basics	C++%20basics
+URLSearchParams	C++ basics	C%2B%2B+basics
+url.search = ...	C++ basics	C++%20basics
+encodeURIComponent	2026-12-28T10:00:00+05:30	2026-12-28T10%3A00%3A00%2B05%3A30
+encodeURI	2026-12-28T10:00:00+05:30	2026-12-28T10:00:00+05:30
+URLSearchParams	2026-12-28T10:00:00+05:30	2026-12-28T10%3A00%3A00%2B05%3A30
+url.search = ...	2026-12-28T10:00:00+05:30	2026-12-28T10:00:00+05:30
+encodeURIComponent	50% off	50%25%20off
+encodeURI	50% off	50%25%20off
+URLSearchParams	50% off	50%25+off
+url.search = ...	50% off	50%%20off
+decodeURIComponent	a+b	a+b
+URLSearchParams.get	a+b	a b
+querystring.parse	a+b	a b
+decodeURIComponent	a%20b	a b
+URLSearchParams.get	a%20b	a b
+querystring.parse	a%20b	a b
+decodeURIComponent	a%2Bb	a+b
+URLSearchParams.get	a%2Bb	a+b
+querystring.parse	a%2Bb	a+b

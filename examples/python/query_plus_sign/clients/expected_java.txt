@@ -1,0 +1,12 @@
+URLEncoder.encode	C++ basics	C%2B%2B+basics
+new URI(parts)	C++ basics	C++%20basics
+URLEncoder.encode	2026-12-28T10:00:00+05:30	2026-12-28T10%3A00%3A00%2B05%3A30
+new URI(parts)	2026-12-28T10:00:00+05:30	2026-12-28T10:00:00+05:30
+URLEncoder.encode	50% off	50%25+off
+new URI(parts)	50% off	50%25%20off
+URLDecoder.decode	a+b	a b
+URI.getQuery	a+b	a+b
+URLDecoder.decode	a%20b	a b
+URI.getQuery	a%20b	a b
+URLDecoder.decode	a%2Bb	a+b
+URI.getQuery	a%2Bb	a+b

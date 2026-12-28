@@ -1,0 +1,14 @@
+quote C%2B%2B%20basics | quote_plus C%2B%2B+basics | urlencode q=C%2B%2B+basics
+parse_qs {'a+b': 'a b', 'a%20b': 'a b', 'a%2Bb': 'a+b'} | unquote {'a+b': 'a+b', 'a%20b': 'a b', 'a%2Bb': 'a+b'}
+pasted   -> form     ["'2026-12-28T10:00:00 05:30'", "'C   basics'", 'ok', "'a+b'", 'ok']
+pasted   -> percent  ['ok', 'ok', 'ok', "'a+b'", 'ok']
+percent  -> form     ['ok', 'ok', 'ok', 'ok', 'ok']
+percent  -> percent  ['ok', 'ok', 'ok', 'ok', 'ok']
+form     -> form     ['ok', 'ok', 'ok', 'ok', 'ok']
+form     -> percent  ['ok', "'C+++basics'", "'50%+off'", 'ok', 'ok']
+wrong of 150 : 46
+gateway none             wrong 0 of 10; raw signature broken 0
+gateway percent_to_form  wrong 2 of 10; raw signature broken 4
+gateway form_to_percent  wrong 0 of 10; raw signature broken 2
+gateway form_to_form     wrong 0 of 10; raw signature broken 2
+gateway decodes          wrong 6 of 10; raw signature broken 8

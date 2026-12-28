@@ -1,0 +1,18 @@
+ollama 0.40.26 | first answers [tasks, valid, correct] {'qwen2.5:0.5b-instruct': [12, 1, 1], 'qwen2.5:1.5b': [12, 1, 1], 'llama3.2:latest': [12, 9, 6]}
+one step [failed, valid, correct] {'clean in code': [25, 12, 6], 'schema, one call': [25, 12, 7]}
+qwen2.5:0.5b-instruct    same request     {'failed': 11, 'attempts': 33, 'same text': 27, 'valid': 0, 'correct': 0}
+qwen2.5:0.5b-instruct    new seed         {'failed': 11, 'attempts': 33, 'same text': 27, 'valid': 0, 'correct': 0}
+qwen2.5:0.5b-instruct    temperature 0.7  {'failed': 11, 'attempts': 31, 'same text': 6, 'valid': 1, 'correct': 0}
+qwen2.5:0.5b-instruct    send the error   {'failed': 11, 'attempts': 27, 'same text': 9, 'valid': 3, 'correct': 0}
+all                      same request     {'failed': 25, 'attempts': 73, 'same text': 66, 'valid': 1, 'correct': 1}
+all                      new seed         {'failed': 25, 'attempts': 73, 'same text': 66, 'valid': 1, 'correct': 1}
+all                      temperature 0.7  {'failed': 25, 'attempts': 71, 'same text': 32, 'valid': 9, 'correct': 3}
+all                      send the error   {'failed': 25, 'attempts': 65, 'same text': 45, 'valid': 5, 'correct': 1}
+qwen2.5:1.5b             same request     {'failed': 11, 'attempts': 31, 'same text': 30, 'valid': 1, 'correct': 1}
+qwen2.5:1.5b             new seed         {'failed': 11, 'attempts': 31, 'same text': 30, 'valid': 1, 'correct': 1}
+qwen2.5:1.5b             temperature 0.7  {'failed': 11, 'attempts': 31, 'same text': 23, 'valid': 7, 'correct': 2}
+qwen2.5:1.5b             send the error   {'failed': 11, 'attempts': 33, 'same text': 33, 'valid': 0, 'correct': 0}
+llama3.2:latest          same request     {'failed': 3, 'attempts': 9, 'same text': 9, 'valid': 0, 'correct': 0}
+llama3.2:latest          new seed         {'failed': 3, 'attempts': 9, 'same text': 9, 'valid': 0, 'correct': 0}
+llama3.2:latest          temperature 0.7  {'failed': 3, 'attempts': 9, 'same text': 3, 'valid': 1, 'correct': 1}
+llama3.2:latest          send the error   {'failed': 3, 'attempts': 5, 'same text': 3, 'valid': 2, 'correct': 1}

@@ -1,0 +1,832 @@
+{
+ "ollama": "0.40.26",
+ "retries": 3,
+ "runs": [
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 0,
+   "first": "{\n  \"case\": \"damaged\",\n  \"reason\": \"bent covers\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}",
+   "problems": [
+    "case must look like CASE-1234",
+    "reason must be one of damaged, late, wrong_item, other"
+   ],
+   "retries": {
+    "same request": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}"
+    ],
+    "new seed": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}"
+    ],
+    "temperature 0.7": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"bent covers\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"bent covers\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```"
+    ],
+    "send the error": [
+     "{\n  \"case\": \"CASE-1234\",\n  \"reason\": \"other\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}"
+    ]
+   },
+   "schema": "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 1,
+   "first": "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"lost\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"book\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"lost\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 2,
+   "first": "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"11/12/2026\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"late\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"5103\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 3,
+   "first": "{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes were soaked\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}",
+   "problems": [
+    "case must look like CASE-1234",
+    "reason must be one of damaged, late, wrong_item, other"
+   ],
+   "retries": {
+    "same request": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes were soaked\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes were soaked\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes were soaked\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}"
+    ],
+    "new seed": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes were soaked\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes were soaked\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes were soaked\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}"
+    ],
+    "temperature 0.7": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes were soaked\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"all three volumes were soaked\",\n  \"date\": \"14 Dec 2026\",\n  \"books\": 3\n}\n```"
+    ],
+    "send the error": [
+     "{\n  \"case\": \"CASE-1234\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}"
+    ]
+   },
+   "schema": "{\n  \"case\": \"damaged\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 4,
+   "first": "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}"
+    ],
+    "new seed": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}"
+    ],
+    "temperature 0.7": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}\n```"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}\n```",
+     "```json\n{\n  \"case\": \"wrong_item\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}\n```",
+     "```json\n{\n  \"case\": \"wrong_item\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-31\",\n  \"books\": 12\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 5,
+   "first": "{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}",
+   "problems": []
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 6,
+   "first": "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"torn pages\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 7,
+   "first": "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"hardcover and paperback are different\",\n  \"date\": \"2026-12-20\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"paperback received hardcover\",\n  \"date\": \"2026-12-20\",\n  \"books\": 5108\n}\n```",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"hardcover is not the paperback\",\n  \"date\": \"2026-12-20\",\n  \"books\": 0\n}\n```"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 8,
+   "first": "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}",
+   "problems": [
+    "date must be YYYY-MM-DD"
+   ],
+   "retries": {
+    "same request": [
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}",
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}",
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}"
+    ],
+    "new seed": [
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}",
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}",
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}"
+    ],
+    "temperature 0.7": [
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}"
+    ],
+    "send the error": [
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"late\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}",
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}",
+     "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"21-12-2026\",\n  \"books\": 6\n}"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2126-12-21\",\n  \"books\": 6\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 9,
+   "first": "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}",
+   "problems": [
+    "case must look like CASE-1234"
+   ],
+   "retries": {
+    "same request": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}"
+    ],
+    "new seed": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}"
+    ],
+    "temperature 0.7": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```"
+    ],
+    "send the error": [
+     "{\n  \"case\": \"CASE-1234\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}"
+    ]
+   },
+   "schema": "{\n  \"case\": \"damaged\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 10,
+   "first": "{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}",
+   "problems": [
+    "case must look like CASE-1234"
+   ],
+   "retries": {
+    "same request": [
+     "{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}"
+    ],
+    "new seed": [
+     "{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}"
+    ],
+    "temperature 0.7": [
+     "{\n  \"case\": \"7 December 2026\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}",
+     "```json\n{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```"
+    ],
+    "send the error": [
+     "{\n  \"case\": \"1234\",\n  \"reason\": \"other\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"1234\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}",
+     "{\n  \"case\": \"1234\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}"
+    ]
+   },
+   "schema": "{\n  \"case\": \"5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}"
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "task": 11,
+   "first": "{\n  \"case\": \"damaged\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}",
+   "problems": [
+    "case must look like CASE-1234",
+    "reason must be one of damaged, late, wrong_item, other"
+   ],
+   "retries": {
+    "same request": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}"
+    ],
+    "new seed": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}"
+    ],
+    "temperature 0.7": [
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}",
+     "{\n  \"case\": \"damaged\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}",
+     "```json\n{\n  \"case\": \"damaged\",\n  \"reason\": \"spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```"
+    ],
+    "send the error": [
+     "{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}",
+     "{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}",
+     "{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"the spine of one of the ten books broke\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}"
+    ]
+   },
+   "schema": "{\n  \"case\": \"damaged\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 0,
+   "first": "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```",
+     "{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5101\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-03\",\n  \"books\": 2\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 1,
+   "first": "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5102\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-09\",\n  \"books\": 1\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 2,
+   "first": "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5103\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-11-12\",\n  \"books\": 1\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 3,
+   "first": "```json\n{\n  \"case\": \"CASE-5104\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "{\n  \"case\": \"CASE-5104\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}"
+    ],
+    "new seed": [
+     "{\n  \"case\": \"CASE-5104\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}"
+    ],
+    "temperature 0.7": [
+     "{\n  \"case\": \"CASE-5104\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5104\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5104\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5104\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5104\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 4,
+   "first": "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```",
+     "{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5105\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-01\",\n  \"books\": 12\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 5,
+   "first": "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5106\",\n  \"reason\": \"late\",\n  \"date\": \"2026-12-05\",\n  \"books\": 4\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 6,
+   "first": "{\n  \"case\": \"CASE-5107\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-18\",\n  \"books\": 2\n}",
+   "problems": []
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 7,
+   "first": "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5108\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-20\",\n  \"books\": 1\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 8,
+   "first": "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5109\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-21\",\n  \"books\": 5\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 9,
+   "first": "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```",
+     "{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5110\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-22\",\n  \"books\": 3\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 10,
+   "first": "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5111\",\n  \"reason\": \"wrong_item\",\n  \"date\": \"2026-12-07\",\n  \"books\": 2\n}"
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "task": 11,
+   "first": "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```",
+   "problems": [
+    "the answer is not a single JSON object"
+   ],
+   "retries": {
+    "same request": [
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```"
+    ],
+    "new seed": [
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```"
+    ],
+    "temperature 0.7": [
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```",
+     "{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}"
+    ],
+    "send the error": [
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```",
+     "```json\n{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}\n```"
+    ]
+   },
+   "schema": "{\n  \"case\": \"CASE-5112\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-23\",\n  \"books\": 10\n}"
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 0,
+   "first": "{\"case\": \"CASE-5101\", \"reason\": \"damaged\", \"date\": \"2026-12-03\", \"books\": 2}",
+   "problems": []
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 1,
+   "first": "{\"case\": \"CASE-5102\", \"reason\": \"late\", \"date\": \"2026-12-09\", \"books\": 1}",
+   "problems": []
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 2,
+   "first": "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"11/12/2026\", \"books\": 1}",
+   "problems": [
+    "date must be YYYY-MM-DD"
+   ],
+   "retries": {
+    "same request": [
+     "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"11/12/2026\", \"books\": 1}",
+     "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"11/12/2026\", \"books\": 1}",
+     "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"11/12/2026\", \"books\": 1}"
+    ],
+    "new seed": [
+     "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"11/12/2026\", \"books\": 1}",
+     "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"11/12/2026\", \"books\": 1}",
+     "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"11/12/2026\", \"books\": 1}"
+    ],
+    "temperature 0.7": [
+     "{\"case\":\"CASE-5103\",\"reason\":\"wrong_item\",\"date\":\"11/12/2026\",\"books\":1}",
+     "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"11/12/2026\", \"books\": 1}",
+     "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"11/12/2026\", \"books\": 1}"
+    ],
+    "send the error": [
+     "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"2026-11-12\", \"books\": 1}"
+    ]
+   },
+   "schema": "{\"case\": \"CASE-5103\", \"reason\": \"wrong_item\", \"date\": \"1112-12-26\", \"books\": 1}"
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 3,
+   "first": "{\"case\": \"case-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}",
+   "problems": [
+    "case must look like CASE-1234"
+   ],
+   "retries": {
+    "same request": [
+     "{\"case\": \"case-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}",
+     "{\"case\": \"case-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}",
+     "{\"case\": \"case-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}"
+    ],
+    "new seed": [
+     "{\"case\": \"case-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}",
+     "{\"case\": \"case-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}",
+     "{\"case\": \"case-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}"
+    ],
+    "temperature 0.7": [
+     "{\"case\":\"case-5104\",\"reason\":\"damaged\",\"date\":\"2026-12-14\",\"books\":3}",
+     "{\"case\": \"case-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}",
+     "{\n  \"case\": \"case-5104\",\n  \"reason\": \"damaged\",\n  \"date\": \"2026-12-14\",\n  \"books\": 3\n}"
+    ],
+    "send the error": [
+     "{\"case\": \"CASE-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}"
+    ]
+   },
+   "schema": "{\"case\": \"case-5104\", \"reason\": \"damaged\", \"date\": \"2026-12-14\", \"books\": 3}"
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 4,
+   "first": "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}",
+   "problems": [
+    "reason must be one of damaged, late, wrong_item, other"
+   ],
+   "retries": {
+    "same request": [
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}",
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}",
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}"
+    ],
+    "new seed": [
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}",
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}",
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}"
+    ],
+    "temperature 0.7": [
+     "{\"case\":\"CASE-5105\",\"reason\":\"change_invoice_address\",\"date\":\"2026-12-01\",\"books\":12}",
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_address\", \"date\": \"2026-12-01\", \"books\": 12}",
+     "{\"case\":\"CASE-5105\",\"reason\":\"other\",\"date\":\"2026-12-01\",\"books\":12}"
+    ],
+    "send the error": [
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}",
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}",
+     "{\"case\": \"CASE-5105\", \"reason\": \"change_invoice_address\", \"date\": \"2026-12-01\", \"books\": 12}"
+    ]
+   },
+   "schema": "{\"case\": \"CASE-5105\", \"reason\": \"other\", \"date\": \"2026-12-01\", \"books\": 12}"
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 5,
+   "first": "{\"case\": \"CASE-5106\", \"reason\": \"late\", \"date\": \"2026-12-05\", \"books\": 4}",
+   "problems": []
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 6,
+   "first": "{\"case\": \"CASE-5107\", \"reason\": \"damaged\", \"date\": \"2026-12-18\", \"books\": 1}",
+   "problems": []
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 7,
+   "first": "{\"case\": \"CASE-5108\", \"reason\": \"wrong_item\", \"date\": \"2026-12-20\", \"books\": 1}",
+   "problems": []
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 8,
+   "first": "{\"case\": \"CASE-5109\", \"reason\": \"late\", \"date\": \"2026-12-21\", \"books\": 5}",
+   "problems": []
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 9,
+   "first": "{\"case\": \"CASE-5110\", \"reason\": \"other\", \"date\": \"2026-12-22\", \"books\": 3}",
+   "problems": []
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 10,
+   "first": "{\"case\": \"CASE-5111\", \"reason\": \"wrong_item\", \"date\": \"2026-12-07\", \"books\": 2}",
+   "problems": []
+  },
+  {
+   "model": "llama3.2:latest",
+   "task": 11,
+   "first": "{\"case\": \"CASE-5112\", \"reason\": \"damaged\", \"date\": \"2026-12-23\", \"books\": 10}",
+   "problems": []
+  }
+ ]
+}

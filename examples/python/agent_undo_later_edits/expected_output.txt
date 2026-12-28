@@ -1,0 +1,10 @@
+restore_record  {'settings': 54, 'with a wrong field': 52, 'wrong fields': 117, 'questions': 0}
+restore_fields  {'settings': 54, 'with a wrong field': 50, 'wrong fields': 90, 'questions': 0}
+inverse         {'settings': 54, 'with a wrong field': 42, 'wrong fields': 54, 'questions': 0}
+value_check     {'settings': 54, 'with a wrong field': 18, 'wrong fields': 18, 'questions': 90}
+version_check   {'settings': 54, 'with a wrong field': 0, 'wrong fields': 0, 'questions': 108}
+replay          {'settings': 54, 'with a wrong field': 0, 'wrong fields': 0, 'questions': 0}
+untouched since {'amount': 20, 'priority': 'normal', 'labels': ['refund'], 'owner': 'Geetha'}
+confirm, value check {'amount': 'right', 'priority': 'wrong', 'labels': 'right', 'owner': 'right'}
+confirm, version check {'amount': 'right', 'priority': 'asked', 'labels': 'right', 'owner': 'right'}
+amount +5, inverse 25 ; amount set 50, inverse 40
