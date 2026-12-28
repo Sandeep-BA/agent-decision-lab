@@ -19,6 +19,15 @@ class CompactionTest(unittest.TestCase):
         self.assertEqual(OLD[AUTO], NEW[AUTO])
         self.assertEqual(OLD[AUTO]["evicted items sent"], [])
 
+    def test_a_masking_store(self):
+        case = "direct call, store masks answers"
+        self.assertIn("answer 4", OLD[case]["sent items"])
+        self.assertNotIn("answer 4", OLD[case]["store before"])
+        self.assertEqual(NEW[case]["compact requests"], 0)
+        for doc in (OLD, NEW):
+            for c in ("direct call from a new wrapper, store masks answers", "direct call from a new wrapper, store keeps 4"):
+                self.assertEqual(doc[c]["sent items"], doc[c]["store before"])
+
     def test_the_response_id_path_sends_no_items(self):
         for doc in (OLD, NEW):
             r = doc["direct call with previous_response_id, store keeps 4"]

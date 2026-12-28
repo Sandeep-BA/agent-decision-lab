@@ -73,6 +73,77 @@
    "compaction"
   ]
  },
+ "direct call from a new wrapper, store keeps 4": {
+  "compact requests": 1,
+  "store before": [
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "sent items": [
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "previous_response_id": null,
+  "evicted items sent": [],
+  "store after": [
+   "compaction"
+  ]
+ },
+ "direct call, store masks answers": {
+  "compact requests": 1,
+  "store before": [
+   "question 3",
+   "[masked] 3",
+   "question 4",
+   "[masked] 4"
+  ],
+  "sent items": [
+   "question 1",
+   "[masked] 1",
+   "question 2",
+   "answer 2",
+   "question 3",
+   "answer 3",
+   "question 4",
+   "answer 4"
+  ],
+  "previous_response_id": null,
+  "evicted items sent": [
+   "question 1",
+   "[masked] 1",
+   "question 2",
+   "answer 2",
+   "answer 3",
+   "answer 4"
+  ],
+  "store after": [
+   "compaction"
+  ]
+ },
+ "direct call from a new wrapper, store masks answers": {
+  "compact requests": 1,
+  "store before": [
+   "question 3",
+   "[masked] 3",
+   "question 4",
+   "[masked] 4"
+  ],
+  "sent items": [
+   "question 3",
+   "[masked] 3",
+   "question 4",
+   "[masked] 4"
+  ],
+  "previous_response_id": null,
+  "evicted items sent": [],
+  "store after": [
+   "compaction"
+  ]
+ },
  "automatic after Runner.run, store keeps 4": {
   "compact requests": 1,
   "store before": [

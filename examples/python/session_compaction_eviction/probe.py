@@ -42,6 +42,13 @@ class TrimmedStore(SessionABC):
         self.items = []
 
 
+class MaskingStore(TrimmedStore):
+    """A store that masks a word in answers before it saves them, as a rule about personal data would."""
+
+    async def add_items(self, items):
+        await super().add_items([{**i, "content": i["content"].replace("answer", "[masked]")} if i.get("role") == "assistant" else i for i in items])
+
+
 class RecordingClient:
     """Stands in for the OpenAI client. Records each compact request and returns one compaction item."""
 
@@ -91,9 +98,9 @@ def report(client, in_store, store):
             "evicted items sent": [c for c in sent or [] if c not in in_store], "store after": [text_of(i) for i in store.items]}
 
 
-async def direct(keep, mode="input"):
+async def direct(keep, mode="input", kind=TrimmedStore, new_wrapper=False):
     """The application calls run_compaction() itself. The decision hook looked once at an early turn."""
-    store, client, ready = TrimmedStore(keep), RecordingClient(), {"go": False}
+    store, client, ready = kind(keep), RecordingClient(), {"go": False}
     session = wrap(store, client, mode, lambda ctx: ready["go"])
     for n in (1, 2, 3, 4):
         await session.add_items([{"role": "user", "content": f"question {n}"}, {"role": "assistant", "content": f"answer {n}"}])
@@ -101,6 +108,8 @@ async def direct(keep, mode="input"):
             await session.run_compaction({"response_id": "resp_1"} if mode != "input" else None)
     in_store = [text_of(i) for i in store.items]
     ready["go"] = True
+    if new_wrapper:
+        session = wrap(store, client, mode, lambda ctx: True)
     await session.run_compaction({"response_id": "resp_4"} if mode != "input" else None)
     return report(client, in_store, store)
 
@@ -129,6 +138,9 @@ async def main():
     out = {"openai-agents": version("openai-agents"), "python": sys.version.split()[0],
            "direct call, store keeps 4": await direct(4), "direct call, store keeps all": await direct(0),
            "direct call with previous_response_id, store keeps 4": await direct(4, "previous_response_id"),
+           "direct call from a new wrapper, store keeps 4": await direct(4, new_wrapper=True),
+           "direct call, store masks answers": await direct(4, kind=MaskingStore),
+           "direct call from a new wrapper, store masks answers": await direct(4, kind=MaskingStore, new_wrapper=True),
            "automatic after Runner.run, store keeps 4": await automatic(4), "automatic after Runner.run, store keeps all": await automatic(0)}
     print(json.dumps(out, indent=1))
 

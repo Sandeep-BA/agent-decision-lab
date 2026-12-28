@@ -25,11 +25,11 @@ python probe.py
 
 ## Expected output
 
-The two recorded files: a direct `run_compaction()` call sent eight items in 0.29.0, four of them already evicted, and the four stored items in 0.30.0. Automatic compaction after `Runner.run()` sent four in both.
+The two recorded files: a direct `run_compaction()` call sent eight items in 0.29.0, four of them already evicted, and the four stored items in 0.30.0. Automatic compaction after `Runner.run()` sent four in both. If the store masks text while saving, 0.29.0 sent the unmasked text and 0.30.0 sent no request.
 
 ## Tests
 
-Four tests read the recorded runs: the direct call in both versions, the automatic path, and the response ID path.
+Five tests read the recorded runs: the direct call in both versions, the automatic path, a store that masks text, and the response ID path.
 
 ## Limitations
 
