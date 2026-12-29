@@ -2,7 +2,7 @@
 
 **Author: Sandeep Belgavi**
 
-Companion to the guide *A Misplaced = in Base64 Fooled node-forge but Not the Hash* on aicassindra.com
+Companion to the guide *A Misplaced = Changed What node-forge Read but Not the Hash* on aicassindra.com
 (https://aicassindra.com/blogs/security/node_forge_1_4_6_base64_certificate.html).
 
 `probe.cjs` decodes a synthetic record of 24 bytes from base64 text with a misplaced `=` and compares the values and three digests. Four recorded versions of node-forge are included. `strict.cjs` is a decoder that accepts only the normal spelling.
