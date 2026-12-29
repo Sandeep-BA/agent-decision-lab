@@ -1,0 +1,79 @@
+{
+ "langchain-core": "1.9.8",
+ "round_trip": {
+  "answer": {
+   "equal": true,
+   "additional_kwargs": [],
+   "changed_fields": []
+  },
+  "answer with an invalid tool call": {
+   "equal": true,
+   "additional_kwargs": [],
+   "changed_fields": []
+  },
+  "human": {
+   "equal": true,
+   "additional_kwargs": [],
+   "changed_fields": []
+  },
+  "human with example": {
+   "equal": true,
+   "additional_kwargs": [],
+   "changed_fields": []
+  },
+  "tool result": {
+   "equal": true,
+   "additional_kwargs": [],
+   "changed_fields": []
+  }
+ },
+ "tokens": {
+  "before": 300,
+  "after convert_to_messages": 300,
+  "after messages_from_dict": 300
+ },
+ "invalid tool calls after conversion": 1,
+ "converted twice": 300,
+ "inputs": {
+  "role assistant with usage": {
+   "usage_metadata": {
+    "input_tokens": 120,
+    "output_tokens": 30,
+    "total_tokens": 150
+   },
+   "additional_kwargs": {}
+  },
+  "usage with only a total": {
+   "error": "ValidationError",
+   "about": [
+    "usage_metadata.input_tokens"
+   ]
+  },
+  "usage as text": {
+   "error": "ValidationError",
+   "about": [
+    "usage_metadata"
+   ]
+  },
+  "usage null": {
+   "usage_metadata": null,
+   "additional_kwargs": {}
+  },
+  "unknown key": {
+   "usage_metadata": null,
+   "additional_kwargs": {
+    "case": "CASE-2001"
+   }
+  },
+  "saved with nested usage": {
+   "usage_metadata": null,
+   "additional_kwargs": {
+    "usage_metadata": {
+     "input_tokens": 120,
+     "output_tokens": 30,
+     "total_tokens": 150
+    }
+   }
+  }
+ }
+}

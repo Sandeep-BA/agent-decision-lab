@@ -1,0 +1,46 @@
+amount 100 weights [1, 1, 1]
+  round_each        [33, 33, 33]  sum 99  WRONG SUM
+  round_last        [33, 33, 34]  sum 100
+  floor_last        [33, 33, 34]  sum 100
+  largest_remainder [34, 33, 33]  sum 100
+  cumulative        [33, 34, 33]  sum 100
+amount 2 weights [1, 1, 1, 1]
+  round_each        [1, 1, 1, 1]  sum 4  WRONG SUM
+  round_last        [1, 1, 1, -1]  sum 2  NEGATIVE
+  floor_last        [0, 0, 0, 2]  sum 2
+  largest_remainder [1, 1, 0, 0]  sum 2
+  cumulative        [1, 0, 1, 0]  sum 2
+amount 1000 weights [30, 30, 25, 15]
+  round_each        [300, 300, 250, 150]  sum 1000
+  round_last        [300, 300, 250, 150]  sum 1000
+  floor_last        [300, 300, 250, 150]  sum 1000
+  largest_remainder [300, 300, 250, 150]  sum 1000
+  cumulative        [300, 300, 250, 150]  sum 1000
+amount 101 weights [5, 3, 2, 1]
+  round_each        [46, 28, 18, 9]  sum 101
+  round_last        [46, 28, 18, 9]  sum 101
+  floor_last        [45, 27, 18, 11]  sum 101
+  largest_remainder [46, 28, 18, 9]  sum 101
+  cumulative        [46, 27, 19, 9]  sum 101
+grid 45000 splits
+  round_each        wrong sum  21812  negative part      0  a part off by one or more      0
+  round_last        wrong sum      0  negative part     79  a part off by one or more   3256
+  floor_last        wrong sum      0  negative part      0  a part off by one or more  28965
+  largest_remainder wrong sum      0  negative part      0  a part off by one or more      0
+  cumulative        wrong sum      0  negative part      0  a part off by one or more      0
+order of the lines
+  round_each        [33, 33, 33] and for weights 3, 1, 1 / 1, 1, 3: [4, 1, 1] [1, 1, 4]
+  round_last        [33, 33, 34] and for weights 3, 1, 1 / 1, 1, 3: [4, 1, 2] [1, 1, 5]
+  floor_last        [33, 33, 34] and for weights 3, 1, 1 / 1, 1, 3: [4, 1, 2] [1, 1, 5]
+  largest_remainder [34, 33, 33] and for weights 3, 1, 1 / 1, 1, 3: [4, 2, 1] [2, 1, 4]
+  cumulative        [33, 34, 33] and for weights 3, 1, 1 / 1, 1, 3: [4, 2, 1] [1, 2, 4]
+one more unit can shrink a part: weights 1, 3, 3 with amount 3 and 4: [1, 1, 1] [0, 2, 2]
+  largest_remainder 123 of 7375 steps
+  cumulative        1039 of 7375 steps
+ten amounts of 10 over three equal lines: [40, 30, 30]  one amount of 100: [34, 33, 33]
+give back a share of 100 for 3 units, one at a time
+  per_unit      [33, 33, 33]  sum 99
+  running_total [33, 34, 33]  sum 100
+give back a share of 50 for 4 units, one at a time
+  per_unit      [13, 13, 13, 13]  sum 52
+  running_total [13, 12, 13, 12]  sum 50

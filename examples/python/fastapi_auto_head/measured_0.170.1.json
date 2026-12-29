@@ -1,0 +1,152 @@
+{
+ "fastapi": "0.170.1",
+ "starlette": "1.11.2",
+ "requests": {
+  "GET /cases": {
+   "status": 200,
+   "body_bytes": 25,
+   "headers": {
+    "content-length": "25",
+    "content-type": "application/json"
+   },
+   "ran": [
+    "dependency",
+    "handler",
+    "background task"
+   ]
+  },
+  "HEAD /cases": {
+   "status": 200,
+   "body_bytes": 0,
+   "headers": {
+    "content-length": "25",
+    "content-type": "application/json"
+   },
+   "ran": [
+    "dependency",
+    "handler",
+    "background task"
+   ]
+  },
+  "HEAD /links/once, then GET": [
+   {
+    "status": 200,
+    "body_bytes": 0,
+    "headers": {
+     "content-length": "20",
+     "content-type": "application/json"
+    },
+    "ran": [
+     "handler"
+    ]
+   },
+   {
+    "status": 410,
+    "body_bytes": 30,
+    "headers": {
+     "content-length": "30",
+     "content-type": "application/json"
+    },
+    "ran": [
+     "handler"
+    ]
+   }
+  ],
+  "GET /private/cases/CASE-2001 without key": {
+   "status": 401,
+   "body_bytes": 25,
+   "headers": {
+    "content-length": "25",
+    "content-type": "application/json"
+   },
+   "ran": []
+  },
+  "HEAD /private/cases/CASE-2001 without key": {
+   "status": 200,
+   "body_bytes": 0,
+   "headers": {
+    "content-length": "70",
+    "content-type": "application/json"
+   },
+   "ran": [
+    "handler"
+   ]
+  },
+  "HEAD /private/cases/CASE-9999 without key": {
+   "status": 404,
+   "body_bytes": 0,
+   "headers": {
+    "content-length": "22",
+    "content-type": "application/json"
+   },
+   "ran": [
+    "handler"
+   ]
+  },
+  "HEAD /export": {
+   "status": 200,
+   "body_bytes": 0,
+   "headers": {
+    "content-type": "text/csv; charset=utf-8"
+   },
+   "ran": [
+    "handler"
+   ]
+  },
+  "HEAD /slow": {
+   "status": 200,
+   "body_bytes": 0,
+   "headers": {
+    "content-length": "10",
+    "content-type": "application/json"
+   },
+   "ran": [
+    "handler"
+   ],
+   "waited_for_the_handler": true
+  },
+  "HEAD /books": {
+   "status": 200,
+   "body_bytes": 0,
+   "headers": {
+    "content-length": "0",
+    "x-total": "120"
+   },
+   "ran": [
+    "HEAD handler"
+   ]
+  },
+  "HEAD /orders": {
+   "status": 405,
+   "body_bytes": 0,
+   "headers": {
+    "content-length": "31",
+    "content-type": "application/json",
+    "allow": "POST"
+   },
+   "ran": []
+  },
+  "DELETE /cases": {
+   "status": 405,
+   "body_bytes": 31,
+   "headers": {
+    "content-length": "31",
+    "content-type": "application/json",
+    "allow": "GET, HEAD"
+   },
+   "ran": []
+  },
+  "POST /form": {
+   "status": 205,
+   "body_bytes": 0,
+   "headers": {
+    "content-length": "0",
+    "content-type": "application/json"
+   },
+   "ran": []
+  }
+ },
+ "openapi methods of /cases": [
+  "get"
+ ]
+}

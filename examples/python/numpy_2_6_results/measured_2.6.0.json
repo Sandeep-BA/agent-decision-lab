@@ -1,0 +1,297 @@
+{
+ "numpy": "2.6.0",
+ "cases": {
+  "status != closed": {
+   "result": {
+    "dtype": "bool",
+    "values": [
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  "rows kept by status != closed": {
+   "result": 3
+  },
+  "rows kept by ~(status == closed)": {
+   "result": 3
+  },
+  "rows kept, missing excluded explicitly": {
+   "result": 2
+  },
+  "object array != closed": {
+   "result": {
+    "dtype": "bool",
+    "values": [
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  "unique with counts": {
+   "result": [
+    {
+     "dtype": "StringDType",
+     "values": [
+      "open",
+      "nan"
+     ]
+    },
+    {
+     "dtype": "int64",
+     "values": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "unique without counts": {
+   "result": {
+    "dtype": "StringDType",
+    "values": [
+     "open",
+     "nan"
+    ]
+   }
+  },
+  "text as bool, missing marker is text": {
+   "result": {
+    "dtype": "bool",
+    "values": [
+     true,
+     false,
+     true
+    ]
+   }
+  },
+  "text as bool, missing marker is empty": {
+   "result": {
+    "dtype": "bool",
+    "values": [
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  "text as bool, no missing marker": {
+   "result": {
+    "dtype": "bool",
+    "values": [
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  "intersect1d int64 uint64 small": {
+   "result": {
+    "dtype": "int64",
+    "values": [
+     2,
+     3
+    ]
+   }
+  },
+  "intersect1d int64 uint64, different ids": {
+   "result": {
+    "dtype": "int64",
+    "values": []
+   }
+  },
+  "intersect1d int64 uint64, equal ids": {
+   "result": {
+    "dtype": "int64",
+    "values": [
+     9007199254740993
+    ]
+   }
+  },
+  "digitize, falling large edges": {
+   "result": {
+    "dtype": "int64",
+    "values": [
+     0,
+     1
+    ]
+   }
+  },
+  "digitize, falling small edges": {
+   "result": {
+    "dtype": "int64",
+    "values": [
+     0,
+     1
+    ]
+   }
+  },
+  "insert, negative index out of bounds and a good one": {
+   "error": "IndexError",
+   "message": "index -5 is out of bounds for axis 0 with size 3"
+  },
+  "insert, only a negative index out of bounds": {
+   "error": "IndexError",
+   "message": "index -5 is out of bounds for axis 0 with size 3"
+  },
+  "nansum with NaT": {
+   "result": "3 seconds"
+  },
+  "nanmean with NaT": {
+   "result": "2 seconds"
+  },
+  "concatenate 300 to uint8, axis None": {
+   "error": "OverflowError",
+   "message": "Python integer 300 out of bounds for uint8"
+  },
+  "append 1 to uint8": {
+   "result": {
+    "dtype": "int64",
+    "values": [
+     1,
+     2,
+     1
+    ]
+   },
+   "warning": [
+    "FutureWarning"
+   ]
+  },
+  "linspace inf inf": {
+   "result": {
+    "dtype": "float64",
+    "values": [
+     Infinity,
+     Infinity,
+     Infinity
+    ]
+   }
+  },
+  "normal seed 7": {
+   "result": {
+    "dtype": "float64",
+    "values": [
+     0.00123,
+     0.298746,
+     -0.274138
+    ]
+   }
+  }
+ },
+ "poisson 20000 draws": {
+  "3": {
+   "head": [
+    4,
+    1,
+    4,
+    3,
+    5
+   ],
+   "sum": 60065,
+   "variance_over_lam": 0.9851
+  },
+  "10": {
+   "head": [
+    13,
+    8,
+    13,
+    8,
+    7
+   ],
+   "sum": 200618,
+   "variance_over_lam": 0.9943
+  },
+  "50": {
+   "head": [
+    53,
+    56,
+    46,
+    57,
+    46
+   ],
+   "sum": 1001409,
+   "variance_over_lam": 0.9978
+  },
+  "1000": {
+   "head": [
+    1011,
+    1027,
+    981,
+    1030,
+    981
+   ],
+   "sum": 20008381,
+   "variance_over_lam": 1.0068
+  },
+  "1000000.0": {
+   "head": [
+    1000358,
+    1000852,
+    999411,
+    1000936,
+    999420
+   ],
+   "sum": 20000238733,
+   "variance_over_lam": 1.0022
+  },
+  "1000000000.0": {
+   "head": [
+    1000011334,
+    1000026939,
+    999981367,
+    1000029584,
+    999981659
+   ],
+   "sum": 20000007626994,
+   "variance_over_lam": 1.0021
+  },
+  "10000000000.0": {
+   "head": [
+    10000035841,
+    10000085190,
+    9999941077,
+    10000093551,
+    9999942001
+   ],
+   "sum": 200000024121907,
+   "variance_over_lam": 1.0021
+  },
+  "100000000000.0": {
+   "head": [
+    100000113341,
+    100000269394,
+    99999813671,
+    100000295834,
+    99999816590
+   ],
+   "sum": 2000000076283512,
+   "variance_over_lam": 1.0021
+  },
+  "1000000000000.0": {
+   "head": [
+    1000000358414,
+    1000000851898,
+    999999410777,
+    1000000935509,
+    999999420007
+   ],
+   "sum": 20000000241232371,
+   "variance_over_lam": 1.0021
+  },
+  "1000000000000000.0": {
+   "head": [
+    1000000011334050,
+    1000000026939381,
+    999999981367127,
+    1000000029583404,
+    999999981659030
+   ],
+   "sum": 20000000007628483797,
+   "variance_over_lam": 1.0021
+  }
+ }
+}

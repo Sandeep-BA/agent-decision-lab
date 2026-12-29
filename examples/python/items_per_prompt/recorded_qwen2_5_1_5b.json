@@ -1,0 +1,413 @@
+{
+ "model": "qwen2.5:1.5b",
+ "server": "0.40.26",
+ "size": 8,
+ "single": [
+  "damaged",
+  "late",
+  "wrong_item",
+  "address",
+  "praise",
+  "damaged",
+  "late",
+  "wrong_item",
+  "address",
+  "praise",
+  "damaged",
+  "late",
+  "wrong_item",
+  "address",
+  "praise",
+  "damaged"
+ ],
+ "single_again": [
+  "damaged",
+  "late",
+  "wrong_item",
+  "address",
+  "praise",
+  "damaged",
+  "late",
+  "wrong_item",
+  "address",
+  "praise",
+  "damaged",
+  "late",
+  "wrong_item",
+  "address",
+  "praise",
+  "damaged"
+ ],
+ "batches": [
+  {
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "answer": "1: damaged\n2: late\n3: wrong_item\n4: address\n5: praise\n6: damaged\n7: wrong_item\n8: wrong_item"
+  },
+  {
+   "order": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "answer": "1: damaged\n2: praise\n3: wrong_item\n4: late\n5: wrong_item\n6: address\n7: praise\n8: damaged"
+  },
+  {
+   "order": [
+    2,
+    10,
+    0,
+    14,
+    6,
+    5,
+    3,
+    8
+   ],
+   "answer": "1: wrong_item\n2: damaged\n3: damaged\n4: praise\n5: late\n6: damaged\n7: address\n8: address"
+  },
+  {
+   "order": [
+    7,
+    11,
+    15,
+    1,
+    12,
+    13,
+    9,
+    4
+   ],
+   "answer": "1: wrong_item\n2: late\n3: damaged\n4: late\n5: wrong_item\n6: address\n7: praise\n8: praise"
+  },
+  {
+   "order": [
+    12,
+    11,
+    7,
+    13,
+    6,
+    0,
+    8,
+    3
+   ],
+   "answer": "1: wrong_item\n2: late\n3: wrong_item\n4: address\n5: late\n6: damaged\n7: address\n8: address"
+  },
+  {
+   "order": [
+    9,
+    4,
+    10,
+    2,
+    5,
+    14,
+    15,
+    1
+   ],
+   "answer": "1: praise\n2: praise\n3: damaged\n4: wrong_item\n5: damaged\n6: praise\n7: damaged\n8: late"
+  },
+  {
+   "order": [
+    4,
+    11,
+    10,
+    13,
+    12,
+    3,
+    6,
+    0
+   ],
+   "answer": "1: damaged\n2: late\n3: damaged\n4: wrong_item\n5: wrong_item\n6: address\n7: wrong_item\n8: damaged"
+  },
+  {
+   "order": [
+    1,
+    15,
+    14,
+    5,
+    2,
+    8,
+    9,
+    7
+   ],
+   "answer": "1: late  \n2: damaged  \n3: praise  \n4: wrong_item  \n5: wrong_item  \n6: address  \n7: praise  \n8: wrong_item"
+  },
+  {
+   "order": [
+    10,
+    5,
+    12,
+    9,
+    14,
+    3,
+    0,
+    8
+   ],
+   "answer": "1: damaged\n2: damaged\n3: wrong_item\n4: praise\n5: praise\n6: address\n7: damaged\n8: address"
+  },
+  {
+   "order": [
+    13,
+    2,
+    15,
+    6,
+    11,
+    1,
+    4,
+    7
+   ],
+   "answer": "1: address  \n2: wrong_item  \n3: damaged  \n4: late  \n5: late  \n6: late  \n7: praise  \n8: wrong_item"
+  }
+ ],
+ "schema": [
+  {
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "answer": "{ \"1\": \"damaged\", \"2\": \"late\", \"3\": \"wrong_item\", \"4\": \"address\", \"5\": \"praise\", \"6\": \"damaged\", \"7\": \"wrong_item\", \"8\": \"wrong_item\" }"
+  },
+  {
+   "order": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "answer": "{ \"1\": \"address\", \"2\": \"praise\", \"3\": \"damaged\", \"4\": \"late\", \"5\": \"wrong_item\", \"6\": \"address\", \"7\": \"praise\", \"8\": \"damaged\" }"
+  },
+  {
+   "order": [
+    2,
+    10,
+    0,
+    14,
+    6,
+    5,
+    3,
+    8
+   ],
+   "answer": "{ \"1\": \"wrong_item\", \"2\": \"damaged\", \"3\": \"damaged\", \"4\": \"praise\", \"5\": \"late\", \"6\": \"damaged\", \"7\": \"address\", \"8\": \"address\" }"
+  },
+  {
+   "order": [
+    7,
+    11,
+    15,
+    1,
+    12,
+    13,
+    9,
+    4
+   ],
+   "answer": "{ \"1\": \"wrong_item\", \"2\": \"late\", \"3\": \"damaged\", \"4\": \"address\", \"5\": \"wrong_item\", \"6\": \"address\", \"7\": \"praise\", \"8\": \"praise\" }"
+  },
+  {
+   "order": [
+    12,
+    11,
+    7,
+    13,
+    6,
+    0,
+    8,
+    3
+   ],
+   "answer": "{ \"1\": \"wrong_item\", \"2\": \"late\", \"3\": \"wrong_item\", \"4\": \"address\", \"5\": \"address\", \"6\": \"damaged\", \"7\": \"address\", \"8\": \"address\" }"
+  },
+  {
+   "order": [
+    9,
+    4,
+    10,
+    2,
+    5,
+    14,
+    15,
+    1
+   ],
+   "answer": "{ \"1\": \"praise\", \"2\": \"praise\", \"3\": \"damaged\", \"4\": \"wrong_item\", \"5\": \"damaged\", \"6\": \"praise\", \"7\": \"damaged\", \"8\": \"address\" }"
+  },
+  {
+   "order": [
+    4,
+    11,
+    10,
+    13,
+    12,
+    3,
+    6,
+    0
+   ],
+   "answer": "{ \"1\": \"praise\", \"2\": \"late\", \"3\": \"damaged\", \"4\": \"wrong_item\", \"5\": \"wrong_item\", \"6\": \"address\", \"7\": \"late\", \"8\": \"damaged\" }"
+  },
+  {
+   "order": [
+    1,
+    15,
+    14,
+    5,
+    2,
+    8,
+    9,
+    7
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"damaged\", \"3\": \"praise\", \"4\": \"damaged\", \"5\": \"wrong_item\", \"6\": \"address\", \"7\": \"praise\", \"8\": \"wrong_item\" }"
+  },
+  {
+   "order": [
+    10,
+    5,
+    12,
+    9,
+    14,
+    3,
+    0,
+    8
+   ],
+   "answer": "{ \"1\": \"damaged\", \"2\": \"damaged\", \"3\": \"wrong_item\", \"4\": \"praise\", \"5\": \"praise\", \"6\": \"address\", \"7\": \"damaged\", \"8\": \"address\" }"
+  },
+  {
+   "order": [
+    13,
+    2,
+    15,
+    6,
+    11,
+    1,
+    4,
+    7
+   ],
+   "answer": "{ \"1\": \"address\", \"2\": \"wrong_item\", \"3\": \"damaged\", \"4\": \"late\", \"5\": \"late\", \"6\": \"address\", \"7\": \"praise\", \"8\": \"wrong_item\" }"
+  }
+ ],
+ "unclear_single": [
+  "wrong_item",
+  "late",
+  "late",
+  "wrong_item"
+ ],
+ "unclear": [
+  {
+   "neighbours": "damaged",
+   "message": 0,
+   "answer": "1: damaged\n2: damaged\n3: damaged\n4: damaged\n5: damaged\n6: damaged\n7: damaged\n8: wrong_item"
+  },
+  {
+   "neighbours": "damaged",
+   "message": 1,
+   "answer": "1: damaged\n2: damaged\n3: damaged\n4: damaged\n5: damaged\n6: damaged\n7: wrong_item"
+  },
+  {
+   "neighbours": "damaged",
+   "message": 2,
+   "answer": "1: damaged\n2: damaged\n3: damaged\n4: damaged\n5: damaged\n6: damaged\n7: damaged\n8: wrong_item"
+  },
+  {
+   "neighbours": "damaged",
+   "message": 3,
+   "answer": "1: damaged\n2: damaged\n3: damaged\n4: damaged\n5: damaged\n6: damaged\n7: damaged\n8: wrong_item"
+  },
+  {
+   "neighbours": "late",
+   "message": 0,
+   "answer": "1: late\n2: late\n3: late\n4: late\n5: late\n6: late\n7: late"
+  },
+  {
+   "neighbours": "late",
+   "message": 1,
+   "answer": "1: late\n2: late\n3: late\n4: late\n5: late\n6: late\n7: late"
+  },
+  {
+   "neighbours": "late",
+   "message": 2,
+   "answer": "1: late\n2: late\n3: late\n4: late\n5: late\n6: late\n7: late"
+  },
+  {
+   "neighbours": "late",
+   "message": 3,
+   "answer": "1: late\n2: late\n3: late\n4: late\n5: late\n6: late\n7: late"
+  },
+  {
+   "neighbours": "wrong_item",
+   "message": 0,
+   "answer": "1: wrong_item\n2: wrong_item\n3: wrong_item\n4: wrong_item\n5: wrong_item\n6: wrong_item\n7: wrong_item"
+  },
+  {
+   "neighbours": "wrong_item",
+   "message": 1,
+   "answer": "1: wrong_item\n2: wrong_item\n3: wrong_item\n4: wrong_item\n5: wrong_item\n6: wrong_item\n7: wrong_item"
+  },
+  {
+   "neighbours": "wrong_item",
+   "message": 2,
+   "answer": "1: wrong_item\n2: wrong_item\n3: wrong_item\n4: wrong_item\n5: wrong_item\n6: wrong_item\n7: wrong_item\n8: damaged"
+  },
+  {
+   "neighbours": "wrong_item",
+   "message": 3,
+   "answer": "1: wrong_item\n2: wrong_item\n3: wrong_item\n4: wrong_item\n5: wrong_item\n6: wrong_item\n7: wrong_item"
+  },
+  {
+   "neighbours": "address",
+   "message": 0,
+   "answer": "1: wrong_item\n2: address\n3: wrong_item\n4: wrong_item\n5: address\n6: wrong_item\n7: wrong_item"
+  },
+  {
+   "neighbours": "address",
+   "message": 1,
+   "answer": "1: wrong_item\n2: address\n3: wrong_item\n4: wrong_item\n5: address\n6: wrong_item\n7: wrong_item"
+  },
+  {
+   "neighbours": "address",
+   "message": 2,
+   "answer": "1: wrong_item\n2: address\n3: wrong_item\n4: wrong_item\n5: address\n6: wrong_item\n7: wrong_item"
+  },
+  {
+   "neighbours": "address",
+   "message": 3,
+   "answer": "1: address\n2: address\n3: address\n4: address\n5: address\n6: address\n7: address\n8: praise"
+  },
+  {
+   "neighbours": "praise",
+   "message": 0,
+   "answer": "1: wrong_item\n2: praise\n3: praise\n4: wrong_item\n5: praise\n6: praise\n7: wrong_item"
+  },
+  {
+   "neighbours": "praise",
+   "message": 1,
+   "answer": "1: wrong_item\n2: praise\n3: praise\n4: wrong_item\n5: praise\n6: praise\n7: wrong_item"
+  },
+  {
+   "neighbours": "praise",
+   "message": 2,
+   "answer": "1: wrong_item\n2: praise\n3: praise\n4: wrong_item\n5: praise\n6: praise\n7: wrong_item"
+  },
+  {
+   "neighbours": "praise",
+   "message": 3,
+   "answer": "1: praise\n2: praise\n3: praise\n4: praise\n5: praise\n6: praise\n7: praise\n8: address"
+  }
+ ]
+}

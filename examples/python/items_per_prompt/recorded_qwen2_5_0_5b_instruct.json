@@ -1,0 +1,413 @@
+{
+ "model": "qwen2.5:0.5b-instruct",
+ "server": "0.40.26",
+ "size": 8,
+ "single": [
+  "damaged",
+  "late",
+  "damaged",
+  "wrong_item",
+  "late",
+  "damaged",
+  "late",
+  "late",
+  "late",
+  "late",
+  "damaged",
+  "late",
+  "late",
+  "wrong_item",
+  "late",
+  "damaged"
+ ],
+ "single_again": [
+  "damaged",
+  "late",
+  "damaged",
+  "wrong_item",
+  "late",
+  "damaged",
+  "late",
+  "late",
+  "late",
+  "late",
+  "damaged",
+  "late",
+  "late",
+  "wrong_item",
+  "late",
+  "damaged"
+ ],
+ "batches": [
+  {
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "answer": "late, wrong_item, damaged, praise, thank, late, late, late"
+  },
+  {
+   "order": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "answer": "late, the item has not arrived in time."
+  },
+  {
+   "order": [
+    2,
+    10,
+    0,
+    14,
+    6,
+    5,
+    3,
+    8
+   ],
+   "answer": "late, for example 2: the item has not arrived in time."
+  },
+  {
+   "order": [
+    7,
+    11,
+    15,
+    1,
+    12,
+    13,
+    9,
+    4
+   ],
+   "answer": "late, for example 2: damaged, for example 3: wrong_item, for example 4: late, for example 5: damaged, for example 6: wrong_item, for example 7: late, for example 8: damaged, for example"
+  },
+  {
+   "order": [
+    12,
+    11,
+    7,
+    13,
+    6,
+    0,
+    8,
+    3
+   ],
+   "answer": "late, for example 2: still waiting, for example 3: address, for example 4: wrong_item, for example 5: praise, for example 6: late, for example 7: address, for example 8: update, for example"
+  },
+  {
+   "order": [
+    9,
+    4,
+    10,
+    2,
+    5,
+    14,
+    15,
+    1
+   ],
+   "answer": "late, for example 2: damaged, the item arrived broken or stained."
+  },
+  {
+   "order": [
+    4,
+    11,
+    10,
+    13,
+    12,
+    3,
+    6,
+    0
+   ],
+   "answer": "late, the item has not arrived in time."
+  },
+  {
+   "order": [
+    1,
+    15,
+    14,
+    5,
+    2,
+    8,
+    9,
+    7
+   ],
+   "answer": "late, for example 2: the box was crushed and the globe has a dent."
+  },
+  {
+   "order": [
+    10,
+    5,
+    12,
+    9,
+    14,
+    3,
+    0,
+    8
+   ],
+   "answer": "late, for example 2: damaged, for example 3: wrong_item, for example 4: praise, for example 5: address, for example 6: late, for example 7: address, for example"
+  },
+  {
+   "order": [
+    13,
+    2,
+    15,
+    6,
+    11,
+    1,
+    4,
+    7
+   ],
+   "answer": "late, for example 2: wrong_item."
+  }
+ ],
+ "schema": [
+  {
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"late\", \"4\": \"address\", \"5\": \"praise\", \"6\": \"late\", \"7\": \"late\", \"8\": \"late\"}"
+  },
+  {
+   "order": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"damaged\", \"4\": \"late\", \"5\": \"wrong_item\", \"6\": \"late\", \"7\": \"wrong_item\", \"8\": \"late\"}"
+  },
+  {
+   "order": [
+    2,
+    10,
+    0,
+    14,
+    6,
+    5,
+    3,
+    8
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"wrong_item\", \"4\": \"address\", \"5\": \"late\", \"6\": \"late\", \"7\": \"late\", \"8\": \"address\"}"
+  },
+  {
+   "order": [
+    7,
+    11,
+    15,
+    1,
+    12,
+    13,
+    9,
+    4
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"damaged\", \"4\": \"address\", \"5\": \"late\", \"6\": \"wrong_item\", \"7\": \"late\", \"8\": \"address\"}"
+  },
+  {
+   "order": [
+    12,
+    11,
+    7,
+    13,
+    6,
+    0,
+    8,
+    3
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"address\", \"4\": \"address\", \"5\": \"late\", \"6\": \"late\", \"7\": \"late\", \"8\": \"address\"}"
+  },
+  {
+   "order": [
+    9,
+    4,
+    10,
+    2,
+    5,
+    14,
+    15,
+    1
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"damaged\", \"4\": \"late\", \"5\": \"wrong_item\", \"6\": \"late\", \"7\": \"damaged\", \"8\": \"late\"}"
+  },
+  {
+   "order": [
+    4,
+    11,
+    10,
+    13,
+    12,
+    3,
+    6,
+    0
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"damaged\", \"4\": \"late\", \"5\": \"wrong_item\", \"6\": \"late\", \"7\": \"late\", \"8\": \"wrong_item\"}"
+  },
+  {
+   "order": [
+    1,
+    15,
+    14,
+    5,
+    2,
+    8,
+    9,
+    7
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"late\", \"4\": \"address\", \"5\": \"late\", \"6\": \"late\", \"7\": \"address\", \"8\": \"late\"}"
+  },
+  {
+   "order": [
+    10,
+    5,
+    12,
+    9,
+    14,
+    3,
+    0,
+    8
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"late\", \"4\": \"address\", \"5\": \"praise\", \"6\": \"late\", \"7\": \"late\", \"8\": \"address\"}"
+  },
+  {
+   "order": [
+    13,
+    2,
+    15,
+    6,
+    11,
+    1,
+    4,
+    7
+   ],
+   "answer": "{ \"1\": \"late\", \"2\": \"wrong_item\", \"3\": \"late\", \"4\": \"address\", \"5\": \"late\", \"6\": \"late\", \"7\": \"late\", \"8\": \"late\"}"
+  }
+ ],
+ "unclear_single": [
+  "late",
+  "damaged",
+  "late",
+  "late"
+ ],
+ "unclear": [
+  {
+   "neighbours": "damaged",
+   "message": 0,
+   "answer": "late, the parcel is not what I expected."
+  },
+  {
+   "neighbours": "damaged",
+   "message": 1,
+   "answer": "late, the item has not arrived in time."
+  },
+  {
+   "neighbours": "damaged",
+   "message": 2,
+   "answer": "late, the delivery did not go well."
+  },
+  {
+   "neighbours": "damaged",
+   "message": 3,
+   "answer": "late, the item has not arrived in time."
+  },
+  {
+   "neighbours": "late",
+   "message": 0,
+   "answer": "late, 1: my parcel was due on Monday and it is Thursday now."
+  },
+  {
+   "neighbours": "late",
+   "message": 1,
+   "answer": "late, 1: my parcel was due on Monday and it is Thursday now."
+  },
+  {
+   "neighbours": "late",
+   "message": 2,
+   "answer": "late, 1: late."
+  },
+  {
+   "neighbours": "late",
+   "message": 3,
+   "answer": "late, 1: my parcel was due on Monday and it is Thursday now."
+  },
+  {
+   "neighbours": "wrong_item",
+   "message": 0,
+   "answer": "late, for example 1: late."
+  },
+  {
+   "neighbours": "wrong_item",
+   "message": 1,
+   "answer": "late, for example 1: late."
+  },
+  {
+   "neighbours": "wrong_item",
+   "message": 2,
+   "answer": "late, the item has not arrived in time."
+  },
+  {
+   "neighbours": "wrong_item",
+   "message": 3,
+   "answer": "late, 1: wrong_item. 2: damaged. 3: late. 4: damaged. 5: late. 6: damaged. 7: late. 8: damaged."
+  },
+  {
+   "neighbours": "address",
+   "message": 0,
+   "answer": "late, the parcel is not what I expected."
+  },
+  {
+   "neighbours": "address",
+   "message": 1,
+   "answer": "late, for example 2: I moved. Can you update where it is delivered?"
+  },
+  {
+   "neighbours": "address",
+   "message": 2,
+   "answer": "late, the item has not arrived in time."
+  },
+  {
+   "neighbours": "address",
+   "message": 3,
+   "answer": "late, for example 2: I moved. Can you update where it is delivered?"
+  },
+  {
+   "neighbours": "praise",
+   "message": 0,
+   "answer": "late, for example 1: late."
+  },
+  {
+   "neighbours": "praise",
+   "message": 1,
+   "answer": "late, for example 1: late."
+  },
+  {
+   "neighbours": "praise",
+   "message": 2,
+   "answer": "late, for example 8: late."
+  },
+  {
+   "neighbours": "praise",
+   "message": 3,
+   "answer": "late, for example 1: late."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+llama3.2:latest
+  one per prompt, right of 16: 16
+  one per prompt, same text twice: True
+  eight per prompt
+    right of 16, per order: [16, 16, 16, 16, 16]
+    no answer, per order: [0, 0, 0, 0, 0]
+    messages whose label depends on the order: 0
+  eight per prompt with schema
+    right of 16, per order: [16, 16, 15, 15, 15]
+    no answer, per order: [0, 0, 0, 0, 0]
+    messages whose label depends on the order: 3
+  unclear message after seven equal ones
+    runs: 20
+    no answer: 0
+    label of the neighbours: 0
+    label as when asked alone: 12
+    another label: 8
+qwen2.5:0.5b-instruct
+  one per prompt, right of 16: 7
+  one per prompt, same text twice: True
+  eight per prompt
+    right of 16, per order: [0, 0, 0, 0, 0]
+    no answer, per order: [16, 16, 16, 16, 16]
+    messages whose label depends on the order: 0
+  eight per prompt with schema
+    right of 16, per order: [6, 3, 6, 4, 5]
+    no answer, per order: [0, 0, 0, 0, 0]
+    messages whose label depends on the order: 16
+  unclear message after seven equal ones
+    runs: 20
+    no answer: 20
+    label of the neighbours: 0
+    label as when asked alone: 0
+    another label: 0
+qwen2.5:1.5b
+  one per prompt, right of 16: 16
+  one per prompt, same text twice: True
+  eight per prompt
+    right of 16, per order: [13, 16, 16, 12, 16]
+    no answer, per order: [0, 0, 0, 0, 0]
+    messages whose label depends on the order: 6
+  eight per prompt with schema
+    right of 16, per order: [15, 15, 14, 15, 15]
+    no answer, per order: [0, 0, 0, 0, 0]
+    messages whose label depends on the order: 3
+  unclear message after seven equal ones
+    runs: 20
+    no answer: 14
+    label of the neighbours: 0
+    label as when asked alone: 2
+    another label: 4

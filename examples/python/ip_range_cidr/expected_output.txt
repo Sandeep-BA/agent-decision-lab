@@ -1,0 +1,35 @@
+192.0.2.10 to 192.0.2.50
+  exact         192.0.2.10/31, 192.0.2.12/30, 192.0.2.16/28, 192.0.2.32/28, 192.0.2.48/31, 192.0.2.50/32  | wanted 41, extra 0, missing 0
+  one_cover     192.0.2.0/26  | wanted 41, extra 23, missing 0
+  size_at_start 192.0.2.0/26  | wanted 41, extra 23, missing 0
+  one_inside    192.0.2.16/28  | wanted 41, extra 0, missing 25
+192.0.2.0 to 192.0.2.255
+  exact         192.0.2.0/24  | wanted 256, extra 0, missing 0
+  one_cover     192.0.2.0/24  | wanted 256, extra 0, missing 0
+  size_at_start 192.0.2.0/24  | wanted 256, extra 0, missing 0
+  one_inside    192.0.2.0/24  | wanted 256, extra 0, missing 0
+192.0.2.1 to 192.0.2.254
+  exact         14 blocks, from 192.0.2.1/32 to 192.0.2.254/32  | wanted 254, extra 0, missing 0
+  one_cover     192.0.2.0/24  | wanted 254, extra 2, missing 0
+  size_at_start 192.0.2.0/24  | wanted 254, extra 2, missing 0
+  one_inside    192.0.2.64/26  | wanted 254, extra 0, missing 190
+198.51.100.127 to 198.51.100.128
+  exact         198.51.100.127/32, 198.51.100.128/32  | wanted 2, extra 0, missing 0
+  one_cover     198.51.100.0/24  | wanted 2, extra 254, missing 0
+  size_at_start 198.51.100.126/31  | wanted 2, extra 1, missing 1
+  one_inside    198.51.100.127/32  | wanted 2, extra 0, missing 1
+10.0.3.0 to 10.0.6.255
+  exact         10.0.3.0/24, 10.0.4.0/23, 10.0.6.0/24  | wanted 1024, extra 0, missing 0
+  one_cover     10.0.0.0/21  | wanted 1024, extra 1024, missing 0
+  size_at_start 10.0.0.0/22  | wanted 1024, extra 768, missing 768
+  one_inside    10.0.4.0/23  | wanted 1024, extra 0, missing 512
+0.0.0.1 to 255.255.255.254
+  exact         62 blocks, from 0.0.0.1/32 to 255.255.255.254/32  | wanted 4294967294, extra 0, missing 0
+  one_cover     0.0.0.0/0  | wanted 4294967294, extra 2, missing 0
+  size_at_start 0.0.0.0/0  | wanted 4294967294, extra 2, missing 0
+  one_inside    64.0.0.0/2  | wanted 4294967294, extra 0, missing 3221225470
+all 32896 ranges inside one /24
+  one block is exact: 511
+  average blocks: 6.05  most blocks: 14
+  size at start misses addresses: 15808
+  smallest cover is more than twice the range: 15039
