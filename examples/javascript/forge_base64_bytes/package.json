@@ -1,0 +1,9 @@
+{
+  "name": "forge-base64-bytes",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Sandeep Belgavi",
+  "license": "MIT",
+  "scripts": { "check": "node test.cjs" },
+  "dependencies": { "node-forge": "1.6.0" }
+}

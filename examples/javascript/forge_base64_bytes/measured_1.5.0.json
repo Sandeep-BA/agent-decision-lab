@@ -1,0 +1,84 @@
+{
+ "node-forge": "1.5.0",
+ "record": "0 7 1 9 65 66 67 68 10 11 12 13 0 20 21 22 23 24 25 26 27 28 29 30",
+ "texts": {
+  "unchanged": {
+   "text": "AAcBCUFCQ0QKCwwNABQVFhcYGRobHB0e",
+   "length": 24,
+   "values above 255": [],
+   "flag at 0 reads as": false,
+   "flag at 12 reads as": false,
+   "same digest as the record": {
+    "sha1": true,
+    "sha256": true,
+    "sha512": true
+   },
+   "Buffer.from": {
+    "length": 24,
+    "equal to the record": true
+   },
+   "atob": {
+    "length": 24
+   }
+  },
+  "position 0": {
+   "text": "=AcBCUFCQ0QKCwwNABQVFhcYGRobHB0e",
+   "error": "Invalid base64 data; misplaced \"=\".",
+   "Buffer.from": {
+    "length": 0,
+    "equal to the record": false
+   },
+   "atob": {
+    "error": "InvalidCharacterError"
+   }
+  },
+  "position 16": {
+   "text": "AAcBCUFCQ0QKCwwN=BQVFhcYGRobHB0e",
+   "error": "Invalid base64 data; misplaced \"=\".",
+   "Buffer.from": {
+    "length": 12,
+    "equal to the record": false
+   },
+   "atob": {
+    "error": "InvalidCharacterError"
+   }
+  },
+  "position 1": {
+   "text": "A=cBCUFCQ0QKCwwNABQVFhcYGRobHB0e",
+   "error": "Invalid base64 data; misplaced \"=\".",
+   "Buffer.from": {
+    "length": 0,
+    "equal to the record": false
+   },
+   "atob": {
+    "error": "InvalidCharacterError"
+   }
+  },
+  "position 2": {
+   "text": "AA=BCUFCQ0QKCwwNABQVFhcYGRobHB0e",
+   "error": "Invalid base64 data; misplaced \"=\".",
+   "Buffer.from": {
+    "length": 1,
+    "equal to the record": false
+   },
+   "atob": {
+    "error": "InvalidCharacterError"
+   }
+  },
+  "position 4": {
+   "text": "AAcB=UFCQ0QKCwwNABQVFhcYGRobHB0e",
+   "error": "Invalid base64 data; misplaced \"=\".",
+   "Buffer.from": {
+    "length": 3,
+    "equal to the record": false
+   },
+   "atob": {
+    "error": "InvalidCharacterError"
+   }
+  }
+ },
+ "one = at each of 64 positions": {
+  "value above 255": 0,
+  "error thrown": 48
+ }
+}

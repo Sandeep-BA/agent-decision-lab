@@ -1,0 +1,20 @@
+java 23.0.2
+byte array, one read                           returned 10000, zero bytes left in the array 0
+file, one read                                 returned 10000, zero bytes left in the array 0
+Files.newInputStream, one read                 returned 10000, zero bytes left in the array 0
+gzip in memory, one read                       returned 10000, zero bytes left in the array 0
+gzip of random bytes, one read                 returned 507, zero bytes left in the array 9493
+two streams in sequence, one read              returned 3000, zero bytes left in the array 7000
+socket, one read                               returned 4000, zero bytes left in the array 6000
+socket in a BufferedInputStream, one read      returned 4000, zero bytes left in the array 6000
+socket, available() at the start               returned 4000
+socket, readNBytes(buf, 0, 10000)              returned 10000, zero bytes left in the array 0
+socket, readNBytes(10000)                      returned an array of 10000
+socket, readNBytes(12000), stream ends         returned an array of 10000
+socket, readFully of 12000, stream ends        EOFException
+socket, skip(10000)                            returned 10000
+two streams in sequence, skip(10000)           returned 10000
+frames, read(first)                            first message 3996 of 6000 bytes; length of the second message read as 1094795585
+frames, readFully                              first message 6000 bytes; second message "CASE-2001 closed"
+after the end, read                            -1
+array of length 0, read                        0

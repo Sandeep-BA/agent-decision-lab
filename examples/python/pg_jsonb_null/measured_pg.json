@@ -1,0 +1,104 @@
+{
+ "server": "18.4",
+ "strict": {
+  "jsonb_build_object": false,
+  "jsonb_concat": true,
+  "jsonb_insert": true,
+  "jsonb_set": true,
+  "jsonb_set_lax": false,
+  "jsonb_strip_nulls": true,
+  "to_jsonb": true
+ },
+ "expressions": {
+  "jsonb_set with NULL": "SQL NULL",
+  "jsonb_set with the JSON null": {
+   "name": "Hansini",
+   "phone": null,
+   "address": {
+    "city": "Pune"
+   }
+  },
+  "jsonb_set with COALESCE": {
+   "name": "Hansini",
+   "phone": null,
+   "address": {
+    "city": "Pune"
+   }
+  },
+  "|| with NULL": "SQL NULL",
+  "|| with jsonb_build_object": {
+   "name": "Hansini",
+   "phone": null,
+   "address": {
+    "city": "Pune"
+   }
+  },
+  "- with NULL": "SQL NULL",
+  "jsonb_set with a NULL in the path": "error 22004: path element at position 2 is null",
+  "jsonb_set_lax, default": {
+   "name": "Hansini",
+   "phone": null,
+   "address": {
+    "city": "Pune"
+   }
+  },
+  "jsonb_set_lax, delete_key": {
+   "name": "Hansini",
+   "address": {
+    "city": "Pune"
+   }
+  },
+  "jsonb_set_lax, return_target": {
+   "name": "Hansini",
+   "phone": "100",
+   "address": {
+    "city": "Pune"
+   }
+  },
+  "jsonb_set_lax, raise_exception": "error 22004: JSON value must not be null",
+  "jsonb_set, parent missing": {
+   "name": "Hansini",
+   "phone": "100",
+   "address": {
+    "city": "Pune"
+   }
+  },
+  "jsonb_set on an empty column": "SQL NULL",
+  "COALESCE on an empty column": {
+   "phone": "200"
+  }
+ },
+ "bulk": {
+  "jsonb_set": {
+   "reported": "UPDATE 1000",
+   "documents lost": 120,
+   "phone is JSON null": 0,
+   "old phone kept": 0
+  },
+  "jsonb_build_object": {
+   "reported": "UPDATE 1000",
+   "documents lost": 0,
+   "phone is JSON null": 120,
+   "old phone kept": 0
+  },
+  "skip rows without a phone": {
+   "reported": "UPDATE 880",
+   "documents lost": 0,
+   "phone is JSON null": 0,
+   "old phone kept": 120
+  },
+  "jsonb_set, column NOT NULL": {
+   "reported": "error 23502",
+   "documents lost": 0,
+   "phone is JSON null": 0,
+   "old phone kept": 1000
+  }
+ },
+ "reading": {
+  "'null'::jsonb IS NULL": false,
+  "->> of a JSON null IS NULL": true,
+  "-> of a JSON null IS NULL": false,
+  "-> of a missing key IS NULL": true,
+  "key phone exists when JSON null": true
+ }
+}

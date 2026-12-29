@@ -1,0 +1,26 @@
+current_position
+  none          right: 5
+  new_on_top    wrong case: 5
+  first_closed  wrong case: 4, asked: 1
+  picked_closed wrong case: 4, asked: 1
+  picked_edited right case, changed since: 5
+  resorted      wrong case: 4, right: 1
+shown_position
+  none          right: 5
+  new_on_top    right: 5
+  first_closed  right case, changed since: 1, right: 4
+  picked_closed right case, changed since: 5
+  picked_edited right case, changed since: 5
+  resorted      right: 5
+shown_and_checked
+  none          right: 5
+  new_on_top    right: 5
+  first_closed  asked: 1, right: 4
+  picked_closed asked: 5
+  picked_edited asked: 5
+  resorted      right: 5
+['A1  CASE-2001', 'A2  CASE-2002', 'A3  CASE-2003'] ['B1  CASE-2004', 'B2  CASE-2005']
+A2 {'status': 'ok', 'case': 'CASE-2002', 'version': 1}
+B1 {'status': 'ok', 'case': 'CASE-2004', 'version': 1}
+B2 {'status': 'changed', 'case': 'CASE-2005'}
+2 {'status': 'unknown_label', 'known': ['A1', 'A2', 'A3', 'B1', 'B2']}
